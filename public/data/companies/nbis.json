@@ -20,7 +20,7 @@
     "AI 基础设施"
   ],
   "homepage": "https://nebius.com/",
-  "lastUpdated": "2026-07-02T05:29:05.994452Z",
+  "lastUpdated": "2026-07-29T10:10:22.937489Z",
   "summary": "Nebius 是 AI 云基础设施公司，核心变量是 GPU 云容量、数据中心交付、电力/网络配套、AI 客户需求和资本开支现金流。",
   "summaryZh": "Nebius 是 AI 云基础设施公司，核心变量是 GPU 云容量、数据中心交付、电力/网络配套、AI 客户需求和资本开支现金流。",
   "summaryEn": "Nebius is an AI cloud infrastructure company; key variables are GPU cloud capacity, data-center delivery, power/network buildout, AI customer demand, and capex cash flow.",
@@ -542,192 +542,176 @@
     ]
   },
   "financials": {
-    "latestPeriod": "FY2025 baseline; Q1 2026 6-K available",
-    "latestPeriodZh": "年度基准为 FY2025；已有 2026 年第一季度 6-K",
-    "latestPeriodEn": "FY2025 baseline; Q1 2026 6-K available",
+    "latestPeriod": "FY2025 baseline",
+    "latestPeriodZh": "FY2025 baseline；使用 SEC companyfacts 可核验候选",
+    "latestPeriodEn": "FY2025 baseline; SEC companyfacts-backed candidates",
     "highlights": [
       {
-        "label": "FY2025 收入",
-        "labelZh": "FY2025 收入",
-        "labelEn": "FY2025 收入",
-        "value": 0.5298,
-        "unit": "USD billions",
+        "label": "FY2025 revenue",
+        "labelZh": "2025 财年 收入",
+        "labelEn": "FY2025 revenue",
+        "value": 529.8,
+        "unit": "USD millions",
         "period": "FY2025",
-        "periodZh": "FY2025",
+        "periodZh": "2025 财年",
         "periodEn": "FY2025",
         "sourceIds": [
-          "nbis-20f-2025"
-        ],
-        "change": "YoY +479.0%",
-        "changeZh": "YoY +479.0%",
-        "changeEn": "YoY +479.0%"
-      },
-      {
-        "label": "FY2025 净利润",
-        "labelZh": "FY2025 净利润",
-        "labelEn": "FY2025 净利润",
-        "value": 0.0825,
-        "unit": "USD billions",
-        "period": "FY2025",
-        "periodZh": "FY2025",
-        "periodEn": "FY2025",
-        "sourceIds": [
-          "nbis-20f-2025"
+          "nbis-sec-companyfacts"
         ]
       },
       {
-        "label": "FY2025 经营亏损",
-        "labelZh": "FY2025 经营亏损",
-        "labelEn": "FY2025 经营亏损",
-        "value": -0.6117,
-        "unit": "USD billions",
+        "label": "FY2025 net income / loss",
+        "labelZh": "2025 财年 净利润 / 净亏损",
+        "labelEn": "FY2025 net income / loss",
+        "value": 82.5,
+        "unit": "USD millions",
         "period": "FY2025",
-        "periodZh": "FY2025",
+        "periodZh": "2025 财年",
         "periodEn": "FY2025",
         "sourceIds": [
-          "nbis-20f-2025"
+          "nbis-sec-companyfacts"
         ]
       },
       {
-        "label": "期末总资产",
-        "labelZh": "期末总资产",
-        "labelEn": "期末总资产",
+        "label": "FY2025 total assets",
+        "labelZh": "2025 财年 总资产",
+        "labelEn": "FY2025 total assets",
         "value": 12.4306,
         "unit": "USD billions",
-        "period": "2025-12-31",
-        "periodZh": "2025-12-31",
-        "periodEn": "2025-12-31",
+        "period": "FY2025",
+        "periodZh": "2025 财年",
+        "periodEn": "FY2025",
         "sourceIds": [
-          "nbis-20f-2025"
+          "nbis-sec-companyfacts"
+        ]
+      },
+      {
+        "label": "FY2025 operating cash flow",
+        "labelZh": "2025 财年 经营现金流",
+        "labelEn": "FY2025 operating cash flow",
+        "value": 384.8,
+        "unit": "USD millions",
+        "period": "FY2025",
+        "periodZh": "2025 财年",
+        "periodEn": "FY2025",
+        "sourceIds": [
+          "nbis-sec-companyfacts"
         ]
       }
     ],
     "trends": [
       {
-        "id": "nbis-annual-revenue",
-        "label": "年度收入",
+        "id": "annual-revenue",
+        "label": "Annual revenue",
         "labelZh": "年度收入",
-        "labelEn": "年度收入",
-        "unit": "USD billions",
+        "labelEn": "Annual revenue",
+        "unit": "USD millions",
         "cadence": "annual",
-        "note": "使用 SEC companyfacts 中可核对的年度数据。",
-        "noteZh": "使用 SEC companyfacts 中可核对的年度数据。",
-        "noteEn": "使用 SEC companyfacts 中可核对的年度数据。",
         "sourceIds": [
-          "nbis-20f-2025"
+          "nbis-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "FY2023",
-            "periodZh": "FY2023",
-            "periodEn": "FY2023",
-            "value": 0.0098,
+            "period": "2021-12-31",
+            "periodZh": "截至 2021-12-31 的财年",
+            "periodEn": "Fiscal year ended 2021-12-31",
+            "value": 4.7942,
             "sourceIds": [
-              "nbis-20f-2025"
+              "nbis-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "FY2024",
-            "periodEn": "FY2024",
-            "value": 0.0915,
+            "period": "2022-12-31",
+            "periodZh": "截至 2022-12-31 的财年",
+            "periodEn": "Fiscal year ended 2022-12-31",
+            "value": 13.5,
             "sourceIds": [
-              "nbis-20f-2025"
+              "nbis-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "FY2025",
-            "periodEn": "FY2025",
-            "value": 0.5298,
+            "period": "2023-12-31",
+            "periodZh": "截至 2023-12-31 的财年",
+            "periodEn": "Fiscal year ended 2023-12-31",
+            "value": 9.8,
             "sourceIds": [
-              "nbis-20f-2025"
+              "nbis-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-12-31",
+            "periodZh": "截至 2024-12-31 的财年",
+            "periodEn": "Fiscal year ended 2024-12-31",
+            "value": 91.5,
+            "sourceIds": [
+              "nbis-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-12-31",
+            "periodZh": "截至 2025-12-31 的财年",
+            "periodEn": "Fiscal year ended 2025-12-31",
+            "value": 529.8,
+            "sourceIds": [
+              "nbis-sec-companyfacts"
             ]
           }
         ]
       },
       {
-        "id": "nbis-annual-net-income",
-        "label": "年度净利润 / 净亏损",
+        "id": "annual-net-income",
+        "label": "Annual net income / loss",
         "labelZh": "年度净利润 / 净亏损",
-        "labelEn": "年度净利润 / 净亏损",
-        "unit": "USD billions",
+        "labelEn": "Annual net income / loss",
+        "unit": "USD millions",
         "cadence": "annual",
-        "note": "使用 SEC companyfacts 中可核对的年度数据。",
-        "noteZh": "使用 SEC companyfacts 中可核对的年度数据。",
-        "noteEn": "使用 SEC companyfacts 中可核对的年度数据。",
         "sourceIds": [
-          "nbis-20f-2025"
+          "nbis-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "FY2023",
-            "periodZh": "FY2023",
-            "periodEn": "FY2023",
-            "value": 0.2413,
+            "period": "2021-12-31",
+            "periodZh": "截至 2021-12-31 的财年",
+            "periodEn": "Fiscal year ended 2021-12-31",
+            "value": -197.2,
             "sourceIds": [
-              "nbis-20f-2025"
+              "nbis-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "FY2024",
-            "periodEn": "FY2024",
-            "value": -0.6414,
+            "period": "2022-12-31",
+            "periodZh": "截至 2022-12-31 的财年",
+            "periodEn": "Fiscal year ended 2022-12-31",
+            "value": 745.6,
             "sourceIds": [
-              "nbis-20f-2025"
+              "nbis-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "FY2025",
-            "periodEn": "FY2025",
-            "value": 0.0825,
+            "period": "2023-12-31",
+            "periodZh": "截至 2023-12-31 的财年",
+            "periodEn": "Fiscal year ended 2023-12-31",
+            "value": 241.3,
             "sourceIds": [
-              "nbis-20f-2025"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "nbis-annual-operating-income",
-        "label": "年度经营利润 / 亏损",
-        "labelZh": "年度经营利润 / 亏损",
-        "labelEn": "年度经营利润 / 亏损",
-        "unit": "USD billions",
-        "cadence": "annual",
-        "note": "使用 SEC companyfacts 中可核对的年度数据。",
-        "noteZh": "使用 SEC companyfacts 中可核对的年度数据。",
-        "noteEn": "使用 SEC companyfacts 中可核对的年度数据。",
-        "sourceIds": [
-          "nbis-20f-2025"
-        ],
-        "points": [
-          {
-            "period": "FY2023",
-            "periodZh": "FY2023",
-            "periodEn": "FY2023",
-            "value": -0.2857,
-            "sourceIds": [
-              "nbis-20f-2025"
+              "nbis-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "FY2024",
-            "periodEn": "FY2024",
-            "value": -0.3996,
+            "period": "2024-12-31",
+            "periodZh": "截至 2024-12-31 的财年",
+            "periodEn": "Fiscal year ended 2024-12-31",
+            "value": -641.4,
             "sourceIds": [
-              "nbis-20f-2025"
+              "nbis-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "FY2025",
-            "periodEn": "FY2025",
-            "value": -0.6117,
+            "period": "2025-12-31",
+            "periodZh": "截至 2025-12-31 的财年",
+            "periodEn": "Fiscal year ended 2025-12-31",
+            "value": 82.5,
             "sourceIds": [
-              "nbis-20f-2025"
+              "nbis-sec-companyfacts"
             ]
           }
         ]
@@ -761,6 +745,24 @@
     ]
   },
   "news": [
+    {
+      "date": "2026-07-27",
+      "title": "Latest SEC filing: 6-K",
+      "titleZh": "最新 SEC 文件：6-K",
+      "titleEn": "Latest SEC filing: 6-K",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 6-K filed on 2026-07-27; report date 2026-07-27.",
+      "summaryZh": "SEC submissions 显示公司于 2026-07-27 提交 6-K；报告期为 2026-07-27。",
+      "summaryEn": "SEC submissions show a 6-K filed on 2026-07-27; report date 2026-07-27.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "nbis-sec-submissions"
+      ]
+    },
     {
       "date": "2026-07-01",
       "title": "Why Meta’s Move to the Cloud Is a Big Deal—and Bad News for CoreWeave and Nebius - Barron's",
@@ -799,6 +801,20 @@
     }
   ],
   "filings": [
+    {
+      "form": "6-K",
+      "filedAt": "2026-07-27",
+      "reportDate": "2026-07-27",
+      "title": "6-K filed 2026-07-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926087080/tm2621374d1_6k.htm"
+    },
+    {
+      "form": "6-K",
+      "filedAt": "2026-07-17",
+      "reportDate": "2026-07-17",
+      "title": "6-K filed 2026-07-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926084452/tm2620683d1_6k.htm"
+    },
     {
       "form": "6-K",
       "filedAt": "2026-06-16",
@@ -868,20 +884,6 @@
       "reportDate": "2026-03-11",
       "title": "6-K filed 2026-03-11",
       "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926026163/tm268532d1_6k.htm"
-    },
-    {
-      "form": "6-K",
-      "filedAt": "2026-02-12",
-      "reportDate": "2026-02-12",
-      "title": "6-K filed 2026-02-12",
-      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013947/tm266173d2_6k.htm"
-    },
-    {
-      "form": "6-K",
-      "filedAt": "2026-02-12",
-      "reportDate": "2026-02-12",
-      "title": "6-K filed 2026-02-12",
-      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926013946/tm266173d1_6k.htm"
     }
   ],
   "sources": [
@@ -937,6 +939,32 @@
       "publishedAt": null,
       "accessedAt": "2026-07-02",
       "type": "company",
+      "evidenceLevel": "strong",
+      "evidenceLevelZh": "强证据",
+      "evidenceLevelEn": "Strong"
+    },
+    {
+      "id": "nbis-sec-companyfacts",
+      "title": "Nebius / Nebius AI 云 SEC Companyfacts XBRL data",
+      "titleZh": "Nebius / Nebius AI 云 SEC Companyfacts XBRL 数据",
+      "titleEn": "Nebius / Nebius AI 云 SEC Companyfacts XBRL data",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001513845.json",
+      "accessedAt": "2026-07-29",
+      "type": "sec",
+      "evidenceLevel": "strong",
+      "evidenceLevelZh": "强证据",
+      "evidenceLevelEn": "Strong"
+    },
+    {
+      "id": "nbis-sec-submissions",
+      "title": "Nebius / Nebius AI 云 SEC submissions data",
+      "titleZh": "Nebius / Nebius AI 云 SEC submissions 数据",
+      "titleEn": "Nebius / Nebius AI 云 SEC submissions data",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/submissions/CIK0001513845.json",
+      "accessedAt": "2026-07-29",
+      "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
       "evidenceLevelEn": "Strong"

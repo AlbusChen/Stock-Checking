@@ -1,8 +1,86 @@
 {
-  "generatedAt": "2026-07-02T05:33:10.445817Z",
+  "generatedAt": "2026-07-29T09:58:56.156730Z",
   "companyId": "amat",
   "ticker": "AMAT",
-  "query": "(AMAT OR \"Applied Materials\" OR 应用材料 OR \"APPLIED MATERIALS INC\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:3d",
-  "applied": false,
-  "signals": []
+  "query": "(AMAT OR \"Applied Materials\" OR 应用材料 OR \"APPLIED MATERIALS INC\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
+  "applied": true,
+  "signals": [
+    {
+      "companyId": "amat",
+      "ticker": "AMAT",
+      "companyName": "Applied Materials / 应用材料",
+      "date": "2026-07-23",
+      "title": "AMAT/KLAC/LRCX Earnings Preview | Who's Getting the Biggest Order Book? - Moomoo",
+      "sourceName": "Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc2JOa2JRbUI2UHhDUXhYaWpQN2laOEdDbWJjYmpNMlBXRE1YWGJQQmNGbU90VU92UDMxZDNpblF2cHJkM0hOX0RFRFJNM3llRWpRVlA5YWowRFY3Qnh0anY0SGpJSGU5cUdrZlNRa2UzdkhPN01ON01MRFk0MnIzbVdmeHBpcTVRa204LU9sbF9kbUMwcjlWd2NYcTFNWEE0SS1Bb1FWQ0x2VFU3Tmp1Xw?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 9,
+      "matchedAliases": [
+        "AMAT",
+        "DE"
+      ],
+      "matchedTerms": [
+        "order"
+      ],
+      "summary": "AMAT/KLAC/LRCX Earnings Preview | Who's Getting the Biggest Order Book? &nbsp;&nbsp; Moomoo",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "amat",
+      "ticker": "AMAT",
+      "companyName": "Applied Materials / 应用材料",
+      "date": "2026-07-16",
+      "title": "Applied Materials (AMAT) Stock Looks Above Fair Value Even As Earnings Look About Right - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVk9zT1N3TV9uTUc3VFBGVVctVGxWUHlkZklKNUtXaTZ6aDl6MmFDRHhlYVhLMUJfUUl4ekd3Sm9TaWRXRnJXenhLOHRIYWo1QlY4TlY0REVWTTVLUUhKYm1IdnhMR2JfM05tZ2lyWkVhak84NW56QXFreXZyNmRZMzBkR09XNDJ3OFI0NHFzUVhLUjllcml2TkdxRDJ4aWpl?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "AMAT",
+        "Applied Materials"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Applied Materials (AMAT) Stock Looks Above Fair Value Even As Earnings Look About Right &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "amat",
+      "ticker": "AMAT",
+      "companyName": "Applied Materials / 应用材料",
+      "date": "2026-07-07",
+      "title": "Intel and Applied Materials Dive 10%, AMD Craters 8% as Samsung Earnings Trigger Chip Selloff - 24/7 Wall St.",
+      "sourceName": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTXNNVnlfdi1fcEg1YVdVVGJvdmQ2amIteUpfeWlVdHIyZ1lUOWpYY2dxdzVuSDNiZW1OXzJEQlhDcHlCT1ZmWDRQSUhyc3I5aDRkZnVSZU5BWlVsY3N3ejczV1JEM0c1bmZ1a0hNc2JqQU5Ub3I1MTF0c2ZhRmxCdzdLUThoMWFxTVo2bnRGMlRySzM5T2o2MkhWcGlodnVpZTRrcGlDdEhIazlGQWIwU0libWxSZk5iem5TNUQ3ajRwWWpxaWs5VzJKcW1oMm8?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "Applied Materials"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Intel and Applied Materials Dive 10%, AMD Craters 8% as Samsung Earnings Trigger Chip Selloff &nbsp;&nbsp; 24/7 Wall St.",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    }
+  ]
 }

@@ -1,31 +1,54 @@
 {
-  "generatedAt": "2026-07-02T05:33:12.665664Z",
+  "generatedAt": "2026-07-29T09:58:59.658268Z",
   "companyId": "asml",
   "ticker": "ASML",
-  "query": "(ASML OR \"ASML Holding\" OR 阿斯麦 OR \"ASML HOLDING NV\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:3d",
-  "applied": false,
+  "query": "(ASML OR \"ASML Holding\" OR 阿斯麦 OR \"ASML HOLDING NV\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
+  "applied": true,
   "signals": [
     {
       "companyId": "asml",
       "ticker": "ASML",
       "companyName": "ASML Holding / 阿斯麦",
-      "date": "2026-07-01",
-      "title": "ASML Holding (NasdaqGS:ASML) Raises Revenue Guidance As AI Chip Spending Builds - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU0ZUMjVFenphNElfbnN5OG84bW0tb05XNG5UM3AxSzRKeDBGbktvUUF4eDgwWTNUeWFJOUhhVVdtZnFDUDIxdDZMRlZEdFBsNzEwdnVSWXdISmpCbUluSTFxQmV2aFA1WWMzY2xJalM4aFprVk9nNGFsQW1kLUphZnZjU054N2Jhc24ycXNOMXY0NGhCQ2hUS2dkVGNtZw?oc=5",
+      "date": "2026-07-28",
+      "title": "ASML Falls as New China Competition Concerns Overshadow Recent Strong Guidance - Quiver Quantitative",
+      "sourceName": "Quiver Quantitative",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTDRNclkwbDhad3dqcnA1d2RpclM0WWZORXV3VDVGbDUwb2pqYTJuRW84anBGY0Fab1pfZWxreDg3bm9NcXQ5WnNjeTdHX043WE5QWG1tWHZNUHRpR1prQ2F3YmUxV2w3SVlYcUMtUkZHeEd5bGRDbk8xZDd2akl6ZVJsTmUwSkFsaXg4UTBDR3puenZrZWhqVEp1QUNxdGdSeW1xRlMzTU9sWWQ3RGYzcA?oc=5",
+      "category": "customer-competition",
+      "categoryZh": "客户/竞争格局",
+      "categoryEn": "Customer / competition",
+      "score": 8,
+      "matchedAliases": [
+        "ASML"
+      ],
+      "matchedTerms": [
+        "competition"
+      ],
+      "summary": "ASML Falls as New China Competition Concerns Overshadow Recent Strong Guidance &nbsp;&nbsp; Quiver Quantitative",
+      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
+      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "asml",
+      "ticker": "ASML",
+      "companyName": "ASML Holding / 阿斯麦",
+      "date": "2026-07-28",
+      "title": "ASML Looks 35.1% Overvalued on GF Value™ as Q2 2026 Earnings Imp - GuruFocus",
+      "sourceName": "GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSlkyT2gtcS1pS2k2YWxITVB5Vk1wOXRlazhKU3FPa0w2R3JPS1NGR2puM1VNY2lHZ0lNVG1Id2FfRTFxLUtCcjBWbTQ0UlQ3dDcyVmZnYXo1QTl4RTdPT2xUX0duZUdFaFM1dEl1b2F4bGFCOXl3cVdZUkswWWJEMW5obzBTMWsxR0dxcWZTb3NHRm9nZzM2RWMwX0l3VnpxZF9HOUpLaw?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
-      "score": 10,
+      "score": 8,
       "matchedAliases": [
-        "ASML",
-        "ASML Holding"
+        "ASML"
       ],
       "matchedTerms": [
-        "guidance",
-        "revenue"
+        "earnings"
       ],
-      "summary": "ASML Holding (NasdaqGS:ASML) Raises Revenue Guidance As AI Chip Spending Builds &nbsp;&nbsp; Yahoo Finance",
+      "summary": "ASML Looks 35.1% Overvalued on GF Value™ as Q2 2026 Earnings Imp &nbsp;&nbsp; GuruFocus",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -36,25 +59,23 @@
       "companyId": "asml",
       "ticker": "ASML",
       "companyName": "ASML Holding / 阿斯麦",
-      "date": "2026-07-01",
-      "title": "Price to earnings forward of ASML Holding NV Sponsored ADR – LSE:0M42 - TradingView",
-      "sourceName": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ3diY29BbGh3OFJyY2x6RnNhaHc1bVA4Qmc3eEpBbklYUExxdnZSYUUtbUF3ZUxQRkRtUGw4RTJ2V2lMaWs5RDlHT3hqNks2OVNMRlFmN3hBQW9iMmladUdDb3lLWXllT1RZOGNRRDJkLWgyYU5UcDg1UFFvNGJTTnNueW44aWdrbmNOVWVaSUxPNjUwU3o5anA4cl9uUQ?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 10,
+      "date": "2026-07-25",
+      "title": "The West may have created ASML’s biggest competitor - Medium",
+      "sourceName": "Medium",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN3lDSklfZUhBQ21lS2NycDlIYlNWd0htOWVTZUhsTVVfVkZ3bmlUeUxTeHJodE1fbnd4SWRfalVVQWFTTnVIWG04dURxdW51bkhpem0taklvRHQ1bWVZdXMyby1wUk1Qa3ZLUmQ3TGw4VmVsTEIyd2Rpam5FMTIxUkxldGhPQ0Y2TVVkTGFyN0syWnJqX3BKdXFqUQ?oc=5",
+      "category": "customer-competition",
+      "categoryZh": "客户/竞争格局",
+      "categoryEn": "Customer / competition",
+      "score": 8,
       "matchedAliases": [
-        "ASML",
-        "ASML Holding",
-        "ASML HOLDING NV"
+        "ASML"
       ],
       "matchedTerms": [
-        "earnings"
+        "competitor"
       ],
-      "summary": "Price to earnings forward of ASML Holding NV Sponsored ADR – LSE:0M42 &nbsp;&nbsp; TradingView",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "summary": "The West may have created ASML’s biggest competitor &nbsp;&nbsp; Medium",
+      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
+      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."

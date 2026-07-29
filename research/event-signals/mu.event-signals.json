@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-07-02T05:33:22.596953Z",
+  "generatedAt": "2026-07-29T09:59:15.693517Z",
   "companyId": "mu",
   "ticker": "MU",
-  "query": "(MU OR \"Micron Technology, Inc.\" OR Micron OR \"Micron Technology\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:3d",
-  "applied": false,
+  "query": "(MU OR \"Micron Technology, Inc.\" OR Micron OR \"Micron Technology\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
+  "applied": true,
   "signals": [
     {
       "companyId": "mu",
       "ticker": "MU",
       "companyName": "Micron Technology, Inc.",
-      "date": "2026-07-01",
-      "title": "Micron Technology (MU) Receives Upgrade Following Record Earnings - GuruFocus",
-      "sourceName": "GuruFocus",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcmhFdk01MlRDektWWkJnMUJzcm5zNW5XbmVOcG1KY200aDc5M1FDdEhrZU9uaDlCcFZaY25sa1lBTHNYRThFZ2I3OWVHYTdoVDZFejZOaWd2TGdxZl9tZDh3MG9jeS03dnI0QllwQjlTdGd4dGduZFJ0VEk4RXp6NHI1bEpXV0tjZmxYOURYYkJObVQ0RHF3YXljcTV4Uml5bzZNQw?oc=5",
+      "date": "2026-07-28",
+      "title": "SK Hynix Earnings Could Test AI Memory Selloff Thesis - Micron Technology (NASDAQ:MU), Western Digital (N - Benzinga",
+      "sourceName": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRklLMGstRHhGOFVBdm4tQng4VkhPY0J0Ymx6dmd3U0djVzZUZnJWR0VETERkSFdlb2hIRHNDVUVQcG1idnJONkVJd1h0TXZ1dTh0NXJxdXBPcXJERDZzSGhWMW5fVXdtWnBNQmFweHBGTTc1Mm9tcm9QZEtQalZYN1lxMUdKRC11SGE1WGwtMkFIcko5T2JPSmRHZ21OejFHZmc?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
@@ -25,7 +25,7 @@
       "matchedTerms": [
         "earnings"
       ],
-      "summary": "Micron Technology (MU) Receives Upgrade Following Record Earnings &nbsp;&nbsp; GuruFocus",
+      "summary": "SK Hynix Earnings Could Test AI Memory Selloff Thesis - Micron Technology (NASDAQ:MU), Western Digital (N &nbsp;&nbsp; Benzinga",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -36,24 +36,101 @@
       "companyId": "mu",
       "ticker": "MU",
       "companyName": "Micron Technology, Inc.",
-      "date": "2026-07-01",
-      "title": "Sandisk Is One of the Biggest Winners After Micron's Blowout Earnings - Yahoo Finance",
+      "date": "2026-07-29",
+      "title": "Micron (MU) Stock Looks Above Fair Value On Cash Flow But Below Fair Value On Earnings - Yahoo Finance",
       "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSkxieUgyd1hiaVJyaS1TWXNGUVlFV1NoN0Y2YTc0UzhOUmF2Zmp2dHo0X3ZTZ2dNX1ppcjlneUp2Ymp3TUVjQlJHT0tOMlQ2Q2Y1c2toLThzYjY2dFFBSkJJSldfa1JwaUZ5STRWOGdEbF9UcjJIMkxHdjNXLXY2TTFpNVdPeHBJXy16a084bERWbWQxSkcwWWItNGlTMDl2anc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQencxWWZmQlpfd3dLQzhHR0VCd0ZmQWxpdUNxSmhoZmtydElDVG5fN3E0YWZEZGMyaFp6V2lpT19PaWRNWlpYMGJ6YUJuNFJoUW1MUzdYN3pzZTRRLW5lZTNzN2l5dmVqaVIwZTl6QXhhdnJHSDR4OEl5cXFFTlhsV0E5bDRqYVhYeTg4Z25oaEZtcTlxNEww?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
-      "score": 6,
+      "score": 9,
+      "matchedAliases": [
+        "MU",
+        "Micron"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Micron (MU) Stock Looks Above Fair Value On Cash Flow But Below Fair Value On Earnings &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "mu",
+      "ticker": "MU",
+      "companyName": "Micron Technology, Inc.",
+      "date": "2026-07-26",
+      "title": "S&P 500, Nasdaq Close Lower On Tech Weakness But Recover After-Hours On Strong Micron Earnings — MU, AVGO, GOOGL In Focus - Stocktwits",
+      "sourceName": "Stocktwits",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQSHkxaHhHeTZJTVQ1Qy1GX1ZDNTRpTUk3TTJTeVVsN01Qc2lrSnRIUU1COVFYZTZLTjdjMGdPbFFEd3I3eDNHbm1vMW15UjBNeTZnREpnbGJqM2ZmakE3NDJxSVBaZm9POEVXUUZMd09NYWZPcjZXWHAyQWZxSU5TWTBsajRNUDdwSjRqY3Z1VGpZU1RLUi1EX0prWnJuNXozQ1Q4VDYzRTFZdEFDTWd1Q2ZuLURHOUtYdmVZdHJfQjU4NXRfbzdqM2RldEtZaDFsdVFGcVBGOUxtay1ILWVjeUV0Ukt0ZUx3MzFOVHpORWt4Si1EcUNwN216S0EwUlF6dzRPS0FicmltQ0VmLUJpZXBn?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "MU",
+        "Micron"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "S&P 500, Nasdaq Close Lower On Tech Weakness But Recover After-Hours On Strong Micron Earnings — MU, AVGO, GOOGL In Focus &nbsp;&nbsp; Stocktwits",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "mu",
+      "ticker": "MU",
+      "companyName": "Micron Technology, Inc.",
+      "date": "2026-07-27",
+      "title": "Memory-Chip Stocks Micron, SK Hynix Drop After China Rival’s IPO - Investor's Business Daily",
+      "sourceName": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbWVWTmRQOG51Q3JmQUowZElua2pBVHZucnRtZTdHSTl5a0RjaS1QWmRuZnQ5bzhwR3B5NHRPYXJDTElhWDBvZlFOekJhYy16bzZRelRkcElhSVdUQld4NVZPNDV1NlJoZEwtRkNJeWRyc29aeDZad1dFVXNINVhPUE0xVzFzVlowR21kZjlKWQ?oc=5",
+      "category": "customer-competition",
+      "categoryZh": "客户/竞争格局",
+      "categoryEn": "Customer / competition",
+      "score": 7,
+      "matchedAliases": [
+        "Micron"
+      ],
+      "matchedTerms": [
+        "rival"
+      ],
+      "summary": "Memory-Chip Stocks Micron, SK Hynix Drop After China Rival’s IPO &nbsp;&nbsp; Investor's Business Daily",
+      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
+      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "mu",
+      "ticker": "MU",
+      "companyName": "Micron Technology, Inc.",
+      "date": "2026-07-21",
+      "title": "Why Micron Stock Is Soaring Ahead of Google Earnings - Barron's",
+      "sourceName": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeTAxUXBWdjJpcVpvTEpFQUQ1alBnX08xaTM2U24yLVlubWZET2JDMFNvbGprSlNLWXpYcVV5OWFHVkNYSXowU3pnM2JLTnJFSWF5YkktR2ozanVyXy1WUzJTalR1NG9tY0dNaHBQQmp5ODdWbHhwZS1EWkZ6WHUzVUVn?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
       "matchedAliases": [
         "Micron"
       ],
       "matchedTerms": [
         "earnings"
       ],
-      "summary": "Sandisk Is One of the Biggest Winners After Micron's Blowout Earnings &nbsp;&nbsp; Yahoo Finance",
+      "summary": "Why Micron Stock Is Soaring Ahead of Google Earnings &nbsp;&nbsp; Barron's",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
+      "evidenceLevel": "medium",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
     },
@@ -61,10 +138,10 @@
       "companyId": "mu",
       "ticker": "MU",
       "companyName": "Micron Technology, Inc.",
-      "date": "2026-07-01",
-      "title": "Micron signs long-term memory supply deal with GM - grafa.com",
-      "sourceName": "grafa.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQek5RRVV0SXRUbDdmMmZySi1iTUhoTTNUZlZ0WGhGRGVvY1lhTUx5elhaUUQtd2R6ZmI4eENzRVF4VmJ6T0JhTlF5WW9EVTFuNjFNX09CcVBXUDEwb1piUmIwZ1g5WnJBN3RWX1FnWUNPU2hHdGxOZVRxWjl6aTUwbjRFOTB6SUhfMEJsRGJSWFJBUUlTNmMw?oc=5",
+      "date": "2026-07-28",
+      "title": "How Weaker Q2 Earnings, Buybacks And Micron Deal At Visteon (VC) Has Changed Its Investment Story - simplywall.st",
+      "sourceName": "simplywall.st",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTDF3VVZyOEtudGJiOWlOcEtydzJILXVxY0dUenI2VTVMN2RFSUhQdW94X3BXRmktSlZ1UU1sMlVvMjZEdkxPQ0RRVjY4Ynk0R1pWYlBzYmtjdDI1TWZYclFmX3k4RnhWUDBDT0V6amdRYkdKb2l0UHhJdGtaalB2QVlZNHM2cnlwOVZlM1hSMXFaMk9jQUhIaF9fcGh4XzdwYjIyV2xoMXRNa3pHYzFKTWFPdTRkN0pQZ2oyVDlzSTdyRERFWlHSAcsBQVVfeXFMUDhYb2ZMVHUtdnExVjloLXU5U0RmdkNzUXlNVVdUQjBZZkk2SUs0MDlPLVhOOFVBaDlOSndINVRsNWtIaXNkWE1YdTg0dDlPNjNEZ3ZwcEVzdTdrVDRIdnpSZGlVenROY3NIT2VrOFhJd09wb0lBS1IxY3VOdFhCWUNxYkdvZllRaDZ6RndMTUpPYUo3MFRCUU1sR2JTNkVkYmdTZkZUeG9manFCRkN0dVdVdHlta0o2OVlTTWNEWWpISnRlTnZDaFU1Wlk?oc=5",
       "category": "contract-order",
       "categoryZh": "订单/合同",
       "categoryEn": "Orders / contracts",
@@ -75,7 +152,32 @@
       "matchedTerms": [
         "deal"
       ],
-      "summary": "Micron signs long-term memory supply deal with GM &nbsp;&nbsp; grafa.com",
+      "summary": "How Weaker Q2 Earnings, Buybacks And Micron Deal At Visteon (VC) Has Changed Its Investment Story &nbsp;&nbsp; simplywall.st",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "mu",
+      "ticker": "MU",
+      "companyName": "Micron Technology, Inc.",
+      "date": "2026-07-27",
+      "title": "Micron Traded Its Cost-Cutting Story For A Contract Story - Trefis",
+      "sourceName": "Trefis",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVTJ4dlBMY09rOWs0ZlNtc2VKQkQxWUdEb3RJMXRHRUQ0LWtBTTduNVVYOTVrV0hpYVpsUnNsdjR1c0Z4LXBkdTNaR0E0bDNGanAzdW5BWXVtUk5aaHpKbGVDaUZ0dXpYNmNNMTYxY3ZFX2dYVHRsaFVROGV3aW9zVTVqMks4VWV6aEJnOUVjY01rQ19mY2dqalo1UTlxM01LX051dW9kOWNmWFE4UUg1Mk5pbnIzemM?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 6,
+      "matchedAliases": [
+        "Micron"
+      ],
+      "matchedTerms": [
+        "contract"
+      ],
+      "summary": "Micron Traded Its Cost-Cutting Story For A Contract Story &nbsp;&nbsp; Trefis",
       "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
       "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
       "evidenceLevel": "weak",

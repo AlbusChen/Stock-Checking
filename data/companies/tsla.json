@@ -20,7 +20,7 @@
     "机器人"
   ],
   "homepage": "https://www.tesla.com/",
-  "lastUpdated": "2026-07-01T20:31:38.807660Z",
+  "lastUpdated": "2026-07-29T10:08:43.170469Z",
   "summary": "Tesla 是电动车、储能和 AI/自动驾驶平台公司；核心变量是交付增长、汽车毛利率、储能爬坡、FSD/Robotaxi/机器人商业化和电池/算力供应链。",
   "summaryZh": "Tesla 是电动车、储能和 AI/自动驾驶平台公司；核心变量是交付增长、汽车毛利率、储能爬坡、FSD/Robotaxi/机器人商业化和电池/算力供应链。",
   "summaryEn": "Tesla is an EV, energy-storage, and AI/autonomy platform company; key variables include delivery growth, automotive margins, storage ramp, FSD/Robotaxi/robotics commercialization, and battery/compute supply chains.",
@@ -453,143 +453,434 @@
     ]
   },
   "financials": {
-    "latestPeriod": "Q1 2026 / FY2025 baseline",
-    "latestPeriodZh": "2026 年第一季度；年度基准为 FY2025",
-    "latestPeriodEn": "Q1 2026; annual baseline FY2025",
+    "latestPeriod": "Q2 FY2026 / FY2025 baseline",
+    "latestPeriodZh": "Q2 FY2026 / FY2025 baseline；使用 SEC companyfacts 可核验候选",
+    "latestPeriodEn": "Q2 FY2026 / FY2025 baseline; SEC companyfacts-backed candidates",
     "highlights": [
       {
-        "label": "Q1 2026 收入",
-        "labelZh": "Q1 2026 收入",
-        "labelEn": "Q1 2026 收入",
-        "value": 22.387,
+        "label": "Q2 FY2026 revenue",
+        "labelZh": "2026 财年第 2 财季 收入",
+        "labelEn": "Q2 FY2026 revenue",
+        "value": 28.236,
         "unit": "USD billions",
-        "period": "Q1 2026",
-        "periodZh": "Q1 2026",
-        "periodEn": "Q1 2026",
+        "period": "Quarter ended 2026-06-30",
+        "periodZh": "截至 2026-06-30 的季度",
+        "periodEn": "Q2 FY2026",
         "sourceIds": [
-          "tsla-q1-2026"
-        ],
-        "change": "YoY +15.8%",
-        "changeZh": "YoY +15.8%",
-        "changeEn": "YoY +15.8%"
-      },
-      {
-        "label": "Q1 2026 净利润",
-        "labelZh": "Q1 2026 净利润",
-        "labelEn": "Q1 2026 净利润",
-        "value": 0.477,
-        "unit": "USD billions",
-        "period": "Q1 2026",
-        "periodZh": "Q1 2026",
-        "periodEn": "Q1 2026",
-        "sourceIds": [
-          "tsla-q1-2026"
-        ],
-        "change": "YoY +16.6%",
-        "changeZh": "YoY +16.6%",
-        "changeEn": "YoY +16.6%"
-      },
-      {
-        "label": "Q1 2026 经营现金流",
-        "labelZh": "Q1 2026 经营现金流",
-        "labelEn": "Q1 2026 经营现金流",
-        "value": 3.937,
-        "unit": "USD billions",
-        "period": "Q1 2026",
-        "periodZh": "Q1 2026",
-        "periodEn": "Q1 2026",
-        "sourceIds": [
-          "tsla-q1-2026"
+          "tsla-sec-companyfacts"
         ]
       },
       {
-        "label": "期末总资产",
-        "labelZh": "期末总资产",
-        "labelEn": "期末总资产",
-        "value": 143.724,
+        "label": "Q2 FY2026 net income / loss",
+        "labelZh": "2026 财年第 2 财季 净利润 / 净亏损",
+        "labelEn": "Q2 FY2026 net income / loss",
+        "value": 1.114,
         "unit": "USD billions",
-        "period": "2026-03-31",
-        "periodZh": "2026-03-31",
-        "periodEn": "2026-03-31",
+        "period": "Quarter ended 2026-06-30",
+        "periodZh": "截至 2026-06-30 的季度",
+        "periodEn": "Q2 FY2026",
         "sourceIds": [
-          "tsla-q1-2026"
+          "tsla-sec-companyfacts"
+        ]
+      },
+      {
+        "label": "Q2 FY2026 total assets",
+        "labelZh": "2026 财年第 2 财季 总资产",
+        "labelEn": "Q2 FY2026 total assets",
+        "value": 148.524,
+        "unit": "USD billions",
+        "period": "Quarter ended 2026-06-30",
+        "periodZh": "截至 2026-06-30 的季度",
+        "periodEn": "Q2 FY2026",
+        "sourceIds": [
+          "tsla-sec-companyfacts"
+        ]
+      },
+      {
+        "label": "Q2 FY2026 YTD operating cash flow",
+        "labelZh": "2026 财年第 2 财季 年初至今经营现金流",
+        "labelEn": "Q2 FY2026 YTD operating cash flow",
+        "value": 8.634,
+        "unit": "USD billions",
+        "period": "YTD through 2026-06-30",
+        "periodZh": "截至 2026-06-30 的年初至今",
+        "periodEn": "YTD through 2026-06-30",
+        "sourceIds": [
+          "tsla-sec-companyfacts"
         ]
       }
     ],
     "trends": [
       {
-        "id": "tsla-quarterly-revenue",
-        "label": "季度收入",
-        "labelZh": "季度收入",
-        "labelEn": "季度收入",
+        "id": "quarterly-revenue",
+        "label": "Quarterly revenue",
+        "labelZh": "财季收入",
+        "labelEn": "Quarterly revenue",
         "unit": "USD billions",
         "cadence": "quarterly",
-        "note": "使用 SEC companyfacts 中带 frame 的可核对数据。",
-        "noteZh": "使用 SEC companyfacts 中带 frame 的可核对数据。",
-        "noteEn": "使用 SEC companyfacts 中带 frame 的可核对数据。",
         "sourceIds": [
-          "tsla-q1-2026"
+          "tsla-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "Q1 2025",
-            "periodZh": "Q1 2025",
-            "periodEn": "Q1 2025",
-            "value": 19.335,
+            "period": "2024-03-31",
+            "periodZh": "截至 2024-03-31 的季度",
+            "periodEn": "Quarter ended 2024-03-31",
+            "value": 21.301,
             "sourceIds": [
-              "tsla-q1-2026"
+              "tsla-sec-companyfacts"
             ]
           },
           {
-            "period": "Q1 2026",
-            "periodZh": "Q1 2026",
-            "periodEn": "Q1 2026",
+            "period": "2024-06-30",
+            "periodZh": "截至 2024-06-30 的季度",
+            "periodEn": "Quarter ended 2024-06-30",
+            "value": 25.5,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-09-30",
+            "periodZh": "截至 2024-09-30 的季度",
+            "periodEn": "Quarter ended 2024-09-30",
+            "value": 25.182,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-31",
+            "periodZh": "截至 2025-03-31 的季度",
+            "periodEn": "Quarter ended 2025-03-31",
+            "value": 19.335,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-06-30",
+            "periodZh": "截至 2025-06-30 的季度",
+            "periodEn": "Quarter ended 2025-06-30",
+            "value": 22.496,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-30",
+            "periodZh": "截至 2025-09-30 的季度",
+            "periodEn": "Quarter ended 2025-09-30",
+            "value": 28.095,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-31",
+            "periodZh": "截至 2026-03-31 的季度",
+            "periodEn": "Quarter ended 2026-03-31",
             "value": 22.387,
             "sourceIds": [
-              "tsla-q1-2026"
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的季度",
+            "periodEn": "Quarter ended 2026-06-30",
+            "value": 28.236,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
             ]
           }
         ]
       },
       {
-        "id": "tsla-annual-revenue",
-        "label": "年度收入",
-        "labelZh": "年度收入",
-        "labelEn": "年度收入",
+        "id": "quarterly-net-income",
+        "label": "Quarterly net income / loss",
+        "labelZh": "财季净利润 / 净亏损",
+        "labelEn": "Quarterly net income / loss",
         "unit": "USD billions",
-        "cadence": "annual",
-        "note": "使用 SEC companyfacts 中带 frame 的可核对数据。",
-        "noteZh": "使用 SEC companyfacts 中带 frame 的可核对数据。",
-        "noteEn": "使用 SEC companyfacts 中带 frame 的可核对数据。",
+        "cadence": "quarterly",
         "sourceIds": [
-          "tsla-10k-2025"
+          "tsla-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "FY2023",
-            "periodZh": "FY2023",
-            "periodEn": "FY2023",
+            "period": "2024-03-31",
+            "periodZh": "截至 2024-03-31 的季度",
+            "periodEn": "Quarter ended 2024-03-31",
+            "value": 1.39,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-06-30",
+            "periodZh": "截至 2024-06-30 的季度",
+            "periodEn": "Quarter ended 2024-06-30",
+            "value": 1.4,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-09-30",
+            "periodZh": "截至 2024-09-30 的季度",
+            "periodEn": "Quarter ended 2024-09-30",
+            "value": 2.173,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-31",
+            "periodZh": "截至 2025-03-31 的季度",
+            "periodEn": "Quarter ended 2025-03-31",
+            "value": 409.0,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-06-30",
+            "periodZh": "截至 2025-06-30 的季度",
+            "periodEn": "Quarter ended 2025-06-30",
+            "value": 1.172,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-30",
+            "periodZh": "截至 2025-09-30 的季度",
+            "periodEn": "Quarter ended 2025-09-30",
+            "value": 1.373,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-31",
+            "periodZh": "截至 2026-03-31 的季度",
+            "periodEn": "Quarter ended 2026-03-31",
+            "value": 477.0,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的季度",
+            "periodEn": "Quarter ended 2026-06-30",
+            "value": 1.114,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quarterly-cash-from-operations",
+        "label": "Quarterly operating cash flow as reported",
+        "labelZh": "财季按披露周期经营现金流",
+        "labelEn": "Quarterly operating cash flow as reported",
+        "unit": "USD billions",
+        "cadence": "quarterly",
+        "sourceIds": [
+          "tsla-sec-companyfacts"
+        ],
+        "note": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
+        "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
+        "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
+        "points": [
+          {
+            "period": "2024-03-31",
+            "periodZh": "截至 2024-03-31 的季度",
+            "periodEn": "Quarter ended 2024-03-31",
+            "value": 242.0,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-06-30",
+            "periodZh": "截至 2024-06-30 的年初至今",
+            "periodEn": "YTD through 2024-06-30",
+            "value": 3.854,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-09-30",
+            "periodZh": "截至 2024-09-30 的年初至今",
+            "periodEn": "YTD through 2024-09-30",
+            "value": 10.109,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-31",
+            "periodZh": "截至 2025-03-31 的季度",
+            "periodEn": "Quarter ended 2025-03-31",
+            "value": 2.156,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-06-30",
+            "periodZh": "截至 2025-06-30 的年初至今",
+            "periodEn": "YTD through 2025-06-30",
+            "value": 4.696,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-30",
+            "periodZh": "截至 2025-09-30 的年初至今",
+            "periodEn": "YTD through 2025-09-30",
+            "value": 10.934,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-31",
+            "periodZh": "截至 2026-03-31 的季度",
+            "periodEn": "Quarter ended 2026-03-31",
+            "value": 3.937,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的年初至今",
+            "periodEn": "YTD through 2026-06-30",
+            "value": 8.634,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "annual-revenue",
+        "label": "Annual revenue",
+        "labelZh": "年度收入",
+        "labelEn": "Annual revenue",
+        "unit": "USD billions",
+        "cadence": "annual",
+        "sourceIds": [
+          "tsla-sec-companyfacts"
+        ],
+        "points": [
+          {
+            "period": "2021-12-31",
+            "periodZh": "截至 2021-12-31 的财年",
+            "periodEn": "Fiscal year ended 2021-12-31",
+            "value": 53.823,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2022-12-31",
+            "periodZh": "截至 2022-12-31 的财年",
+            "periodEn": "Fiscal year ended 2022-12-31",
+            "value": 81.462,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2023-12-31",
+            "periodZh": "截至 2023-12-31 的财年",
+            "periodEn": "Fiscal year ended 2023-12-31",
             "value": 96.773,
             "sourceIds": [
-              "tsla-10k-2025"
+              "tsla-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "FY2024",
-            "periodEn": "FY2024",
+            "period": "2024-12-31",
+            "periodZh": "截至 2024-12-31 的财年",
+            "periodEn": "Fiscal year ended 2024-12-31",
             "value": 97.69,
             "sourceIds": [
-              "tsla-10k-2025"
+              "tsla-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "FY2025",
-            "periodEn": "FY2025",
+            "period": "2025-12-31",
+            "periodZh": "截至 2025-12-31 的财年",
+            "periodEn": "Fiscal year ended 2025-12-31",
             "value": 94.827,
             "sourceIds": [
-              "tsla-10k-2025"
+              "tsla-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "annual-net-income",
+        "label": "Annual net income / loss",
+        "labelZh": "年度净利润 / 净亏损",
+        "labelEn": "Annual net income / loss",
+        "unit": "USD billions",
+        "cadence": "annual",
+        "sourceIds": [
+          "tsla-sec-companyfacts"
+        ],
+        "points": [
+          {
+            "period": "2021-12-31",
+            "periodZh": "截至 2021-12-31 的财年",
+            "periodEn": "Fiscal year ended 2021-12-31",
+            "value": 5.519,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2022-12-31",
+            "periodZh": "截至 2022-12-31 的财年",
+            "periodEn": "Fiscal year ended 2022-12-31",
+            "value": 12.556,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2023-12-31",
+            "periodZh": "截至 2023-12-31 的财年",
+            "periodEn": "Fiscal year ended 2023-12-31",
+            "value": 14.997,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-12-31",
+            "periodZh": "截至 2024-12-31 的财年",
+            "periodEn": "Fiscal year ended 2024-12-31",
+            "value": 7.091,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-12-31",
+            "periodZh": "截至 2025-12-31 的财年",
+            "periodEn": "Fiscal year ended 2025-12-31",
+            "value": 3.794,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
             ]
           }
         ]
@@ -636,6 +927,42 @@
   },
   "news": [
     {
+      "date": "2026-07-23",
+      "title": "Latest SEC filing: 10-Q",
+      "titleZh": "最新 SEC 文件：10-Q",
+      "titleEn": "Latest SEC filing: 10-Q",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 10-Q filed on 2026-07-23; report date 2026-06-30.",
+      "summaryZh": "SEC submissions 显示公司于 2026-07-23 提交 10-Q；报告期为 2026-06-30。",
+      "summaryEn": "SEC submissions show a 10-Q filed on 2026-07-23; report date 2026-06-30.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "tsla-sec-submissions"
+      ]
+    },
+    {
+      "date": "2026-07-22",
+      "title": "Tesla misses on earnings, as free cash flow turns negative and margins slide - CNBC",
+      "titleZh": "外部事件线索：Tesla misses on earnings, as free cash flow turns negative and margins slide - CNBC",
+      "titleEn": "Tesla misses on earnings, as free cash flow turns negative and margins slide - CNBC",
+      "category": "Earnings / guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "summary": "Tesla misses on earnings, as free cash flow turns negative and margins slide &nbsp;&nbsp; CNBC",
+      "summaryZh": "自动发现的外部事件线索：Tesla misses on earnings, as free cash flow turns negative and margins slide - CNBC。匹配词：earnings、margin。需要用原始报道、公司公告或监管文件复核。",
+      "summaryEn": "Tesla misses on earnings, as free cash flow turns negative and margins slide &nbsp;&nbsp; CNBC",
+      "impact": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "sourceIds": [
+        "event-tsla-b58b8f32be"
+      ]
+    },
+    {
       "date": "2026-04-23",
       "title": "Tesla filed Q1 2026 Form 10-Q",
       "titleZh": "Tesla 提交 2026 年第一季度 10-Q",
@@ -655,6 +982,27 @@
     }
   ],
   "filings": [
+    {
+      "form": "10-Q",
+      "filedAt": "2026-07-23",
+      "reportDate": "2026-06-30",
+      "title": "10-Q filed 2026-07-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026049270/tsla-20260630.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-07-22",
+      "reportDate": "2026-07-22",
+      "title": "8-K filed 2026-07-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026049213/tsla-20260722.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-07-02",
+      "reportDate": "2026-07-02",
+      "title": "8-K filed 2026-07-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026046717/tsla-20260702.htm"
+    },
     {
       "form": "10-Q",
       "filedAt": "2026-04-23",
@@ -717,30 +1065,23 @@
       "reportDate": "2025-10-22",
       "title": "8-K filed 2025-10-22",
       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/tsla-20251022.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-10-02",
-      "reportDate": "2025-10-02",
-      "title": "8-K filed 2025-10-02",
-      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025043530/tsla-20251002.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-09-05",
-      "reportDate": "2025-09-03",
-      "title": "8-K filed 2025-09-05",
-      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465925087862/tm2525337d1_8k.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-08-04",
-      "reportDate": "2025-08-03",
-      "title": "8-K filed 2025-08-04",
-      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465925073263/tm2522385d1_8k.htm"
     }
   ],
   "sources": [
+    {
+      "id": "event-tsla-b58b8f32be",
+      "title": "Tesla misses on earnings, as free cash flow turns negative and margins slide - CNBC",
+      "titleZh": "外部事件线索：Tesla misses on earnings, as free cash flow turns negative and margins slide - CNBC",
+      "titleEn": "Tesla misses on earnings, as free cash flow turns negative and margins slide - CNBC",
+      "publisher": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01YUI4bnRzTWNFcFNkV0t4aXZpV1NiSkpkb2RDa0FPaE10cHd2anViVTY1azdqQVNPN2N1eWJoalhZSjd6MmxCSTVmNHpUZTRjZ2ozSG5DR0o4Wkc0VzdhcDhFeEtCbTc1bUU3UnE1em9CNURubDFpQkJfONIBgAFBVV95cUxNWG5oWG9wRWpjZERicThsN1dIQUZTSlo2bE5qQlZMcXpLY2VZNXRRWmhDdnFObm5RdmF3c2hRN1lmUmlSWFF6WnFHWW9sc1VoM3lfcUJwWjNIaU55RU9ycy1iTm9zWmtIUTZEY0dpT1pkLTVEMnhrUWpGQ1I5NkZHXw?oc=5",
+      "publishedAt": "2026-07-22",
+      "accessedAt": "2026-07-29",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium"
+    },
     {
       "id": "tsla-q1-2026",
       "title": "Tesla Form 10-Q for quarter ended March 31, 2026",
@@ -779,6 +1120,32 @@
       "publishedAt": null,
       "accessedAt": "2026-07-01",
       "type": "company",
+      "evidenceLevel": "strong",
+      "evidenceLevelZh": "强证据",
+      "evidenceLevelEn": "Strong"
+    },
+    {
+      "id": "tsla-sec-companyfacts",
+      "title": "Tesla / 特斯拉 SEC Companyfacts XBRL data",
+      "titleZh": "Tesla / 特斯拉 SEC Companyfacts XBRL 数据",
+      "titleEn": "Tesla / 特斯拉 SEC Companyfacts XBRL data",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
+      "accessedAt": "2026-07-29",
+      "type": "sec",
+      "evidenceLevel": "strong",
+      "evidenceLevelZh": "强证据",
+      "evidenceLevelEn": "Strong"
+    },
+    {
+      "id": "tsla-sec-submissions",
+      "title": "Tesla / 特斯拉 SEC submissions data",
+      "titleZh": "Tesla / 特斯拉 SEC submissions 数据",
+      "titleEn": "Tesla / 特斯拉 SEC submissions data",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/submissions/CIK0001318605.json",
+      "accessedAt": "2026-07-29",
+      "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
       "evidenceLevelEn": "Strong"

@@ -1,0 +1,216 @@
+{
+  "generatedAt": "2026-07-29T09:59:13.187651Z",
+  "companyId": "mod",
+  "ticker": "MOD",
+  "query": "(MOD OR Modine OR 摩丁制造 OR \"MODINE MANUFACTURING CO\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
+  "applied": true,
+  "signals": [
+    {
+      "companyId": "mod",
+      "ticker": "MOD",
+      "companyName": "Modine / 摩丁制造",
+      "date": "2026-07-25",
+      "title": "Modine Manufacturing (MOD) Q4 2025 Earnings Report - Results, Call & Slides - TipRanks",
+      "sourceName": "TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHek4xdHpkVFpYcjJxeFIyNjdXdjhtbGxXUFFiQXZRNVNnNmQ4TGxpTWJNbUx2UWpIWTRBbUk1WlNsQ2o4R0w4OTF4ZWFJSlpmdVRwOE03VVFZdUR0TWE5WEdlZUxTMUtXWkQ4?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "MOD",
+        "Modine"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "results"
+      ],
+      "summary": "Modine Manufacturing (MOD) Q4 2025 Earnings Report - Results, Call & Slides &nbsp;&nbsp; TipRanks",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "mod",
+      "ticker": "MOD",
+      "companyName": "Modine / 摩丁制造",
+      "date": "2026-07-25",
+      "title": "Modine Manufacturing (MOD) Q3 2024 Earnings Report - Results, Call & Slides - TipRanks",
+      "sourceName": "TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TdmpIejNIZ00yek9kXzhkbmlIby1HUmlfdlNqc2pFT0duTmF2M0tDS2RXdzJTQVk1S0Zxb1hjbDllZllCNGRlOERvZTRDVG9Uc1RKU0Q5c2JFUFYwS1R5OHQ0TkZEZWRyaTJJ?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "MOD",
+        "Modine"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "results"
+      ],
+      "summary": "Modine Manufacturing (MOD) Q3 2024 Earnings Report - Results, Call & Slides &nbsp;&nbsp; TipRanks",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "mod",
+      "ticker": "MOD",
+      "companyName": "Modine / 摩丁制造",
+      "date": "2026-07-22",
+      "title": "Modine (MOD) Reports Next Week: Wall Street Expects Earnings Growth - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSGhQbHFBb3c1QkZHRWpLODhrM0hNUmFRbVViZ0lvNFB4dHdXZ1JvdjF3V1dmd2JseVBkYjRyRDRfM3l2RjdlSFRTNjBqVnJOSVgzV2w2ZzVnRVVyYVZTLXd4RG9sVnBDSzBFR0xOOG1lQkF4Y1E2ZWY5TGNXSThaWndReDQtSkd6Z1hJMFZva0RJYTBMdWlSSg?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "MOD",
+        "Modine"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Modine (MOD) Reports Next Week: Wall Street Expects Earnings Growth &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "mod",
+      "ticker": "MOD",
+      "companyName": "Modine / 摩丁制造",
+      "date": "2026-07-17",
+      "title": "Modine gains as investors revisit data center growth story ahead of earnings - Quiver Quantitative",
+      "sourceName": "Quiver Quantitative",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTl9fNmpWSFV4bm5tNEc5UXVDcndWeE0td1R4TDNkdU8tNmxTd3RyLWFkdktmNU1QaU9jS3FqNUhjVnhTUE1ibEc2XzJqX3E0WkcwTTZjZWtJbTRGaWlwMlBGWmh3amx5eHpOR3NzSVQxVFZyM3RERFhmcXhuWDJLVm9fQnVzQmt1SXZhc01URnJTSGc5TjUwMHhubm92QmRNVnJzX2tUelk1MXcza1E?oc=5",
+      "category": "capacity-supply",
+      "categoryZh": "产能/供给",
+      "categoryEn": "Capacity / supply",
+      "score": 9,
+      "matchedAliases": [
+        "MOD",
+        "Modine"
+      ],
+      "matchedTerms": [
+        "data center"
+      ],
+      "summary": "Modine gains as investors revisit data center growth story ahead of earnings &nbsp;&nbsp; Quiver Quantitative",
+      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
+      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "mod",
+      "ticker": "MOD",
+      "companyName": "Modine / 摩丁制造",
+      "date": "2026-07-14",
+      "title": "Modine (MOD) Stock Looks Fairly Valued On Cash Flow While Earnings Look Rich - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRGQ0dEZJMi1EWkQxVkVsU1JWUjZDRGFDYU1ZbWVmUVBKOFowRHY3aVNYWkZ2UDJJVEMyZUVIcGR6RTkwSmhvZnk5MTBnbzlxZmZ1NlJVS1FNWm9hMUZTR3RPdENjdDVGRVJPUlN2NmVaZVVPWjlpZTN4dDgybVRPV2gxeThNQXhHbk9yOU9GenNUSnhVeHdscnln?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "MOD",
+        "Modine"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Modine (MOD) Stock Looks Fairly Valued On Cash Flow While Earnings Look Rich &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "mod",
+      "ticker": "MOD",
+      "companyName": "Modine / 摩丁制造",
+      "date": "2026-07-28",
+      "title": "ALRT: Pivoted to defence tech, raised £4m, and secured first MoD contract post year-end - TradingView",
+      "sourceName": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdTJlSUpBb2E1NlFfd0I1ZGQ0ZVBKLU4tZkI5Zl9iNldsNk1wMVE0VERQOHZJM2JyM1l4Sl8xcHQ4UURKN3QxbUg5ZFFDRkxibTZraktwamNpRUVaQ2xyOU9md0dKY2ROUHMyQ1daa3llY3lCRXBnMEwwQXdsdlhQWmsyVThGNzE3bHpqbDBPc09qUmNueHZoTElyZ21VQnhqT2k0VlRvdDc2VEQ4WnFnRUVCdnRUOFRiSVliejhPaFlNeHBDQVJ0U2R6el8ybGVGQm1Da1NRSTdSa1FWY0NYRjhYd2RzenNuS25pNWxDYUppeUtvRjZYYzBB?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 8,
+      "matchedAliases": [
+        "MOD"
+      ],
+      "matchedTerms": [
+        "contract"
+      ],
+      "summary": "ALRT: Pivoted to defence tech, raised £4m, and secured first MoD contract post year-end &nbsp;&nbsp; TradingView",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "mod",
+      "ticker": "MOD",
+      "companyName": "Modine / 摩丁制造",
+      "date": "2026-07-28",
+      "title": "ALRT: No revenue, strategic pivot to defence AI, first MoD contract post-year-end, strong capital base - TradingView",
+      "sourceName": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbHVwUTEtRjhKQlJPRm9mMk9rN3NpNlRhNmhnQjQ5cGZxc3o2ZER5M2g1ZWlQbVRQc1lmQnkxdUVSYm5rMFZIYjFLTmZRMlY5WDhIR2ZrUEtRMzVKZjlabU81Si1JZjQxMmJGU2VNR0F0WVh6OGtiY2NpWXVLeHdMVW1XRUszZlNkaDhVVFVnOUx6bXlwSjd6cTRvZUdDXzJRSzVfYVVsbWpVeWlSb000T2I3dHB3MlpKMXJfNldZTjVWQnl0c2pXVFNKNmRyZjNFWG5zeHdIMkFlbTNvVjlqazVHdGNzMXFoREprN19iTlpjaXNiX2Z0c1ExQ0NtWXFmbzltWGwtUVdiTDJPZXc?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 8,
+      "matchedAliases": [
+        "MOD"
+      ],
+      "matchedTerms": [
+        "contract"
+      ],
+      "summary": "ALRT: No revenue, strategic pivot to defence AI, first MoD contract post-year-end, strong capital base &nbsp;&nbsp; TradingView",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "mod",
+      "ticker": "MOD",
+      "companyName": "Modine / 摩丁制造",
+      "date": "2026-07-27",
+      "title": "OPTICS11 lands Dutch MoD contract for containerized towed array system - NavalToday",
+      "sourceName": "NavalToday",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ0lnelo1dHp3dkc5dXNpWGRDWEtneFR3eUM3c2xQZEZvQXM1b21MWTIzWk9MSkpNUWpzSDdwSGNVZmZMV0NoX05YNzdjdXhfZkFyQm5LSXJramhtRkoyRVJhR3kwSzlJMjJGQWJmSWU1b090UlVRSk1HQmlFd3FickdwZUF2NFVJWTVUNW9tOXJUc3M1UlJrM0NCY25sdDZHRGNJTm1lRQ?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 8,
+      "matchedAliases": [
+        "MOD"
+      ],
+      "matchedTerms": [
+        "contract"
+      ],
+      "summary": "OPTICS11 lands Dutch MoD contract for containerized towed array system &nbsp;&nbsp; NavalToday",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    }
+  ]
+}

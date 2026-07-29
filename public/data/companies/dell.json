@@ -20,7 +20,7 @@
     "AI 基础设施"
   ],
   "homepage": "https://www.dell.com/",
-  "lastUpdated": "2026-07-01T20:25:36.684126Z",
+  "lastUpdated": "2026-07-29T10:08:24.149029Z",
   "summary": "戴尔科技销售服务器、存储、PC 和服务，其 AI 服务器产品组合与 NVIDIA GPU/网络平台绑定度较高，是 NVIDIA 企业 AI 落地的重要 OEM 之一。 / Dell sells servers, storage, PCs, and services. Its AI server portfolio is closely tied to NVIDIA GPU and networking platforms, making Dell an important enterprise AI OEM.",
   "summaryZh": "戴尔科技销售服务器、存储、PC 和服务，其 AI 服务器产品组合与 NVIDIA GPU/网络平台绑定度较高，是 NVIDIA 企业 AI 落地的重要 OEM 之一。",
   "summaryEn": "Dell sells servers, storage, PCs, and services. Its AI server portfolio is closely tied to NVIDIA GPU and networking platforms, making Dell an important enterprise AI OEM.",
@@ -525,9 +525,9 @@
     ]
   },
   "financials": {
-    "latestPeriod": "Latest SEC companyfacts candidates; annual baseline from the latest audited filing.",
-    "latestPeriodZh": "使用 SEC companyfacts 中的最新可核对候选；年度基准来自最近审计年报。",
-    "latestPeriodEn": "Latest SEC companyfacts candidates; annual baseline from the latest audited filing.",
+    "latestPeriod": "Q1 FY2027 / FY2026 baseline",
+    "latestPeriodZh": "Q1 FY2027 / FY2026 baseline；使用 SEC companyfacts 可核验候选",
+    "latestPeriodEn": "Q1 FY2027 / FY2026 baseline; SEC companyfacts-backed candidates",
     "highlights": [
       {
         "label": "Q1 FY2027 revenue",
@@ -537,13 +537,10 @@
         "unit": "USD billions",
         "period": "Quarter ended 2026-05-01",
         "periodZh": "截至 2026-05-01 的季度",
-        "periodEn": "Quarter ended 2026-05-01",
+        "periodEn": "Q1 FY2027",
         "sourceIds": [
           "dell-sec-companyfacts"
-        ],
-        "change": "+87.5% vs prior comparable period",
-        "changeZh": "较上一可比期间 +87.5%",
-        "changeEn": "+87.5% vs prior comparable period"
+        ]
       },
       {
         "label": "Q1 FY2027 net income / loss",
@@ -553,7 +550,7 @@
         "unit": "USD billions",
         "period": "Quarter ended 2026-05-01",
         "periodZh": "截至 2026-05-01 的季度",
-        "periodEn": "Quarter ended 2026-05-01",
+        "periodEn": "Q1 FY2027",
         "sourceIds": [
           "dell-sec-companyfacts"
         ]
@@ -566,7 +563,7 @@
         "unit": "USD billions",
         "period": "Quarter ended 2026-05-01",
         "periodZh": "截至 2026-05-01 的季度",
-        "periodEn": "Quarter ended 2026-05-01",
+        "periodEn": "Q1 FY2027",
         "sourceIds": [
           "dell-sec-companyfacts"
         ]
@@ -579,7 +576,7 @@
         "unit": "USD billions",
         "period": "Quarter ended 2026-05-01",
         "periodZh": "截至 2026-05-01 的季度",
-        "periodEn": "Quarter ended 2026-05-01",
+        "periodEn": "Q1 FY2027",
         "sourceIds": [
           "dell-sec-companyfacts"
         ]
@@ -606,50 +603,314 @@
     ],
     "trends": [
       {
-        "id": "annual-revenue",
-        "label": "Annual revenue",
-        "labelZh": "年度收入",
-        "labelEn": "Annual revenue",
+        "id": "quarterly-revenue",
+        "label": "Quarterly revenue",
+        "labelZh": "财季收入",
+        "labelEn": "Quarterly revenue",
         "unit": "USD billions",
-        "cadence": "annual",
-        "note": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "noteZh": "使用 SEC companyfacts 年度序列；分部构成另行复核。",
-        "noteEn": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
+        "cadence": "quarterly",
         "sourceIds": [
           "dell-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "FY2024",
-            "periodZh": "2024 财年",
-            "periodEn": "FY2024",
+            "period": "2023-11-03",
+            "periodZh": "截至 2023-11-03 的季度",
+            "periodEn": "Quarter ended 2023-11-03",
+            "value": 22.251,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-05-03",
+            "periodZh": "截至 2024-05-03 的季度",
+            "periodEn": "Quarter ended 2024-05-03",
+            "value": 22.244,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-08-02",
+            "periodZh": "截至 2024-08-02 的季度",
+            "periodEn": "Quarter ended 2024-08-02",
+            "value": 25.026,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-11-01",
+            "periodZh": "截至 2024-11-01 的季度",
+            "periodEn": "Quarter ended 2024-11-01",
             "value": 24.366,
             "sourceIds": [
               "dell-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "2024 财年",
-            "periodEn": "FY2024",
+            "period": "2025-05-02",
+            "periodZh": "截至 2025-05-02 的季度",
+            "periodEn": "Quarter ended 2025-05-02",
+            "value": 23.378,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-08-01",
+            "periodZh": "截至 2025-08-01 的季度",
+            "periodEn": "Quarter ended 2025-08-01",
+            "value": 29.776,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-10-31",
+            "periodZh": "截至 2025-10-31 的季度",
+            "periodEn": "Quarter ended 2025-10-31",
+            "value": 27.005,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-05-01",
+            "periodZh": "截至 2026-05-01 的季度",
+            "periodEn": "Quarter ended 2026-05-01",
+            "value": 43.842,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quarterly-net-income",
+        "label": "Quarterly net income / loss",
+        "labelZh": "财季净利润 / 净亏损",
+        "labelEn": "Quarterly net income / loss",
+        "unit": "USD billions",
+        "cadence": "quarterly",
+        "sourceIds": [
+          "dell-sec-companyfacts"
+        ],
+        "points": [
+          {
+            "period": "2023-11-03",
+            "periodZh": "截至 2023-11-03 的季度",
+            "periodEn": "Quarter ended 2023-11-03",
+            "value": 1.006,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-05-03",
+            "periodZh": "截至 2024-05-03 的季度",
+            "periodEn": "Quarter ended 2024-05-03",
+            "value": 997.0,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-08-02",
+            "periodZh": "截至 2024-08-02 的季度",
+            "periodEn": "Quarter ended 2024-08-02",
+            "value": 887.0,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-11-01",
+            "periodZh": "截至 2024-11-01 的季度",
+            "periodEn": "Quarter ended 2024-11-01",
+            "value": 1.175,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-05-02",
+            "periodZh": "截至 2025-05-02 的季度",
+            "periodEn": "Quarter ended 2025-05-02",
+            "value": 965.0,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-08-01",
+            "periodZh": "截至 2025-08-01 的季度",
+            "periodEn": "Quarter ended 2025-08-01",
+            "value": 1.164,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-10-31",
+            "periodZh": "截至 2025-10-31 的季度",
+            "periodEn": "Quarter ended 2025-10-31",
+            "value": 1.548,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-05-01",
+            "periodZh": "截至 2026-05-01 的季度",
+            "periodEn": "Quarter ended 2026-05-01",
+            "value": 3.438,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quarterly-cash-from-operations",
+        "label": "Quarterly operating cash flow as reported",
+        "labelZh": "财季按披露周期经营现金流",
+        "labelEn": "Quarterly operating cash flow as reported",
+        "unit": "USD billions",
+        "cadence": "quarterly",
+        "sourceIds": [
+          "dell-sec-companyfacts"
+        ],
+        "note": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
+        "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
+        "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
+        "points": [
+          {
+            "period": "2023-11-03",
+            "periodZh": "截至 2023-11-03 的年初至今",
+            "periodEn": "YTD through 2023-11-03",
+            "value": 7.143,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-05-03",
+            "periodZh": "截至 2024-05-03 的季度",
+            "periodEn": "Quarter ended 2024-05-03",
+            "value": 1.043,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-08-02",
+            "periodZh": "截至 2024-08-02 的年初至今",
+            "periodEn": "YTD through 2024-08-02",
+            "value": 2.383,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-11-01",
+            "periodZh": "截至 2024-11-01 的年初至今",
+            "periodEn": "YTD through 2024-11-01",
+            "value": 3.936,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-05-02",
+            "periodZh": "截至 2025-05-02 的季度",
+            "periodEn": "Quarter ended 2025-05-02",
+            "value": 2.796,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-08-01",
+            "periodZh": "截至 2025-08-01 的年初至今",
+            "periodEn": "YTD through 2025-08-01",
+            "value": 5.339,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-10-31",
+            "periodZh": "截至 2025-10-31 的年初至今",
+            "periodEn": "YTD through 2025-10-31",
+            "value": 6.511,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-05-01",
+            "periodZh": "截至 2026-05-01 的季度",
+            "periodEn": "Quarter ended 2026-05-01",
+            "value": 4.081,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "annual-revenue",
+        "label": "Annual revenue",
+        "labelZh": "年度收入",
+        "labelEn": "Annual revenue",
+        "unit": "USD billions",
+        "cadence": "annual",
+        "sourceIds": [
+          "dell-sec-companyfacts"
+        ],
+        "points": [
+          {
+            "period": "2022-01-28",
+            "periodZh": "截至 2022-01-28 的财年",
+            "periodEn": "Fiscal year ended 2022-01-28",
+            "value": 101.197,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2023-02-03",
+            "periodZh": "截至 2023-02-03 的财年",
+            "periodEn": "Fiscal year ended 2023-02-03",
+            "value": 102.301,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-02-02",
+            "periodZh": "截至 2024-02-02 的财年",
+            "periodEn": "Fiscal year ended 2024-02-02",
             "value": 88.425,
             "sourceIds": [
               "dell-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "2025 财年",
-            "periodEn": "FY2025",
+            "period": "2025-01-31",
+            "periodZh": "截至 2025-01-31 的财年",
+            "periodEn": "Fiscal year ended 2025-01-31",
             "value": 95.567,
             "sourceIds": [
               "dell-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2026",
-            "periodZh": "2026 财年",
-            "periodEn": "FY2026",
+            "period": "2026-01-30",
+            "periodZh": "截至 2026-01-30 的财年",
+            "periodEn": "Fiscal year ended 2026-01-30",
             "value": 113.538,
             "sourceIds": [
               "dell-sec-companyfacts"
@@ -664,97 +925,51 @@
         "labelEn": "Annual net income / loss",
         "unit": "USD billions",
         "cadence": "annual",
-        "note": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "noteZh": "使用 SEC companyfacts 年度序列；分部构成另行复核。",
-        "noteEn": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
         "sourceIds": [
           "dell-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "FY2024",
-            "periodZh": "2024 财年",
-            "periodEn": "FY2024",
-            "value": 1.175,
+            "period": "2022-01-28",
+            "periodZh": "截至 2022-01-28 的财年",
+            "periodEn": "Fiscal year ended 2022-01-28",
+            "value": 5.563,
             "sourceIds": [
               "dell-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "2024 财年",
-            "periodEn": "FY2024",
+            "period": "2023-02-03",
+            "periodZh": "截至 2023-02-03 的财年",
+            "periodEn": "Fiscal year ended 2023-02-03",
+            "value": 2.442,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-02-02",
+            "periodZh": "截至 2024-02-02 的财年",
+            "periodEn": "Fiscal year ended 2024-02-02",
             "value": 3.388,
             "sourceIds": [
               "dell-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "2025 财年",
-            "periodEn": "FY2025",
+            "period": "2025-01-31",
+            "periodZh": "截至 2025-01-31 的财年",
+            "periodEn": "Fiscal year ended 2025-01-31",
             "value": 4.592,
             "sourceIds": [
               "dell-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2026",
-            "periodZh": "2026 财年",
-            "periodEn": "FY2026",
+            "period": "2026-01-30",
+            "periodZh": "截至 2026-01-30 的财年",
+            "periodEn": "Fiscal year ended 2026-01-30",
             "value": 5.936,
-            "sourceIds": [
-              "dell-sec-companyfacts"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "annual-assets",
-        "label": "Annual total assets",
-        "labelZh": "年度总资产",
-        "labelEn": "Annual total assets",
-        "unit": "USD billions",
-        "cadence": "annual",
-        "note": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "noteZh": "使用 SEC companyfacts 年度序列；分部构成另行复核。",
-        "noteEn": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "sourceIds": [
-          "dell-sec-companyfacts"
-        ],
-        "points": [
-          {
-            "period": "FY2023",
-            "periodZh": "2023 财年",
-            "periodEn": "FY2023",
-            "value": 89.611,
-            "sourceIds": [
-              "dell-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "FY2024",
-            "periodZh": "2024 财年",
-            "periodEn": "FY2024",
-            "value": 82.126,
-            "sourceIds": [
-              "dell-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "FY2025",
-            "periodZh": "2025 财年",
-            "periodEn": "FY2025",
-            "value": 79.746,
-            "sourceIds": [
-              "dell-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "FY2026",
-            "periodZh": "2026 财年",
-            "periodEn": "FY2026",
-            "value": 101.286,
             "sourceIds": [
               "dell-sec-companyfacts"
             ]
@@ -867,6 +1082,24 @@
   },
   "news": [
     {
+      "date": "2026-07-06",
+      "title": "Latest SEC filing: 8-K",
+      "titleZh": "最新 SEC 文件：8-K",
+      "titleEn": "Latest SEC filing: 8-K",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 8-K filed on 2026-07-06; report date 2026-07-02.",
+      "summaryZh": "SEC submissions 显示公司于 2026-07-06 提交 8-K；报告期为 2026-07-02。",
+      "summaryEn": "SEC submissions show a 8-K filed on 2026-07-06; report date 2026-07-02.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "dell-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-06-12",
       "title": "Recent SEC filing: 8-K",
       "titleZh": "最新 SEC 文件：8-K",
@@ -886,6 +1119,13 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filedAt": "2026-07-06",
+      "reportDate": "2026-07-02",
+      "title": "8-K filed 2026-07-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526296224/d32716d8k.htm"
+    },
     {
       "form": "8-K",
       "filedAt": "2026-07-01",
@@ -962,13 +1202,6 @@
       "reportDate": "2025-10-31",
       "title": "10-Q filed 2025-12-09",
       "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000127/dell-20251031.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-11-25",
-      "reportDate": "2025-11-25",
-      "title": "8-K filed 2025-11-25",
-      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000118/dell-20251125.htm"
     }
   ],
   "sources": [
@@ -987,12 +1220,12 @@
     },
     {
       "id": "dell-sec-submissions",
-      "title": "DELL SEC submissions",
-      "titleZh": "DELL SEC submissions 数据",
-      "titleEn": "DELL SEC submissions",
+      "title": "Dell Technologies / 戴尔科技 SEC submissions data",
+      "titleZh": "Dell Technologies / 戴尔科技 SEC submissions 数据",
+      "titleEn": "Dell Technologies / 戴尔科技 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0001571996.json",
-      "accessedAt": "2026-06-14",
+      "accessedAt": "2026-07-29",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1000,12 +1233,12 @@
     },
     {
       "id": "dell-sec-companyfacts",
-      "title": "DELL SEC companyfacts XBRL data",
-      "titleZh": "DELL SEC companyfacts XBRL 数据",
-      "titleEn": "DELL SEC companyfacts XBRL data",
+      "title": "Dell Technologies / 戴尔科技 SEC Companyfacts XBRL data",
+      "titleZh": "Dell Technologies / 戴尔科技 SEC Companyfacts XBRL 数据",
+      "titleEn": "Dell Technologies / 戴尔科技 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001571996.json",
-      "accessedAt": "2026-06-14",
+      "accessedAt": "2026-07-29",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",

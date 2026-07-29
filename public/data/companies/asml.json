@@ -18,7 +18,7 @@
     "DUV"
   ],
   "homepage": "https://www.asml.com/en",
-  "lastUpdated": "2026-07-01T20:25:35.605287Z",
+  "lastUpdated": "2026-07-29T10:10:08.418426Z",
   "summary": "ASML 是先进光刻设备的关键供应商，虽通常不直接向 NVIDIA 销售芯片，但其 EUV/DUV 设备是台积电、三星等制造 NVIDIA AI 芯片所需先进制程的基础。 / ASML is a critical lithography supplier. It usually does not sell chips to NVIDIA directly, but its EUV/DUV systems enable the advanced nodes used by foundries that manufacture NVIDIA AI chips.",
   "summaryZh": "ASML 是先进光刻设备的关键供应商，虽通常不直接向 NVIDIA 销售芯片，但其 EUV/DUV 设备是台积电、三星等制造 NVIDIA AI 芯片所需先进制程的基础。",
   "summaryEn": "ASML is a critical lithography supplier. It usually does not sell chips to NVIDIA directly, but its EUV/DUV systems enable the advanced nodes used by foundries that manufacture NVIDIA AI chips.",
@@ -519,35 +519,32 @@
     ]
   },
   "financials": {
-    "latestPeriod": "Latest SEC companyfacts candidates; annual baseline from the latest audited filing.",
-    "latestPeriodZh": "使用 SEC companyfacts 中的最新可核对候选；年度基准来自最近审计年报。",
-    "latestPeriodEn": "Latest SEC companyfacts candidates; annual baseline from the latest audited filing.",
+    "latestPeriod": "FY2025 baseline",
+    "latestPeriodZh": "FY2025 baseline；使用 SEC companyfacts 可核验候选",
+    "latestPeriodEn": "FY2025 baseline; SEC companyfacts-backed candidates",
     "highlights": [
       {
         "label": "FY2025 revenue",
         "labelZh": "2025 财年 收入",
         "labelEn": "FY2025 revenue",
-        "value": 32.667,
+        "value": 32.6673,
         "unit": "EUR billions",
-        "period": "Year ended 2025-12-31",
-        "periodZh": "截至 2025-12-31 的年度",
-        "periodEn": "Year ended 2025-12-31",
+        "period": "FY2025",
+        "periodZh": "2025 财年",
+        "periodEn": "FY2025",
         "sourceIds": [
           "asml-sec-companyfacts"
-        ],
-        "change": "+15.6% vs prior comparable period",
-        "changeZh": "较上一可比期间 +15.6%",
-        "changeEn": "+15.6% vs prior comparable period"
+        ]
       },
       {
         "label": "FY2025 net income / loss",
         "labelZh": "2025 财年 净利润 / 净亏损",
         "labelEn": "FY2025 net income / loss",
-        "value": 9.609,
+        "value": 9.6094,
         "unit": "EUR billions",
-        "period": "Year ended 2025-12-31",
-        "periodZh": "截至 2025-12-31 的年度",
-        "periodEn": "Year ended 2025-12-31",
+        "period": "FY2025",
+        "periodZh": "2025 财年",
+        "periodEn": "FY2025",
         "sourceIds": [
           "asml-sec-companyfacts"
         ]
@@ -556,11 +553,11 @@
         "label": "FY2025 total assets",
         "labelZh": "2025 财年 总资产",
         "labelEn": "FY2025 total assets",
-        "value": 50.567,
+        "value": 50.5666,
         "unit": "EUR billions",
-        "period": "Year ended 2025-12-31",
-        "periodZh": "截至 2025-12-31 的年度",
-        "periodEn": "Year ended 2025-12-31",
+        "period": "FY2025",
+        "periodZh": "2025 财年",
+        "periodEn": "FY2025",
         "sourceIds": [
           "asml-sec-companyfacts"
         ]
@@ -569,11 +566,11 @@
         "label": "FY2025 operating cash flow",
         "labelZh": "2025 财年 经营现金流",
         "labelEn": "FY2025 operating cash flow",
-        "value": 12.659,
+        "value": 12.6585,
         "unit": "EUR billions",
-        "period": "Year ended 2025-12-31",
-        "periodZh": "截至 2025-12-31 的年度",
-        "periodEn": "Year ended 2025-12-31",
+        "period": "FY2025",
+        "periodZh": "2025 财年",
+        "periodEn": "FY2025",
         "sourceIds": [
           "asml-sec-companyfacts"
         ]
@@ -606,36 +603,51 @@
         "labelEn": "Annual revenue",
         "unit": "EUR billions",
         "cadence": "annual",
-        "note": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "noteZh": "使用 SEC companyfacts 年度序列；分部构成另行复核。",
-        "noteEn": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
         "sourceIds": [
           "asml-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "FY2023",
-            "periodZh": "2023 财年",
-            "periodEn": "FY2023",
-            "value": 27.558,
+            "period": "2021-12-31",
+            "periodZh": "截至 2021-12-31 的财年",
+            "periodEn": "Fiscal year ended 2021-12-31",
+            "value": 18.611,
             "sourceIds": [
               "asml-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "2024 财年",
-            "periodEn": "FY2024",
-            "value": 28.263,
+            "period": "2022-12-31",
+            "periodZh": "截至 2022-12-31 的财年",
+            "periodEn": "Fiscal year ended 2022-12-31",
+            "value": 21.1734,
             "sourceIds": [
               "asml-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "2025 财年",
-            "periodEn": "FY2025",
-            "value": 32.667,
+            "period": "2023-12-31",
+            "periodZh": "截至 2023-12-31 的财年",
+            "periodEn": "Fiscal year ended 2023-12-31",
+            "value": 27.5585,
+            "sourceIds": [
+              "asml-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-12-31",
+            "periodZh": "截至 2024-12-31 的财年",
+            "periodEn": "Fiscal year ended 2024-12-31",
+            "value": 28.2629,
+            "sourceIds": [
+              "asml-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-12-31",
+            "periodZh": "截至 2025-12-31 的财年",
+            "periodEn": "Fiscal year ended 2025-12-31",
+            "value": 32.6673,
             "sourceIds": [
               "asml-sec-companyfacts"
             ]
@@ -649,79 +661,51 @@
         "labelEn": "Annual net income / loss",
         "unit": "EUR billions",
         "cadence": "annual",
-        "note": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "noteZh": "使用 SEC companyfacts 年度序列；分部构成另行复核。",
-        "noteEn": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
         "sourceIds": [
           "asml-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "FY2023",
-            "periodZh": "2023 财年",
-            "periodEn": "FY2023",
+            "period": "2021-12-31",
+            "periodZh": "截至 2021-12-31 的财年",
+            "periodEn": "Fiscal year ended 2021-12-31",
+            "value": 5.8832,
+            "sourceIds": [
+              "asml-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2022-12-31",
+            "periodZh": "截至 2022-12-31 的财年",
+            "periodEn": "Fiscal year ended 2022-12-31",
+            "value": 5.6242,
+            "sourceIds": [
+              "asml-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2023-12-31",
+            "periodZh": "截至 2023-12-31 的财年",
+            "periodEn": "Fiscal year ended 2023-12-31",
             "value": 7.839,
             "sourceIds": [
               "asml-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "2024 财年",
-            "periodEn": "FY2024",
-            "value": 7.572,
+            "period": "2024-12-31",
+            "periodZh": "截至 2024-12-31 的财年",
+            "periodEn": "Fiscal year ended 2024-12-31",
+            "value": 7.5716,
             "sourceIds": [
               "asml-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "2025 财年",
-            "periodEn": "FY2025",
-            "value": 9.609,
-            "sourceIds": [
-              "asml-sec-companyfacts"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "annual-assets",
-        "label": "Annual total assets",
-        "labelZh": "年度总资产",
-        "labelEn": "Annual total assets",
-        "unit": "EUR billions",
-        "cadence": "annual",
-        "note": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "noteZh": "使用 SEC companyfacts 年度序列；分部构成另行复核。",
-        "noteEn": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "sourceIds": [
-          "asml-sec-companyfacts"
-        ],
-        "points": [
-          {
-            "period": "FY2023",
-            "periodZh": "2023 财年",
-            "periodEn": "FY2023",
-            "value": 39.958,
-            "sourceIds": [
-              "asml-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "FY2024",
-            "periodZh": "2024 财年",
-            "periodEn": "FY2024",
-            "value": 48.59,
-            "sourceIds": [
-              "asml-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "FY2025",
-            "periodZh": "2025 财年",
-            "periodEn": "FY2025",
-            "value": 50.567,
+            "period": "2025-12-31",
+            "periodZh": "截至 2025-12-31 的财年",
+            "periodEn": "Fiscal year ended 2025-12-31",
+            "value": 9.6094,
             "sourceIds": [
               "asml-sec-companyfacts"
             ]
@@ -809,6 +793,24 @@
   },
   "news": [
     {
+      "date": "2026-07-15",
+      "title": "Latest SEC filing: 6-K",
+      "titleZh": "最新 SEC 文件：6-K",
+      "titleEn": "Latest SEC filing: 6-K",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 6-K filed on 2026-07-15; report date 2026-06-28.",
+      "summaryZh": "SEC submissions 显示公司于 2026-07-15 提交 6-K；报告期为 2026-06-28。",
+      "summaryEn": "SEC submissions show a 6-K filed on 2026-07-15; report date 2026-06-28.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "asml-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-04-23",
       "title": "Recent SEC filing: 6-K",
       "titleZh": "最新 SEC 文件：6-K",
@@ -828,6 +830,13 @@
     }
   ],
   "filings": [
+    {
+      "form": "6-K",
+      "filedAt": "2026-07-15",
+      "reportDate": "2026-06-28",
+      "title": "6-K filed 2026-07-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026048235/form6-kquarterlyfilings.htm"
+    },
     {
       "form": "6-K",
       "filedAt": "2026-04-23",
@@ -904,13 +913,6 @@
       "reportDate": "2024-12-31",
       "title": "20-F filed 2025-03-05",
       "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm"
-    },
-    {
-      "form": "6-K",
-      "filedAt": "2025-01-29",
-      "reportDate": "2024-12-31",
-      "title": "6-K filed 2025-01-29",
-      "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000003/form6-kquarterlyfilings.htm"
     }
   ],
   "sources": [
@@ -929,12 +931,12 @@
     },
     {
       "id": "asml-sec-submissions",
-      "title": "ASML SEC submissions",
-      "titleZh": "ASML SEC submissions 数据",
-      "titleEn": "ASML SEC submissions",
+      "title": "ASML Holding / 阿斯麦 SEC submissions data",
+      "titleZh": "ASML Holding / 阿斯麦 SEC submissions 数据",
+      "titleEn": "ASML Holding / 阿斯麦 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0000937966.json",
-      "accessedAt": "2026-06-14",
+      "accessedAt": "2026-07-29",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -942,12 +944,12 @@
     },
     {
       "id": "asml-sec-companyfacts",
-      "title": "ASML SEC companyfacts XBRL data",
-      "titleZh": "ASML SEC companyfacts XBRL 数据",
-      "titleEn": "ASML SEC companyfacts XBRL data",
+      "title": "ASML Holding / 阿斯麦 SEC Companyfacts XBRL data",
+      "titleZh": "ASML Holding / 阿斯麦 SEC Companyfacts XBRL 数据",
+      "titleEn": "ASML Holding / 阿斯麦 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000937966.json",
-      "accessedAt": "2026-06-14",
+      "accessedAt": "2026-07-29",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",

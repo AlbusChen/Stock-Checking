@@ -1,35 +1,166 @@
 {
-  "generatedAt": "2026-07-02T05:33:29.619257Z",
-  "companyCount": 29,
-  "signalCount": 58,
-  "appliedCompanyCount": 0,
+  "generatedAt": "2026-07-29T09:59:27.309324Z",
+  "companyCount": 40,
+  "signalCount": 232,
+  "appliedCompanyCount": 4,
   "minScoreForApply": 8,
-  "apply": false,
+  "apply": true,
   "failures": [],
   "actionableSignals": [
     {
-      "companyId": "sndk",
-      "ticker": "SNDK",
-      "companyName": "Sandisk / 闪迪",
-      "date": "2026-07-01",
-      "title": "Sandisk’s and Micron’s stocks sink as the rotation trade builds, but supply shortages should limit losses - MarketWatch",
-      "sourceName": "MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYjdLaHBXeklPektNa0dPdUJtWUVWVlBKMTNqVkxMQnZqZ29HMmFfdFppcGFlYzROSC1Ic1hrUlZ2N1c4SEZlenNCSjE5TlQxVk5tR2lkdGJHYlRjSmhqY0xtWVU1RTgyZmZIM002OXJ3T0NFR3U5dXFuSHlVb0tRZmM0NTBPNEFWckNyTld6dzNKa3c4Zm5DNGYzV29PbXNwR1A2R3NIODRzMnlUUG9BcGcyTnN0cG8xdjVUNEZoU19SY3BnQXFsenNTS18wclIxdl83Z1VMX3V5ZWJIdUE?oc=5",
-      "category": "capacity-supply",
-      "categoryZh": "产能/供给",
-      "categoryEn": "Capacity / supply",
-      "score": 9,
+      "companyId": "googl",
+      "ticker": "GOOGL",
+      "companyName": "Alphabet / Google / 字母表",
+      "date": "2026-07-22",
+      "title": "Google Earnings, Revenue Top Views As Cloud Growth Accelerates. Search Results In-Line. - Investor's Business Daily",
+      "sourceName": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNlY5QnprTnBMOUFwbzZuX3BBa1dlU05HdGxfcFh5d0NhdFpKTjZLMGh0MHY2eXhYYW5Oa3Y5Z0RkcWppWXl2VEctdUd3ckM1bEE3VE42YnFBSWt5dlgyU0pTcVk5b05BUFNRTFlxYnJKaUxPR1dMcnplQS1CQWV2cGM3UGRuaWVlZENyTzdZckpKb3gweVE?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
       "matchedAliases": [
-        "Sandisk",
-        "SanDisk"
+        "GOOGL",
+        "Google"
       ],
       "matchedTerms": [
-        "supply",
-        "shortage"
+        "earnings",
+        "results",
+        "revenue"
       ],
-      "summary": "Sandisk’s and Micron’s stocks sink as the rotation trade builds, but supply shortages should limit losses &nbsp;&nbsp; MarketWatch",
-      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
-      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
+      "summary": "Google Earnings, Revenue Top Views As Cloud Growth Accelerates. Search Results In-Line. &nbsp;&nbsp; Investor's Business Daily",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "tsm",
+      "ticker": "TSM",
+      "companyName": "TSMC / 台积电",
+      "date": "2026-07-16",
+      "title": "TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. - Barron's",
+      "sourceName": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GTmt4d2xkaWZta21vTENaWXp2akozT0s1VFU0NlNiTm0zajg4VUhkSlJIX19VMEJHa2ZPVS1pbVBHNGg0VzRnUUotaGNvSlRpcFJFNHMxT3pvdjFqbEVaRTlpbnIzSmI2Zjl3RVE5V2ZxT3ZtTUE?oc=5",
+      "category": "customer-competition",
+      "categoryZh": "客户/竞争格局",
+      "categoryEn": "Customer / competition",
+      "score": 10,
+      "matchedAliases": [
+        "TSM",
+        "TSMC"
+      ],
+      "matchedTerms": [
+        "threat"
+      ],
+      "summary": "TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. &nbsp;&nbsp; Barron's",
+      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
+      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "tsm",
+      "ticker": "TSM",
+      "companyName": "TSMC / 台积电",
+      "date": "2026-07-14",
+      "title": "TSMC seen riding AI boom to fifth straight quarter of record profit - Reuters",
+      "sourceName": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXNNZTY0OFNsNFNDUVliQ081ZU9neVBvcHVpSS1FQ21uNFlKZ3lKTTN0R1VnQlRITnRlOU5TemY5bERQUExjcFBwVU5yejVyQWJ0ZjU0aW1UdDdiWXdlRjhsUFNpUy1BcC1BRXhtTnRkWXZ1a19xYXU0MDRoUTdFdWtJUHNIcDI2QUVDaW8zQlByaTRmejV1c1c1eFRqMFBZZGRqc05KVDFaRENCME9FTHFQdnRTc0U?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "TSM",
+        "TSMC"
+      ],
+      "matchedTerms": [
+        "profit"
+      ],
+      "summary": "TSMC seen riding AI boom to fifth straight quarter of record profit &nbsp;&nbsp; Reuters",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "tsm",
+      "ticker": "TSM",
+      "companyName": "TSMC / 台积电",
+      "date": "2026-07-13",
+      "title": "TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue - CNBC",
+      "sourceName": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYkpaR2xMRU44OFdXYWtKVkxDbGpiTmlMVFNQelU2RXBwVXlDVWpEdmlva3lidXJ4MmEzUXNQUzNHV2dtNjJjb1BoRHVKeUFSd1Y3dWY3ZDY4RjRqcjA2VkVqWmpneE1yam5DQklBTUE1M29FRDlLOS0zOE9KLThHQUJ6Tm11dk9HUU1sOVdBN3FsLXPSAZgBQVVfeXFMTXNpeUxkaGhJbkhLZG81S1Bpcmxzc3lMQU1Vb0RUeVFUUk9RY1JfMno2VmVNSUVZZTFUWEhtVzhaTlhQaWM3TU9FT0hEMnVXZUY2TGdZLTZRMGh2VUV1R3VaYmxod1VkOWtuQlFkazMyMTJONHVaRFY2Mmw0WV9teFRfTldWY0hVclhjR2hhV0VZSGZEWTE2S1k?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 10,
+      "matchedAliases": [
+        "TSM",
+        "TSMC"
+      ],
+      "matchedTerms": [
+        "contract"
+      ],
+      "summary": "TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue &nbsp;&nbsp; CNBC",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "gev",
+      "ticker": "GEV",
+      "companyName": "GE Vernova / GE Vernova",
+      "date": "2026-07-22",
+      "title": "GE Vernova Beat Earnings and Raised Guidance. Why the Stock Is Falling Anyway. - Barron's",
+      "sourceName": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GSkdzNW1yS2p3SW9LdjlGRk80c1gzNlBSaUd5aGdfQjE3YXN3UWlqbjkxU0RTYU82N3lJR2VEaHp2SjNPM3NVcHBuLUZqTngxaWIxWXRQYzNsckhPOGJQa0syTHRGd1VEYlZsbXNDaktNanoxb3ItRFhjeW5TQQ?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 8,
+      "matchedAliases": [
+        "GE Vernova"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "guidance"
+      ],
+      "summary": "GE Vernova Beat Earnings and Raised Guidance. Why the Stock Is Falling Anyway. &nbsp;&nbsp; Barron's",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "tsla",
+      "ticker": "TSLA",
+      "companyName": "Tesla / 特斯拉",
+      "date": "2026-07-22",
+      "title": "Tesla misses on earnings, as free cash flow turns negative and margins slide - CNBC",
+      "sourceName": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01YUI4bnRzTWNFcFNkV0t4aXZpV1NiSkpkb2RDa0FPaE10cHd2anViVTY1azdqQVNPN2N1eWJoalhZSjd6MmxCSTVmNHpUZTRjZ2ozSG5DR0o4Wkc0VzdhcDhFeEtCbTc1bUU3UnE1em9CNURubDFpQkJfONIBgAFBVV95cUxNWG5oWG9wRWpjZERicThsN1dIQUZTSlo2bE5qQlZMcXpLY2VZNXRRWmhDdnFObm5RdmF3c2hRN1lmUmlSWFF6WnFHWW9sc1VoM3lfcUJwWjNIaU55RU9ycy1iTm9zWmtIUTZEY0dpT1pkLTVEMnhrUWpGQ1I5NkZHXw?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 8,
+      "matchedAliases": [
+        "Tesla"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "margin"
+      ],
+      "summary": "Tesla misses on earnings, as free cash flow turns negative and margins slide &nbsp;&nbsp; CNBC",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "medium",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
@@ -61,84 +192,277 @@
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
     },
     {
-      "companyId": "nbis",
-      "ticker": "NBIS",
-      "companyName": "Nebius / Nebius AI 云",
-      "date": "2026-07-01",
-      "title": "Why Meta’s Move to the Cloud Is a Big Deal—and Bad News for CoreWeave and Nebius - Barron's",
+      "companyId": "msft",
+      "ticker": "MSFT",
+      "companyName": "Microsoft / 微软",
+      "date": "2026-07-29",
+      "title": "Microsoft Earnings: 3 AI Questions Ahead of Wednesday Report - Barron's",
       "sourceName": "Barron's",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaTI0bWdTNFdLenJMZkx3SlhUZGxZWWJJRENXdWdLWmZlQVZGdXA2ak9VN1c4czdSSGtpYlhQM1lEaHNsWHptOEZCRlFtRjNORUZ3M0ZuYVYwYi0yU2lORmYtWGFZSkM2dGRpUXQxXzgybEh6Z0VYR2J3M18ydDRXRjlUX0k?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1OQkNPWXg1dnA5bVFyMVk1UklPdXprQ1ZuY2Q4b2FScEV3d1FJSkhoUi1YVkotek9KTExRdV9La19tRXZHN2twbE9UNGdZWUZFR19TQWhEcHZzRnpsOE84MVlIcTk5WEF3dTl5Vmx0OHFvNGV5aGxodnhPZmI?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
+      "matchedAliases": [
+        "Microsoft"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Microsoft Earnings: 3 AI Questions Ahead of Wednesday Report &nbsp;&nbsp; Barron's",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "msft",
+      "ticker": "MSFT",
+      "companyName": "Microsoft / 微软",
+      "date": "2026-07-29",
+      "title": "What investors should expect from critical Q2 earnings for Meta, Microsoft, and Amazon - Business Insider",
+      "sourceName": "Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQektqVWYwX3RscWh1RlRzVW44UDhZTUFSS3hwcFFpbWhxYXhGYW9HWFUtZVF4Z0pDbUNmbzFPUmlXaGxTSmwtbWIweWl4RzR6VFY3VVlHZ3ZEb3YwMnR2aEpzQ25BRWMtUlJ0RGJKTmxMYVNtdFpuV1pfTU5oaWJ2QWp1NU9vRzZpbGpJdC1MZlp5VzVpM3p1SHJvQmVjc1VqU2lNdU5IaUJpcWhJZlpSalV0aUM?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
+      "matchedAliases": [
+        "Microsoft"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "What investors should expect from critical Q2 earnings for Meta, Microsoft, and Amazon &nbsp;&nbsp; Business Insider",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "amkr",
+      "ticker": "AMKR",
+      "companyName": "Amkor Technology / 安靠科技",
+      "date": "2026-07-28",
+      "title": "Amkor Technology Scores an Earnings Beat and the Stock Plummets 25% - Barron's",
+      "sourceName": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEZwLUpWMjl0ZVYzdEdFSC1HQWx1aE5VUGlsS1BQWTZZQ2NYd3ZLS3pfWFl2a2xIOVFiVjdnSWdzcjZ6VGJZZXRsc1hlWHNtYnRPY050dGhiWXUzRkRLTHpWdTFISVhuWXY5RnZsVVpDRk03bDJ6YXIzREpQMDJEcXA5aWdXZw?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
+      "matchedAliases": [
+        "Amkor Technology"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Amkor Technology Scores an Earnings Beat and the Stock Plummets 25% &nbsp;&nbsp; Barron's",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "amzn",
+      "ticker": "AMZN",
+      "companyName": "Amazon / 亚马逊",
+      "date": "2026-07-28",
+      "title": "Here’s How Much Amazon Stock Is Expected to Move After Earnings - Investopedia",
+      "sourceName": "Investopedia",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN2FNNlg3bzdfUGs1OExFNHlzNFhjTmd1Y05uMWtyRWFpZVJSTmo3QWpVQUY1MFROQ1BucWd1cEppZFZibjVFczhLWjNKeC1uWFpsQW9Ca0x0aFdwcDFvaUhWRUJyVVdSblZGMUZWR2JEcThRQ0JULXBSSDBRWEsxaXNTV1ZNcUUwRzE5Z3JLcGRQcEdCS2ItZzZaMFZ5SUp1S2xxV3JaWlBSLVhoM3ZrbUlRYTU4VFM1?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
+      "matchedAliases": [
+        "Amazon"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Here’s How Much Amazon Stock Is Expected to Move After Earnings &nbsp;&nbsp; Investopedia",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "klac",
+      "ticker": "KLAC",
+      "companyName": "KLA / 科磊",
+      "date": "2026-07-28",
+      "title": "Chip Gear Supplier KLA Tops Views, But Stock Falls After Earnings Report - Investor's Business Daily",
+      "sourceName": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdjd2QXdrNVhISndRTWhjdHV1N3lRcXdERS1STDdleGozVWFjamQtTW5HR0x6OXMyQ3hJaDJMWnBNVGJnWjRkQkp3bmFrYUZOTmIxY0JXbFk0RnM1R2RvcFZsd2hScVQ4OEpuNzA0SjlzV3FwMUhsblk5REJrU3JiQWhVZV9uS1Vz?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
+      "matchedAliases": [
+        "KLA"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Chip Gear Supplier KLA Tops Views, But Stock Falls After Earnings Report &nbsp;&nbsp; Investor's Business Daily",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "msft",
+      "ticker": "MSFT",
+      "companyName": "Microsoft / 微软",
+      "date": "2026-07-28",
+      "title": "Microsoft Stock Runs Into Resistance With Earnings Next; Is Microsoft A Sell Now? - Investor's Business Daily",
+      "sourceName": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKTC1wUGxuWV90UG41WjMyX0dmMkx6OW05RUVqeVZkYkZWUm11RXQ4TlluOEFQaFVxRG9fU0syenVXZlFrdVZIOUQ4UEVfQ0R2SGt2a2N6QmxOSll4SGhQVXJ3REZLczQ?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
+      "matchedAliases": [
+        "Microsoft"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Microsoft Stock Runs Into Resistance With Earnings Next; Is Microsoft A Sell Now? &nbsp;&nbsp; Investor's Business Daily",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "msft",
+      "ticker": "MSFT",
+      "companyName": "Microsoft / 微软",
+      "date": "2026-07-27",
+      "title": "Here’s How Much Microsoft Stock Is Expected to Move After Earnings Wednesday - Investopedia",
+      "sourceName": "Investopedia",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTG5fYWhMZUotbEtwdlNVWEtUOXhDTFhtM1FMRUtVXzNUeGU2UXBnanVGaVdrOVVnT0pqN2hxNnRER1d0UGxBM1Y1WV83dHdpVUVkSGdnRUtmbllRQV9RcGg0a0xxTHpJWnRhVFgzc0c4QU5qYWx6aFRBSXdRUTRYdll6Rk12aVd6SEpLV2l4dXRFZ2ZKOFVtaFkzQ2lyTTgzTnVmaVdHb2RhR0Nzb01NazBNZWw1N2tRMGgyRA?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
+      "matchedAliases": [
+        "Microsoft"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Here’s How Much Microsoft Stock Is Expected to Move After Earnings Wednesday &nbsp;&nbsp; Investopedia",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "mu",
+      "ticker": "MU",
+      "companyName": "Micron Technology, Inc.",
+      "date": "2026-07-27",
+      "title": "Memory-Chip Stocks Micron, SK Hynix Drop After China Rival’s IPO - Investor's Business Daily",
+      "sourceName": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbWVWTmRQOG51Q3JmQUowZElua2pBVHZucnRtZTdHSTl5a0RjaS1QWmRuZnQ5bzhwR3B5NHRPYXJDTElhWDBvZlFOekJhYy16bzZRelRkcElhSVdUQld4NVZPNDV1NlJoZEwtRkNJeWRyc29aeDZad1dFVXNINVhPUE0xVzFzVlowR21kZjlKWQ?oc=5",
       "category": "customer-competition",
       "categoryZh": "客户/竞争格局",
       "categoryEn": "Customer / competition",
-      "score": 8,
+      "score": 7,
       "matchedAliases": [
-        "Nebius"
+        "Micron"
       ],
       "matchedTerms": [
-        "move to the cloud",
-        "bad news for"
+        "rival"
       ],
-      "summary": "Why Meta’s Move to the Cloud Is a Big Deal—and Bad News for CoreWeave and Nebius &nbsp;&nbsp; Barron's",
+      "summary": "Memory-Chip Stocks Micron, SK Hynix Drop After China Rival’s IPO &nbsp;&nbsp; Investor's Business Daily",
       "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
       "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
       "evidenceLevel": "medium",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    }
-  ],
-  "topSignals": [
+    },
     {
-      "companyId": "asml",
-      "ticker": "ASML",
-      "companyName": "ASML Holding / 阿斯麦",
-      "date": "2026-07-01",
-      "title": "ASML Holding (NasdaqGS:ASML) Raises Revenue Guidance As AI Chip Spending Builds - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU0ZUMjVFenphNElfbnN5OG84bW0tb05XNG5UM3AxSzRKeDBGbktvUUF4eDgwWTNUeWFJOUhhVVdtZnFDUDIxdDZMRlZEdFBsNzEwdnVSWXdISmpCbUluSTFxQmV2aFA1WWMzY2xJalM4aFprVk9nNGFsQW1kLUphZnZjU054N2Jhc24ycXNOMXY0NGhCQ2hUS2dkVGNtZw?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 10,
+      "companyId": "avgo",
+      "ticker": "AVGO",
+      "companyName": "Broadcom / 博通",
+      "date": "2026-07-25",
+      "title": "Samsung Elec wins $200 billion Broadcom AI chip partnership, boosting foundry push - Reuters",
+      "sourceName": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVVhSemYyWk9XZmJzMXhYLXFvUm1rdElNNW0zYVktUlBGVFdtbHNJa1NBX2gwSGNVbEZpbnlYVi1CcnBvT1BiZEtNSHdDSDllMTNYQXVKMDN2UEdTS2ZOb1FPNzFBMEhpRERtOXVkODJ5ZEEycTVnRXpaTzlsX2Y5ZXdmUndUakpPUlAtaHY3NzIxczd5X3k4ODk0dW9Fenk0TzlCQ2dQaml2aURvTEgtNENFNTVodmcybEVlTGQ5Nmt4Nm9LUTJNOXV2U05jV3ByVzB5cU85OExDRWlKRjlJ?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 7,
       "matchedAliases": [
-        "ASML",
-        "ASML Holding"
+        "Broadcom"
       ],
       "matchedTerms": [
-        "guidance",
-        "revenue"
+        "partnership"
       ],
-      "summary": "ASML Holding (NasdaqGS:ASML) Raises Revenue Guidance As AI Chip Spending Builds &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
+      "summary": "Samsung Elec wins $200 billion Broadcom AI chip partnership, boosting foundry push &nbsp;&nbsp; Reuters",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "medium",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
     },
     {
-      "companyId": "asml",
-      "ticker": "ASML",
-      "companyName": "ASML Holding / 阿斯麦",
-      "date": "2026-07-01",
-      "title": "Price to earnings forward of ASML Holding NV Sponsored ADR – LSE:0M42 - TradingView",
-      "sourceName": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ3diY29BbGh3OFJyY2x6RnNhaHc1bVA4Qmc3eEpBbklYUExxdnZSYUUtbUF3ZUxQRkRtUGw4RTJ2V2lMaWs5RDlHT3hqNks2OVNMRlFmN3hBQW9iMmladUdDb3lLWXllT1RZOGNRRDJkLWgyYU5UcDg1UFFvNGJTTnNueW44aWdrbmNOVWVaSUxPNjUwU3o5anA4cl9uUQ?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 10,
+      "companyId": "avgo",
+      "ticker": "AVGO",
+      "companyName": "Broadcom / 博通",
+      "date": "2026-07-25",
+      "title": "Samsung Electronics wins $200 billion Broadcom AI chip partnership, boosting foundry push - CNBC",
+      "sourceName": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQakVDSXc3Z2J1MkQxR1IxSkxYVC0yc3VWbWpfYmlxdzE0NTVMc2F6UlkyRXJhVUwwUGhERXFOM2NGSlhMSmZqYlprOURSVHZFMjFLbGpOZElaa1VQV0RIczgxWFBrc29lOEdXR1J5Y0NmaTZfak1idThfQmQtT0ppUF83TDFVc2wydW5vX3pWWlR6LVE2Nm4tdEFwRmszWm1mU0dYWNIBqgFBVV95cUxNeUVBTWVoaDg3OWlnSnpCZlV3c2JCX25UM01wMVk4RHhXRXhCNURqaFVhOVg0d0dhMHowaGl2VGxlakxSZUJzLUpsQjVlV2N5WXExUjQxNGhpdmNXb2NoU2FmX1lLU0dFZ1o0SnZnbTNHazFfaHRDWWpXWnVmR181WDQ5cnU1Nkd5MVo5UGJhS3VzTzlRUVRuOW55NHBJVERId2paa1U3Q0NZQQ?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 7,
       "matchedAliases": [
-        "ASML",
-        "ASML Holding",
-        "ASML HOLDING NV"
+        "Broadcom"
       ],
       "matchedTerms": [
-        "earnings"
+        "partnership"
       ],
-      "summary": "Price to earnings forward of ASML Holding NV Sponsored ADR – LSE:0M42 &nbsp;&nbsp; TradingView",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
+      "summary": "Samsung Electronics wins $200 billion Broadcom AI chip partnership, boosting foundry push &nbsp;&nbsp; CNBC",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "orcl",
+      "ticker": "ORCL",
+      "companyName": "Oracle / 甲骨文",
+      "date": "2026-07-24",
+      "title": "Oracle Stock Reverses Lower Despite Pentagon Software Deal - Investor's Business Daily",
+      "sourceName": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUDFnVmFlbWVXR25oOTJCbFhfZ1UzSE0zdURWX205MUljRjFEcXM0Y3FjRkhMQ1JxMXY1RjY1UUtsMDF2LU1BV3RCNVpBM3NKNFloakgwNFkyWk5QWkowNV9Ra3E0RWRLeEFIMEw5aTdjdC1HRmttWkQtVXQ4N2NTNzB5WjA2UQ?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 7,
+      "matchedAliases": [
+        "Oracle"
+      ],
+      "matchedTerms": [
+        "deal"
+      ],
+      "summary": "Oracle Stock Reverses Lower Despite Pentagon Software Deal &nbsp;&nbsp; Investor's Business Daily",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "medium",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
     },
@@ -146,25 +470,360 @@
       "companyId": "googl",
       "ticker": "GOOGL",
       "companyName": "Alphabet / Google / 字母表",
-      "date": "2026-07-01",
-      "title": "Meta plans cloud business to rival Amazon and Google - Crypto Briefing",
-      "sourceName": "Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aUTFnbWVTSHJzNmlRekJ5TFM3SEwwMl9Za1JKRWxOZW1iVXNsT3U5Z1FFNlVnekZaR0lhX2w3cVJVYmN2ZjZjclFfM2wzSzZDY1RiRXdmMTJGc3hnQ2xaZ1o0TEE0Y0ppcGlvVFJmRGE3Q0p2SFE?oc=5",
-      "category": "customer-competition",
-      "categoryZh": "客户/竞争格局",
-      "categoryEn": "Customer / competition",
-      "score": 10,
+      "date": "2026-07-23",
+      "title": "When AI CapEx Eats Cash: Is Alphabet’s Huge Bet Building a Moat or Sinking Margins? - Barron's",
+      "sourceName": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSjI0MGhTM2Yyb1hsTVJRT083ZWVMbDlIWjE0QU5wNTFCWjg3SFFUbmo0NTlPSVd6TWY0eW1WbEp4MUpNWTR5cWRLYnBIWnRhT2pwMEpTUUl1ZF9Sb2NLQ0UxSWYxM3VnUGtuTDhxM2s3SWhsOG5TS0JZcHFaUXBEOXRKYw?oc=5",
+      "category": "financing-capex",
+      "categoryZh": "融资/资本开支",
+      "categoryEn": "Financing / capex",
+      "score": 7,
       "matchedAliases": [
-        "GOOGL",
-        "Google"
+        "Alphabet"
       ],
       "matchedTerms": [
-        "cloud business",
-        "rival"
+        "capex"
       ],
-      "summary": "Meta plans cloud business to rival Amazon and Google &nbsp;&nbsp; Crypto Briefing",
-      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
+      "summary": "When AI CapEx Eats Cash: Is Alphabet’s Huge Bet Building a Moat or Sinking Margins? &nbsp;&nbsp; Barron's",
+      "impactZh": "这类事件可能影响扩产资金、摊薄、资产负债表和现金流压力；需要确认融资条款和资金用途。",
+      "impactEn": "This type of event may affect expansion funding, dilution, balance-sheet risk, and cash-flow pressure; verify financing terms and use of proceeds.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "orcl",
+      "ticker": "ORCL",
+      "companyName": "Oracle / 甲骨文",
+      "date": "2026-07-23",
+      "title": "Oracle signs 10-year software contract with Pentagon worth up to $7 billion - CNBC",
+      "sourceName": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmZtUVB6T2IwYVozUEdSRzZlLXgzSldhejRZakxzSURYYjRXOUhvNTdRdm83d01VN2lKR3FBd1VUQXc3VDFFbFo4UmRpcDJZSWtPd2s2OVF3RVpGRjVCSHBadHRSWktpNlFsM3YwQkZJY3RtTG5wLURDc29Kb1JpdEttWjFybllnVHNPZWR1M19vOGxXaEJYejJVV0VlV2padDZBQnhXYVHSAa4BQVVfeXFMT2ZWSTZYMTdaX19DaWRHbGwySnJqZmdTZVdkYTBaeDU2c2xEWFpRV010RGhLN0ItZ3VmdGlWV1UzUTc1c2RPbEJfWEk2Y1l1eVhoclhodlg4Sl9tNnVJWDMzQ25vS0NBbEdrNkd4UUs3bTJuaWxlYXJ2a01CMHF6MFVydlBwZGZHR3RjejFOeU9iY3FkbFJkOW9BeTdDcFVib2R1c3BxZnZ4UXJhbWVR?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 7,
+      "matchedAliases": [
+        "Oracle"
+      ],
+      "matchedTerms": [
+        "contract"
+      ],
+      "summary": "Oracle signs 10-year software contract with Pentagon worth up to $7 billion &nbsp;&nbsp; CNBC",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "gev",
+      "ticker": "GEV",
+      "companyName": "GE Vernova / GE Vernova",
+      "date": "2026-07-22",
+      "title": "AI Energy Winner GE Vernova Sinks Below Key Level On Earnings Miss - Investor's Business Daily",
+      "sourceName": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOXBQd21rUkVFcU5tdVdqQ0pmeUh4QVhxU1lqYUJEck1HNFM4ZThpY1NFaVRKNzZyOFZGWGRzSk9xdEtfdEtFdzRGOE9zNldNZTJWWVVkOGwtWkMwTUw0Y2FnRmg4U2tWQWRHdVhOTEVkVW9ud3U3MGpnSDlXdTZKczlzbFprb1NwZ2ZlNXRpM2RYbkxULVJtZnRR?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
+      "matchedAliases": [
+        "GE Vernova"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "AI Energy Winner GE Vernova Sinks Below Key Level On Earnings Miss &nbsp;&nbsp; Investor's Business Daily",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "gev",
+      "ticker": "GEV",
+      "companyName": "GE Vernova / GE Vernova",
+      "date": "2026-07-22",
+      "title": "GE Vernova misses core profit estimates as Wind weakness persists - Reuters",
+      "sourceName": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLTdrWk44THcyUl9yZFNRVEU4Zy0wZ3NHY0dTZWdKWDBqYk92Y2tKSGljRUJkY052UXAwVV96YXp3WExEOUZVNmw2ZGc2Q2hITlNTZnhOM0RlTWJqVGEzMFB6LUt5V3BYTVpydkF1TzRqdnNBWEZuU0F2NEhWRV9vN3VQa1Q2V241T2FWdHJWT3RWUGw4dzJlMkVBdkpLN2RMZmJYcGIzVDFCcHA5MG1BMWkzYTNOeTg2VjRiWDJHdEZkNVZ5anc?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
+      "matchedAliases": [
+        "GE Vernova"
+      ],
+      "matchedTerms": [
+        "profit"
+      ],
+      "summary": "GE Vernova misses core profit estimates as Wind weakness persists &nbsp;&nbsp; Reuters",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "tsla",
+      "ticker": "TSLA",
+      "companyName": "Tesla / 特斯拉",
+      "date": "2026-07-22",
+      "title": "Tesla Earnings Miss Despite Strong EV Sales; Elon Musk Preaches Robotaxi Caution - Investor's Business Daily",
+      "sourceName": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR2F6UGZwZllxS3FUZ0lia18yM2JRLTdETUlWOFNwcjVqUXpwY0E0Nmw2VTVlMlR4ZlhYTm9obGV3UFVWTUJGZlluc0gyMzg4V0F2SXozdnJvRm91RzBOaVdsOTh2aExLb01pYTFVZ0szNXFoNjVQQW9tZlJOb2d4dll6S2JsbUMzeVJ6bkFqcGxQcEFPeDJDX1RR?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
+      "matchedAliases": [
+        "Tesla"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Tesla Earnings Miss Despite Strong EV Sales; Elon Musk Preaches Robotaxi Caution &nbsp;&nbsp; Investor's Business Daily",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "googl",
+      "ticker": "GOOGL",
+      "companyName": "Alphabet / Google / 字母表",
+      "date": "2026-07-21",
+      "title": "Alphabet's Gemini delay, spending worries loom over earnings - Reuters",
+      "sourceName": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUVlakRjb0pKczZEQ0lZNGNyUGowNkxxcTJ3UlAtRUlEX19rc1JMS3BkVXo3SkQ3a2Y4eG1OcmpNTnJENXJENzktZHA4UW9zQU9kV09yZnR6VUxkNGpLTEROcmZDU2ZqdExLN3AwT0haTUZKZEhmQUl0dkwwckVNY2JtQ05Tc2hpU2YzSVZPZUZCa3piUmZnRVUyNFpyV0hRczJZYVBn?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
+      "matchedAliases": [
+        "Alphabet"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Alphabet's Gemini delay, spending worries loom over earnings &nbsp;&nbsp; Reuters",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "mu",
+      "ticker": "MU",
+      "companyName": "Micron Technology, Inc.",
+      "date": "2026-07-21",
+      "title": "Why Micron Stock Is Soaring Ahead of Google Earnings - Barron's",
+      "sourceName": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeTAxUXBWdjJpcVpvTEpFQUQ1alBnX08xaTM2U24yLVlubWZET2JDMFNvbGprSlNLWXpYcVV5OWFHVkNYSXowU3pnM2JLTnJFSWF5YkktR2ozanVyXy1WUzJTalR1NG9tY0dNaHBQQmp5ODdWbHhwZS1EWkZ6WHUzVUVn?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
+      "matchedAliases": [
+        "Micron"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Why Micron Stock Is Soaring Ahead of Google Earnings &nbsp;&nbsp; Barron's",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "tsla",
+      "ticker": "TSLA",
+      "companyName": "Tesla / 特斯拉",
+      "date": "2026-07-21",
+      "title": "Here’s How Much Traders See Tesla Stock Moving After Earnings - Investopedia",
+      "sourceName": "Investopedia",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN1ZhQThZcmx2SFZiUFlBT1owWkpUM2pYOGRjbEU4ZDdtaF90dFNoelpKWlVoOTY5XzQ4S04yRGFKelJ4UG41d0FOZGFHczJuNVQ2ZXo0dlA2ZEx2SW93anRZMnkySjRsaW5UTzZqMmpNSzNTb0VhTGxXbkVoMjRWZWJzdk9KaTRaZFYtV1o5NVpqckxNRUsyRGtTbDV2ODFmdGJDODFVSGo4WWdNYWIyQ0djbFlWbW1qelNKZkFJdw?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
+      "matchedAliases": [
+        "Tesla"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Here’s How Much Traders See Tesla Stock Moving After Earnings &nbsp;&nbsp; Investopedia",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "tsla",
+      "ticker": "TSLA",
+      "companyName": "Tesla / 特斯拉",
+      "date": "2026-07-20",
+      "title": "The bar for Tesla earnings is sky-high. Here's why and how options traders can capitalize - CNBC",
+      "sourceName": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVXVGbVh1NDc5TFIzeVRseUZRVTVBV1ZpWFJ3cXdIaWFXSFZOaXJkckF2dEg2Z0h3Z0x2OVNWeExMejVBU1hPdU4tcUQ3Y2tzOUY5TWl0dzBEOFRzb1czdzR2eTd5NnZKdk4zX1BmTHFkZURsb1hra1ZHSHppV1FsYWd0TkswTGJOMDR6eUx2clZDakZzMmRGUEI0ZDRFSV9WM2pMZ2V4VzloaGpRNll0bnotRTBRdnVCYW1pYWs5UXRXQdIBxwFBVV95cUxNbGdKTFJBWm41VThEZzhRUmJGWFFJQ1VEX3dSc2h2bURCSTVZeW13aDk2WnJidTZwc0x5YjZ6dkxkSVEwdk1NOHBCTTNXcWFvZWFVQTVwLXZNWFY4NEdwQkUybGxTRUxhTGFEZEFNTjRnSXRhZ2l6czJwWUctRzB6VHFUTXBEQzZSN1NrLVhZUFJycXBTQm41aVRmR2o2WXdUQ1NSQnN5NWFjX3VPMXJ0U1lTbDZrdUsyVDRYTkE4NDM5QjRtVW53?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
+      "matchedAliases": [
+        "Tesla"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "The bar for Tesla earnings is sky-high. Here's why and how options traders can capitalize &nbsp;&nbsp; CNBC",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    }
+  ],
+  "topSignals": [
+    {
+      "companyId": "dell",
+      "ticker": "DELL",
+      "companyName": "Dell Technologies / 戴尔科技",
+      "date": "2026-07-29",
+      "title": "Constant Guidance Financial LLC Buys Shares of 4,018 Dell Technologies Inc. $DELL - MarketBeat",
+      "sourceName": "MarketBeat",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTVBJbmVJNkY5U2tWQl9ZTkNScWJSRnhKLUZsTV9QTUNTTG1ubU5kSFVLU3hRMlVadUdIOVBkZ1BsakY0RzNzdC1MbExNaHFLUHRaTkJtNFVja1ZCOHpfeG9rQmw4LTZ2RkRBRFBlaVlqZHZSUzdnYXJXQ2N2TUM4MHRubENZa2VxNDh4X2d1S0RRRW92TElvdnNsVGNHbWZyelczd3p1T0hPUnI5ZnZUR0dqYjBCYndZWDR1bXpNUmhxUHNGbWYxLXB0dXRJZ3RTRTNzMEFn?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "DELL",
+        "Dell Technologies",
+        "Dell Technologies Inc."
+      ],
+      "matchedTerms": [
+        "guidance"
+      ],
+      "summary": "Constant Guidance Financial LLC Buys Shares of 4,018 Dell Technologies Inc. $DELL &nbsp;&nbsp; MarketBeat",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "irdm",
+      "ticker": "IRDM",
+      "companyName": "Iridium Communications / 铱星通信",
+      "date": "2026-07-28",
+      "title": "Iridium Communications (IRDM) Could Be 38% Below Fair Value On Earnings And PNT Launch - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeVo0M3NOSEVFM0ZzQWc5QmV0NmJpdmZBWm5hYXdrUTBkVkxLZU0xS1dHYlpxSThZd0d0ZHdzZzBwY09NQXNscHNoOXlxMzZIX2Q5aWZRNF9XSkhBWXQ2WUVjSXMwZHROcnh2dDB1VFczWGdsNC00Q3VtcnY0ZHBISS1KbEtMZ1JoWW9mR3hGUHV5MXh6TjUwSXBwZTloX1ZpVS1r?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "IRDM",
+        "Iridium Communications",
+        "Iridium"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Iridium Communications (IRDM) Could Be 38% Below Fair Value On Earnings And PNT Launch &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "lrcx",
+      "ticker": "LRCX",
+      "companyName": "Lam Research / 泛林集团",
+      "date": "2026-07-28",
+      "title": "Earnings To Watch: Lam Research (LRCX) Reports Q2 Results Tomorrow - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSlJ6WktHakxSeU9SdlVJZ1hRTDBRUGNlZWJ2aV9fbWdQc25RSHNRbmpJby1iUnFKZUtvejhfUTV2aF93RkNHSjdicFFoSWNFVmdqNFFnYXlCQV9pTTQ4SXN6QzQtU08xd000dGQ0U3VXdEZad0QybS1felB2b2wwMEhlUU5CQUNhcjBsRTNNcUt4N0RtYWdFaS1LT0FQdw?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "LRCX",
+        "Lam Research"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "results"
+      ],
+      "summary": "Earnings To Watch: Lam Research (LRCX) Reports Q2 Results Tomorrow &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "msft",
+      "ticker": "MSFT",
+      "companyName": "Microsoft / 微软",
+      "date": "2026-07-28",
+      "title": "Earnings To Watch: Microsoft (MSFT) Reports Q2 Results Tomorrow - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYmk1cThfY1BVZXB6ekYxRjdWelVjTHVNR3JMVnZhVjVaOW9Da05iRVZyT203TTRWZDk2WFdmcGFYZFM2YTJOem4wWUV3Z21DdXFMWmdBUU96TTdYYzNtbVFfbUR1UUNJdFAtbVBRQm94dlpjUDJqeng1c0hHR0tqeUtYa2VXVFJjRzNDQkJwZGJkNWFGQWFQSW9MWmdRT19XUy10Mw?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "MSFT",
+        "Microsoft"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "results"
+      ],
+      "summary": "Earnings To Watch: Microsoft (MSFT) Reports Q2 Results Tomorrow &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "msft",
+      "ticker": "MSFT",
+      "companyName": "Microsoft / 微软",
+      "date": "2026-07-28",
+      "title": "Microsoft earnings setup: Options market prices in roughly a 6% post-results move (MSFT:NASDAQ) - Seeking Alpha",
+      "sourceName": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObHhlSTZZMFZXbmNudVRmcEI0NDlhejg1bUN4WkU0czhHMkRsdUNTRHlkUjRCVGxwWTZhaVZreVhDaGlYNFpFM1ZoOE9FLWRCcUc5OVZWYl9ZcmhpbDVfcDBSTHM2dGlfdE5FOU5CYVNvdDdvMjd2SjJGR2w4T0hNZ1U3SHRpSjI0dGxuSlAtRGhjLWZIbkU1eFpEcDdVQkVUT3R6d1FqNlkzYjVXV3hKVWRlS2Q0Zw?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "MSFT",
+        "Microsoft"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "results"
+      ],
+      "summary": "Microsoft earnings setup: Options market prices in roughly a 6% post-results move (MSFT:NASDAQ) &nbsp;&nbsp; Seeking Alpha",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
@@ -173,10 +832,10 @@
       "companyId": "mu",
       "ticker": "MU",
       "companyName": "Micron Technology, Inc.",
-      "date": "2026-07-01",
-      "title": "Micron Technology (MU) Receives Upgrade Following Record Earnings - GuruFocus",
-      "sourceName": "GuruFocus",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcmhFdk01MlRDektWWkJnMUJzcm5zNW5XbmVOcG1KY200aDc5M1FDdEhrZU9uaDlCcFZaY25sa1lBTHNYRThFZ2I3OWVHYTdoVDZFejZOaWd2TGdxZl9tZDh3MG9jeS03dnI0QllwQjlTdGd4dGduZFJ0VEk4RXp6NHI1bEpXV0tjZmxYOURYYkJObVQ0RHF3YXljcTV4Uml5bzZNQw?oc=5",
+      "date": "2026-07-28",
+      "title": "SK Hynix Earnings Could Test AI Memory Selloff Thesis - Micron Technology (NASDAQ:MU), Western Digital (N - Benzinga",
+      "sourceName": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRklLMGstRHhGOFVBdm4tQng4VkhPY0J0Ymx6dmd3U0djVzZUZnJWR0VETERkSFdlb2hIRHNDVUVQcG1idnJONkVJd1h0TXZ1dTh0NXJxdXBPcXJERDZzSGhWMW5fVXdtWnBNQmFweHBGTTc1Mm9tcm9QZEtQalZYN1lxMUdKRC11SGE1WGwtMkFIcko5T2JPSmRHZ21OejFHZmc?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
@@ -189,243 +848,7 @@
       "matchedTerms": [
         "earnings"
       ],
-      "summary": "Micron Technology (MU) Receives Upgrade Following Record Earnings &nbsp;&nbsp; GuruFocus",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "nbis",
-      "ticker": "NBIS",
-      "companyName": "Nebius / Nebius AI 云",
-      "date": "2026-07-01",
-      "title": "Nebius Group (NBIS) Stock Looks Overvalued On Earnings While AI Growth Stays Strong - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQmpmRjhDSi1RQWFWbzFucUxsY0s3LUFQWUNGVVVVaEJjXzNtdnpCb0NwZmxWaE05ZXlMek1CME1MLW0wMnNveFRsSlhFLVlzU1ptX1pkaVdwVTNJQjNydWJldjB0TWx4amJOWm1IOUdaS3VoNGctYllhMjl2STlFOGJ2V3pZc05lOUZzZWxoZ09FbUtVTTZDMzV3?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 10,
-      "matchedAliases": [
-        "NBIS",
-        "Nebius",
-        "Nebius Group"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Nebius Group (NBIS) Stock Looks Overvalued On Earnings While AI Growth Stays Strong &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "nbis",
-      "ticker": "NBIS",
-      "companyName": "Nebius / Nebius AI 云",
-      "date": "2026-07-01",
-      "title": "Nebius Group (NASDAQ:NBIS) slides as neocloud contract bump gets tested - TechStock²",
-      "sourceName": "TechStock²",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZUFOUGRObTUxaEFLLXhYT0hPTjBoSW5JbGZlTm5rTVZRYmg3WDZkYlNvamszQkhTQUdSbXlkSE1xbk5xdDR0SDlGVkZuLVJZNGRLcldQM3pKak1WZWR5ZS1rbm9lTEN0WVlyNnVtQUdTWFVnNUxvbnZHb1NuMV94Zmc3WENyclNHbGFFZnhoZGdwU1U?oc=5",
-      "category": "contract-order",
-      "categoryZh": "订单/合同",
-      "categoryEn": "Orders / contracts",
-      "score": 10,
-      "matchedAliases": [
-        "NBIS",
-        "Nebius",
-        "Nebius Group"
-      ],
-      "matchedTerms": [
-        "contract"
-      ],
-      "summary": "Nebius Group (NASDAQ:NBIS) slides as neocloud contract bump gets tested &nbsp;&nbsp; TechStock²",
-      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "orcl",
-      "ticker": "ORCL",
-      "companyName": "Oracle / 甲骨文",
-      "date": "2026-07-02",
-      "title": "Oracle (NYSE: ORCL) Launches AI Agents For Supply Chain Automation And Manager Coaching - foreignpolicyjournal.com",
-      "sourceName": "foreignpolicyjournal.com",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcEV6amdvcllmVmR4dFhWd3JTVmc4Uzh1MDRlWFVVRnlTSTBIQXNhQlVJeVRVM0dwcTNIVHRJVDIwYW9qajhYTFRtNHdheGh3NTM5b2VPTTAyWmo3WFpzakVINkJaQ1d3eXI1TTczWERFR21MM0FmMFAxYWZyNlVVNERDdnQ4NW5ocmd6OTJYeUdQMzVqSmFsbGk2X1FMVlhQVVBzTjFqcFpsRjVER3FoTWFCekR0MERWTHdxZmJTWjhQeU1mN1M2MXM3SGRtZw?oc=5",
-      "category": "capacity-supply",
-      "categoryZh": "产能/供给",
-      "categoryEn": "Capacity / supply",
-      "score": 9,
-      "matchedAliases": [
-        "ORCL",
-        "Oracle"
-      ],
-      "matchedTerms": [
-        "supply"
-      ],
-      "summary": "Oracle (NYSE: ORCL) Launches AI Agents For Supply Chain Automation And Manager Coaching &nbsp;&nbsp; foreignpolicyjournal.com",
-      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
-      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "amzn",
-      "ticker": "AMZN",
-      "companyName": "Amazon / 亚马逊",
-      "date": "2026-07-01",
-      "title": "Amazon (AMZN) Launches $1 Billion AI Engineering Unit Inside Customer Organizations - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQjZZSzlmSmVBZF9nUHJfS3ZaTWs3UFdQWkVCSTdKOWppc2c3THVZbzd4YzU0N0NQeUZXUDdiMWJ2bU9lM3VjZVBJYjVNMEN6SjNmRGNmeWtaYi15ZThWRGs5Vi12QmxLYjhpaFQxamJ2R0ZUUmNCaENGZ0phX1pYRFRBR2w2N3otVWJzZFNRdkRITkZYX1UxcTN3?oc=5",
-      "category": "contract-order",
-      "categoryZh": "订单/合同",
-      "categoryEn": "Orders / contracts",
-      "score": 9,
-      "matchedAliases": [
-        "AMZN",
-        "Amazon"
-      ],
-      "matchedTerms": [
-        "customer"
-      ],
-      "summary": "Amazon (AMZN) Launches $1 Billion AI Engineering Unit Inside Customer Organizations &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "avgo",
-      "ticker": "AVGO",
-      "companyName": "Broadcom / 博通",
-      "date": "2026-07-01",
-      "title": "Broadcom (AVGO) Stock Could Be A Bargain On Cash Flow Yet Rich On Earnings - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc28wOUNxbzRuTE9rS3pCT29PU051dW9laEV0aGRjT2xqWWx3dFNLb2x2b1RiMEI0ZFl3RHVmM19MWVFuX0NDUUwyMzB5NVoyOFJSQ0k3M3NBWVJTYXptWU92QXE4MGFuNUpDdHJ4Mi13RFJUZ09waDhSc01tT0ZwbUpZVnNnZHliWU03TEI4UThVM1J2LWJOWGVmeDltTzA?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 9,
-      "matchedAliases": [
-        "AVGO",
-        "Broadcom"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Broadcom (AVGO) Stock Could Be A Bargain On Cash Flow Yet Rich On Earnings &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "googl",
-      "ticker": "GOOGL",
-      "companyName": "Alphabet / Google / 字母表",
-      "date": "2026-07-01",
-      "title": "Meta plots AI cloud business to challenge Amazon, Microsoft and Google - Los Angeles Times",
-      "sourceName": "Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTVZGdlB4blRWcE83MGlTUE5INWdsZkZVekVrc0dsTno5azdvLW9sZDI5UmRBdUt6R2YzRHo4T2pja0tzQnNiNEJIcm0tamN6Y245dGFrV0ZiWGdMSmozaXRfM3BzZXk3cmFOUFROMTJrY0Zrd1d2d1FadHJNRlJPenV3enJ4Si1BdmtOQTI3VktQMXBLRmNGM2JJaWk1MjNqZTltWGRDLVMwRmNJVVZjRGZfZDVJdw?oc=5",
-      "category": "customer-competition",
-      "categoryZh": "客户/竞争格局",
-      "categoryEn": "Customer / competition",
-      "score": 9,
-      "matchedAliases": [
-        "GOOGL",
-        "Google"
-      ],
-      "matchedTerms": [
-        "cloud business"
-      ],
-      "summary": "Meta plots AI cloud business to challenge Amazon, Microsoft and Google &nbsp;&nbsp; Los Angeles Times",
-      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "googl",
-      "ticker": "GOOGL",
-      "companyName": "Alphabet / Google / 字母表",
-      "date": "2026-07-01",
-      "title": "Watch Meta Is Planning Cloud Business to Take on Amazon, Google - Bloomberg.com",
-      "sourceName": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR2xMbmxiSUJWYllKYkJhSTVmRzJ5NHF3UUFZTmxScmNxTEZOQzV4OEFpOXhOYjg2N0lLdjVXS0pObW5ESkRucFVWblBLOW1hNDR3LS10OEhlNHZuSnpwVUI5VW9JMTNNR0lOYXZ6TjJkQkNuTS1ob0FiUF81RlE2ZHcydl90Y29OaXdZN2V0MUJYc05vdmFuZWRxMlVISDIwNXJ4N3dIWnFNRXF1WFRVQQ?oc=5",
-      "category": "customer-competition",
-      "categoryZh": "客户/竞争格局",
-      "categoryEn": "Customer / competition",
-      "score": 9,
-      "matchedAliases": [
-        "GOOGL",
-        "Google"
-      ],
-      "matchedTerms": [
-        "cloud business"
-      ],
-      "summary": "Watch Meta Is Planning Cloud Business to Take on Amazon, Google &nbsp;&nbsp; Bloomberg.com",
-      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "hpe",
-      "ticker": "HPE",
-      "companyName": "Hewlett Packard Enterprise / 慧与",
-      "date": "2026-07-01",
-      "title": "Why Is Hewlett Packard Enterprise (HPE) Down 19.7% Since Last Earnings Report? - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNTkzVkw3THg3M1FNd1pLX21UbHdEd2pnTVN3TE9COHNYcmxwa2NOWkJrNUxvRkVFbGpEN0UzdXVkX0ZPRnc4NEdoZnkyTHlkb3JETjVUSWN3QzZYaXN6cXh6UjVXMGdGdnJzMlJFcklVWFl0NHZyckVaaXd2UmdhTkQ0NzJtc3NqSmlFdWFFbk1mRkQ2d1lmbWp5MWgtWE1v?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 9,
-      "matchedAliases": [
-        "HPE",
-        "Hewlett Packard Enterprise"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Why Is Hewlett Packard Enterprise (HPE) Down 19.7% Since Last Earnings Report? &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "lrcx",
-      "ticker": "LRCX",
-      "companyName": "Lam Research / 泛林集团",
-      "date": "2026-07-01",
-      "title": "Will Lam Research (LRCX) Beat Estimates Again in Its Next Earnings Report? - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRlU5VjZoTWZna2JacnFkclJyQWZsQnFpUzN1S1A2cF9DcjM1dXdiM21xWXJvTmlmMUNzWGFhZHdHdVA5bFM3OFNQTzIyNHdyaG93czZ5OVRDeWVaeG94UjBzaHhvTG5GSXNoWGpRRURlSnNCSmFjZ1FNYjJLY3BLemNWUElseHI0UXZKVW1OTUVBX3ZGY3V4MFg3RGozZw?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 9,
-      "matchedAliases": [
-        "LRCX",
-        "Lam Research"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Will Lam Research (LRCX) Beat Estimates Again in Its Next Earnings Report? &nbsp;&nbsp; Yahoo Finance",
+      "summary": "SK Hynix Earnings Could Test AI Memory Selloff Thesis - Micron Technology (NASDAQ:MU), Western Digital (N &nbsp;&nbsp; Benzinga",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -436,51 +859,356 @@
       "companyId": "sndk",
       "ticker": "SNDK",
       "companyName": "Sandisk / 闪迪",
-      "date": "2026-07-01",
-      "title": "Sandisk’s and Micron’s stocks sink as the rotation trade builds, but supply shortages should limit losses - MarketWatch",
-      "sourceName": "MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYjdLaHBXeklPektNa0dPdUJtWUVWVlBKMTNqVkxMQnZqZ29HMmFfdFppcGFlYzROSC1Ic1hrUlZ2N1c4SEZlenNCSjE5TlQxVk5tR2lkdGJHYlRjSmhqY0xtWVU1RTgyZmZIM002OXJ3T0NFR3U5dXFuSHlVb0tRZmM0NTBPNEFWckNyTld6dzNKa3c4Zm5DNGYzV29PbXNwR1A2R3NIODRzMnlUUG9BcGcyTnN0cG8xdjVUNEZoU19SY3BnQXFsenNTS18wclIxdl83Z1VMX3V5ZWJIdUE?oc=5",
-      "category": "capacity-supply",
-      "categoryZh": "产能/供给",
-      "categoryEn": "Capacity / supply",
-      "score": 9,
+      "date": "2026-07-28",
+      "title": "Sandisk Stock Forecast: Can AI Storage Demand Justify SNDK's Premium Valuation Ahead of Earnings? - TradingKey",
+      "sourceName": "TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNelRpdnVjQlk0Mm1tLXlDeFgtbVNXNlpDUTRDZjdYbnowT2RLZXVZaG9sSFJCOUg4NXQ1ZHpURTRabkJRRTdkNTRDa2FEYVliNWVrWHQ5TnFaMERqOGg4SVpETEtPR1hRX3VHdDB3ei1paWo2SUZyS0xldHphZGI0QklsNVBXN21JUGl2em05cHdobHFyLXhfVWZGM1U2SlNVZUQ4TGx0LUhLZVpvMy1Ib08zLXRjeUtaY2FwZldDRTIwMVZGN2p1eXYyeS1pWmM?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
       "matchedAliases": [
+        "SNDK",
         "Sandisk",
         "SanDisk"
       ],
       "matchedTerms": [
-        "supply",
-        "shortage"
+        "earnings",
+        "forecast"
       ],
-      "summary": "Sandisk’s and Micron’s stocks sink as the rotation trade builds, but supply shortages should limit losses &nbsp;&nbsp; MarketWatch",
-      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
-      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
-      "evidenceLevel": "medium",
+      "summary": "Sandisk Stock Forecast: Can AI Storage Demand Justify SNDK's Premium Valuation Ahead of Earnings? &nbsp;&nbsp; TradingKey",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
     },
     {
-      "companyId": "vsat",
-      "ticker": "VSAT",
-      "companyName": "Viasat / 维亚萨特",
-      "date": "2026-07-01",
-      "title": "Viasat (VSAT) Secures New Award to Deliver Dual-Band Satellite System - Insider Monkey",
-      "sourceName": "Insider Monkey",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNGJZcjVvcUlPS1puUzBwMFpnMi1oODNESjhpaHZNczFjVUpMdzZ4azk1Qm1USld1akxFSGJXeHE2YVBUVlF0LWlxOU1VSDczaGd3M0tTYXRJZWs3QTgwSXZpNUZ4bHJQUWg4ZjZGaldUdW9VX2RLaWNvTVFKZ09hZElQQ2hLZUVKYk1fQTJBbDdZM2pJYmNrejJYaEhFS0xVa1VJOXpKUHczUU02NnBCd3dQa1dJdml60gG4AUFVX3lxTE00YllyNW9xSU9LWm5TMHAwWmcyLWg4M0RKOGlodk1zMWNVSkx3NnhrOTVCbVRKV3VqTEVIYld4cTZhUFRWUXQtaXE5TVVINzNoZ3czS1NhdEllazdBODBJdmk1RnhsclBRaDhmNkZqV1R1b1VfZEtpY29NUUpnT2FkSVBDaEtlRUpiTV9BMkFsN1kzakliY2t6MlhoSEVLTFVrVUk5ekpQdzNRTTY2cEJ3d1BrV0l2aXo?oc=5",
-      "category": "regulatory-policy",
-      "categoryZh": "政策/监管",
-      "categoryEn": "Policy / regulation",
-      "score": 9,
+      "companyId": "vrt",
+      "ticker": "VRT",
+      "companyName": "Vertiv / 维谛技术",
+      "date": "2026-07-28",
+      "title": "Earnings To Watch: Vertiv (VRT) Reports Q2 Results Tomorrow - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLVltbDhVT2I0NFFsbXpUaURIRnFmVjZVd2FLZUZQS3NqUTlfTUxxTXVBZzgwYzFMYllxbm1yU1J1RmwzYkI2SGdaU0dJYXE3WWRmSmlmalgxQnJ1OWFBcnVaVzAzVlBDTnY1MDV6WG54YTZ6R2M0OGQtTmY3QnpvZkFtMHlyN0lJZndYRzRabnl0OW83ODZ3bzRWREY2bnM?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
       "matchedAliases": [
-        "VSAT",
-        "Viasat"
+        "VRT",
+        "Vertiv"
       ],
       "matchedTerms": [
-        "ban"
+        "earnings",
+        "results"
       ],
-      "summary": "Viasat (VSAT) Secures New Award to Deliver Dual-Band Satellite System &nbsp;&nbsp; Insider Monkey",
-      "impactZh": "这类事件可能影响可销售市场、供应链路径、客户采购和合规成本；需要优先核对监管原文。",
-      "impactEn": "This type of event may affect addressable markets, supply-chain routing, customer procurement, and compliance costs; prioritize original regulatory text.",
+      "summary": "Earnings To Watch: Vertiv (VRT) Reports Q2 Results Tomorrow &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "hpe",
+      "ticker": "HPE",
+      "companyName": "Hewlett Packard Enterprise / 慧与",
+      "date": "2026-07-27",
+      "title": "Hewlett Packard Enterprise (HPE) Q4 2022 Earnings Report - Results, Call & Slides - TipRanks",
+      "sourceName": "TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YUW1SdXVGSk1JSDVZZ2lWSktNOVN6UWNQY1Z1dTFMZENoU21OUHpqZUlaUTFsUlQ2bnl4NV9mU3ZBMWJ4VnJoTVVyUkJxcHo1RDgyWGZLNTJadVQ4OWhrSVpzQ3FnVlptUGpnODBldw?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "HPE",
+        "Hewlett Packard Enterprise"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "results"
+      ],
+      "summary": "Hewlett Packard Enterprise (HPE) Q4 2022 Earnings Report - Results, Call & Slides &nbsp;&nbsp; TipRanks",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "hpe",
+      "ticker": "HPE",
+      "companyName": "Hewlett Packard Enterprise / 慧与",
+      "date": "2026-07-27",
+      "title": "Hewlett Packard Enterprise (HPE) Q1 2023 Earnings Report - Results, Call & Slides - TipRanks",
+      "sourceName": "TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiRkNfNEozeXkwMWx2TUQ0VWNWV01VTDMyaUZMSHdVOEpfWnowcTUyWGd6VXJlTEpXMzFxMUZWTDFoaTNMZFRJTnlSOXBSVV80UnNESWJqUWpjeTNiQXVEdlR2Z0R5MnRRT1dtTzhwcw?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "HPE",
+        "Hewlett Packard Enterprise"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "results"
+      ],
+      "summary": "Hewlett Packard Enterprise (HPE) Q1 2023 Earnings Report - Results, Call & Slides &nbsp;&nbsp; TipRanks",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "nvt",
+      "ticker": "NVT",
+      "companyName": "nVent Electric / nVent Electric",
+      "date": "2026-07-27",
+      "title": "nVent Electric PLC (NVT) Earnings Forecast: Future EPS & Revenue Growth Estimates - TradingKey",
+      "sourceName": "TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZVkJyY2MzNUtrNFBWN2RhS2phZEtCNWhNT1ZrS2RPWkVQU2RYU0tOX09pWTFaOFEzQXRobTljbGFid0JvM09UVjZZSzJmZ3BuaDVvYV9XYzhaQ2p5WXFRQVo0aDI?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "NVT",
+        "nVent Electric",
+        "nVent Electric plc"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "forecast",
+        "revenue"
+      ],
+      "summary": "nVent Electric PLC (NVT) Earnings Forecast: Future EPS & Revenue Growth Estimates &nbsp;&nbsp; TradingKey",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "smci",
+      "ticker": "SMCI",
+      "companyName": "Supermicro / 超微电脑",
+      "date": "2026-07-27",
+      "title": "Super Micro Computer Inc (SMCI) Earnings Forecast: Future EPS & Revenue Growth Estimates - TradingKey",
+      "sourceName": "TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VdVVNYi11R1ZNbW1TWndnR3d3bF9uRTlXazhnb2FyM2J1OFhDMGhqS0lJWTA2TjVsU3QzQXZBMW1ManlhNkQyMlNmd1ZEQ1hpcVMxX0lWU2M0SHo3ZlBTNWJ3MVk2UQ?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "SMCI"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "forecast",
+        "revenue"
+      ],
+      "summary": "Super Micro Computer Inc (SMCI) Earnings Forecast: Future EPS & Revenue Growth Estimates &nbsp;&nbsp; TradingKey",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "mod",
+      "ticker": "MOD",
+      "companyName": "Modine / 摩丁制造",
+      "date": "2026-07-25",
+      "title": "Modine Manufacturing (MOD) Q4 2025 Earnings Report - Results, Call & Slides - TipRanks",
+      "sourceName": "TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHek4xdHpkVFpYcjJxeFIyNjdXdjhtbGxXUFFiQXZRNVNnNmQ4TGxpTWJNbUx2UWpIWTRBbUk1WlNsQ2o4R0w4OTF4ZWFJSlpmdVRwOE03VVFZdUR0TWE5WEdlZUxTMUtXWkQ4?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "MOD",
+        "Modine"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "results"
+      ],
+      "summary": "Modine Manufacturing (MOD) Q4 2025 Earnings Report - Results, Call & Slides &nbsp;&nbsp; TipRanks",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "mod",
+      "ticker": "MOD",
+      "companyName": "Modine / 摩丁制造",
+      "date": "2026-07-25",
+      "title": "Modine Manufacturing (MOD) Q3 2024 Earnings Report - Results, Call & Slides - TipRanks",
+      "sourceName": "TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TdmpIejNIZ00yek9kXzhkbmlIby1HUmlfdlNqc2pFT0duTmF2M0tDS2RXdzJTQVk1S0Zxb1hjbDllZllCNGRlOERvZTRDVG9Uc1RKU0Q5c2JFUFYwS1R5OHQ0TkZEZWRyaTJJ?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "MOD",
+        "Modine"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "results"
+      ],
+      "summary": "Modine Manufacturing (MOD) Q3 2024 Earnings Report - Results, Call & Slides &nbsp;&nbsp; TipRanks",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "nvt",
+      "ticker": "NVT",
+      "companyName": "nVent Electric / nVent Electric",
+      "date": "2026-07-25",
+      "title": "Nvent Electric (NVT) Q3 2022 Earnings Report - Results, Call & Slides - TipRanks",
+      "sourceName": "TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TakNkaXFWZlNjOWlUcEtYb2U5WlRsdmZ5bjd3Z1lMNzJtZDFsNmlGU01RS3doeEt6X3QyU2I0NW53clg2VEh0Z3VSVFVwTzN6eTY3N095RGJUUXpnMExtV0RsVUwwM193NU9n?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "NVT",
+        "nVent Electric"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "results"
+      ],
+      "summary": "Nvent Electric (NVT) Q3 2022 Earnings Report - Results, Call & Slides &nbsp;&nbsp; TipRanks",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "lrcx",
+      "ticker": "LRCX",
+      "companyName": "Lam Research / 泛林集团",
+      "date": "2026-07-24",
+      "title": "Countdown to Lam Research (LRCX) Q4 Earnings: Wall Street Forecasts for Key Metrics - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSy1DVG5kWVJUMVZJdFJXY2xZM0FiYkIyRERYaG5QS3BHOHJWNDJJcjJKekplc2Y3VVVjS2pHRmYwaDdpNUlEdkpnZG8tdURlSF84MUVBdHhyb1daenNsdmhKQ1k5NWFnSkVzcHFmQmxUb0hWdFpWT2Z2UzItZU5LdFl1bzBQSmQ0UWdaUDZYLS1MM3QzdVM1N2Ezbw?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "LRCX",
+        "Lam Research"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "forecast"
+      ],
+      "summary": "Countdown to Lam Research (LRCX) Q4 Earnings: Wall Street Forecasts for Key Metrics &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "amkr",
+      "ticker": "AMKR",
+      "companyName": "Amkor Technology / 安靠科技",
+      "date": "2026-07-23",
+      "title": "Amkor Technology Inc (AMKR) Earnings Forecast: Future EPS & Revenue Growth Estimates - TradingKey",
+      "sourceName": "TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Sck9oVk5STFp0UUlVVXBJX2NBWGJCRkNWRWdVQkoySGhiQUR3VkJRQm1vNlNkdUI3RjY3bnQ1RkJ1VVFJX3VhTkJJT0JhM1J1elJaajY5dnZPbDNKMnA3ZFhaamJXQQ?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "AMKR",
+        "Amkor Technology"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "forecast",
+        "revenue"
+      ],
+      "summary": "Amkor Technology Inc (AMKR) Earnings Forecast: Future EPS & Revenue Growth Estimates &nbsp;&nbsp; TradingKey",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "gsat",
+      "ticker": "GSAT",
+      "companyName": "Globalstar / 全球星",
+      "date": "2026-07-23",
+      "title": "Globalstar Inc (GSAT) Earnings Forecast: Future EPS & Revenue Growth Estimates - TradingKey",
+      "sourceName": "TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1scW9KcWlSMXpyN0JBcXB0V0JVeDBPNndXTFcyeWlraEJfQ0RvbjRURTBfeVA2QTZ4MXoyTEo0RmZMTjh6MGpIN2tDSnpZM3RLeUc5OTF3eFMxUjZ3LS1HQTdRMkZiZw?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "GSAT",
+        "Globalstar"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "forecast",
+        "revenue"
+      ],
+      "summary": "Globalstar Inc (GSAT) Earnings Forecast: Future EPS & Revenue Growth Estimates &nbsp;&nbsp; TradingKey",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "irdm",
+      "ticker": "IRDM",
+      "companyName": "Iridium Communications / 铱星通信",
+      "date": "2026-07-23",
+      "title": "Iridium Communications Inc (IRDM) Earnings Forecast: Future EPS & Revenue Growth Estimates - TradingKey",
+      "sourceName": "TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVSmpEREdSclRkVU1ISE91Z0RhT3ZlMklGUjNoSGVRMGMxUzZXWHF4QVc0UVk0bUNQb1FyZWxtZ0taSExndTl2ZFN4YUhXUmlyYlNOZHZINmxPVUU1ekZDZUZwTmFhZw?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "IRDM",
+        "Iridium Communications",
+        "Iridium"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "forecast",
+        "revenue"
+      ],
+      "summary": "Iridium Communications Inc (IRDM) Earnings Forecast: Future EPS & Revenue Growth Estimates &nbsp;&nbsp; TradingKey",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
@@ -489,48 +1217,316 @@
       "companyId": "googl",
       "ticker": "GOOGL",
       "companyName": "Alphabet / Google / 字母表",
-      "date": "2026-06-30",
-      "title": "Google Ads Customer Loyalty Data Can Be Uploaded Via Merchant API - Search Engine Roundtable",
-      "sourceName": "Search Engine Roundtable",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPNVFoWkp2TFJSaWZBMzI1VDJaQnN5NFlRbS1CeWhxMHF6MEp5anl5VVFIVXg1dXp4X1huTFh1Q1dUdTZ3SzMyWXY5MWJFY0J1V3VKMmxKWjc4Z0s3VFpfV19kMnlfbmM4LWhKSGNabjdLMjdZdUoxRFJ3QmVVbkU?oc=5",
-      "category": "contract-order",
-      "categoryZh": "订单/合同",
-      "categoryEn": "Orders / contracts",
-      "score": 9,
+      "date": "2026-07-22",
+      "title": "Google Earnings, Revenue Top Views As Cloud Growth Accelerates. Search Results In-Line. - Investor's Business Daily",
+      "sourceName": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNlY5QnprTnBMOUFwbzZuX3BBa1dlU05HdGxfcFh5d0NhdFpKTjZLMGh0MHY2eXhYYW5Oa3Y5Z0RkcWppWXl2VEctdUd3ckM1bEE3VE42YnFBSWt5dlgyU0pTcVk5b05BUFNRTFlxYnJKaUxPR1dMcnplQS1CQWV2cGM3UGRuaWVlZENyTzdZckpKb3gweVE?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
       "matchedAliases": [
         "GOOGL",
         "Google"
       ],
       "matchedTerms": [
-        "customer"
+        "earnings",
+        "results",
+        "revenue"
       ],
-      "summary": "Google Ads Customer Loyalty Data Can Be Uploaded Via Merchant API &nbsp;&nbsp; Search Engine Roundtable",
-      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "summary": "Google Earnings, Revenue Top Views As Cloud Growth Accelerates. Search Results In-Line. &nbsp;&nbsp; Investor's Business Daily",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "irdm",
+      "ticker": "IRDM",
+      "companyName": "Iridium Communications / 铱星通信",
+      "date": "2026-07-22",
+      "title": "Iridium Communications (NASDAQ: IRDM) Q2 2026 results, Rocket Lab merger and Aireon buy - Stock Titan",
+      "sourceName": "Stock Titan",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVzFMZnNwSEdwOVpDd0dpRHlXdWY5b0xzdG5JVXZtdERQMTh4MEgtSWMxTDRUME5hMlZfMDItN1VqM1pnZXdNd1NtQlJVQ0VPTE93Tk9oRklXdm1OM2xpSF8xLVlwRVRiU3J1cmpwdjh3MVFMcVZ0MEFEWWxyVWFuZjRzQ2RmMG9zVmNKR29PeVJuTkZEMzNOQnZOSWN4RlF1ZGZyM2tSN2I1NjV0YTJRc3FjVTROVXl5dEdV?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "IRDM",
+        "Iridium Communications",
+        "Iridium"
+      ],
+      "matchedTerms": [
+        "results"
+      ],
+      "summary": "Iridium Communications (NASDAQ: IRDM) Q2 2026 results, Rocket Lab merger and Aireon buy &nbsp;&nbsp; Stock Titan",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
     },
     {
-      "companyId": "intc",
-      "ticker": "INTC",
-      "companyName": "Intel Corporation",
-      "date": "2026-06-30",
-      "title": "INTC Stock Soars Past Its 2000’s Record Closing Price After Q2 Earnings Guidance Roars Past Wall Street Estimates - Stocktwits",
+      "companyId": "irdm",
+      "ticker": "IRDM",
+      "companyName": "Iridium Communications / 铱星通信",
+      "date": "2026-07-22",
+      "title": "Iridium Communications (IRDM) Q2 Earnings Lag Estimates - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaXhjRFdEcnFSN1EzdWFHUVhUenRHUm9DRS1uRUpQZjNPWE9VMlVuamctX1RvRTRyMEhKci00Nldpb0sxZ1ZsSmdLMldZUzFqMDg3eHYwNVRRZGNMd05RcWQtczZHMTF4X3cxVXlNRVo5M3ZGWmp2UldIa0ZmSW9ULWxGcG56NTA3N0M0VXFKeExoSVpSbXN2bENvNnN3N2dKaUQyVlIwNA?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "IRDM",
+        "Iridium Communications",
+        "Iridium"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Iridium Communications (IRDM) Q2 Earnings Lag Estimates &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "tsla",
+      "ticker": "TSLA",
+      "companyName": "Tesla / 特斯拉",
+      "date": "2026-07-22",
+      "title": "Tesla (TSLA) releases Q2 2026 financial results: record revenue, big profit miss - Electrek",
+      "sourceName": "Electrek",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZcnNGVjlydzNUNlRaMmhhS2k3Vm84RmR3TmtNSEVjcUJxZkxHdDZaai0tVDlyeW1ieV9yZUZ0dkFUUFB5TDBlSkdKRnlMTTBaNEZDd2k3N0JWU3hYSWpDT1hVMEJpTEJXam4zY3pRZlJESUhEWm9F?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "TSLA",
+        "Tesla"
+      ],
+      "matchedTerms": [
+        "results",
+        "revenue",
+        "profit"
+      ],
+      "summary": "Tesla (TSLA) releases Q2 2026 financial results: record revenue, big profit miss &nbsp;&nbsp; Electrek",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "tsm",
+      "ticker": "TSM",
+      "companyName": "TSMC / 台积电",
+      "date": "2026-07-16",
+      "title": "TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. - Barron's",
+      "sourceName": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GTmt4d2xkaWZta21vTENaWXp2akozT0s1VFU0NlNiTm0zajg4VUhkSlJIX19VMEJHa2ZPVS1pbVBHNGg0VzRnUUotaGNvSlRpcFJFNHMxT3pvdjFqbEVaRTlpbnIzSmI2Zjl3RVE5V2ZxT3ZtTUE?oc=5",
+      "category": "customer-competition",
+      "categoryZh": "客户/竞争格局",
+      "categoryEn": "Customer / competition",
+      "score": 10,
+      "matchedAliases": [
+        "TSM",
+        "TSMC"
+      ],
+      "matchedTerms": [
+        "threat"
+      ],
+      "summary": "TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. &nbsp;&nbsp; Barron's",
+      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
+      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "irdm",
+      "ticker": "IRDM",
+      "companyName": "Iridium Communications / 铱星通信",
+      "date": "2026-07-15",
+      "title": "Iridium Communications (IRDM) Earnings Expected to Grow: What to Know Ahead of Next Week's Release - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYjVmTEF2UUVHSzY5dFRreTRxc2xZRWxPT0lPbTBfMV9vM0tGY1g4cXRBVk5OdXdPZmdzWUJCcG9vOWhhekF6Slk1X2tJUlpTSUphcUFtTWxMZlFDWFVNZ2lNYUNQdVlucC13SzFLRnV1Xzc5SUYtekdUUXRWOXBNNXI0Y1UzZEE2dHcwcnZNWlg0VFJFbXdzMk45VzlwYW5CSFRCWW1MMVBWTkF2eTlR?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "IRDM",
+        "Iridium Communications",
+        "Iridium"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Iridium Communications (IRDM) Earnings Expected to Grow: What to Know Ahead of Next Week's Release &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "klac",
+      "ticker": "KLAC",
+      "companyName": "KLA / 科磊",
+      "date": "2026-07-15",
+      "title": "I Am Buying KLA Corporation Ahead Of Earnings (NASDAQ:KLAC) - Seeking Alpha",
+      "sourceName": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU2lqck13UGVCSVNmZUZNeVRwVFZVVW9JYnBwS0ZEdWVfM3VYcDVLMk1jNXlIN3lZajUtUEd3Q2t4ei1rbjlYcTI0NXJEOTJ6bDdGVFQ2U0NEYVozYVdOTDdhYzhpa3B1YlZWVjdrZXBHcC1FaWtUZVNLd0J6ZWdWbXFnd2tRN0h2NEc4T0N5WQ?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "KLAC",
+        "KLA",
+        "KLA CORP"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "I Am Buying KLA Corporation Ahead Of Earnings (NASDAQ:KLAC) &nbsp;&nbsp; Seeking Alpha",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "tsm",
+      "ticker": "TSM",
+      "companyName": "TSMC / 台积电",
+      "date": "2026-07-14",
+      "title": "TSMC seen riding AI boom to fifth straight quarter of record profit - Reuters",
+      "sourceName": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXNNZTY0OFNsNFNDUVliQ081ZU9neVBvcHVpSS1FQ21uNFlKZ3lKTTN0R1VnQlRITnRlOU5TemY5bERQUExjcFBwVU5yejVyQWJ0ZjU0aW1UdDdiWXdlRjhsUFNpUy1BcC1BRXhtTnRkWXZ1a19xYXU0MDRoUTdFdWtJUHNIcDI2QUVDaW8zQlByaTRmejV1c1c1eFRqMFBZZGRqc05KVDFaRENCME9FTHFQdnRTc0U?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "TSM",
+        "TSMC"
+      ],
+      "matchedTerms": [
+        "profit"
+      ],
+      "summary": "TSMC seen riding AI boom to fifth straight quarter of record profit &nbsp;&nbsp; Reuters",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "tsm",
+      "ticker": "TSM",
+      "companyName": "TSMC / 台积电",
+      "date": "2026-07-13",
+      "title": "TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue - CNBC",
+      "sourceName": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYkpaR2xMRU44OFdXYWtKVkxDbGpiTmlMVFNQelU2RXBwVXlDVWpEdmlva3lidXJ4MmEzUXNQUzNHV2dtNjJjb1BoRHVKeUFSd1Y3dWY3ZDY4RjRqcjA2VkVqWmpneE1yam5DQklBTUE1M29FRDlLOS0zOE9KLThHQUJ6Tm11dk9HUU1sOVdBN3FsLXPSAZgBQVVfeXFMTXNpeUxkaGhJbkhLZG81S1Bpcmxzc3lMQU1Vb0RUeVFUUk9RY1JfMno2VmVNSUVZZTFUWEhtVzhaTlhQaWM3TU9FT0hEMnVXZUY2TGdZLTZRMGh2VUV1R3VaYmxod1VkOWtuQlFkazMyMTJONHVaRFY2Mmw0WV9teFRfTldWY0hVclhjR2hhV0VZSGZEWTE2S1k?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 10,
+      "matchedAliases": [
+        "TSM",
+        "TSMC"
+      ],
+      "matchedTerms": [
+        "contract"
+      ],
+      "summary": "TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue &nbsp;&nbsp; CNBC",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "asts",
+      "ticker": "ASTS",
+      "companyName": "AST SpaceMobile / AST 太空移动",
+      "date": "2026-07-29",
+      "title": "ASTS Stock Rises As Q1 Earnings Loom: Execs Tout Growing Government Demand And New Texas Factory’s Capacity - Stocktwits",
       "sourceName": "Stocktwits",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOci03VUZxUGNtaGEyVjNFNlFWWjN1c1FBcU10RVNnNHFJRW0ydjdoZnpLN0E4NjB6clpFMWthMG1nb3VvaEcwamdKakF1T3pYX3VlVmRhU0F1c09wM3JCM3c1Q0Y4UG9kZThySVJXWEZySmdfYTB3N09GMTdfblJlSDFOZ3pndjZwT0Q5VVUtMVBlb1ZXM2RFTGxpaHNSTWlqWG1SR2xQdkxpOHM0VGR6X1lFdEhyMzg1UFFEWEpSMUFvcmwtVk9GVnJkVWJ0MkNrekU4UjFVWFRncjJJZVdhMEFXVWdIUmNjbDBDVEFPSm5ROExJX2JCQjl6WXdDeVJFTmRnczZiM1A?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdHViZVhhTnFnb3dEZk1qblJqTDZGdFFTbFVzcmoyaEpGc3ljVFNoTmtzT3RrQnp0ZlM4Z05jeXBxQkFNNVFOUEZqUGpaM2tOQmd3MzRKR2RqUGg3amF1Nkk3Q0hGOUI1SHhoM0c5YWtNUXZEYk9LT0pjWFFIM3V0MXpjM2ViOUstbUJMYjc5Uzd5OEhJWGE4aTdicVQ2UHVoN3IwZ2d5Y1l6YTh3N1NkeExKekZ2OXZkelE?oc=5",
+      "category": "capacity-supply",
+      "categoryZh": "产能/供给",
+      "categoryEn": "Capacity / supply",
+      "score": 9,
+      "matchedAliases": [
+        "ASTS"
+      ],
+      "matchedTerms": [
+        "capacity",
+        "factory"
+      ],
+      "summary": "ASTS Stock Rises As Q1 Earnings Loom: Execs Tout Growing Government Demand And New Texas Factory’s Capacity &nbsp;&nbsp; Stocktwits",
+      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
+      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "mu",
+      "ticker": "MU",
+      "companyName": "Micron Technology, Inc.",
+      "date": "2026-07-29",
+      "title": "Micron (MU) Stock Looks Above Fair Value On Cash Flow But Below Fair Value On Earnings - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQencxWWZmQlpfd3dLQzhHR0VCd0ZmQWxpdUNxSmhoZmtydElDVG5fN3E0YWZEZGMyaFp6V2lpT19PaWRNWlpYMGJ6YUJuNFJoUW1MUzdYN3pzZTRRLW5lZTNzN2l5dmVqaVIwZTl6QXhhdnJHSDR4OEl5cXFFTlhsV0E5bDRqYVhYeTg4Z25oaEZtcTlxNEww?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
       "score": 9,
       "matchedAliases": [
-        "INTC"
+        "MU",
+        "Micron"
       ],
       "matchedTerms": [
-        "earnings",
-        "guidance"
+        "earnings"
       ],
-      "summary": "INTC Stock Soars Past Its 2000’s Record Closing Price After Q2 Earnings Guidance Roars Past Wall Street Estimates &nbsp;&nbsp; Stocktwits",
+      "summary": "Micron (MU) Stock Looks Above Fair Value On Cash Flow But Below Fair Value On Earnings &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "pltr",
+      "ticker": "PLTR",
+      "companyName": "Palantir / 帕兰蒂尔",
+      "date": "2026-07-29",
+      "title": "Palantir (NASDAQ: PLTR) Stock Price Slides As Investors Brace For Q2 Earnings Report - foreignpolicyjournal.com",
+      "sourceName": "foreignpolicyjournal.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY2VCUUFhRDl5UzY4M3lqdWZOR25UR3FxWjlpTmI0M2k4OTBxelFDejY0cHZNRDNlbG9pbzBWdlJlbF9HTGZlTnBaVk5PM1BsRFNTd1RXRF82YVZWN2xHS3lYTUw2emViUjcwSjFjTk84a0pWb3R4LVM3NEYtVzdGSVphTFFQeS1QdTVmaWtiQVM0QTJNM290UWJDVDJEY0FzUXdBQkROSnoyc1hHUXZiNDhKa2tkaTl0LUxrLWVYeVhpQUZjUDdrOHBB?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "PLTR",
+        "Palantir"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Palantir (NASDAQ: PLTR) Stock Price Slides As Investors Brace For Q2 Earnings Report &nbsp;&nbsp; foreignpolicyjournal.com",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -541,10 +1537,10 @@
       "companyId": "rklb",
       "ticker": "RKLB",
       "companyName": "Rocket Lab / 火箭实验室",
-      "date": "2026-06-30",
-      "title": "Rocket Lab (NASDAQ: RKLB) Agrees To Acquire Iridium Communications In $8 Billion All-Stock Deal - foreignpolicyjournal.com",
-      "sourceName": "foreignpolicyjournal.com",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUmJtWmdNdXV6V0N6clJrV093cEtmMTgwbmlId0pzR2U4X3BpaTFDZTR5c0dlc01aYlpfYlA0Tk94NGlub25HWjQwUUpvdWhLZEtCbnFBaGZWbkYzV0pWTC1NNl9vZzdoVUpTcnpWaHB6OUJxQ053eDhCX1B1dVhYTjAxenl4Ymhxa0xwTkVlWGRfOXRqLXpJZzYySEl6MWt3M2d5aUU2MTNuZUlGTTY1YnVaSDRtbHJKYm1zcWI2T2ktc0ZNUlpuQ3dYbWdXSUt0b1lQX25JYw?oc=5",
+      "date": "2026-07-29",
+      "title": "Rocket Lab (RKLB) Could Be 25% Undervalued Following Its Biggest Space Force Deal - simplywall.st",
+      "sourceName": "simplywall.st",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcTQ1blo0RkIyemp2VVJMazNOMmh2WVY5WE5OUTRoa2FUOXZPQ01qVWFsb1Y1Q2I0MnpwNERiQXpRMHdMMktmWTl3Zy1MOUJiXzcwWGVHbUlwTWc4MmJBRE4yMDRfV3lMVDZzTnBkUGV5OXV0SE5ZOXN5TmZOdWdFaHNOT29FSkFRYmJnSkpER0xQT2dXQWVvOEJkSTZXblV3NmVyNko4Ry1TbEYwdi0wcWw5NW5uTzF3V1BISExNQ2c0RlloZW9wVDVmd09NSE3SAdQBQVVfeXFMTlM3ZDlYS3h5TDlkcFdyd3FCeGJJQVc1ZGRESktOR3FhejQ5NHoxNldXQ3FXOUNKeXZVaW5QMzh5WmhBbkFiTXF4dXlfbm5UQjFtNGNab0tOMXZJTlZvNTAwZEpsSGMwbWRWXzlOR0ozUGVZaFlhc25JWXlzNjRCVnFldEdOTUJVVU03aV9ub3VsVjFwc2NKeTZBYlpNVXh6NExsS3dmX28yTWNkRW9JLXpCX283Tk9Qemp3MHJPZTltR3hnU2xfRWVEM1lqUHg2OWpwd3A?oc=5",
       "category": "contract-order",
       "categoryZh": "订单/合同",
       "categoryEn": "Orders / contracts",
@@ -556,7 +1552,7 @@
       "matchedTerms": [
         "deal"
       ],
-      "summary": "Rocket Lab (NASDAQ: RKLB) Agrees To Acquire Iridium Communications In $8 Billion All-Stock Deal &nbsp;&nbsp; foreignpolicyjournal.com",
+      "summary": "Rocket Lab (RKLB) Could Be 25% Undervalued Following Its Biggest Space Force Deal &nbsp;&nbsp; simplywall.st",
       "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
       "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
       "evidenceLevel": "weak",
@@ -564,24 +1560,25 @@
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
     },
     {
-      "companyId": "nvda",
-      "ticker": "NVDA",
-      "companyName": "NVIDIA Corporation",
-      "date": "2026-07-02",
-      "title": "NVIDIA Price Forecast: Michael Burry Shorts NVDA, but Analysts See $299 - TradingKey",
-      "sourceName": "TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcllYdFgteHVGLUZYa0d3ckNFSEZLSkNERXo4VDdjM2Q1YUJKSTVnZTluOUZCdnNTRWR0dWJ6OGYyNHFReXFReDFzNThLdmRPb1hfczBlb2Z1U3dnUDlPQmtadGE5bkl0T3ozVmZGZzRXejYtdjcxWkdLS3Z2b2RWYjFRSWhYb05Qd25IcWJWa19TY0U5b3puYUpUOUhKYXIwLTJyWmRoc2pQUXptM3B1TV9CMzA2TS1rMGJhbFlQTE51SmxHTmVhck1pNnliOHVuSjFobEtuNmM?oc=5",
+      "companyId": "anet",
+      "ticker": "ANET",
+      "companyName": "Arista Networks / Arista 网络",
+      "date": "2026-07-28",
+      "title": "Arista Networks (ANET) On Rising Earnings Optimism Is It Still A Bargain - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdEdzMFJrcTY3SHlNNkxoNGlQSUhuOUsxUEptOGR5SERBQTNEVm9SeTlXZmNIc3N3WHVQQVlUOGtFc3VIdDc3blphWU5BQlZMbHNGWHpkSTRmd0xZZERWQUR1OTlTM1RITVVEdVRVdm9IMGxTT3NQTEVaNXluV09XdW1MeHhxR0dtTUMxaUtSdFBFbEd6SGV3dERNTU5LdDBzeHln?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
-      "score": 8,
+      "score": 9,
       "matchedAliases": [
-        "NVDA"
+        "ANET",
+        "Arista Networks"
       ],
       "matchedTerms": [
-        "forecast"
+        "earnings"
       ],
-      "summary": "NVIDIA Price Forecast: Michael Burry Shorts NVDA, but Analysts See $299 &nbsp;&nbsp; TradingKey",
+      "summary": "Arista Networks (ANET) On Rising Earnings Optimism Is It Still A Bargain &nbsp;&nbsp; Yahoo Finance",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -589,24 +1586,25 @@
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
     },
     {
-      "companyId": "orcl",
-      "ticker": "ORCL",
-      "companyName": "Oracle / 甲骨文",
-      "date": "2026-07-02",
-      "title": "CPI FIM (BDL:ORCL) Stock May Be A Bargain On Earnings But Weak On Broader Checks - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMVNDMXBNVURkZkVvSEpyaVVrWXNKQmloZTBtT1BrQWp5YjdSUnlUX2YyektNaE5wTjV1WmVES0VRc3BvdENfelpfbkY2bHZrZnJLSFpLTXB6Q3JHUDJ1RVZSOTREMnRmTHY0N2JEd0FYSzFRODdIYW1XLWsyVks3eTkwX1JTNURuUHFEMHVTQkI?oc=5",
+      "companyId": "anet",
+      "ticker": "ANET",
+      "companyName": "Arista Networks / Arista 网络",
+      "date": "2026-07-28",
+      "title": "Arista Networks (ANET) Q1 2026 Earnings Call Transcript - Fortune",
+      "sourceName": "Fortune",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnd0lra00wYUNPUjJiSnNuMThXcnpUTnFybDZqRHh2a2FySHU2S0tKdm81MXlRbEJaWEZPVFF0eXJ5N3Qzak5ZNF9mQ0tHd05ObEstRE85Nm4xQW13LUp1OS1zNmdCek85R0l6YXB3?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
-      "score": 8,
+      "score": 9,
       "matchedAliases": [
-        "ORCL"
+        "ANET",
+        "Arista Networks"
       ],
       "matchedTerms": [
         "earnings"
       ],
-      "summary": "CPI FIM (BDL:ORCL) Stock May Be A Bargain On Earnings But Weak On Broader Checks &nbsp;&nbsp; Yahoo Finance",
+      "summary": "Arista Networks (ANET) Q1 2026 Earnings Call Transcript &nbsp;&nbsp; Fortune",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -614,24 +1612,181 @@
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
     },
     {
-      "companyId": "aapl",
-      "ticker": "AAPL",
-      "companyName": "Apple Inc.",
-      "date": "2026-07-01",
-      "title": "Reflecting On Consumer Discretionary Stocks’ Q1 Earnings: Apple (NASDAQ:AAPL) - Yahoo Finance",
+      "companyId": "anet",
+      "ticker": "ANET",
+      "companyName": "Arista Networks / Arista 网络",
+      "date": "2026-07-28",
+      "title": "Arista Networks (ANET) Earnings Expected to Grow: Should You Buy? - Yahoo Finance",
       "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU3FERGlWa3A1UFUtWjBnSVlJYnRTOGoxbjRFSktJUmxzMy1UWVhxQ3hENk15bWZrdF9CcGpVMUdJVzEzNUxKWnRvOUM1cFd4dkN3eVh6RExJZVBHZWVHdWJlcFlwcEU5WTRlNGt3a2ZQNXVGMHVFUUo2bXNial9xc21LYmFhbWtMU3ZIbTJNQTJBOFpwWmd0YzhoZWJLQUllOUhLMnZSUlM1b0tV?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTE9wa0hfaGhjd21ENDVIbkgyTl9zR2stY1NuQnF5YnB1eFFRQ0hVWG5ZSkZaMmhYaXZSdEpaME85TXpWT2trVkhYSkpSQjRJS3dmZ3NnVWZYVnZLU2tVSDRzTk1Mak5vdU4ySHkwNk1uVDRGR0tWZ05NSnpSc0ZtekZrYS1CUHhCdzNPZGZrSFZudGE3UGR1QmNMR3RyenRtTDRnY2NR?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
-      "score": 8,
+      "score": 9,
       "matchedAliases": [
-        "AAPL"
+        "ANET",
+        "Arista Networks"
       ],
       "matchedTerms": [
         "earnings"
       ],
-      "summary": "Reflecting On Consumer Discretionary Stocks’ Q1 Earnings: Apple (NASDAQ:AAPL) &nbsp;&nbsp; Yahoo Finance",
+      "summary": "Arista Networks (ANET) Earnings Expected to Grow: Should You Buy? &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "msft",
+      "ticker": "MSFT",
+      "companyName": "Microsoft / 微软",
+      "date": "2026-07-28",
+      "title": "Ahead of Microsoft Earnings, Here's What Barchart Data Says Comes Next for MSFT Stock - Barchart.com",
+      "sourceName": "Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcTZRMjBaR000RHRTWWs4ek45RkpRZWNTQ2FianBTMXhTRVZIVWtPN2RwX0poRjV1RktZUmlGQ0pYRFU4UVB3MTg5NHBiQmVEazVZTHVyYkVITk4tdFFJaC1NVFFMUXdxUHhCWnNfTVZEa3drbWpiRjg4VVYxcG5HbDE2eGJKWlNVT0NqTFVmaGJKeGxpbnVQY3RCR3RKWjl0a1F5anVmSHB2RDhKRFpVRmtrSGl5WG5pWUpoa2RISjNNSGw0YkI4?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "MSFT",
+        "Microsoft"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Ahead of Microsoft Earnings, Here's What Barchart Data Says Comes Next for MSFT Stock &nbsp;&nbsp; Barchart.com",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "nvt",
+      "ticker": "NVT",
+      "companyName": "nVent Electric / nVent Electric",
+      "date": "2026-07-28",
+      "title": "Earnings Preview: NVT to Report Financial Results Pre-market on July 31 - Moomoo",
+      "sourceName": "Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdjA4MzRSQTlncGtfMXBEQUVCWDhKVnBEWF9kY0otYTJGS1FxcG9ycGR6MVBCVmRXT1MtWEFxNUhkeUpoRm41V2RHUC1tTGNjZVBGZGtZRjdydkZXNERGcGVTb0tWdEdHaDIxdlBvcTdoMnFOekc0V1FRM001eUduUmVTN1d4dWVZYjJwVlRNWGlVZVZGZWJyVzJsek5mc3RubmpCZkhtVQ?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "NVT"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "results"
+      ],
+      "summary": "Earnings Preview: NVT to Report Financial Results Pre-market on July 31 &nbsp;&nbsp; Moomoo",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "pwr",
+      "ticker": "PWR",
+      "companyName": "Quanta Services / Quanta Services",
+      "date": "2026-07-28",
+      "title": "Is Quanta Services (PWR) Fully Valued Ahead Of Its June 2026 Earnings? - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbkU4QVJvWnAtUFc3Ui0wckVSSVRKNVZIU2F6eXpxSHlDSF94Vjh5LVAtVUM3elZHNnluQWlzMGlpMXZnNFBEdkFwbzBNd2VoVXc5Si1PMGRKVmRFdVRXUWJjRlRpa2RMZVVUUGQ1TDF2TXJjZmwwNmtZNWxqVWMzdzN6QjRXaUNCOWZaX3BXeF9za1A0ZFV5RjFNQ3BVdw?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "PWR",
+        "Quanta Services"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Is Quanta Services (PWR) Fully Valued Ahead Of Its June 2026 Earnings? &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "crwv",
+      "ticker": "CRWV",
+      "companyName": "CoreWeave / CoreWeave AI 云",
+      "date": "2026-07-26",
+      "title": "CoreWeave (NASDAQ: CRWV) Stock Price Sinks Despite $35 Billion Meta Deal As Hyperscaler Competition Intensifies - foreignpolicyjournal.com",
+      "sourceName": "foreignpolicyjournal.com",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVWJKdlZ3UEh1VnhHRGQ0bVdCN1JHQjA1UzBKaGVCR1Y0cnRDdXB6cGNJODBxS210NFZ3dVVMdWJ3QnNRQUFQWjlRdkJXblVYMWx4SHRvZ0RIVkR5ZFRhY2hHbEk5U0dWZFZXelI2OF9pdHdBMjgzRzJyLW5CZWtLbC1SQ2dBZnoyd2c1X1lZZmFXYkk5ekdiNWVyNGt3aFJXTnZHLUxqVEZYdzBtZWZvcmduaUZuazV0WjZoOUFxV0lORTZCbnEwekpkZEU0MGtmb2pURWJ6OUFEcGNqd1lRVEVGVmVlRXBTcnBOMA?oc=5",
+      "category": "customer-competition",
+      "categoryZh": "客户/竞争格局",
+      "categoryEn": "Customer / competition",
+      "score": 9,
+      "matchedAliases": [
+        "CRWV",
+        "CoreWeave"
+      ],
+      "matchedTerms": [
+        "competition"
+      ],
+      "summary": "CoreWeave (NASDAQ: CRWV) Stock Price Sinks Despite $35 Billion Meta Deal As Hyperscaler Competition Intensifies &nbsp;&nbsp; foreignpolicyjournal.com",
+      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
+      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "mu",
+      "ticker": "MU",
+      "companyName": "Micron Technology, Inc.",
+      "date": "2026-07-26",
+      "title": "S&P 500, Nasdaq Close Lower On Tech Weakness But Recover After-Hours On Strong Micron Earnings — MU, AVGO, GOOGL In Focus - Stocktwits",
+      "sourceName": "Stocktwits",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQSHkxaHhHeTZJTVQ1Qy1GX1ZDNTRpTUk3TTJTeVVsN01Qc2lrSnRIUU1COVFYZTZLTjdjMGdPbFFEd3I3eDNHbm1vMW15UjBNeTZnREpnbGJqM2ZmakE3NDJxSVBaZm9POEVXUUZMd09NYWZPcjZXWHAyQWZxSU5TWTBsajRNUDdwSjRqY3Z1VGpZU1RLUi1EX0prWnJuNXozQ1Q4VDYzRTFZdEFDTWd1Q2ZuLURHOUtYdmVZdHJfQjU4NXRfbzdqM2RldEtZaDFsdVFGcVBGOUxtay1ILWVjeUV0Ukt0ZUx3MzFOVHpORWt4Si1EcUNwN216S0EwUlF6dzRPS0FicmltQ0VmLUJpZXBn?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "MU",
+        "Micron"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "S&P 500, Nasdaq Close Lower On Tech Weakness But Recover After-Hours On Strong Micron Earnings — MU, AVGO, GOOGL In Focus &nbsp;&nbsp; Stocktwits",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "pwr",
+      "ticker": "PWR",
+      "companyName": "Quanta Services / Quanta Services",
+      "date": "2026-07-26",
+      "title": "Quanta Services (PWR) Stock May Be Priced For Cash Flow But Rich On Earnings - simplywall.st",
+      "sourceName": "simplywall.st",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR0ZpQmY2RHdIT05BQWxVQ09ZRkpMbk1LbHVGbVpXRG0tNlZ3V09LclFFTFhQNGx1WHdPdEE5NzFBRXd2ZGZRZnpiRHd4UzM4RXhKUnZJZVVsZjZkY0ZYX1RGSXFKMlJZaFdrYkJxeEVQcHdiUjg0R2w4UVVfeDdYX2dQNFZRZ3pfZ21wVGRnZmhhcjlJenAtc1gwemJ6Q1VVSjNHVkQybTRrZmVBRGt3bzhzN0FDOGdJODc3UFB6VHRqOG5VVUpxUnVnQWZBSElEZmfSAdcBQVVfeXFMT1otcktPaVFzUU96YzJxV1hlU3JUa3ZoTE81WXZEeEpfWHBHZmp4dmZmb01lb3duLW15eFFhTEpRTmp5SmNKUUNZcmFHY0g3dU45WVVha2dJS3NPRkhDYmNMcFFFS2E1Q19maExtVXd4MWIwb05xb3g4TkxLZU9iTVd2UG1LWk1BNExaY19pRl9TMXRfRlE0WXNaVVBad2U0Z3lSRDJ2bXY3UmJ6TlNPTWF4R1JNZkRoNGVMTG82cXFKeGNQemlUSFJxenptYmpHc3RzY0dvb0k?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "PWR",
+        "Quanta Services"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Quanta Services (PWR) Stock May Be Priced For Cash Flow But Rich On Earnings &nbsp;&nbsp; simplywall.st",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -642,123 +1797,22 @@
       "companyId": "asts",
       "ticker": "ASTS",
       "companyName": "AST SpaceMobile / AST 太空移动",
-      "date": "2026-07-01",
-      "title": "ASTS Stock Faces Launch Pressure: BlueBird 8-10 Shipment Clock Ticks Ahead Of Earnings Next Week - Stocktwits",
+      "date": "2026-07-25",
+      "title": "ASTS Stock Crashes As Elaborate Satellite Launch Plans Fail To Outpower Earnings, Revenue Miss - Stocktwits",
       "sourceName": "Stocktwits",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjRCTEVaV1NwZE5IOTgwbkdBa2VweUw2Z3hXcHNFN3RuZGFBWERvUVlzaGVsUGJhUFNHbURBNkdzS1BEOXpPX2ZhSmdEWGRwVkpiMzd4TS02ckxfb3RaRm9zSVhPNm1Qb3l2SzNKY1V3ZWhQTUNnazBXYkhOV1YyTEdwN2p4OEQ3bTROeV90bzJheHJBVm9VbWVCVlhHM2FKU3k4MVR3ZlhheVBNN3ZTa1hFUzFMenlPX2ZIYzAtdjQ?oc=5",
-      "category": "capacity-supply",
-      "categoryZh": "产能/供给",
-      "categoryEn": "Capacity / supply",
-      "score": 8,
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNnBkU25FazdqNGZzZk1TVG55YmR2YTNRTDRLQU5oSVVRV2ZfNWFLS2JYWTM3NXJsSWRLSWE1V0ktaFVCclhTNExqcjF0dldfZDVaMUM5Yzl0cjJZOEd6RnQ3ZEdiM2o1ZkRGOWVnREkySHB3b0RabHhTamRyYkc3TFotejNrMXJrRFlVWDVnQ0RVTlNLRktzWmRBdXJkSGcxWThOX1hDaWpxeFR3X1cyaEN1bEZnWHlsZ3pMRTNnRnpHQXc1NXpzanRIU0V0cWcxVnUwMjc2enB0ZFBKVmI2WF8zdXdqc1Bab0pGN3BR?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
       "matchedAliases": [
         "ASTS"
       ],
       "matchedTerms": [
-        "shipment"
-      ],
-      "summary": "ASTS Stock Faces Launch Pressure: BlueBird 8-10 Shipment Clock Ticks Ahead Of Earnings Next Week &nbsp;&nbsp; Stocktwits",
-      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
-      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "crwv",
-      "ticker": "CRWV",
-      "companyName": "CoreWeave / CoreWeave AI 云",
-      "date": "2026-07-01",
-      "title": "Why Meta’s Move to the Cloud Is a Big Deal—and Bad News for CoreWeave and Nebius - Barron's",
-      "sourceName": "Barron's",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaTI0bWdTNFdLenJMZkx3SlhUZGxZWWJJRENXdWdLWmZlQVZGdXA2ak9VN1c4czdSSGtpYlhQM1lEaHNsWHptOEZCRlFtRjNORUZ3M0ZuYVYwYi0yU2lORmYtWGFZSkM2dGRpUXQxXzgybEh6Z0VYR2J3M18ydDRXRjlUX0k?oc=5",
-      "category": "customer-competition",
-      "categoryZh": "客户/竞争格局",
-      "categoryEn": "Customer / competition",
-      "score": 8,
-      "matchedAliases": [
-        "CoreWeave"
-      ],
-      "matchedTerms": [
-        "move to the cloud",
-        "bad news for"
-      ],
-      "summary": "Why Meta’s Move to the Cloud Is a Big Deal—and Bad News for CoreWeave and Nebius &nbsp;&nbsp; Barron's",
-      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
-      "evidenceLevel": "medium",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "intc",
-      "ticker": "INTC",
-      "companyName": "Intel Corporation",
-      "date": "2026-07-01",
-      "title": "Intel (NASDAQ:INTC) still trades at a 37% premium despite stock slide ahead of July results - TechStock²",
-      "sourceName": "TechStock²",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT1ctRWpDR2wwdHc1dW5RY0NGeFViQXJOTFFjLVpyUlNtbEp2SWdrc2VVNFdnV3FvZnNKTnNOREVFYjBOQnQtUG5HV0xCWUJhbmFMeW9ZQTBwNFpIMlVYWllUNUM4MVAwdFNZek84TVRBMFNfZnNHcDFyY0dzZnVCbHdoaXFDdmJDUXcyN2RJQks3RFhSNmhTX2hPckVic1JpRnRKaXVkZTVGQlhs?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 8,
-      "matchedAliases": [
-        "INTC"
-      ],
-      "matchedTerms": [
-        "results"
-      ],
-      "summary": "Intel (NASDAQ:INTC) still trades at a 37% premium despite stock slide ahead of July results &nbsp;&nbsp; TechStock²",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "nbis",
-      "ticker": "NBIS",
-      "companyName": "Nebius / Nebius AI 云",
-      "date": "2026-07-01",
-      "title": "Why Meta’s Move to the Cloud Is a Big Deal—and Bad News for CoreWeave and Nebius - Barron's",
-      "sourceName": "Barron's",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaTI0bWdTNFdLenJMZkx3SlhUZGxZWWJJRENXdWdLWmZlQVZGdXA2ak9VN1c4czdSSGtpYlhQM1lEaHNsWHptOEZCRlFtRjNORUZ3M0ZuYVYwYi0yU2lORmYtWGFZSkM2dGRpUXQxXzgybEh6Z0VYR2J3M18ydDRXRjlUX0k?oc=5",
-      "category": "customer-competition",
-      "categoryZh": "客户/竞争格局",
-      "categoryEn": "Customer / competition",
-      "score": 8,
-      "matchedAliases": [
-        "Nebius"
-      ],
-      "matchedTerms": [
-        "move to the cloud",
-        "bad news for"
-      ],
-      "summary": "Why Meta’s Move to the Cloud Is a Big Deal—and Bad News for CoreWeave and Nebius &nbsp;&nbsp; Barron's",
-      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
-      "evidenceLevel": "medium",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "nvda",
-      "ticker": "NVDA",
-      "companyName": "NVIDIA Corporation",
-      "date": "2026-07-01",
-      "title": "Nvidia (NVDA) Stock: Leading Semiconductor Analyst Predicts 20% Revenue Surge Above Consensus - Blockonomi",
-      "sourceName": "Blockonomi",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOXzlDeVNvakRSMFNfWWMwWWZBeU1oallJNEdvSGdyc0ZBVlVPdGhXeEJxSEd1bzFKajV6MXJlbW9IaWIxcHFEMWxEbktGQVZlZ2ZyMkdhRVRBQ015RW44MUJMSk1IQjk3cmVDT0VoR1plWkItd3FyOFlTdEVJUnd4NUM4c1AtZGZSN3B4bkhsRl95OEVfdW40QTljVUo3UjdvOWt4cnE5eXNzMXhVMFhhYl9FOA?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 8,
-      "matchedAliases": [
-        "NVDA"
-      ],
-      "matchedTerms": [
+        "earnings",
         "revenue"
       ],
-      "summary": "Nvidia (NVDA) Stock: Leading Semiconductor Analyst Predicts 20% Revenue Surge Above Consensus &nbsp;&nbsp; Blockonomi",
+      "summary": "ASTS Stock Crashes As Elaborate Satellite Launch Plans Fail To Outpower Earnings, Revenue Miss &nbsp;&nbsp; Stocktwits",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -766,126 +1820,25 @@
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
     },
     {
-      "companyId": "tsla",
-      "ticker": "TSLA",
-      "companyName": "Tesla / 特斯拉",
-      "date": "2026-07-01",
-      "title": "TSLA Stock On Track To Snap 8-Week Losing Streak Ahead Of Q1 Earnings - Stocktwits",
-      "sourceName": "Stocktwits",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMkdyeFN6YWswZFh6WlNOTndza2RHTXgzOGxtel9UOE5lMkpUa0I1el9EMEJCN3B2YTByMGptdkEtT3lqX1NvLU5nR2x0a011TVgtb0tzaDNyVnVBQnZDdWItZjQ5Y2QwRUZFa0pTWXpBMGNUckxRNHdqRUwyVjRZT0F3VUhKdkRKZWlGc2hEZzZmYmZXV0RLbW1iM1JFSXhJZ0FrTnNLWkN5TlJCNnJmTnNfX1phLURiQ1hQVHg5V2tac2h2dnJ1RUpn?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 8,
-      "matchedAliases": [
-        "TSLA"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "TSLA Stock On Track To Snap 8-Week Losing Streak Ahead Of Q1 Earnings &nbsp;&nbsp; Stocktwits",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "aapl",
-      "ticker": "AAPL",
-      "companyName": "Apple Inc.",
-      "date": "2026-06-30",
-      "title": "Tax Refunds Boosting Earnings Potential for Companies Like AAPL - GuruFocus",
-      "sourceName": "GuruFocus",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ3dIUXZUU0t5SHZydUY4MFdFSm5pUXFLM25KZTJmYjZKTmkyTTB2d3ByN1gzR3ZYdmdzaVRNaE51SFhCTHViR3VUZFNRNTZDOGdyekM5UDNZdmJ1WVkxRGVMR09pVEgydGxQbzQ0VnVvOVlqWUFWSWo5OVlRNGdUbkpZcVZwc1RSV0pMUlB6UGMwZl9HTGN5ZExsUDJ6eENaVG0wTA?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 8,
-      "matchedAliases": [
-        "AAPL"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Tax Refunds Boosting Earnings Potential for Companies Like AAPL &nbsp;&nbsp; GuruFocus",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "aapl",
-      "ticker": "AAPL",
-      "companyName": "Apple Inc.",
-      "date": "2026-06-30",
-      "title": "Dow, S&P 500, Nasdaq Futures Climb On Tech Earnings Optimism: AKAN, AAPL, RDDT, RIVN Stocks In Focus - Stocktwits",
-      "sourceName": "Stocktwits",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSlFBc2U2RGU4YWVianVvbTAtUXVzX2hXQm42ZEt1SXlGRlE0dm1tbXhqRy1zbVVKUnpQVTQyWTJFUFBkdnpLRzdOYm1lTVpSZWJJVXNFVXBzMmRCckFjQ0h2SFNjd2hzTExneS16dUdRZlduekEyNFpsUmNtR25uR2hqa1R0bS1ueDRJRWVuSHVEeUgwLWhuM2tJckMtTW0xZDFaOVlCRHB4RVhzX2hpZnRKZHQ1eHhnQ0xfNg?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 8,
-      "matchedAliases": [
-        "AAPL"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Dow, S&P 500, Nasdaq Futures Climb On Tech Earnings Optimism: AKAN, AAPL, RDDT, RIVN Stocks In Focus &nbsp;&nbsp; Stocktwits",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "amzn",
-      "ticker": "AMZN",
-      "companyName": "Amazon / 亚马逊",
-      "date": "2026-07-01",
-      "title": "Meta plans cloud business to rival Amazon and Google - Crypto Briefing",
-      "sourceName": "Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aUTFnbWVTSHJzNmlRekJ5TFM3SEwwMl9Za1JKRWxOZW1iVXNsT3U5Z1FFNlVnekZaR0lhX2w3cVJVYmN2ZjZjclFfM2wzSzZDY1RiRXdmMTJGc3hnQ2xaZ1o0TEE0Y0ppcGlvVFJmRGE3Q0p2SFE?oc=5",
-      "category": "customer-competition",
-      "categoryZh": "客户/竞争格局",
-      "categoryEn": "Customer / competition",
-      "score": 7,
-      "matchedAliases": [
-        "Amazon"
-      ],
-      "matchedTerms": [
-        "cloud business",
-        "rival"
-      ],
-      "summary": "Meta plans cloud business to rival Amazon and Google &nbsp;&nbsp; Crypto Briefing",
-      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "klac",
-      "ticker": "KLAC",
-      "companyName": "KLA / 科磊",
-      "date": "2026-07-01",
-      "title": "US market outlook: KLA rises; Swedish court orders Google to pay $1.97 billion in damages; Meta gains on reports of building a cloud business to sell excess AI computing capacity; Micron and GM sign agreement for automotive semiconductor supply - Moomoo",
-      "sourceName": "Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1BIZ1U4WGlWRWtoeGpwZVY4YjV2OTVfYV82Q3J0ZDhQWFI3ek1PZWkwbFVKZnZDZ21zdzc3NFJVY3oyWnVjSUJTTlFGSFBpQzNjSFJfY3M1RmZqV1MzMHBxM3QtSkY4WkkwSndJYi1teWtLRnZ0VHVUUzAxZDAtaFRkMWJENDRVWHlhM2hxV1ljaV9mMlRZMlRBTHB0WUdNRlBrWkVmcEk?oc=5",
+      "companyId": "avgo",
+      "ticker": "AVGO",
+      "companyName": "Broadcom / 博通",
+      "date": "2026-07-25",
+      "title": "How Samsung’s US$200 Billion Chip Deal Will Impact Broadcom (AVGO) Investors - simplywall.st",
+      "sourceName": "simplywall.st",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUWpFN1B6V0swMk5XYXJkblFKY254TThMRUI4ZDQ3MGgwbG5PeGt5NnFZeG96Vmt6anhmZ1VWME85OTBpdVhaTzQ1bUMwRnEydjl5b1Z3dUdueU1kdXU0QWh5Z1BmSkwxbGJuTGtCYWJHX2xVTW90X3dScmpkYmx0LWFXX3A1U3Z5UEI5MWVieWZMRTFNM0lIMkxpY05jOUJqNjNEZzlDNEV0ZTlIb05ZVGtkRlg5UW9Ja0g0Nkd2Z2xvU09mQ1lPeU5YVnNNUdIB0wFBVV95cUxOT1h3d1VySXh1aUVXYnkyS0pCNG9pbkRRaTdHX3Mza3h4c2VUN0h1SlJ5UlhNR2x5b3NtNUFYUC1XTDBxWEc2V244ZHlvZjZBR1NvSmpRN3RVWVI5VUF0SEwwRWtmc3Y4TWJodDl6MVBSZlZ2MkZ0eTBqY3RuUnE3dWhqOXF5MHFJa1I2QUtHSy1Md2tVekFIV1E1TldJZTY1MnNuc3M4aVZ0U3VBR1A2NlhVdlo1T1pCTmc0UzBXTG9UZnFwUXlBcG9NMC1YcDlqUWh3?oc=5",
       "category": "contract-order",
       "categoryZh": "订单/合同",
       "categoryEn": "Orders / contracts",
-      "score": 7,
+      "score": 9,
       "matchedAliases": [
-        "KLA"
+        "AVGO",
+        "Broadcom"
       ],
       "matchedTerms": [
-        "agreement",
-        "order"
+        "deal"
       ],
-      "summary": "US market outlook: KLA rises; Swedish court orders Google to pay $1.97 billion in damages; Meta gains on reports of building a cloud business to sell excess AI computing capacity; Micron and GM sign agreement for automotive semiconductor supply &nbsp;&nbsp; Moomoo",
+      "summary": "How Samsung’s US$200 Billion Chip Deal Will Impact Broadcom (AVGO) Investors &nbsp;&nbsp; simplywall.st",
       "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
       "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
       "evidenceLevel": "weak",
@@ -893,403 +1846,77 @@
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
     },
     {
-      "companyId": "sndk",
-      "ticker": "SNDK",
-      "companyName": "Sandisk / 闪迪",
-      "date": "2026-07-01",
-      "title": "Sandisk Is One of the Biggest Winners After Micron's Blowout Earnings - Yahoo Finance",
+      "companyId": "pwr",
+      "ticker": "PWR",
+      "companyName": "Quanta Services / Quanta Services",
+      "date": "2026-07-25",
+      "title": "Earnings Preview: PWR to Report Financial Results Pre-market on July 30 - 富途牛牛",
+      "sourceName": "富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWlRwVlk2bnI0bzBGYkFxSjNLRUpSbDVJNkd3UjJDcEtmRXFZVmhfcXI5NFIyUF9NczF3Ykx4ZWVFNktfcWRvS0NQeHUxV3NGT3dnb1BxUVJiNW16TzJBVWpjaDhvcC1iRWROWEZMUUMyY3g5cEdsTnYwN3QtS3lia3YtWFVMcWlzUEl0NWFJQm03TDZLcnFsWVViOThjdG9paTRDSDNB?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "PWR"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "results"
+      ],
+      "summary": "Earnings Preview: PWR to Report Financial Results Pre-market on July 30 &nbsp;&nbsp; 富途牛牛",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "vrt",
+      "ticker": "VRT",
+      "companyName": "Vertiv / 维谛技术",
+      "date": "2026-07-25",
+      "title": "Vertiv Holdings (NYSE:VRT): An Affordable Growth Stock with Strong Earnings Momentum - ChartMill",
+      "sourceName": "ChartMill",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaEgwQkQ5eEtScmNxdDN2emtlWHpXeEpySkF4TzNNUzZvU2pZMUZxU2NQa2ZfY0xtV21TQldVejR1dE9idm9Ya1R5akxWM0xHNG1VM1Q4d1puQTNnQmZyUHNJcmVhN3JWSXVERElRV3U2ZlNDUXRwUXhLSFRKSmtSWjlzNkM0SjVuaHBjRUR1SGw4Mk9SMmFCc1daakE3NWlDcGVnMjVmX3N4TWplV2pmR0NETU40TlB6cGNiUUhyQ2dQUlVlcE4xM0RFaw?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "VRT",
+        "Vertiv"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Vertiv Holdings (NYSE:VRT): An Affordable Growth Stock with Strong Earnings Momentum &nbsp;&nbsp; ChartMill",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "avgo",
+      "ticker": "AVGO",
+      "companyName": "Broadcom / 博通",
+      "date": "2026-07-24",
+      "title": "Broadcom (AVGO) Lands At The Center Of A $35 Billion AI Financing Trade - Yahoo Finance",
       "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSkxieUgyd1hiaVJyaS1TWXNGUVlFV1NoN0Y2YTc0UzhOUmF2Zmp2dHo0X3ZTZ2dNX1ppcjlneUp2Ymp3TUVjQlJHT0tOMlQ2Q2Y1c2toLThzYjY2dFFBSkJJSldfa1JwaUZ5STRWOGdEbF9UcjJIMkxHdjNXLXY2TTFpNVdPeHBJXy16a084bERWbWQxSkcwWWItNGlTMDl2anc?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 7,
-      "matchedAliases": [
-        "Sandisk",
-        "SanDisk"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Sandisk Is One of the Biggest Winners After Micron's Blowout Earnings &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "sndk",
-      "ticker": "SNDK",
-      "companyName": "Sandisk / 闪迪",
-      "date": "2026-07-01",
-      "title": "Bank of America Revamps Sandisk Stock Price Target for 2027 - TradingView",
-      "sourceName": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMmt2RnIwUDZTLTlFaUZfWWY5MXRVLWtpSkJIaC1EQmotaXBpLUZJTkU5U2dZdFJ0aHA4cXBkX2RKZnctWmZLS0sxRHpFWkJEa1l3SUpuUlhCcnRDR2JYa2VsX2ZBVDdhT3pQTUsxNHB5YkpkOEdxaXZtR2hDMkNSemF1czhUUFM4a0dLNENhZnZSYVFYNjZQNmNYLUo3MzZlY1JaMEpFUENBVlZ0TkZFV25iTDZSVjh3OXZN?oc=5",
-      "category": "regulatory-policy",
-      "categoryZh": "政策/监管",
-      "categoryEn": "Policy / regulation",
-      "score": 7,
-      "matchedAliases": [
-        "Sandisk",
-        "SanDisk"
-      ],
-      "matchedTerms": [
-        "ban"
-      ],
-      "summary": "Bank of America Revamps Sandisk Stock Price Target for 2027 &nbsp;&nbsp; TradingView",
-      "impactZh": "这类事件可能影响可销售市场、供应链路径、客户采购和合规成本；需要优先核对监管原文。",
-      "impactEn": "This type of event may affect addressable markets, supply-chain routing, customer procurement, and compliance costs; prioritize original regulatory text.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "sndk",
-      "ticker": "SNDK",
-      "companyName": "Sandisk / 闪迪",
-      "date": "2026-07-01",
-      "title": "Sandisk Is One of the Biggest Winners After Micron's Blowout Earnings - AOL.com",
-      "sourceName": "AOL.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ0J0dzlpMVFMYmw2bU9OZGhZWEZSMkh4a2Itc28zQjJya21nUlBzRHo5YTUtVTRIR2tRUWpuSlRFNGJTbVZydmNaNjlNNVNhYjZYMGtxd0JSS1J4cVZVLVJWdDJWMVA3c19jREhTclM2OXNyTUdlZkRTWEFHSmxLcHlBQkZpQQ?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 7,
-      "matchedAliases": [
-        "Sandisk",
-        "SanDisk"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Sandisk Is One of the Biggest Winners After Micron's Blowout Earnings &nbsp;&nbsp; AOL.com",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "nvda",
-      "ticker": "NVDA",
-      "companyName": "NVIDIA Corporation",
-      "date": "2026-06-30",
-      "title": "Just Ahead Of NVDA Earnings, Beijing Reportedly Tightened The Screws On Another Nvidia Chip - Stocktwits",
-      "sourceName": "Stocktwits",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPa3dYLTNYX2tXbWFLOHVjYzJpbTR0Q0IxdEJxZjJGVzQwc1Yzb0xQVTRGSllySzNaSmVsLVAwNnYzNVRDcEVFUHFrUDUxci05djhET3ZuRUlYUzFzVFRkYjdPdGItRjR6bXJreG5rMnpyOXBwY0hhczhYVW5aVFNkajBLV1RjN3hJSldqbkJoY2ZoZDBIeXpoaUFHTllmTk1pYWtMSUVMMHZVNE5Za053dEk5UXUzTk04MjNuaUZlbXdTclQwcmVtendERTI1UVBhSnlmenNPVVJtN0RoU2ltUXVXdTQ2eHJ3b3hRckJxYTlGbzlQX3dyb1lhSU8?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 7,
-      "matchedAliases": [
-        "NVDA"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Just Ahead Of NVDA Earnings, Beijing Reportedly Tightened The Screws On Another Nvidia Chip &nbsp;&nbsp; Stocktwits",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "tsla",
-      "ticker": "TSLA",
-      "companyName": "Tesla / 特斯拉",
-      "date": "2026-06-30",
-      "title": "Sunrun, Renew Home and Tesla join forces to expand residential virtual power capacity for rising data center electricity demand - Energies Media",
-      "sourceName": "Energies Media",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92MEpFZ3UxV1hWbVpKSTNveGpnUVFPLWE2c182d0thaWFHRjBJVjF2bEs0QTdEa3A1bmJmR3lOOHh5Znlibnp0NmxRUlR1OGdadlhZVGtsTWJiNW9xSm9ZY3dHSHJPOFdpaEJHRlNpUEF2eDVyeDJhay14WEk2eGc?oc=5",
-      "category": "capacity-supply",
-      "categoryZh": "产能/供给",
-      "categoryEn": "Capacity / supply",
-      "score": 7,
-      "matchedAliases": [
-        "Tesla"
-      ],
-      "matchedTerms": [
-        "capacity",
-        "data center"
-      ],
-      "summary": "Sunrun, Renew Home and Tesla join forces to expand residential virtual power capacity for rising data center electricity demand &nbsp;&nbsp; Energies Media",
-      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
-      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "amzn",
-      "ticker": "AMZN",
-      "companyName": "Amazon / 亚马逊",
-      "date": "2026-07-01",
-      "title": "Meta plots AI cloud business to challenge Amazon, Microsoft and Google - Los Angeles Times",
-      "sourceName": "Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTVZGdlB4blRWcE83MGlTUE5INWdsZkZVekVrc0dsTno5azdvLW9sZDI5UmRBdUt6R2YzRHo4T2pja0tzQnNiNEJIcm0tamN6Y245dGFrV0ZiWGdMSmozaXRfM3BzZXk3cmFOUFROMTJrY0Zrd1d2d1FadHJNRlJPenV3enJ4Si1BdmtOQTI3VktQMXBLRmNGM2JJaWk1MjNqZTltWGRDLVMwRmNJVVZjRGZfZDVJdw?oc=5",
-      "category": "customer-competition",
-      "categoryZh": "客户/竞争格局",
-      "categoryEn": "Customer / competition",
-      "score": 6,
-      "matchedAliases": [
-        "Amazon"
-      ],
-      "matchedTerms": [
-        "cloud business"
-      ],
-      "summary": "Meta plots AI cloud business to challenge Amazon, Microsoft and Google &nbsp;&nbsp; Los Angeles Times",
-      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "amzn",
-      "ticker": "AMZN",
-      "companyName": "Amazon / 亚马逊",
-      "date": "2026-07-01",
-      "title": "Watch Meta Is Planning Cloud Business to Take on Amazon, Google - Bloomberg.com",
-      "sourceName": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR2xMbmxiSUJWYllKYkJhSTVmRzJ5NHF3UUFZTmxScmNxTEZOQzV4OEFpOXhOYjg2N0lLdjVXS0pObW5ESkRucFVWblBLOW1hNDR3LS10OEhlNHZuSnpwVUI5VW9JMTNNR0lOYXZ6TjJkQkNuTS1ob0FiUF81RlE2ZHcydl90Y29OaXdZN2V0MUJYc05vdmFuZWRxMlVISDIwNXJ4N3dIWnFNRXF1WFRVQQ?oc=5",
-      "category": "customer-competition",
-      "categoryZh": "客户/竞争格局",
-      "categoryEn": "Customer / competition",
-      "score": 6,
-      "matchedAliases": [
-        "Amazon"
-      ],
-      "matchedTerms": [
-        "cloud business"
-      ],
-      "summary": "Watch Meta Is Planning Cloud Business to Take on Amazon, Google &nbsp;&nbsp; Bloomberg.com",
-      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "amzn",
-      "ticker": "AMZN",
-      "companyName": "Amazon / 亚马逊",
-      "date": "2026-07-01",
-      "title": "Data centre of the month: Scaling Amazon’s Missouri data centre - capacityglobal.com",
-      "sourceName": "capacityglobal.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9SU2lHc1J1N2gtdTBXMWxtNG1RNkk5YWVKTUE5OTdLWENSbTdadnpUbW1fM3FEM1F4a0ZiTXFDNFVaaFV0TmtXNHY1ekdIcFRieENmOXZsaEpPc1M1X05zR2dvUFJsODV2VFJQRjFjM09GMWF5VzlPVUlMMFkzdw?oc=5",
-      "category": "capacity-supply",
-      "categoryZh": "产能/供给",
-      "categoryEn": "Capacity / supply",
-      "score": 6,
-      "matchedAliases": [
-        "Amazon"
-      ],
-      "matchedTerms": [
-        "capacity"
-      ],
-      "summary": "Data centre of the month: Scaling Amazon’s Missouri data centre &nbsp;&nbsp; capacityglobal.com",
-      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
-      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "crwv",
-      "ticker": "CRWV",
-      "companyName": "CoreWeave / CoreWeave AI 云",
-      "date": "2026-07-01",
-      "title": "Stock Market Today, July 1: CoreWeave Stock Tumbles as Meta Cloud Report Raises Customer Concerns - The Motley Fool",
-      "sourceName": "The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcnZ3ZGpaMWhQZWI3MkxhZlVnZnFMVm91cGV2VE0yb003bnJiUVBmUWk1NDlfX2x3QWNJUWZ3ZUVkLWVldnNSRHJFNEdoeU1ReUozVTJEVU5vRXpCcXFyVUdCbXV2a2VrcjE3bmJJMDBwOXgtUm5rQ01KeVBQbkNQd01hNWU1UlpITjAxUjZBOWtXajZ2OHJFNEc3eU5UQ0xHNWZRNk0xR1F6ZlRGMUxRU1BwbzZEUFpjZkNpWEhqSGNoaHZFR2dhRkZ1UjAzNzFxek05R0dlTmFraGZNaVlYNjVEM2JlMXk3Zl9law?oc=5",
-      "category": "contract-order",
-      "categoryZh": "订单/合同",
-      "categoryEn": "Orders / contracts",
-      "score": 6,
-      "matchedAliases": [
-        "CoreWeave"
-      ],
-      "matchedTerms": [
-        "customer"
-      ],
-      "summary": "Stock Market Today, July 1: CoreWeave Stock Tumbles as Meta Cloud Report Raises Customer Concerns &nbsp;&nbsp; The Motley Fool",
-      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "crwv",
-      "ticker": "CRWV",
-      "companyName": "CoreWeave / CoreWeave AI 云",
-      "date": "2026-07-01",
-      "title": "CoreWeave Stock Drops Sharply on Report of Meta AI Cloud Business - Benzinga",
-      "sourceName": "Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSDFvZ3JvWkNOemR0Y0dhZjBrZHdBZHJwZ1JEdEE4TWhMZHY4QkNNVDd3cXA2RE4tVnk5b1N0SnM2QUpveEZmanNiaHFtZmZaVzlxeE4zdWlYU0x5bXBFb1NjWkdIdTJQb1V6cWVaR0lZWkpUT3dYTzBUV0xzNWpzRFF6Vy00ODEtWngwc05yX05iOUQtLTBhT0hveWxJbTVpNkdhdHJCVE5kdVNTd2NTTl9LS3dNSDJzZExqbnNUWkZFOWU5?oc=5",
-      "category": "customer-competition",
-      "categoryZh": "客户/竞争格局",
-      "categoryEn": "Customer / competition",
-      "score": 6,
-      "matchedAliases": [
-        "CoreWeave"
-      ],
-      "matchedTerms": [
-        "cloud business"
-      ],
-      "summary": "CoreWeave Stock Drops Sharply on Report of Meta AI Cloud Business &nbsp;&nbsp; Benzinga",
-      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "crwv",
-      "ticker": "CRWV",
-      "companyName": "CoreWeave / CoreWeave AI 云",
-      "date": "2026-07-01",
-      "title": "CoreWeave dips 13% on Meta cloud business report - Breakingthenews.net",
-      "sourceName": "Breakingthenews.net",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdFlKU0tFdy1DX0MtcWQyMTNFUUlmekFVU0VoakZXYjVXd3MzSlpkQWFsMy10ODdJWnp4NUZ6ZTBUNU8yWlY1RnNJb3pXVmhIN0wxSnlyY0RqbmgzTXc4dlh3dWxTNWk5MXA0OVNwTk5WQVVoX3pWdlFORzdSSlZMWHV2TUswZDZMNmdjRUhFMTRDZHlCSDAw?oc=5",
-      "category": "customer-competition",
-      "categoryZh": "客户/竞争格局",
-      "categoryEn": "Customer / competition",
-      "score": 6,
-      "matchedAliases": [
-        "CoreWeave"
-      ],
-      "matchedTerms": [
-        "cloud business"
-      ],
-      "summary": "CoreWeave dips 13% on Meta cloud business report &nbsp;&nbsp; Breakingthenews.net",
-      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "klac",
-      "ticker": "KLAC",
-      "companyName": "KLA / 科磊",
-      "date": "2026-07-01",
-      "title": "Moody’s affirms KLA stock rating, shifts outlook to positive on AI demand - Investing.com",
-      "sourceName": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONXhpUEtEYnFILW42aWdlMW1WVkk2azBsOHh6UmhnZE9kSXBwWGFPeGM2TXE2ZUxXMTBvdkhSOFQ1N2w5VWFTQVB0RVBfRk03cmk3V1d0OXpDLVhaX3AxaFFKT1o3MnlzUmJDeERtY3pUR2hnNVNtMDE0Y0Z2c3hmQ280TzlfNGEyOUZ3Qm84TWhfcE9XaGZsc3FSaEdIS3VuQlpLdzdGUEZtTUk5SGhVZWxPdnoyV1RnSzRYb3ctOXJjQlU5SEI4a0ltX3FIdw?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 6,
-      "matchedAliases": [
-        "KLA"
-      ],
-      "matchedTerms": [
-        "outlook"
-      ],
-      "summary": "Moody’s affirms KLA stock rating, shifts outlook to positive on AI demand &nbsp;&nbsp; Investing.com",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "msft",
-      "ticker": "MSFT",
-      "companyName": "Microsoft / 微软",
-      "date": "2026-07-01",
-      "title": "FoodPharma cuts reporting time from 2 days to 90 minutes with Microsoft Fabric - Microsoft",
-      "sourceName": "Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVUhGZjdQc3Y5RTViRFNCWWZxSlB4bHRIWFFVLVVmWDU4SVRRUkJIejExelVMZ0k5OG9nWHRoUDhRM01PMjRvbGwtQUNBRGtubzNodDZXZWJHSTdxNmJ1TVZuVnBkdGJjZ3hYNGdoVlBCSTFRY08yTzROYTBBQmtWcUJVbzY?oc=5",
-      "category": "capacity-supply",
-      "categoryZh": "产能/供给",
-      "categoryEn": "Capacity / supply",
-      "score": 6,
-      "matchedAliases": [
-        "Microsoft"
-      ],
-      "matchedTerms": [
-        "fab"
-      ],
-      "summary": "FoodPharma cuts reporting time from 2 days to 90 minutes with Microsoft Fabric &nbsp;&nbsp; Microsoft",
-      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
-      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "msft",
-      "ticker": "MSFT",
-      "companyName": "Microsoft / 微软",
-      "date": "2026-07-01",
-      "title": "Meta plots AI cloud business to challenge Amazon, Microsoft and Google - Los Angeles Times",
-      "sourceName": "Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTVZGdlB4blRWcE83MGlTUE5INWdsZkZVekVrc0dsTno5azdvLW9sZDI5UmRBdUt6R2YzRHo4T2pja0tzQnNiNEJIcm0tamN6Y245dGFrV0ZiWGdMSmozaXRfM3BzZXk3cmFOUFROMTJrY0Zrd1d2d1FadHJNRlJPenV3enJ4Si1BdmtOQTI3VktQMXBLRmNGM2JJaWk1MjNqZTltWGRDLVMwRmNJVVZjRGZfZDVJdw?oc=5",
-      "category": "customer-competition",
-      "categoryZh": "客户/竞争格局",
-      "categoryEn": "Customer / competition",
-      "score": 6,
-      "matchedAliases": [
-        "Microsoft"
-      ],
-      "matchedTerms": [
-        "cloud business"
-      ],
-      "summary": "Meta plots AI cloud business to challenge Amazon, Microsoft and Google &nbsp;&nbsp; Los Angeles Times",
-      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "msft",
-      "ticker": "MSFT",
-      "companyName": "Microsoft / 微软",
-      "date": "2026-07-01",
-      "title": "Amazon accused Trump of bias, and now Microsoft's $10 billion JEDI cloud contract is on hold - Mashable",
-      "sourceName": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNa2ZjMGtOMlhSZC1JUlhCOXI5YWRSTU53cXJCQ0Jwcl9PRWdqOU1wYVo1ZVIyTFhHZWN0Sk5QT0pBdXJCMnNSSEdQcWo4VmhodnZudXRXcFJVbEJIVDJIVS0wNVR2N0xFaE1jRmF1ZEN0UFRhYmxkTkt0Q2J5VVRJMjk5amZ1Y1NfRmtYY3YyeGlhdXZELVZFZkc4XzZIbnN5RmY0RU9naDl4OGtvekFzMjZiUzM0aEI3UkVVMmZhUXJjUmlVaWFTSDBDT0JBNTROYV9wQ0tfenpsRUl2ZkRWN1k3dHQ3dkpvNTRubjFqbi1raHRLY2o5T042VVFEeXhYRVhKS1JGZ1ZoNUIxRUd1TURXdGZ2THp4R3RDUDkwLVc5dXc?oc=5",
-      "category": "contract-order",
-      "categoryZh": "订单/合同",
-      "categoryEn": "Orders / contracts",
-      "score": 6,
-      "matchedAliases": [
-        "Microsoft"
-      ],
-      "matchedTerms": [
-        "contract"
-      ],
-      "summary": "Amazon accused Trump of bias, and now Microsoft's $10 billion JEDI cloud contract is on hold &nbsp;&nbsp; Mashable",
-      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "msft",
-      "ticker": "MSFT",
-      "companyName": "Microsoft / 微软",
-      "date": "2026-07-01",
-      "title": "Velosio Deepens its Investment as a Top Microsoft Partner with Acquisitions of Kopis and Acuitas - GlobeNewswire",
-      "sourceName": "GlobeNewswire",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOUDlhbk1uQ1hRcjRJSWlEYkVqWEhfSUdGWVMzMFVLRzFXX0xxekYwQWdYOXU4T2M0YV9PVERlLU9lX09KMkgzUHNuTThTSDRyTUw4QWs4Q1dUVFZTcThZaW1HUmpkQU40NTlxbldXX2l5S0FjdERoQnBrR0FQb2NPdTI2Q01qdm41OTcybUNmRU5DOXo3RVRqdlJYRTY5TGNDVW5yZXotajhvV1Fya3pSQnZuQVlLQ2syRTdzcmkxb3VGdnNOa3Y1M1RubHQ4dGswcHZXc2FFTEc0dHE2UDVTcFpHLUlMbkwwc2JtVTBGdTNLWEF4emRHUURXMFA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV1pIMEo1YWtYTnlrRDQtbGtsZ3ZIWWlXSHpUSlZFLUZzU2xzRWtQR01Nc0NGQkFzeHpWbXVfUlhnTmFSSDlVMWtYZ2Y2NDlTSTMwVWM3c0l2ZHVPak9JRy1MOVRCOXFRVmhLSmRIMGVEdnpKZFRabUMxd2hYOVVZRGlaa09ITjQwa0F5cERmMnliR2h1b2lMOA?oc=5",
       "category": "financing-capex",
       "categoryZh": "融资/资本开支",
       "categoryEn": "Financing / capex",
-      "score": 6,
+      "score": 9,
       "matchedAliases": [
-        "Microsoft"
+        "AVGO",
+        "Broadcom"
       ],
       "matchedTerms": [
-        "investment"
+        "financing"
       ],
-      "summary": "Velosio Deepens its Investment as a Top Microsoft Partner with Acquisitions of Kopis and Acuitas &nbsp;&nbsp; GlobeNewswire",
+      "summary": "Broadcom (AVGO) Lands At The Center Of A $35 Billion AI Financing Trade &nbsp;&nbsp; Yahoo Finance",
       "impactZh": "这类事件可能影响扩产资金、摊薄、资产负债表和现金流压力；需要确认融资条款和资金用途。",
       "impactEn": "This type of event may affect expansion funding, dilution, balance-sheet risk, and cash-flow pressure; verify financing terms and use of proceeds.",
       "evidenceLevel": "weak",
@@ -1297,49 +1924,25 @@
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
     },
     {
-      "companyId": "msft",
-      "ticker": "MSFT",
-      "companyName": "Microsoft / 微软",
-      "date": "2026-07-01",
-      "title": "Microsoft to cut under 2.5% of workforce: report - capacityglobal.com",
-      "sourceName": "capacityglobal.com",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9iVVZ3YkxEOUNLdVl2TUJac0hoYmwwbjRWX2dsbVpPVDVpNlFIOGw2eW5QaUZPZmEwc1pHODhGT0FJdUFmTGptaVg1QjZyTkgyM3ZERTUtSHBrTWE1cDljN0U3Umd5REdlNXZB?oc=5",
-      "category": "capacity-supply",
-      "categoryZh": "产能/供给",
-      "categoryEn": "Capacity / supply",
-      "score": 6,
-      "matchedAliases": [
-        "Microsoft"
-      ],
-      "matchedTerms": [
-        "capacity"
-      ],
-      "summary": "Microsoft to cut under 2.5% of workforce: report &nbsp;&nbsp; capacityglobal.com",
-      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
-      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "mu",
-      "ticker": "MU",
-      "companyName": "Micron Technology, Inc.",
-      "date": "2026-07-01",
-      "title": "Sandisk Is One of the Biggest Winners After Micron's Blowout Earnings - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSkxieUgyd1hiaVJyaS1TWXNGUVlFV1NoN0Y2YTc0UzhOUmF2Zmp2dHo0X3ZTZ2dNX1ppcjlneUp2Ymp3TUVjQlJHT0tOMlQ2Q2Y1c2toLThzYjY2dFFBSkJJSldfa1JwaUZ5STRWOGdEbF9UcjJIMkxHdjNXLXY2TTFpNVdPeHBJXy16a084bERWbWQxSkcwWWItNGlTMDl2anc?oc=5",
+      "companyId": "etn",
+      "ticker": "ETN",
+      "companyName": "Eaton / 伊顿",
+      "date": "2026-07-24",
+      "title": "Eaton (ETN) Rises Into Earnings As Its AI Narrative Points To Undervalued Upside - simplywall.st",
+      "sourceName": "simplywall.st",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWRvdGswb09RQXBhSUlkOWhTa19wa19uVGwwaTFhdzl3eGxabzQwUDdBNHd5Y19YdE1rM1pjdC1Lcm5fVG8xVlM5by11SUxBSC1rWmF5YXBkX2RrNVBJMmZydk9zbV8wekNoUGUydFZ6aGRWSkJ5V2hVTzdLT1otVmVnUmU1aGZoQzY0dElrUWxKbHhQX2lBYVo3aFdXTzV5UWJOeWNoWEs4QkRLc2QwV0JhX3JyaXhTUWxSZ3JWWngzelnSAcgBQVVfeXFMTkJGWGk0TG5FcFhNTHRwYzNRb1d6R0RmdExscmJ3SlVvT29BbUljZm9Hb1BCQ2lJY29rZks1OEk4RHpmN3hMSl9XLVNCa1pkdXRrV3hNWHVZbTI2ZkNTdDBrSXBhRWpvR3BzMnBFWWRrM3MxRXVka3paZURaVTMybVRYbjFoaVc0UUtVRkZUa3ZudTEtemk5Q295blZoYjZXSVFER1FlUnE1TGFZelhlT0pTSG1DS1V6d2E2Sl9uTU1lYV9jMW5TS0I?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
-      "score": 6,
+      "score": 9,
       "matchedAliases": [
-        "Micron"
+        "ETN",
+        "Eaton"
       ],
       "matchedTerms": [
         "earnings"
       ],
-      "summary": "Sandisk Is One of the Biggest Winners After Micron's Blowout Earnings &nbsp;&nbsp; Yahoo Finance",
+      "summary": "Eaton (ETN) Rises Into Earnings As Its AI Narrative Points To Undervalued Upside &nbsp;&nbsp; simplywall.st",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -1347,24 +1950,77 @@
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
     },
     {
-      "companyId": "mu",
-      "ticker": "MU",
-      "companyName": "Micron Technology, Inc.",
-      "date": "2026-07-01",
-      "title": "Micron signs long-term memory supply deal with GM - grafa.com",
-      "sourceName": "grafa.com",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQek5RRVV0SXRUbDdmMmZySi1iTUhoTTNUZlZ0WGhGRGVvY1lhTUx5elhaUUQtd2R6ZmI4eENzRVF4VmJ6T0JhTlF5WW9EVTFuNjFNX09CcVBXUDEwb1piUmIwZ1g5WnJBN3RWX1FnWUNPU2hHdGxOZVRxWjl6aTUwbjRFOTB6SUhfMEJsRGJSWFJBUUlTNmMw?oc=5",
+      "companyId": "etn",
+      "ticker": "ETN",
+      "companyName": "Eaton / 伊顿",
+      "date": "2026-07-24",
+      "title": "Eaton (ETN) Reports Next Week: Wall Street Expects Earnings Growth - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcUhqZEsxZDhYSDJHM2ZqV0p5cjhBVUJYLWx6ei04c3hEckdBZ21HRmNfWVZPQ18tNzlxb3VnV2RaUjBqcjFEeTA5N3MwZW9mRHQ2UWRpTW4tNFRQZVFnLVFpUWFDRU5DUUV3ZUNTbEhVU0UybVBhQ1dndzc5LTFRYlpGZUZZY1hNX0NkaTQ4VFZpUEN2MktF?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "ETN",
+        "Eaton"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Eaton (ETN) Reports Next Week: Wall Street Expects Earnings Growth &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "klac",
+      "ticker": "KLAC",
+      "companyName": "KLA / 科磊",
+      "date": "2026-07-24",
+      "title": "KLA's Q4 Earnings Loom: Buy, Sell or Hold the KLAC Stock? - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdGdPZXpoQmFZRUx1WmxyY1hqYU1wRjBIemsyWkx2a3FfcG1naXVVTFNuMzI5ZFZEcFBZTzlJNmU2SjA4NDh6N0xBSWlaX2wwZkpNWElRMjVLMkpkMUJWOGVvY3ZYM2kwalN1UnV0Y1VOOUVyS3pjNTN0RWhzeU1XMVFIX3ZlX1FTNDFxVGFnUER6Nl9C?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "KLAC",
+        "KLA"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "KLA's Q4 Earnings Loom: Buy, Sell or Hold the KLAC Stock? &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "amat",
+      "ticker": "AMAT",
+      "companyName": "Applied Materials / 应用材料",
+      "date": "2026-07-23",
+      "title": "AMAT/KLAC/LRCX Earnings Preview | Who's Getting the Biggest Order Book? - Moomoo",
+      "sourceName": "Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc2JOa2JRbUI2UHhDUXhYaWpQN2laOEdDbWJjYmpNMlBXRE1YWGJQQmNGbU90VU92UDMxZDNpblF2cHJkM0hOX0RFRFJNM3llRWpRVlA5YWowRFY3Qnh0anY0SGpJSGU5cUdrZlNRa2UzdkhPN01ON01MRFk0MnIzbVdmeHBpcTVRa204LU9sbF9kbUMwcjlWd2NYcTFNWEE0SS1Bb1FWQ0x2VFU3Tmp1Xw?oc=5",
       "category": "contract-order",
       "categoryZh": "订单/合同",
       "categoryEn": "Orders / contracts",
-      "score": 6,
+      "score": 9,
       "matchedAliases": [
-        "Micron"
+        "AMAT",
+        "DE"
       ],
       "matchedTerms": [
-        "deal"
+        "order"
       ],
-      "summary": "Micron signs long-term memory supply deal with GM &nbsp;&nbsp; grafa.com",
+      "summary": "AMAT/KLAC/LRCX Earnings Preview | Who's Getting the Biggest Order Book? &nbsp;&nbsp; Moomoo",
       "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
       "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
       "evidenceLevel": "weak",

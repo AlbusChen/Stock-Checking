@@ -1,8 +1,111 @@
 {
-  "generatedAt": "2026-07-02T05:33:16.127375Z",
+  "generatedAt": "2026-07-29T09:59:04.229388Z",
   "companyId": "dell",
   "ticker": "DELL",
-  "query": "(DELL OR \"Dell Technologies\" OR 戴尔科技 OR \"Dell Technologies Inc.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:3d",
-  "applied": false,
-  "signals": []
+  "query": "(DELL OR \"Dell Technologies\" OR 戴尔科技 OR \"Dell Technologies Inc.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
+  "applied": true,
+  "signals": [
+    {
+      "companyId": "dell",
+      "ticker": "DELL",
+      "companyName": "Dell Technologies / 戴尔科技",
+      "date": "2026-07-29",
+      "title": "Constant Guidance Financial LLC Buys Shares of 4,018 Dell Technologies Inc. $DELL - MarketBeat",
+      "sourceName": "MarketBeat",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTVBJbmVJNkY5U2tWQl9ZTkNScWJSRnhKLUZsTV9QTUNTTG1ubU5kSFVLU3hRMlVadUdIOVBkZ1BsakY0RzNzdC1MbExNaHFLUHRaTkJtNFVja1ZCOHpfeG9rQmw4LTZ2RkRBRFBlaVlqZHZSUzdnYXJXQ2N2TUM4MHRubENZa2VxNDh4X2d1S0RRRW92TElvdnNsVGNHbWZyelczd3p1T0hPUnI5ZnZUR0dqYjBCYndZWDR1bXpNUmhxUHNGbWYxLXB0dXRJZ3RTRTNzMEFn?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "DELL",
+        "Dell Technologies",
+        "Dell Technologies Inc."
+      ],
+      "matchedTerms": [
+        "guidance"
+      ],
+      "summary": "Constant Guidance Financial LLC Buys Shares of 4,018 Dell Technologies Inc. $DELL &nbsp;&nbsp; MarketBeat",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "dell",
+      "ticker": "DELL",
+      "companyName": "Dell Technologies / 戴尔科技",
+      "date": "2026-07-29",
+      "title": "Q1 Earnings Highs And Lows: Dell (NYSE:DELL) Vs The Rest Of The Hardware & Infrastructure Stocks - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWklSNmJOZkw0QzlZTk01c0luQjBjRnB3QWlIWWVobVN4d1Q4YzZ6d29QT0c1T0hiVEZPQ1kwYXpLbE5TWGIxam5DNFNWVTF0WW9IbnMtUVI5SHdrV3lfYW94ZldvcVlaOVNGLTREeEIxWWtRQkltYVpTbDF1MnpYUkpITEJqR3E3ZlpiM2JDV0o3MzNvOVE4?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 8,
+      "matchedAliases": [
+        "DELL"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Q1 Earnings Highs And Lows: Dell (NYSE:DELL) Vs The Rest Of The Hardware & Infrastructure Stocks &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "dell",
+      "ticker": "DELL",
+      "companyName": "Dell Technologies / 戴尔科技",
+      "date": "2026-07-28",
+      "title": "Rio Dell Seeks Funding for New Animal Shelter After Miranda's Rescue Contract Terminated - Redwood News",
+      "sourceName": "Redwood News",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSFlvdnJQQ0ExbjFrUHFyY192aEc5cGpSSjlJMUZkQmVFR1djNHRseS1laXhRSlMyWkU3bDdETzQwcUs2emJMb0NFRDI4QVBPS205cjFpWXpNWHAzaDlLWU5iYnIwVHM5c2ZVd2ZuX1dSM09uTHR3WW9yUG9MZzRBbzBEWW1EdVBNOHVIbXF4b3JKSjRac1p0VHUzYUlyRFI4UkR3aDhDeGxSUEU1VldQMHhfNHBUUDNJSlVucG5halJ5VDlHd2x6M3RWY2Z6aFVpb2ZJQVl1d0lERTZaRE0tZ29kTU1IS1FHM04yTmRaT2RRSlpGTzVUTGg1NlZoOU4yWndJdDd3?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 8,
+      "matchedAliases": [
+        "DELL"
+      ],
+      "matchedTerms": [
+        "contract"
+      ],
+      "summary": "Rio Dell Seeks Funding for New Animal Shelter After Miranda's Rescue Contract Terminated &nbsp;&nbsp; Redwood News",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "dell",
+      "ticker": "DELL",
+      "companyName": "Dell Technologies / 戴尔科技",
+      "date": "2026-07-28",
+      "title": "Dell (NYSE:DELL) stock slides as AI-server customer concentration comes into focus - TechStock²",
+      "sourceName": "TechStock²",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVi1lWGVyTFE5RjBfQzZLcWNuYUM1WTM2OG81SmlOYVIxcGtzRVdZTjZMaWZpUVBPa09aekU2b0RsN2hDNERWZDRMME5YQUVxVlFUempodm5scDcwZ1A0alliaTdHVXNUcWJzb0pEN2JmTUZJYUNYbTlZSVc3ZHBtZFVsWFB6Rl9WUzVwZHJoOUo0YlZvR2tuM3Y2OTAtRUlobkE?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 8,
+      "matchedAliases": [
+        "DELL"
+      ],
+      "matchedTerms": [
+        "customer"
+      ],
+      "summary": "Dell (NYSE:DELL) stock slides as AI-server customer concentration comes into focus &nbsp;&nbsp; TechStock²",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    }
+  ]
 }

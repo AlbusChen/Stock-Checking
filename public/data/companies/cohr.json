@@ -20,7 +20,7 @@
     "数据中心光通信"
   ],
   "homepage": "https://www.coherent.com/",
-  "lastUpdated": "2026-06-14T12:00:00+08:00",
+  "lastUpdated": "2026-07-29T10:08:22.920940Z",
   "summary": "Coherent 提供光模块、激光器和光子器件，是 AI 数据中心高速互连和光通信链条的重要公司。 / Coherent provides optical transceivers, lasers, and photonics components, making it an important company in AI data-center high-speed interconnect and optical communications.",
   "summaryZh": "Coherent 提供光模块、激光器和光子器件，是 AI 数据中心高速互连和光通信链条的重要公司。",
   "summaryEn": "Coherent provides optical transceivers, lasers, and photonics components, making it an important company in AI data-center high-speed interconnect and optical communications.",
@@ -583,35 +583,32 @@
     }
   },
   "financials": {
-    "latestPeriod": "Latest SEC companyfacts candidates; annual baseline from the latest audited filing.",
-    "latestPeriodZh": "使用 SEC companyfacts 中的最新可核对候选；年度基准来自最近审计年报。",
-    "latestPeriodEn": "Latest SEC companyfacts candidates; annual baseline from the latest audited filing.",
+    "latestPeriod": "Q3 FY2026 / FY2025 baseline",
+    "latestPeriodZh": "Q3 FY2026 / FY2025 baseline；使用 SEC companyfacts 可核验候选",
+    "latestPeriodEn": "Q3 FY2026 / FY2025 baseline; SEC companyfacts-backed candidates",
     "highlights": [
       {
         "label": "Q3 FY2026 revenue",
         "labelZh": "2026 财年第 3 财季 收入",
         "labelEn": "Q3 FY2026 revenue",
-        "value": 1.806,
+        "value": 1.8056,
         "unit": "USD billions",
         "period": "Quarter ended 2026-03-31",
         "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Quarter ended 2026-03-31",
+        "periodEn": "Q3 FY2026",
         "sourceIds": [
           "cohr-sec-companyfacts"
-        ],
-        "change": "+20.5% vs prior comparable period",
-        "changeZh": "较上一可比期间 +20.5%",
-        "changeEn": "+20.5% vs prior comparable period"
+        ]
       },
       {
         "label": "Q3 FY2026 net income / loss",
         "labelZh": "2026 财年第 3 财季 净利润 / 净亏损",
         "labelEn": "Q3 FY2026 net income / loss",
-        "value": 0.191,
-        "unit": "USD billions",
+        "value": 191.402,
+        "unit": "USD millions",
         "period": "Quarter ended 2026-03-31",
         "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Quarter ended 2026-03-31",
+        "periodEn": "Q3 FY2026",
         "sourceIds": [
           "cohr-sec-companyfacts"
         ]
@@ -620,24 +617,24 @@
         "label": "Q3 FY2026 total assets",
         "labelZh": "2026 财年第 3 财季 总资产",
         "labelEn": "Q3 FY2026 total assets",
-        "value": 17.287,
+        "value": 17.2867,
         "unit": "USD billions",
         "period": "Quarter ended 2026-03-31",
         "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Quarter ended 2026-03-31",
+        "periodEn": "Q3 FY2026",
         "sourceIds": [
           "cohr-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2026 operating cash flow",
-        "labelZh": "2026 财年第 1 财季 经营现金流",
-        "labelEn": "Q1 FY2026 operating cash flow",
-        "value": 0.046,
-        "unit": "USD billions",
-        "period": "Quarter ended 2025-09-30",
-        "periodZh": "截至 2025-09-30 的季度",
-        "periodEn": "Quarter ended 2025-09-30",
+        "label": "Q3 FY2026 YTD operating cash flow",
+        "labelZh": "2026 财年第 3 财季 年初至今经营现金流",
+        "labelEn": "Q3 FY2026 YTD operating cash flow",
+        "value": 10.058,
+        "unit": "USD millions",
+        "period": "YTD through 2026-03-31",
+        "periodZh": "截至 2026-03-31 的年初至今",
+        "periodEn": "YTD through 2026-03-31",
         "sourceIds": [
           "cohr-sec-companyfacts"
         ]
@@ -664,42 +661,315 @@
     ],
     "trends": [
       {
+        "id": "quarterly-revenue",
+        "label": "Quarterly revenue",
+        "labelZh": "财季收入",
+        "labelEn": "Quarterly revenue",
+        "unit": "USD billions",
+        "cadence": "quarterly",
+        "sourceIds": [
+          "cohr-sec-companyfacts"
+        ],
+        "points": [
+          {
+            "period": "2023-12-31",
+            "periodZh": "截至 2023-12-31 的季度",
+            "periodEn": "Quarter ended 2023-12-31",
+            "value": 1.1314,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-03-31",
+            "periodZh": "截至 2024-03-31 的季度",
+            "periodEn": "Quarter ended 2024-03-31",
+            "value": 1.2088,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-09-30",
+            "periodZh": "截至 2024-09-30 的季度",
+            "periodEn": "Quarter ended 2024-09-30",
+            "value": 1.3481,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-12-31",
+            "periodZh": "截至 2024-12-31 的季度",
+            "periodEn": "Quarter ended 2024-12-31",
+            "value": 1.4347,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-31",
+            "periodZh": "截至 2025-03-31 的季度",
+            "periodEn": "Quarter ended 2025-03-31",
+            "value": 1.4979,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-30",
+            "periodZh": "截至 2025-09-30 的季度",
+            "periodEn": "Quarter ended 2025-09-30",
+            "value": 1.5814,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-12-31",
+            "periodZh": "截至 2025-12-31 的季度",
+            "periodEn": "Quarter ended 2025-12-31",
+            "value": 1.6856,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-31",
+            "periodZh": "截至 2026-03-31 的季度",
+            "periodEn": "Quarter ended 2026-03-31",
+            "value": 1.8056,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quarterly-net-income",
+        "label": "Quarterly net income / loss",
+        "labelZh": "财季净利润 / 净亏损",
+        "labelEn": "Quarterly net income / loss",
+        "unit": "USD millions",
+        "cadence": "quarterly",
+        "sourceIds": [
+          "cohr-sec-companyfacts"
+        ],
+        "points": [
+          {
+            "period": "2023-12-31",
+            "periodZh": "截至 2023-12-31 的季度",
+            "periodEn": "Quarter ended 2023-12-31",
+            "value": -26.991,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-03-31",
+            "periodZh": "截至 2024-03-31 的季度",
+            "periodEn": "Quarter ended 2024-03-31",
+            "value": -13.187,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-09-30",
+            "periodZh": "截至 2024-09-30 的季度",
+            "periodEn": "Quarter ended 2024-09-30",
+            "value": 25.887,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-12-31",
+            "periodZh": "截至 2024-12-31 的季度",
+            "periodEn": "Quarter ended 2024-12-31",
+            "value": 103.385,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-31",
+            "periodZh": "截至 2025-03-31 的季度",
+            "periodEn": "Quarter ended 2025-03-31",
+            "value": 15.711,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-30",
+            "periodZh": "截至 2025-09-30 的季度",
+            "periodEn": "Quarter ended 2025-09-30",
+            "value": 226.349,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-12-31",
+            "periodZh": "截至 2025-12-31 的季度",
+            "periodEn": "Quarter ended 2025-12-31",
+            "value": 146.717,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-31",
+            "periodZh": "截至 2026-03-31 的季度",
+            "periodEn": "Quarter ended 2026-03-31",
+            "value": 191.402,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quarterly-cash-from-operations",
+        "label": "Quarterly operating cash flow as reported",
+        "labelZh": "财季按披露周期经营现金流",
+        "labelEn": "Quarterly operating cash flow as reported",
+        "unit": "USD millions",
+        "cadence": "quarterly",
+        "sourceIds": [
+          "cohr-sec-companyfacts"
+        ],
+        "note": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
+        "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
+        "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
+        "points": [
+          {
+            "period": "2023-12-31",
+            "periodZh": "截至 2023-12-31 的年初至今",
+            "periodEn": "YTD through 2023-12-31",
+            "value": 265.971,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-03-31",
+            "periodZh": "截至 2024-03-31 的年初至今",
+            "periodEn": "YTD through 2024-03-31",
+            "value": 383.404,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-09-30",
+            "periodZh": "截至 2024-09-30 的季度",
+            "periodEn": "Quarter ended 2024-09-30",
+            "value": 152.98,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-12-31",
+            "periodZh": "截至 2024-12-31 的年初至今",
+            "periodEn": "YTD through 2024-12-31",
+            "value": 340.359,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-31",
+            "periodZh": "截至 2025-03-31 的年初至今",
+            "periodEn": "YTD through 2025-03-31",
+            "value": 503.316,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-30",
+            "periodZh": "截至 2025-09-30 的季度",
+            "periodEn": "Quarter ended 2025-09-30",
+            "value": 45.955,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-12-31",
+            "periodZh": "截至 2025-12-31 的年初至今",
+            "periodEn": "YTD through 2025-12-31",
+            "value": 103.855,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-31",
+            "periodZh": "截至 2026-03-31 的年初至今",
+            "periodEn": "YTD through 2026-03-31",
+            "value": 10.058,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
         "id": "annual-revenue",
         "label": "Annual revenue",
         "labelZh": "年度收入",
         "labelEn": "Annual revenue",
         "unit": "USD billions",
         "cadence": "annual",
-        "note": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "noteZh": "使用 SEC companyfacts 年度序列；分部构成另行复核。",
-        "noteEn": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
         "sourceIds": [
           "cohr-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "FY2023",
-            "periodZh": "2023 财年",
-            "periodEn": "FY2023",
-            "value": 5.16,
+            "period": "2021-06-30",
+            "periodZh": "截至 2021-06-30 的财年",
+            "periodEn": "Fiscal year ended 2021-06-30",
+            "value": 3.1059,
             "sourceIds": [
               "cohr-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "2024 财年",
-            "periodEn": "FY2024",
-            "value": 4.708,
+            "period": "2022-06-30",
+            "periodZh": "截至 2022-06-30 的财年",
+            "periodEn": "Fiscal year ended 2022-06-30",
+            "value": 3.3166,
             "sourceIds": [
               "cohr-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "2025 财年",
-            "periodEn": "FY2025",
-            "value": 5.81,
+            "period": "2023-06-30",
+            "periodZh": "截至 2023-06-30 的财年",
+            "periodEn": "Fiscal year ended 2023-06-30",
+            "value": 5.1601,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-06-30",
+            "periodZh": "截至 2024-06-30 的财年",
+            "periodEn": "Fiscal year ended 2024-06-30",
+            "value": 4.7077,
+            "sourceIds": [
+              "cohr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-06-30",
+            "periodZh": "截至 2025-06-30 的财年",
+            "periodEn": "Fiscal year ended 2025-06-30",
+            "value": 5.8101,
             "sourceIds": [
               "cohr-sec-companyfacts"
             ]
@@ -711,81 +981,53 @@
         "label": "Annual net income / loss",
         "labelZh": "年度净利润 / 净亏损",
         "labelEn": "Annual net income / loss",
-        "unit": "USD billions",
+        "unit": "USD millions",
         "cadence": "annual",
-        "note": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "noteZh": "使用 SEC companyfacts 年度序列；分部构成另行复核。",
-        "noteEn": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
         "sourceIds": [
           "cohr-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "FY2023",
-            "periodZh": "2023 财年",
-            "periodEn": "FY2023",
-            "value": -0.259,
+            "period": "2021-06-30",
+            "periodZh": "截至 2021-06-30 的财年",
+            "periodEn": "Fiscal year ended 2021-06-30",
+            "value": 297.552,
             "sourceIds": [
               "cohr-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "2024 财年",
-            "periodEn": "FY2024",
-            "value": -0.156,
+            "period": "2022-06-30",
+            "periodZh": "截至 2022-06-30 的财年",
+            "periodEn": "Fiscal year ended 2022-06-30",
+            "value": 234.759,
             "sourceIds": [
               "cohr-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "2025 财年",
-            "periodEn": "FY2025",
-            "value": 0.049,
-            "sourceIds": [
-              "cohr-sec-companyfacts"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "annual-assets",
-        "label": "Annual total assets",
-        "labelZh": "年度总资产",
-        "labelEn": "Annual total assets",
-        "unit": "USD billions",
-        "cadence": "annual",
-        "note": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "noteZh": "使用 SEC companyfacts 年度序列；分部构成另行复核。",
-        "noteEn": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "sourceIds": [
-          "cohr-sec-companyfacts"
-        ],
-        "points": [
-          {
-            "period": "FY2023",
-            "periodZh": "2023 财年",
-            "periodEn": "FY2023",
-            "value": 13.711,
+            "period": "2023-06-30",
+            "periodZh": "截至 2023-06-30 的财年",
+            "periodEn": "Fiscal year ended 2023-06-30",
+            "value": -259.458,
             "sourceIds": [
               "cohr-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "2024 财年",
-            "periodEn": "FY2024",
-            "value": 14.489,
+            "period": "2024-06-30",
+            "periodZh": "截至 2024-06-30 的财年",
+            "periodEn": "Fiscal year ended 2024-06-30",
+            "value": -156.154,
             "sourceIds": [
               "cohr-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "2025 财年",
-            "periodEn": "FY2025",
-            "value": 14.911,
+            "period": "2025-06-30",
+            "periodZh": "截至 2025-06-30 的财年",
+            "periodEn": "Fiscal year ended 2025-06-30",
+            "value": 49.364,
             "sourceIds": [
               "cohr-sec-companyfacts"
             ]
@@ -874,6 +1116,24 @@
   "news": [
     {
       "date": "2026-05-06",
+      "title": "Latest SEC filing: 8-K",
+      "titleZh": "最新 SEC 文件：8-K",
+      "titleEn": "Latest SEC filing: 8-K",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 8-K filed on 2026-05-06; report date 2026-05-06.",
+      "summaryZh": "SEC submissions 显示公司于 2026-05-06 提交 8-K；报告期为 2026-05-06。",
+      "summaryEn": "SEC submissions show a 8-K filed on 2026-05-06; report date 2026-05-06.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "cohr-sec-submissions"
+      ]
+    },
+    {
+      "date": "2026-05-06",
       "title": "Recent SEC filing: 8-K",
       "titleZh": "最新 SEC 文件：8-K",
       "titleEn": "Recent SEC filing: 8-K",
@@ -933,6 +1193,48 @@
       "reportDate": "2026-02-04",
       "title": "8-K filed 2026-02-04",
       "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526037556/d101115d8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2025-12-16",
+      "reportDate": "2025-12-16",
+      "title": "8-K filed 2025-12-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031825000024/iivi-20251216.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2025-11-21",
+      "reportDate": "2025-11-20",
+      "title": "8-K filed 2025-11-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312525290249/d86807d8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2025-11-17",
+      "reportDate": "2025-11-13",
+      "title": "8-K filed 2025-11-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312525284011/d946815d8k.htm"
+    },
+    {
+      "form": "10-Q",
+      "filedAt": "2025-11-05",
+      "reportDate": "2025-09-30",
+      "title": "10-Q filed 2025-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031825000019/iivi-20250930.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2025-11-05",
+      "reportDate": "2025-11-05",
+      "title": "8-K filed 2025-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312525266951/d27982d8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2025-09-26",
+      "reportDate": "2025-09-26",
+      "title": "8-K filed 2025-09-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312525220656/d854664d8k.htm"
     }
   ],
   "sources": [
@@ -951,12 +1253,12 @@
     },
     {
       "id": "cohr-sec-submissions",
-      "title": "COHR SEC submissions",
-      "titleZh": "COHR SEC submissions 数据",
-      "titleEn": "COHR SEC submissions",
+      "title": "Coherent / Coherent 光电 SEC submissions data",
+      "titleZh": "Coherent / Coherent 光电 SEC submissions 数据",
+      "titleEn": "Coherent / Coherent 光电 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0000820318.json",
-      "accessedAt": "2026-06-14",
+      "accessedAt": "2026-07-29",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -964,12 +1266,12 @@
     },
     {
       "id": "cohr-sec-companyfacts",
-      "title": "COHR SEC companyfacts XBRL data",
-      "titleZh": "COHR SEC companyfacts XBRL 数据",
-      "titleEn": "COHR SEC companyfacts XBRL data",
+      "title": "Coherent / Coherent 光电 SEC Companyfacts XBRL data",
+      "titleZh": "Coherent / Coherent 光电 SEC Companyfacts XBRL 数据",
+      "titleEn": "Coherent / Coherent 光电 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000820318.json",
-      "accessedAt": "2026-06-14",
+      "accessedAt": "2026-07-29",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",

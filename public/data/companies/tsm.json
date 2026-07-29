@@ -18,7 +18,7 @@
     "先进封装"
   ],
   "homepage": "https://www.tsmc.com/english",
-  "lastUpdated": "2026-07-01T20:25:42.544814Z",
+  "lastUpdated": "2026-07-29T10:11:46.703198Z",
   "summary": "台积电是全球领先的纯晶圆代工厂，处于 NVIDIA AI GPU/加速器制造链的核心上游，关键变量包括先进制程、CoWoS/先进封装产能和高端客户资本开支。 / TSMC is a leading pure-play foundry and a core upstream manufacturing node for NVIDIA AI GPUs and accelerators, with advanced nodes, CoWoS packaging capacity, and high-end customer capex as key variables.",
   "summaryZh": "台积电是全球领先的纯晶圆代工厂，处于 NVIDIA AI GPU/加速器制造链的核心上游，关键变量包括先进制程、CoWoS/先进封装产能和高端客户资本开支。",
   "summaryEn": "TSMC is a leading pure-play foundry and a core upstream manufacturing node for NVIDIA AI GPUs and accelerators, with advanced nodes, CoWoS packaging capacity, and high-end customer capex as key variables.",
@@ -522,35 +522,32 @@
     ]
   },
   "financials": {
-    "latestPeriod": "Latest SEC companyfacts candidates; annual baseline from the latest audited filing.",
-    "latestPeriodZh": "使用 SEC companyfacts 中的最新可核对候选；年度基准来自最近审计年报。",
-    "latestPeriodEn": "Latest SEC companyfacts candidates; annual baseline from the latest audited filing.",
+    "latestPeriod": "FY2024 baseline",
+    "latestPeriodZh": "FY2024 baseline；使用 SEC companyfacts 可核验候选",
+    "latestPeriodEn": "FY2024 baseline; SEC companyfacts-backed candidates",
     "highlights": [
       {
         "label": "FY2024 revenue",
         "labelZh": "2024 财年 收入",
         "labelEn": "FY2024 revenue",
-        "value": 2894.308,
-        "unit": "TWD billions",
-        "period": "Year ended 2024-12-31",
-        "periodZh": "截至 2024-12-31 的年度",
-        "periodEn": "Year ended 2024-12-31",
+        "value": 2.8943,
+        "unit": "TWD trillions",
+        "period": "FY2024",
+        "periodZh": "2024 财年",
+        "periodEn": "FY2024",
         "sourceIds": [
           "tsm-sec-companyfacts"
-        ],
-        "change": "+33.9% vs prior comparable period",
-        "changeZh": "较上一可比期间 +33.9%",
-        "changeEn": "+33.9% vs prior comparable period"
+        ]
       },
       {
         "label": "FY2024 net income / loss",
         "labelZh": "2024 财年 净利润 / 净亏损",
         "labelEn": "FY2024 net income / loss",
-        "value": 1158.38,
-        "unit": "TWD billions",
-        "period": "Year ended 2024-12-31",
-        "periodZh": "截至 2024-12-31 的年度",
-        "periodEn": "Year ended 2024-12-31",
+        "value": 1.1584,
+        "unit": "TWD trillions",
+        "period": "FY2024",
+        "periodZh": "2024 财年",
+        "periodEn": "FY2024",
         "sourceIds": [
           "tsm-sec-companyfacts"
         ]
@@ -559,11 +556,11 @@
         "label": "FY2024 total assets",
         "labelZh": "2024 财年 总资产",
         "labelEn": "FY2024 total assets",
-        "value": 6691.765,
-        "unit": "TWD billions",
-        "period": "Year ended 2024-12-31",
-        "periodZh": "截至 2024-12-31 的年度",
-        "periodEn": "Year ended 2024-12-31",
+        "value": 6.6918,
+        "unit": "TWD trillions",
+        "period": "FY2024",
+        "periodZh": "2024 财年",
+        "periodEn": "FY2024",
         "sourceIds": [
           "tsm-sec-companyfacts"
         ]
@@ -572,11 +569,11 @@
         "label": "FY2024 operating cash flow",
         "labelZh": "2024 财年 经营现金流",
         "labelEn": "FY2024 operating cash flow",
-        "value": 1826.177,
-        "unit": "TWD billions",
-        "period": "Year ended 2024-12-31",
-        "periodZh": "截至 2024-12-31 的年度",
-        "periodEn": "Year ended 2024-12-31",
+        "value": 1.8262,
+        "unit": "TWD trillions",
+        "period": "FY2024",
+        "periodZh": "2024 财年",
+        "periodEn": "FY2024",
         "sourceIds": [
           "tsm-sec-companyfacts"
         ]
@@ -607,29 +604,53 @@
         "label": "Annual revenue",
         "labelZh": "年度收入",
         "labelEn": "Annual revenue",
-        "unit": "TWD billions",
+        "unit": "TWD trillions",
         "cadence": "annual",
-        "note": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "noteZh": "使用 SEC companyfacts 年度序列；分部构成另行复核。",
-        "noteEn": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
         "sourceIds": [
           "tsm-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "FY2023",
-            "periodZh": "2023 财年",
-            "periodEn": "FY2023",
-            "value": 2161.736,
+            "period": "2020-12-31",
+            "periodZh": "截至 2020-12-31 的财年",
+            "periodEn": "Fiscal year ended 2020-12-31",
+            "value": 1.3393,
             "sourceIds": [
               "tsm-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "2024 财年",
-            "periodEn": "FY2024",
-            "value": 2894.308,
+            "period": "2021-12-31",
+            "periodZh": "截至 2021-12-31 的财年",
+            "periodEn": "Fiscal year ended 2021-12-31",
+            "value": 1.5874,
+            "sourceIds": [
+              "tsm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2022-12-31",
+            "periodZh": "截至 2022-12-31 的财年",
+            "periodEn": "Fiscal year ended 2022-12-31",
+            "value": 2.2639,
+            "sourceIds": [
+              "tsm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2023-12-31",
+            "periodZh": "截至 2023-12-31 的财年",
+            "periodEn": "Fiscal year ended 2023-12-31",
+            "value": 2.1617,
+            "sourceIds": [
+              "tsm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-12-31",
+            "periodZh": "截至 2024-12-31 的财年",
+            "periodEn": "Fiscal year ended 2024-12-31",
+            "value": 2.8943,
             "sourceIds": [
               "tsm-sec-companyfacts"
             ]
@@ -641,63 +662,53 @@
         "label": "Annual net income / loss",
         "labelZh": "年度净利润 / 净亏损",
         "labelEn": "Annual net income / loss",
-        "unit": "TWD billions",
+        "unit": "TWD trillions",
         "cadence": "annual",
-        "note": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "noteZh": "使用 SEC companyfacts 年度序列；分部构成另行复核。",
-        "noteEn": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
         "sourceIds": [
           "tsm-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "FY2023",
-            "periodZh": "2023 财年",
-            "periodEn": "FY2023",
+            "period": "2020-12-31",
+            "periodZh": "截至 2020-12-31 的财年",
+            "periodEn": "Fiscal year ended 2020-12-31",
+            "value": 510.744,
+            "sourceIds": [
+              "tsm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2021-12-31",
+            "periodZh": "截至 2021-12-31 的财年",
+            "periodEn": "Fiscal year ended 2021-12-31",
+            "value": 592.3592,
+            "sourceIds": [
+              "tsm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2022-12-31",
+            "periodZh": "截至 2022-12-31 的财年",
+            "periodEn": "Fiscal year ended 2022-12-31",
+            "value": 992.9234,
+            "sourceIds": [
+              "tsm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2023-12-31",
+            "periodZh": "截至 2023-12-31 的财年",
+            "periodEn": "Fiscal year ended 2023-12-31",
             "value": 851.74,
             "sourceIds": [
               "tsm-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "2024 财年",
-            "periodEn": "FY2024",
-            "value": 1158.38,
-            "sourceIds": [
-              "tsm-sec-companyfacts"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "annual-assets",
-        "label": "Annual total assets",
-        "labelZh": "年度总资产",
-        "labelEn": "Annual total assets",
-        "unit": "TWD billions",
-        "cadence": "annual",
-        "note": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "noteZh": "使用 SEC companyfacts 年度序列；分部构成另行复核。",
-        "noteEn": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "sourceIds": [
-          "tsm-sec-companyfacts"
-        ],
-        "points": [
-          {
-            "period": "FY2023",
-            "periodZh": "2023 财年",
-            "periodEn": "FY2023",
-            "value": 5532.197,
-            "sourceIds": [
-              "tsm-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "FY2024",
-            "periodZh": "2024 财年",
-            "periodEn": "FY2024",
-            "value": 6691.765,
+            "period": "2024-12-31",
+            "periodZh": "截至 2024-12-31 的财年",
+            "periodEn": "Fiscal year ended 2024-12-31",
+            "value": 1.1584,
             "sourceIds": [
               "tsm-sec-companyfacts"
             ]
@@ -760,6 +771,78 @@
   },
   "news": [
     {
+      "date": "2026-07-24",
+      "title": "Latest SEC filing: 6-K",
+      "titleZh": "最新 SEC 文件：6-K",
+      "titleEn": "Latest SEC filing: 6-K",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 6-K filed on 2026-07-24; report date 2026-06-30.",
+      "summaryZh": "SEC submissions 显示公司于 2026-07-24 提交 6-K；报告期为 2026-06-30。",
+      "summaryEn": "SEC submissions show a 6-K filed on 2026-07-24; report date 2026-06-30.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "tsm-sec-submissions"
+      ]
+    },
+    {
+      "date": "2026-07-16",
+      "title": "TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. - Barron's",
+      "titleZh": "外部事件线索：TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. - Barron's",
+      "titleEn": "TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. - Barron's",
+      "category": "Customer / competition",
+      "categoryZh": "客户/竞争格局",
+      "categoryEn": "Customer / competition",
+      "summary": "TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. &nbsp;&nbsp; Barron's",
+      "summaryZh": "自动发现的外部事件线索：TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. - Barron's。匹配词：threat。需要用原始报道、公司公告或监管文件复核。",
+      "summaryEn": "TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. &nbsp;&nbsp; Barron's",
+      "impact": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
+      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
+      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
+      "sourceIds": [
+        "event-tsm-22e56911b6"
+      ]
+    },
+    {
+      "date": "2026-07-14",
+      "title": "TSMC seen riding AI boom to fifth straight quarter of record profit - Reuters",
+      "titleZh": "外部事件线索：TSMC seen riding AI boom to fifth straight quarter of record profit - Reuters",
+      "titleEn": "TSMC seen riding AI boom to fifth straight quarter of record profit - Reuters",
+      "category": "Earnings / guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "summary": "TSMC seen riding AI boom to fifth straight quarter of record profit &nbsp;&nbsp; Reuters",
+      "summaryZh": "自动发现的外部事件线索：TSMC seen riding AI boom to fifth straight quarter of record profit - Reuters。匹配词：profit。需要用原始报道、公司公告或监管文件复核。",
+      "summaryEn": "TSMC seen riding AI boom to fifth straight quarter of record profit &nbsp;&nbsp; Reuters",
+      "impact": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "sourceIds": [
+        "event-tsm-315d4a7c6b"
+      ]
+    },
+    {
+      "date": "2026-07-13",
+      "title": "TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue - CNBC",
+      "titleZh": "外部事件线索：TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue - CNBC",
+      "titleEn": "TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue - CNBC",
+      "category": "Orders / contracts",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "summary": "TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue &nbsp;&nbsp; CNBC",
+      "summaryZh": "自动发现的外部事件线索：TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue - CNBC。匹配词：contract。需要用原始报道、公司公告或监管文件复核。",
+      "summaryEn": "TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue &nbsp;&nbsp; CNBC",
+      "impact": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "sourceIds": [
+        "event-tsm-5af996705c"
+      ]
+    },
+    {
       "date": "2026-06-10",
       "title": "Recent SEC filing: 6-K",
       "titleZh": "最新 SEC 文件：6-K",
@@ -779,6 +862,34 @@
     }
   ],
   "filings": [
+    {
+      "form": "6-K",
+      "filedAt": "2026-07-24",
+      "reportDate": "2026-06-30",
+      "title": "6-K filed 2026-07-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000459/tsm-monthend6kx20260724.htm"
+    },
+    {
+      "form": "6-K",
+      "filedAt": "2026-07-16",
+      "reportDate": "2026-06-30",
+      "title": "6-K filed 2026-07-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000451/tsm-20260716x6k.htm"
+    },
+    {
+      "form": "6-K",
+      "filedAt": "2026-07-13",
+      "reportDate": "2026-06-30",
+      "title": "6-K filed 2026-07-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000447/tsm-revenue20260713.htm"
+    },
+    {
+      "form": "6-K",
+      "filedAt": "2026-07-02",
+      "reportDate": "2026-07-02",
+      "title": "6-K filed 2026-07-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000381/a20260702changeofaztreasur.htm"
+    },
     {
       "form": "6-K",
       "filedAt": "2026-06-25",
@@ -834,37 +945,51 @@
       "reportDate": "2026-05-12",
       "title": "6-K filed 2026-05-12",
       "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000275/a20260512boardofdirectorsr.htm"
-    },
-    {
-      "form": "6-K",
-      "filedAt": "2026-05-12",
-      "reportDate": "2026-05-12",
-      "title": "6-K filed 2026-05-12",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000274/tsm-boardx20260512.htm"
-    },
-    {
-      "form": "6-K",
-      "filedAt": "2026-05-08",
-      "reportDate": "2026-05-08",
-      "title": "6-K filed 2026-05-08",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000215/sonysemiconductorsolutions.htm"
-    },
-    {
-      "form": "6-K",
-      "filedAt": "2026-05-08",
-      "reportDate": "2026-04-30",
-      "title": "6-K filed 2026-05-08",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000213/tsm-revenue20260508.htm"
-    },
-    {
-      "form": "6-K",
-      "filedAt": "2026-04-24",
-      "reportDate": "2026-03-31",
-      "title": "6-K filed 2026-04-24",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000205/tsm-monthend6kx20260424.htm"
     }
   ],
   "sources": [
+    {
+      "id": "event-tsm-5af996705c",
+      "title": "TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue - CNBC",
+      "titleZh": "外部事件线索：TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue - CNBC",
+      "titleEn": "TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue - CNBC",
+      "publisher": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYkpaR2xMRU44OFdXYWtKVkxDbGpiTmlMVFNQelU2RXBwVXlDVWpEdmlva3lidXJ4MmEzUXNQUzNHV2dtNjJjb1BoRHVKeUFSd1Y3dWY3ZDY4RjRqcjA2VkVqWmpneE1yam5DQklBTUE1M29FRDlLOS0zOE9KLThHQUJ6Tm11dk9HUU1sOVdBN3FsLXPSAZgBQVVfeXFMTXNpeUxkaGhJbkhLZG81S1Bpcmxzc3lMQU1Vb0RUeVFUUk9RY1JfMno2VmVNSUVZZTFUWEhtVzhaTlhQaWM3TU9FT0hEMnVXZUY2TGdZLTZRMGh2VUV1R3VaYmxod1VkOWtuQlFkazMyMTJONHVaRFY2Mmw0WV9teFRfTldWY0hVclhjR2hhV0VZSGZEWTE2S1k?oc=5",
+      "publishedAt": "2026-07-13",
+      "accessedAt": "2026-07-29",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium"
+    },
+    {
+      "id": "event-tsm-315d4a7c6b",
+      "title": "TSMC seen riding AI boom to fifth straight quarter of record profit - Reuters",
+      "titleZh": "外部事件线索：TSMC seen riding AI boom to fifth straight quarter of record profit - Reuters",
+      "titleEn": "TSMC seen riding AI boom to fifth straight quarter of record profit - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXNNZTY0OFNsNFNDUVliQ081ZU9neVBvcHVpSS1FQ21uNFlKZ3lKTTN0R1VnQlRITnRlOU5TemY5bERQUExjcFBwVU5yejVyQWJ0ZjU0aW1UdDdiWXdlRjhsUFNpUy1BcC1BRXhtTnRkWXZ1a19xYXU0MDRoUTdFdWtJUHNIcDI2QUVDaW8zQlByaTRmejV1c1c1eFRqMFBZZGRqc05KVDFaRENCME9FTHFQdnRTc0U?oc=5",
+      "publishedAt": "2026-07-14",
+      "accessedAt": "2026-07-29",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium"
+    },
+    {
+      "id": "event-tsm-22e56911b6",
+      "title": "TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. - Barron's",
+      "titleZh": "外部事件线索：TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. - Barron's",
+      "titleEn": "TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. - Barron's",
+      "publisher": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GTmt4d2xkaWZta21vTENaWXp2akozT0s1VFU0NlNiTm0zajg4VUhkSlJIX19VMEJHa2ZPVS1pbVBHNGg0VzRnUUotaGNvSlRpcFJFNHMxT3pvdjFqbEVaRTlpbnIzSmI2Zjl3RVE5V2ZxT3ZtTUE?oc=5",
+      "publishedAt": "2026-07-16",
+      "accessedAt": "2026-07-29",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium"
+    },
     {
       "id": "tsm-homepage",
       "title": "TSMC / 台积电 company website",
@@ -880,12 +1005,12 @@
     },
     {
       "id": "tsm-sec-submissions",
-      "title": "TSM SEC submissions",
-      "titleZh": "TSM SEC submissions 数据",
-      "titleEn": "TSM SEC submissions",
+      "title": "TSMC / 台积电 SEC submissions data",
+      "titleZh": "TSMC / 台积电 SEC submissions 数据",
+      "titleEn": "TSMC / 台积电 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0001046179.json",
-      "accessedAt": "2026-06-14",
+      "accessedAt": "2026-07-29",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -893,12 +1018,12 @@
     },
     {
       "id": "tsm-sec-companyfacts",
-      "title": "TSM SEC companyfacts XBRL data",
-      "titleZh": "TSM SEC companyfacts XBRL 数据",
-      "titleEn": "TSM SEC companyfacts XBRL data",
+      "title": "TSMC / 台积电 SEC Companyfacts XBRL data",
+      "titleZh": "TSMC / 台积电 SEC Companyfacts XBRL 数据",
+      "titleEn": "TSMC / 台积电 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001046179.json",
-      "accessedAt": "2026-06-14",
+      "accessedAt": "2026-07-29",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",

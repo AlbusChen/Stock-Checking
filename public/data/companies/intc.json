@@ -17,7 +17,7 @@
     "Edge AI"
   ],
   "homepage": "https://www.intel.com/",
-  "lastUpdated": "2026-07-01T20:26:32.268097Z",
+  "lastUpdated": "2026-07-29T10:08:28.691482Z",
   "summary": "CPU 业务提供现金流，Intel Foundry 与先进制程/封装决定中长期弹性，当前重点是供给、良率和外部客户。",
   "updateCadence": {
     "最新动态": "12 小时",
@@ -1777,71 +1777,59 @@
     ]
   },
   "financials": {
-    "latestPeriod": "Q1 2026 / FY2025 baseline",
+    "latestPeriod": "Q2 FY2026 / FY2025 baseline",
     "highlights": [
       {
-        "label": "Q1 2026 revenue",
-        "value": 13.6,
+        "label": "Q2 FY2026 revenue",
+        "labelZh": "2026 财年第 2 财季 收入",
+        "labelEn": "Q2 FY2026 revenue",
+        "value": 16.128,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-03-28",
-        "change": "up 7% YoY",
+        "period": "Quarter ended 2026-06-27",
+        "periodZh": "截至 2026-06-27 的季度",
+        "periodEn": "Q2 FY2026",
         "sourceIds": [
-          "intc-q1-2026"
-        ],
-        "labelZh": "2026 年第一季度收入",
-        "labelEn": "Q1 2026 revenue",
-        "periodZh": "截至 2026-03-28 的季度",
-        "periodEn": "Quarter ended 2026-03-28",
-        "changeZh": "同比增长 7%",
-        "changeEn": "up 7% YoY"
+          "intc-sec-companyfacts"
+        ]
       },
       {
-        "label": "Q1 2026 non-GAAP EPS",
-        "value": 0.29,
-        "unit": "USD",
-        "period": "Quarter ended 2026-03-28",
-        "change": "up 123% YoY",
-        "sourceIds": [
-          "intc-q1-2026"
-        ],
-        "labelZh": "2026 年第一季度 non-GAAP EPS",
-        "labelEn": "Q1 2026 non-GAAP EPS",
-        "periodZh": "截至 2026-03-28 的季度",
-        "periodEn": "Quarter ended 2026-03-28",
-        "changeZh": "同比增长 123%",
-        "changeEn": "up 123% YoY"
-      },
-      {
-        "label": "FY2025 revenue",
-        "value": 52.9,
+        "label": "Q2 FY2026 net income / loss",
+        "labelZh": "2026 财年第 2 财季 净利润 / 净亏损",
+        "labelEn": "Q2 FY2026 net income / loss",
+        "value": -11.033,
         "unit": "USD billions",
-        "period": "FY2025",
-        "change": "flat YoY",
+        "period": "Quarter ended 2026-06-27",
+        "periodZh": "截至 2026-06-27 的季度",
+        "periodEn": "Q2 FY2026",
         "sourceIds": [
-          "intc-fy2025-results"
-        ],
-        "labelZh": "2025 财年收入",
-        "labelEn": "FY2025 revenue",
-        "periodZh": "2025 财年",
-        "periodEn": "FY2025",
-        "changeZh": "同比基本持平",
-        "changeEn": "flat YoY"
+          "intc-sec-companyfacts"
+        ]
       },
       {
-        "label": "Q1 2026 GAAP gross margin",
-        "value": 39.4,
-        "unit": "percent",
-        "period": "Quarter ended 2026-03-28",
-        "change": "up 2.5 ppts YoY",
+        "label": "Q2 FY2026 total assets",
+        "labelZh": "2026 财年第 2 财季 总资产",
+        "labelEn": "Q2 FY2026 total assets",
+        "value": 202.439,
+        "unit": "USD billions",
+        "period": "Quarter ended 2026-06-27",
+        "periodZh": "截至 2026-06-27 的季度",
+        "periodEn": "Q2 FY2026",
         "sourceIds": [
-          "intc-q1-2026"
-        ],
-        "labelZh": "2026 年第一季度 GAAP 毛利率",
-        "labelEn": "Q1 2026 GAAP gross margin",
-        "periodZh": "截至 2026-03-28 的季度",
-        "periodEn": "Quarter ended 2026-03-28",
-        "changeZh": "同比提升 2.5 个百分点",
-        "changeEn": "up 2.5 ppts YoY"
+          "intc-sec-companyfacts"
+        ]
+      },
+      {
+        "label": "Q2 FY2026 YTD operating cash flow",
+        "labelZh": "2026 财年第 2 财季 年初至今经营现金流",
+        "labelEn": "Q2 FY2026 YTD operating cash flow",
+        "value": 8.102,
+        "unit": "USD billions",
+        "period": "YTD through 2026-06-27",
+        "periodZh": "截至 2026-06-27 的年初至今",
+        "periodEn": "YTD through 2026-06-27",
+        "sourceIds": [
+          "intc-sec-companyfacts"
+        ]
       }
     ],
     "revenueMix": [
@@ -1897,133 +1885,263 @@
         "noteEn": "Includes intersegment transactions and is not additive to net revenue."
       }
     ],
-    "latestPeriodZh": "2026 年第一季度 / 2025 财年基准",
-    "latestPeriodEn": "Q1 2026 / FY2025 baseline",
+    "latestPeriodZh": "Q2 FY2026 / FY2025 baseline；使用 SEC companyfacts 可核验候选",
+    "latestPeriodEn": "Q2 FY2026 / FY2025 baseline; SEC companyfacts-backed candidates",
     "trends": [
       {
         "id": "quarterly-revenue",
         "label": "Quarterly revenue",
-        "labelZh": "季度收入",
+        "labelZh": "财季收入",
         "labelEn": "Quarterly revenue",
         "unit": "USD billions",
         "cadence": "quarterly",
-        "note": "Q4 values are derived from full-year revenue minus the first three reported quarters.",
-        "noteZh": "第四季度数值由全年收入减前三个已披露季度推得。",
-        "noteEn": "Q4 values are derived from full-year revenue minus the first three reported quarters.",
         "sourceIds": [
-          "intc-sec-companyfacts",
-          "intc-q1-2026",
-          "intc-fy2025-results",
-          "intc-10k-2025"
+          "intc-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "Q4 2024",
-            "periodZh": "24年Q4",
-            "periodEn": "Q4 2024",
-            "value": 14.26,
+            "period": "2024-03-30",
+            "periodZh": "截至 2024-03-30 的季度",
+            "periodEn": "Quarter ended 2024-03-30",
+            "value": 12.724,
             "sourceIds": [
-              "intc-10k-2025"
+              "intc-sec-companyfacts"
             ]
           },
           {
-            "period": "Q1 2025",
-            "periodZh": "25年Q1",
-            "periodEn": "Q1 2025",
-            "value": 12.667
-          },
-          {
-            "period": "Q2 2025",
-            "periodZh": "25年Q2",
-            "periodEn": "Q2 2025",
-            "value": 12.859
-          },
-          {
-            "period": "Q3 2025",
-            "periodZh": "25年Q3",
-            "periodEn": "Q3 2025",
-            "value": 13.653
-          },
-          {
-            "period": "Q4 2025",
-            "periodZh": "25年Q4",
-            "periodEn": "Q4 2025",
-            "value": 13.674,
+            "period": "2024-06-29",
+            "periodZh": "截至 2024-06-29 的季度",
+            "periodEn": "Quarter ended 2024-06-29",
+            "value": 12.833,
             "sourceIds": [
-              "intc-fy2025-results"
+              "intc-sec-companyfacts"
             ]
           },
           {
-            "period": "Q1 2026",
-            "periodZh": "26年Q1",
-            "periodEn": "Q1 2026",
+            "period": "2024-09-28",
+            "periodZh": "截至 2024-09-28 的季度",
+            "periodEn": "Quarter ended 2024-09-28",
+            "value": 13.284,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-29",
+            "periodZh": "截至 2025-03-29 的季度",
+            "periodEn": "Quarter ended 2025-03-29",
+            "value": 12.667,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-06-28",
+            "periodZh": "截至 2025-06-28 的季度",
+            "periodEn": "Quarter ended 2025-06-28",
+            "value": 12.859,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-27",
+            "periodZh": "截至 2025-09-27 的季度",
+            "periodEn": "Quarter ended 2025-09-27",
+            "value": 13.653,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-28",
+            "periodZh": "截至 2026-03-28 的季度",
+            "periodEn": "Quarter ended 2026-03-28",
             "value": 13.577,
             "sourceIds": [
-              "intc-q1-2026"
+              "intc-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-06-27",
+            "periodZh": "截至 2026-06-27 的季度",
+            "periodEn": "Quarter ended 2026-06-27",
+            "value": 16.128,
+            "sourceIds": [
+              "intc-sec-companyfacts"
             ]
           }
         ]
       },
       {
-        "id": "quarterly-gaap-gross-margin",
-        "label": "Quarterly GAAP gross margin",
-        "labelZh": "季度 GAAP 毛利率",
-        "labelEn": "Quarterly GAAP gross margin",
-        "unit": "percent",
+        "id": "quarterly-net-income",
+        "label": "Quarterly net income / loss",
+        "labelZh": "财季净利润 / 净亏损",
+        "labelEn": "Quarterly net income / loss",
+        "unit": "USD billions",
         "cadence": "quarterly",
-        "note": "Gross margin is gross profit divided by revenue.",
-        "noteZh": "毛利率按毛利除以收入计算。",
-        "noteEn": "Gross margin is gross profit divided by revenue.",
         "sourceIds": [
-          "intc-sec-companyfacts",
-          "intc-q1-2026",
-          "intc-fy2025-results",
-          "intc-10k-2025"
+          "intc-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "Q4 2024",
-            "periodZh": "24年Q4",
-            "periodEn": "Q4 2024",
-            "value": 39.16,
+            "period": "2024-03-30",
+            "periodZh": "截至 2024-03-30 的季度",
+            "periodEn": "Quarter ended 2024-03-30",
+            "value": -381.0,
             "sourceIds": [
-              "intc-10k-2025"
+              "intc-sec-companyfacts"
             ]
           },
           {
-            "period": "Q1 2025",
-            "periodZh": "25年Q1",
-            "periodEn": "Q1 2025",
-            "value": 36.88
-          },
-          {
-            "period": "Q2 2025",
-            "periodZh": "25年Q2",
-            "periodEn": "Q2 2025",
-            "value": 27.55
-          },
-          {
-            "period": "Q3 2025",
-            "periodZh": "25年Q3",
-            "periodEn": "Q3 2025",
-            "value": 38.22
-          },
-          {
-            "period": "Q4 2025",
-            "periodZh": "25年Q4",
-            "periodEn": "Q4 2025",
-            "value": 36.15,
+            "period": "2024-06-29",
+            "periodZh": "截至 2024-06-29 的季度",
+            "periodEn": "Quarter ended 2024-06-29",
+            "value": -1.61,
             "sourceIds": [
-              "intc-fy2025-results"
+              "intc-sec-companyfacts"
             ]
           },
           {
-            "period": "Q1 2026",
-            "periodZh": "26年Q1",
-            "periodEn": "Q1 2026",
-            "value": 39.38,
+            "period": "2024-09-28",
+            "periodZh": "截至 2024-09-28 的季度",
+            "periodEn": "Quarter ended 2024-09-28",
+            "value": -16.639,
             "sourceIds": [
-              "intc-q1-2026"
+              "intc-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-29",
+            "periodZh": "截至 2025-03-29 的季度",
+            "periodEn": "Quarter ended 2025-03-29",
+            "value": -821.0,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-06-28",
+            "periodZh": "截至 2025-06-28 的季度",
+            "periodEn": "Quarter ended 2025-06-28",
+            "value": -2.918,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-27",
+            "periodZh": "截至 2025-09-27 的季度",
+            "periodEn": "Quarter ended 2025-09-27",
+            "value": 4.063,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-28",
+            "periodZh": "截至 2026-03-28 的季度",
+            "periodEn": "Quarter ended 2026-03-28",
+            "value": -3.728,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-06-27",
+            "periodZh": "截至 2026-06-27 的季度",
+            "periodEn": "Quarter ended 2026-06-27",
+            "value": -11.033,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quarterly-cash-from-operations",
+        "label": "Quarterly operating cash flow as reported",
+        "labelZh": "财季按披露周期经营现金流",
+        "labelEn": "Quarterly operating cash flow as reported",
+        "unit": "USD billions",
+        "cadence": "quarterly",
+        "sourceIds": [
+          "intc-sec-companyfacts"
+        ],
+        "note": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
+        "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
+        "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
+        "points": [
+          {
+            "period": "2024-03-30",
+            "periodZh": "截至 2024-03-30 的季度",
+            "periodEn": "Quarter ended 2024-03-30",
+            "value": -1.223,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-06-29",
+            "periodZh": "截至 2024-06-29 的年初至今",
+            "periodEn": "YTD through 2024-06-29",
+            "value": 1.069,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-09-28",
+            "periodZh": "截至 2024-09-28 的年初至今",
+            "periodEn": "YTD through 2024-09-28",
+            "value": 5.123,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-29",
+            "periodZh": "截至 2025-03-29 的季度",
+            "periodEn": "Quarter ended 2025-03-29",
+            "value": 813.0,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-06-28",
+            "periodZh": "截至 2025-06-28 的年初至今",
+            "periodEn": "YTD through 2025-06-28",
+            "value": 2.863,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-27",
+            "periodZh": "截至 2025-09-27 的年初至今",
+            "periodEn": "YTD through 2025-09-27",
+            "value": 5.409,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-28",
+            "periodZh": "截至 2026-03-28 的季度",
+            "periodEn": "Quarter ended 2026-03-28",
+            "value": 1.096,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-06-27",
+            "periodZh": "截至 2026-06-27 的年初至今",
+            "periodEn": "YTD through 2026-06-27",
+            "value": 8.102,
+            "sourceIds": [
+              "intc-sec-companyfacts"
             ]
           }
         ]
@@ -2035,45 +2153,111 @@
         "labelEn": "Annual revenue",
         "unit": "USD billions",
         "cadence": "annual",
-        "note": "Annual revenue in USD billions.",
-        "noteZh": "年度收入，单位为十亿美元。",
-        "noteEn": "Annual revenue in USD billions.",
         "sourceIds": [
-          "intc-sec-companyfacts",
-          "intc-10k-2025"
+          "intc-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "FY2021",
-            "periodZh": "21财年",
-            "periodEn": "FY2021",
-            "value": 79.024
+            "period": "2021-12-25",
+            "periodZh": "截至 2021-12-25 的财年",
+            "periodEn": "Fiscal year ended 2021-12-25",
+            "value": 79.024,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
           },
           {
-            "period": "FY2022",
-            "periodZh": "22财年",
-            "periodEn": "FY2022",
-            "value": 63.054
+            "period": "2022-12-31",
+            "periodZh": "截至 2022-12-31 的财年",
+            "periodEn": "Fiscal year ended 2022-12-31",
+            "value": 63.054,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
           },
           {
-            "period": "FY2023",
-            "periodZh": "23财年",
-            "periodEn": "FY2023",
-            "value": 54.228
+            "period": "2023-12-30",
+            "periodZh": "截至 2023-12-30 的财年",
+            "periodEn": "Fiscal year ended 2023-12-30",
+            "value": 54.228,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "24财年",
-            "periodEn": "FY2024",
-            "value": 53.101
+            "period": "2024-12-28",
+            "periodZh": "截至 2024-12-28 的财年",
+            "periodEn": "Fiscal year ended 2024-12-28",
+            "value": 53.101,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "25财年",
-            "periodEn": "FY2025",
+            "period": "2025-12-27",
+            "periodZh": "截至 2025-12-27 的财年",
+            "periodEn": "Fiscal year ended 2025-12-27",
             "value": 52.853,
             "sourceIds": [
-              "intc-10k-2025"
+              "intc-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "annual-net-income",
+        "label": "Annual net income / loss",
+        "labelZh": "年度净利润 / 净亏损",
+        "labelEn": "Annual net income / loss",
+        "unit": "USD millions",
+        "cadence": "annual",
+        "sourceIds": [
+          "intc-sec-companyfacts"
+        ],
+        "points": [
+          {
+            "period": "2021-12-25",
+            "periodZh": "截至 2021-12-25 的财年",
+            "periodEn": "Fiscal year ended 2021-12-25",
+            "value": 19.868,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2022-12-31",
+            "periodZh": "截至 2022-12-31 的财年",
+            "periodEn": "Fiscal year ended 2022-12-31",
+            "value": 8.014,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2023-12-30",
+            "periodZh": "截至 2023-12-30 的财年",
+            "periodEn": "Fiscal year ended 2023-12-30",
+            "value": 1.689,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-12-28",
+            "periodZh": "截至 2024-12-28 的财年",
+            "periodEn": "Fiscal year ended 2024-12-28",
+            "value": -18.756,
+            "sourceIds": [
+              "intc-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-12-27",
+            "periodZh": "截至 2025-12-27 的财年",
+            "periodEn": "Fiscal year ended 2025-12-27",
+            "value": -267.0,
+            "sourceIds": [
+              "intc-sec-companyfacts"
             ]
           }
         ]
@@ -2216,6 +2400,78 @@
     ]
   },
   "news": [
+    {
+      "date": "2026-07-28",
+      "title": "Intel Completes RAMP-C Program, Accelerating Momentum for Secure Enclave",
+      "category": "News",
+      "summary": "What&#8217;s New: Intel Foundry has completed the Rapid Assured Microelectronics Prototypes - Commercial (RAMP-C) program. Launched in September 2021, the program supported development of domestic, leading-edge CMOS technology and manufacturing in the United S",
+      "impact": "自动抓取条目，需要人工复核业务影响。",
+      "titleZh": "自动抓取新闻：Intel Completes RAMP-C Program, Accelerating Momentum for Secure Enclave",
+      "titleEn": "Intel Completes RAMP-C Program, Accelerating Momentum for Secure Enclave",
+      "categoryZh": "新闻",
+      "categoryEn": "News",
+      "summaryZh": "自动抓取摘要，需人工翻译与复核。",
+      "summaryEn": "What&#8217;s New: Intel Foundry has completed the Rapid Assured Microelectronics Prototypes - Commercial (RAMP-C) program. Launched in September 2021, the program supported development of domestic, leading-edge CMOS technology and manufacturing in the United S",
+      "impactZh": "自动抓取条目，需要人工复核业务影响。",
+      "impactEn": "Automatically fetched item; business impact requires manual review.",
+      "sourceIds": [
+        "rss-intc-intel-completes-ramp-c-program-accelerating-moment"
+      ]
+    },
+    {
+      "date": "2026-07-24",
+      "title": "Latest SEC filing: 10-Q",
+      "titleZh": "最新 SEC 文件：10-Q",
+      "titleEn": "Latest SEC filing: 10-Q",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 10-Q filed on 2026-07-24; report date 2026-06-27.",
+      "summaryZh": "SEC submissions 显示公司于 2026-07-24 提交 10-Q；报告期为 2026-06-27。",
+      "summaryEn": "SEC submissions show a 10-Q filed on 2026-07-24; report date 2026-06-27.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "intc-sec-submissions"
+      ]
+    },
+    {
+      "date": "2026-07-24",
+      "title": "Intel and Lens Technology Collaborate to Enable Advanced Semiconductor Packaging for the AI Era",
+      "category": "News",
+      "summary": "SANTA CLARA, Calif. &#38; CHANGSHA, China &#8212; Intel Corporation and Lens Technology today announced a strategic collaboration focused on enabling new technologies for advanced semiconductor packaging. Through this work, the companies intend to explore oppo",
+      "impact": "自动抓取条目，需要人工复核业务影响。",
+      "titleZh": "自动抓取新闻：Intel and Lens Technology Collaborate to Enable Advanced Semiconductor Packaging for the AI Era",
+      "titleEn": "Intel and Lens Technology Collaborate to Enable Advanced Semiconductor Packaging for the AI Era",
+      "categoryZh": "新闻",
+      "categoryEn": "News",
+      "summaryZh": "自动抓取摘要，需人工翻译与复核。",
+      "summaryEn": "SANTA CLARA, Calif. &#38; CHANGSHA, China &#8212; Intel Corporation and Lens Technology today announced a strategic collaboration focused on enabling new technologies for advanced semiconductor packaging. Through this work, the companies intend to explore oppo",
+      "impactZh": "自动抓取条目，需要人工复核业务影响。",
+      "impactEn": "Automatically fetched item; business impact requires manual review.",
+      "sourceIds": [
+        "rss-intc-intel-and-lens-technology-collaborate-to-enable-ad"
+      ]
+    },
+    {
+      "date": "2026-07-23",
+      "title": "Intel Reports Second-Quarter 2026 Financial Results",
+      "category": "News",
+      "summary": "Intel Corporation&#8217;s second-quarter 2026 earnings news release and presentation are available on the company&#8217;s Investor Relations website. The earnings conference call for investors begins at 2 p.m. PDT today; a public webcast will be available at&#",
+      "impact": "自动抓取条目，需要人工复核业务影响。",
+      "titleZh": "自动抓取新闻：Intel Reports Second-Quarter 2026 Financial Results",
+      "titleEn": "Intel Reports Second-Quarter 2026 Financial Results",
+      "categoryZh": "新闻",
+      "categoryEn": "News",
+      "summaryZh": "自动抓取摘要，需人工翻译与复核。",
+      "summaryEn": "Intel Corporation&#8217;s second-quarter 2026 earnings news release and presentation are available on the company&#8217;s Investor Relations website. The earnings conference call for investors begins at 2 p.m. PDT today; a public webcast will be available at&#",
+      "impactZh": "自动抓取条目，需要人工复核业务影响。",
+      "impactEn": "Automatically fetched item; business impact requires manual review.",
+      "sourceIds": [
+        "rss-intc-intel-reports-second-quarter-2026-financial-result"
+      ]
+    },
     {
       "date": "2026-06-30",
       "title": "Intel to Report Second-Quarter 2026 Financial Results",
@@ -2381,6 +2637,20 @@
   ],
   "filings": [
     {
+      "form": "10-Q",
+      "filedAt": "2026-07-24",
+      "reportDate": "2026-06-27",
+      "title": "10-Q filed 2026-07-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000157/intc-20260627.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-07-23",
+      "reportDate": "2026-07-23",
+      "title": "8-K filed 2026-07-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000155/intc-20260723.htm"
+    },
+    {
       "form": "8-K",
       "filedAt": "2026-05-15",
       "reportDate": "2026-05-13",
@@ -2449,20 +2719,6 @@
       "reportDate": "2025-12-27",
       "title": "10-K filed 2026-01-23",
       "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-01-22",
-      "reportDate": "2026-01-22",
-      "title": "8-K filed 2026-01-22",
-      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000009/intc-20260122.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-12-29",
-      "reportDate": "2025-12-26",
-      "title": "8-K filed 2025-12-29",
-      "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086325000204/intc-20251226.htm"
     }
   ],
   "sources": [
@@ -2594,12 +2850,12 @@
     },
     {
       "id": "intc-sec-companyfacts",
-      "title": "Intel SEC Companyfacts XBRL data",
-      "titleZh": "Intel SEC Companyfacts XBRL 数据",
-      "titleEn": "Intel SEC Companyfacts XBRL data",
+      "title": "Intel Corporation SEC Companyfacts XBRL data",
+      "titleZh": "Intel Corporation SEC Companyfacts XBRL 数据",
+      "titleEn": "Intel Corporation SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000050863.json",
-      "accessedAt": "2026-06-08",
+      "accessedAt": "2026-07-29",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -2684,6 +2940,61 @@
       "url": "https://newsroom.intel.com/corporate/america-250-intel-is-advancing-us-innovation",
       "publishedAt": "2026-06-29",
       "accessedAt": "2026-07-01",
+      "type": "company",
+      "evidenceLevel": "strong",
+      "evidenceLevelZh": "强证据",
+      "evidenceLevelEn": "Strong"
+    },
+    {
+      "id": "intc-sec-submissions",
+      "title": "Intel Corporation SEC submissions data",
+      "titleZh": "Intel Corporation SEC submissions 数据",
+      "titleEn": "Intel Corporation SEC submissions data",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/submissions/CIK0000050863.json",
+      "accessedAt": "2026-07-29",
+      "type": "sec",
+      "evidenceLevel": "strong",
+      "evidenceLevelZh": "强证据",
+      "evidenceLevelEn": "Strong"
+    },
+    {
+      "id": "rss-intc-intel-completes-ramp-c-program-accelerating-moment",
+      "title": "Intel Completes RAMP-C Program, Accelerating Momentum for Secure Enclave",
+      "titleZh": "自动抓取新闻：Intel Completes RAMP-C Program, Accelerating Momentum for Secure Enclave",
+      "titleEn": "Intel Completes RAMP-C Program, Accelerating Momentum for Secure Enclave",
+      "publisher": "Intel Newsroom",
+      "url": "https://newsroom.intel.com/intel-foundry/intel-completes-ramp-c-program-accelerating-momentum-for-secure-enclave",
+      "publishedAt": "2026-07-28",
+      "accessedAt": "2026-07-29",
+      "type": "company",
+      "evidenceLevel": "strong",
+      "evidenceLevelZh": "强证据",
+      "evidenceLevelEn": "Strong"
+    },
+    {
+      "id": "rss-intc-intel-and-lens-technology-collaborate-to-enable-ad",
+      "title": "Intel and Lens Technology Collaborate to Enable Advanced Semiconductor Packaging for the AI Era",
+      "titleZh": "自动抓取新闻：Intel and Lens Technology Collaborate to Enable Advanced Semiconductor Packaging for the AI Era",
+      "titleEn": "Intel and Lens Technology Collaborate to Enable Advanced Semiconductor Packaging for the AI Era",
+      "publisher": "Intel Newsroom",
+      "url": "https://newsroom.intel.com/new-technologies/intel-and-lens-technology-collaborate-to-enable-advanced-semiconductor-packaging-for-the-ai-era",
+      "publishedAt": "2026-07-24",
+      "accessedAt": "2026-07-29",
+      "type": "company",
+      "evidenceLevel": "strong",
+      "evidenceLevelZh": "强证据",
+      "evidenceLevelEn": "Strong"
+    },
+    {
+      "id": "rss-intc-intel-reports-second-quarter-2026-financial-result",
+      "title": "Intel Reports Second-Quarter 2026 Financial Results",
+      "titleZh": "自动抓取新闻：Intel Reports Second-Quarter 2026 Financial Results",
+      "titleEn": "Intel Reports Second-Quarter 2026 Financial Results",
+      "publisher": "Intel Newsroom",
+      "url": "https://newsroom.intel.com/corporate/intel-reports-second-quarter-2026-financial-results",
+      "publishedAt": "2026-07-23",
+      "accessedAt": "2026-07-29",
       "type": "company",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",

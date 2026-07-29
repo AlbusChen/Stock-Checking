@@ -17,7 +17,7 @@
     "空间系统"
   ],
   "homepage": "https://www.rocketlabusa.com/",
-  "lastUpdated": "2026-07-01T20:25:41.774921Z",
+  "lastUpdated": "2026-07-29T10:08:40.802931Z",
   "summary": "Rocket Lab 是一家上市航天公司，业务覆盖 Electron 发射服务、Neutron 研发以及卫星/航天器系统。SpaceX 上市后，Rocket Lab 更适合作为发射与空间系统环节的公开可比/竞争样本。",
   "summaryZh": "Rocket Lab 是一家上市航天公司，业务覆盖 Electron 发射服务、Neutron 研发以及卫星/航天器系统。SpaceX 上市后，Rocket Lab 更适合作为发射与空间系统环节的公开可比/竞争样本。",
   "summaryEn": "Rocket Lab is a public space company with Electron launch services, Neutron development, and spacecraft/space-systems businesses. After the SpaceX listing, Rocket Lab is better treated as a public comparable/competitor for the launch and space-systems layer.",
@@ -613,77 +613,61 @@
     ]
   },
   "financials": {
-    "latestPeriod": "Q1 2026; annual baseline FY2025",
-    "latestPeriodZh": "2026 年一季度；年度基准为 FY2025",
-    "latestPeriodEn": "Q1 2026; annual baseline FY2025",
+    "latestPeriod": "Q1 FY2026 / FY2025 baseline",
+    "latestPeriodZh": "Q1 FY2026 / FY2025 baseline；使用 SEC companyfacts 可核验候选",
+    "latestPeriodEn": "Q1 FY2026 / FY2025 baseline; SEC companyfacts-backed candidates",
     "highlights": [
       {
-        "label": "Q1 2026 收入",
-        "labelZh": "Q1 2026 收入",
-        "labelEn": "Q1 2026 revenue",
-        "value": 0.200348,
-        "unit": "USD billions",
-        "period": "截至 2026-03-31 的季度",
+        "label": "Q1 FY2026 revenue",
+        "labelZh": "2026 财年第 1 财季 收入",
+        "labelEn": "Q1 FY2026 revenue",
+        "value": 200.348,
+        "unit": "USD millions",
+        "period": "Quarter ended 2026-03-31",
         "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Quarter ended 2026-03-31",
+        "periodEn": "Q1 FY2026",
         "sourceIds": [
-          "rklb-10q-2026q1",
-          "rklb-companyfacts"
-        ],
-        "change": "同比增长 63.45%",
-        "changeZh": "同比增长 63.45%",
-        "changeEn": "Up 63.45% year over year"
+          "rklb-sec-companyfacts"
+        ]
       },
       {
-        "label": "Q1 2026 净亏损",
-        "labelZh": "Q1 2026 净亏损",
-        "labelEn": "Q1 2026 net loss",
+        "label": "Q1 FY2026 net income / loss",
+        "labelZh": "2026 财年第 1 财季 净利润 / 净亏损",
+        "labelEn": "Q1 FY2026 net income / loss",
         "value": -45.022,
         "unit": "USD millions",
-        "period": "截至 2026-03-31 的季度",
+        "period": "Quarter ended 2026-03-31",
         "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Quarter ended 2026-03-31",
+        "periodEn": "Q1 FY2026",
         "sourceIds": [
-          "rklb-10q-2026q1",
-          "rklb-companyfacts"
-        ],
-        "change": "亏损同比收窄 25.72%",
-        "changeZh": "亏损同比收窄 25.72%",
-        "changeEn": "Loss narrowed 25.72% year over year"
+          "rklb-sec-companyfacts"
+        ]
       },
       {
-        "label": "FY2025 收入",
-        "labelZh": "FY2025 收入",
-        "labelEn": "FY2025 revenue",
-        "value": 0.601799,
+        "label": "Q1 FY2026 total assets",
+        "labelZh": "2026 财年第 1 财季 总资产",
+        "labelEn": "Q1 FY2026 total assets",
+        "value": 2.8199,
         "unit": "USD billions",
-        "period": "截至 2025-12-31 的年度",
-        "periodZh": "截至 2025-12-31 的年度",
-        "periodEn": "Year ended 2025-12-31",
+        "period": "Quarter ended 2026-03-31",
+        "periodZh": "截至 2026-03-31 的季度",
+        "periodEn": "Q1 FY2026",
         "sourceIds": [
-          "rklb-10k-2025",
-          "rklb-companyfacts"
-        ],
-        "change": "同比增长 37.96%",
-        "changeZh": "同比增长 37.96%",
-        "changeEn": "Up 37.96% year over year"
+          "rklb-sec-companyfacts"
+        ]
       },
       {
-        "label": "FY2025 毛利",
-        "labelZh": "FY2025 毛利",
-        "labelEn": "FY2025 gross profit",
-        "value": 207.181,
+        "label": "Q1 FY2026 operating cash flow",
+        "labelZh": "2026 财年第 1 财季 经营现金流",
+        "labelEn": "Q1 FY2026 operating cash flow",
+        "value": -50.332,
         "unit": "USD millions",
-        "period": "截至 2025-12-31 的年度",
-        "periodZh": "截至 2025-12-31 的年度",
-        "periodEn": "Year ended 2025-12-31",
+        "period": "Quarter ended 2026-03-31",
+        "periodZh": "截至 2026-03-31 的季度",
+        "periodEn": "Q1 FY2026",
         "sourceIds": [
-          "rklb-10k-2025",
-          "rklb-companyfacts"
-        ],
-        "change": "同比增长 78.37%",
-        "changeZh": "同比增长 78.37%",
-        "changeEn": "Up 78.37% year over year"
+          "rklb-sec-companyfacts"
+        ]
       }
     ],
     "revenueMix": [
@@ -712,77 +696,401 @@
     ],
     "trends": [
       {
-        "label": "年度收入",
-        "labelZh": "年度收入",
-        "labelEn": "Annual revenue",
-        "unit": "USD billions",
+        "id": "quarterly-revenue",
+        "label": "Quarterly revenue",
+        "labelZh": "财季收入",
+        "labelEn": "Quarterly revenue",
+        "unit": "USD millions",
+        "cadence": "quarterly",
+        "sourceIds": [
+          "rklb-sec-companyfacts"
+        ],
         "points": [
           {
-            "period": "FY2023",
-            "periodZh": "FY2023",
-            "periodEn": "FY2023",
-            "value": 0.244592
+            "period": "2023-09-30",
+            "periodZh": "截至 2023-09-30 的季度",
+            "periodEn": "Quarter ended 2023-09-30",
+            "value": 67.661,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "FY2024",
-            "periodEn": "FY2024",
-            "value": 0.436214
+            "period": "2024-03-31",
+            "periodZh": "截至 2024-03-31 的季度",
+            "periodEn": "Quarter ended 2024-03-31",
+            "value": 92.767,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "FY2025",
-            "periodEn": "FY2025",
-            "value": 0.601799
+            "period": "2024-06-30",
+            "periodZh": "截至 2024-06-30 的季度",
+            "periodEn": "Quarter ended 2024-06-30",
+            "value": 106.251,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-09-30",
+            "periodZh": "截至 2024-09-30 的季度",
+            "periodEn": "Quarter ended 2024-09-30",
+            "value": 104.808,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-31",
+            "periodZh": "截至 2025-03-31 的季度",
+            "periodEn": "Quarter ended 2025-03-31",
+            "value": 122.569,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-06-30",
+            "periodZh": "截至 2025-06-30 的季度",
+            "periodEn": "Quarter ended 2025-06-30",
+            "value": 144.498,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-30",
+            "periodZh": "截至 2025-09-30 的季度",
+            "periodEn": "Quarter ended 2025-09-30",
+            "value": 155.08,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-31",
+            "periodZh": "截至 2026-03-31 的季度",
+            "periodEn": "Quarter ended 2026-03-31",
+            "value": 200.348,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
           }
-        ],
-        "note": "来自 SEC companyfacts；使用年度数据，避免把 Q2/Q3 年初至今数误作单季度。",
-        "noteZh": "来自 SEC companyfacts；使用年度数据，避免把 Q2/Q3 年初至今数误作单季度。",
-        "noteEn": "From SEC companyfacts; annual data is used to avoid treating Q2/Q3 year-to-date values as discrete quarters.",
-        "sourceIds": [
-          "rklb-companyfacts"
-        ],
-        "id": "rklb-trend-1",
-        "cadence": "annual"
+        ]
       },
       {
-        "label": "年度净亏损",
-        "labelZh": "年度净亏损",
-        "labelEn": "Annual net loss",
+        "id": "quarterly-net-income",
+        "label": "Quarterly net income / loss",
+        "labelZh": "财季净利润 / 净亏损",
+        "labelEn": "Quarterly net income / loss",
         "unit": "USD millions",
+        "cadence": "quarterly",
+        "sourceIds": [
+          "rklb-sec-companyfacts"
+        ],
         "points": [
           {
-            "period": "FY2023",
-            "periodZh": "FY2023",
-            "periodEn": "FY2023",
-            "value": -182.571
+            "period": "2023-09-30",
+            "periodZh": "截至 2023-09-30 的季度",
+            "periodEn": "Quarter ended 2023-09-30",
+            "value": -40.568,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "FY2024",
-            "periodEn": "FY2024",
-            "value": -190.175
+            "period": "2024-03-31",
+            "periodZh": "截至 2024-03-31 的季度",
+            "periodEn": "Quarter ended 2024-03-31",
+            "value": -44.26,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "FY2025",
-            "periodEn": "FY2025",
-            "value": -198.209
+            "period": "2024-06-30",
+            "periodZh": "截至 2024-06-30 的季度",
+            "periodEn": "Quarter ended 2024-06-30",
+            "value": -41.631,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-09-30",
+            "periodZh": "截至 2024-09-30 的季度",
+            "periodEn": "Quarter ended 2024-09-30",
+            "value": -51.939,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-31",
+            "periodZh": "截至 2025-03-31 的季度",
+            "periodEn": "Quarter ended 2025-03-31",
+            "value": -60.616,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-06-30",
+            "periodZh": "截至 2025-06-30 的季度",
+            "periodEn": "Quarter ended 2025-06-30",
+            "value": -66.414,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-30",
+            "periodZh": "截至 2025-09-30 的季度",
+            "periodEn": "Quarter ended 2025-09-30",
+            "value": -18.257,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-31",
+            "periodZh": "截至 2026-03-31 的季度",
+            "periodEn": "Quarter ended 2026-03-31",
+            "value": -45.022,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
           }
-        ],
-        "note": "净亏损仍在扩大，需结合 Neutron 和空间系统投入周期解读。",
-        "noteZh": "净亏损仍在扩大，需结合 Neutron 和空间系统投入周期解读。",
-        "noteEn": "Net loss continued to widen and should be read alongside Neutron and space-systems investment cycles.",
+        ]
+      },
+      {
+        "id": "quarterly-cash-from-operations",
+        "label": "Quarterly operating cash flow as reported",
+        "labelZh": "财季按披露周期经营现金流",
+        "labelEn": "Quarterly operating cash flow as reported",
+        "unit": "USD millions",
+        "cadence": "quarterly",
         "sourceIds": [
-          "rklb-companyfacts"
+          "rklb-sec-companyfacts"
         ],
-        "id": "rklb-trend-2",
-        "cadence": "annual"
+        "note": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
+        "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
+        "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
+        "points": [
+          {
+            "period": "2023-09-30",
+            "periodZh": "截至 2023-09-30 的年初至今",
+            "periodEn": "YTD through 2023-09-30",
+            "value": -56.65,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-03-31",
+            "periodZh": "截至 2024-03-31 的季度",
+            "periodEn": "Quarter ended 2024-03-31",
+            "value": -2.588,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-06-30",
+            "periodZh": "截至 2024-06-30 的年初至今",
+            "periodEn": "YTD through 2024-06-30",
+            "value": -15.588,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-09-30",
+            "periodZh": "截至 2024-09-30 的年初至今",
+            "periodEn": "YTD through 2024-09-30",
+            "value": -46.503,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-31",
+            "periodZh": "截至 2025-03-31 的季度",
+            "periodEn": "Quarter ended 2025-03-31",
+            "value": -54.225,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-06-30",
+            "periodZh": "截至 2025-06-30 的年初至今",
+            "periodEn": "YTD through 2025-06-30",
+            "value": -77.467,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-30",
+            "periodZh": "截至 2025-09-30 的年初至今",
+            "periodEn": "YTD through 2025-09-30",
+            "value": -100.99,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-31",
+            "periodZh": "截至 2026-03-31 的季度",
+            "periodEn": "Quarter ended 2026-03-31",
+            "value": -50.332,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "annual-revenue",
+        "label": "Annual revenue",
+        "labelZh": "年度收入",
+        "labelEn": "Annual revenue",
+        "unit": "USD millions",
+        "cadence": "annual",
+        "sourceIds": [
+          "rklb-sec-companyfacts"
+        ],
+        "points": [
+          {
+            "period": "2021-12-31",
+            "periodZh": "截至 2021-12-31 的财年",
+            "periodEn": "Fiscal year ended 2021-12-31",
+            "value": 62.237,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2022-12-31",
+            "periodZh": "截至 2022-12-31 的财年",
+            "periodEn": "Fiscal year ended 2022-12-31",
+            "value": 210.996,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2023-12-31",
+            "periodZh": "截至 2023-12-31 的财年",
+            "periodEn": "Fiscal year ended 2023-12-31",
+            "value": 244.592,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-12-31",
+            "periodZh": "截至 2024-12-31 的财年",
+            "periodEn": "Fiscal year ended 2024-12-31",
+            "value": 436.214,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-12-31",
+            "periodZh": "截至 2025-12-31 的财年",
+            "periodEn": "Fiscal year ended 2025-12-31",
+            "value": 601.799,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "annual-net-income",
+        "label": "Annual net income / loss",
+        "labelZh": "年度净利润 / 净亏损",
+        "labelEn": "Annual net income / loss",
+        "unit": "USD millions",
+        "cadence": "annual",
+        "sourceIds": [
+          "rklb-sec-companyfacts"
+        ],
+        "points": [
+          {
+            "period": "2021-12-31",
+            "periodZh": "截至 2021-12-31 的财年",
+            "periodEn": "Fiscal year ended 2021-12-31",
+            "value": -117.32,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2022-12-31",
+            "periodZh": "截至 2022-12-31 的财年",
+            "periodEn": "Fiscal year ended 2022-12-31",
+            "value": -135.944,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2023-12-31",
+            "periodZh": "截至 2023-12-31 的财年",
+            "periodEn": "Fiscal year ended 2023-12-31",
+            "value": -182.571,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-12-31",
+            "periodZh": "截至 2024-12-31 的财年",
+            "periodEn": "Fiscal year ended 2024-12-31",
+            "value": -190.175,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-12-31",
+            "periodZh": "截至 2025-12-31 的财年",
+            "periodEn": "Fiscal year ended 2025-12-31",
+            "value": -198.209,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          }
+        ]
       }
     ],
     "revenueMixHistory": []
   },
   "news": [
+    {
+      "date": "2026-06-29",
+      "title": "Latest SEC filing: 8-K",
+      "titleZh": "最新 SEC 文件：8-K",
+      "titleEn": "Latest SEC filing: 8-K",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 8-K filed on 2026-06-29; report date 2026-06-28.",
+      "summaryZh": "SEC submissions 显示公司于 2026-06-29 提交 8-K；报告期为 2026-06-28。",
+      "summaryEn": "SEC submissions show a 8-K filed on 2026-06-29; report date 2026-06-28.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "rklb-sec-submissions"
+      ]
+    },
     {
       "title": "Rocket Lab 披露 2026 年一季度 10-Q",
       "titleZh": "Rocket Lab 披露 2026 年一季度 10-Q",
@@ -946,6 +1254,32 @@
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001819994.json",
       "publishedAt": "2026-06-11",
       "accessedAt": "2026-06-11",
+      "type": "sec",
+      "evidenceLevel": "strong",
+      "evidenceLevelZh": "强证据",
+      "evidenceLevelEn": "Strong"
+    },
+    {
+      "id": "rklb-sec-companyfacts",
+      "title": "Rocket Lab / 火箭实验室 SEC Companyfacts XBRL data",
+      "titleZh": "Rocket Lab / 火箭实验室 SEC Companyfacts XBRL 数据",
+      "titleEn": "Rocket Lab / 火箭实验室 SEC Companyfacts XBRL data",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001819994.json",
+      "accessedAt": "2026-07-29",
+      "type": "sec",
+      "evidenceLevel": "strong",
+      "evidenceLevelZh": "强证据",
+      "evidenceLevelEn": "Strong"
+    },
+    {
+      "id": "rklb-sec-submissions",
+      "title": "Rocket Lab / 火箭实验室 SEC submissions data",
+      "titleZh": "Rocket Lab / 火箭实验室 SEC submissions 数据",
+      "titleEn": "Rocket Lab / 火箭实验室 SEC submissions data",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/submissions/CIK0001819994.json",
+      "accessedAt": "2026-07-29",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",

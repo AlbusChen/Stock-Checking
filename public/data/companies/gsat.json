@@ -18,7 +18,7 @@
     "卫星直连设备"
   ],
   "homepage": "https://www.globalstar.com/",
-  "lastUpdated": "2026-07-01T20:25:37.543090Z",
+  "lastUpdated": "2026-07-29T10:08:27.338291Z",
   "summary": "Globalstar 提供移动卫星服务、IoT 连接和卫星/频谱资产相关服务，是 Starlink 直连设备与移动卫星服务主题下的上市可比公司。",
   "summaryZh": "Globalstar 提供移动卫星服务、IoT 连接和卫星/频谱资产相关服务，是 Starlink 直连设备与移动卫星服务主题下的上市可比公司。",
   "summaryEn": "Globalstar provides mobile satellite services, IoT connectivity, and satellite/spectrum-asset related services, making it a public comparable for Starlink direct-to-device and mobile-satellite-service themes.",
@@ -616,77 +616,61 @@
     ]
   },
   "financials": {
-    "latestPeriod": "Q1 2026; annual baseline FY2025",
-    "latestPeriodZh": "2026 年一季度；年度基准为 FY2025",
-    "latestPeriodEn": "Q1 2026; annual baseline FY2025",
+    "latestPeriod": "Q1 FY2026 / FY2025 baseline",
+    "latestPeriodZh": "Q1 FY2026 / FY2025 baseline；使用 SEC companyfacts 可核验候选",
+    "latestPeriodEn": "Q1 FY2026 / FY2025 baseline; SEC companyfacts-backed candidates",
     "highlights": [
       {
-        "label": "Q1 2026 收入",
-        "labelZh": "Q1 2026 收入",
-        "labelEn": "Q1 2026 revenue",
-        "value": 0.070064,
-        "unit": "USD billions",
-        "period": "截至 2026-03-31 的季度",
+        "label": "Q1 FY2026 revenue",
+        "labelZh": "2026 财年第 1 财季 收入",
+        "labelEn": "Q1 FY2026 revenue",
+        "value": 70.064,
+        "unit": "USD millions",
+        "period": "Quarter ended 2026-03-31",
         "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Quarter ended 2026-03-31",
+        "periodEn": "Q1 FY2026",
         "sourceIds": [
-          "gsat-10q-2026q1",
-          "gsat-companyfacts"
-        ],
-        "change": "同比增长 16.71%",
-        "changeZh": "同比增长 16.71%",
-        "changeEn": "Up 16.71% year over year"
+          "gsat-sec-companyfacts"
+        ]
       },
       {
-        "label": "Q1 2026 净亏损",
-        "labelZh": "Q1 2026 净亏损",
-        "labelEn": "Q1 2026 net loss",
+        "label": "Q1 FY2026 net income / loss",
+        "labelZh": "2026 财年第 1 财季 净利润 / 净亏损",
+        "labelEn": "Q1 FY2026 net income / loss",
         "value": -17.42,
         "unit": "USD millions",
-        "period": "截至 2026-03-31 的季度",
+        "period": "Quarter ended 2026-03-31",
         "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Quarter ended 2026-03-31",
+        "periodEn": "Q1 FY2026",
         "sourceIds": [
-          "gsat-10q-2026q1",
-          "gsat-companyfacts"
-        ],
-        "change": "亏损同比扩大 0.51%",
-        "changeZh": "亏损同比扩大 0.51%",
-        "changeEn": "Loss widened 0.51% year over year"
+          "gsat-sec-companyfacts"
+        ]
       },
       {
-        "label": "FY2025 收入",
-        "labelZh": "FY2025 收入",
-        "labelEn": "FY2025 revenue",
-        "value": 0.272986,
+        "label": "Q1 FY2026 total assets",
+        "labelZh": "2026 财年第 1 财季 总资产",
+        "labelEn": "Q1 FY2026 total assets",
+        "value": 2.3775,
         "unit": "USD billions",
-        "period": "截至 2025-12-31 的年度",
-        "periodZh": "截至 2025-12-31 的年度",
-        "periodEn": "Year ended 2025-12-31",
+        "period": "Quarter ended 2026-03-31",
+        "periodZh": "截至 2026-03-31 的季度",
+        "periodEn": "Q1 FY2026",
         "sourceIds": [
-          "gsat-10k-2025",
-          "gsat-companyfacts"
-        ],
-        "change": "同比增长 9.04%",
-        "changeZh": "同比增长 9.04%",
-        "changeEn": "Up 9.04% year over year"
+          "gsat-sec-companyfacts"
+        ]
       },
       {
-        "label": "FY2025 经营现金流",
-        "labelZh": "FY2025 经营现金流",
-        "labelEn": "FY2025 operating cash flow",
-        "value": 621.65,
+        "label": "Q1 FY2026 operating cash flow",
+        "labelZh": "2026 财年第 1 财季 经营现金流",
+        "labelEn": "Q1 FY2026 operating cash flow",
+        "value": 35.227,
         "unit": "USD millions",
-        "period": "截至 2025-12-31 的年度",
-        "periodZh": "截至 2025-12-31 的年度",
-        "periodEn": "Year ended 2025-12-31",
+        "period": "Quarter ended 2026-03-31",
+        "periodZh": "截至 2026-03-31 的季度",
+        "periodEn": "Q1 FY2026",
         "sourceIds": [
-          "gsat-10k-2025",
-          "gsat-companyfacts"
-        ],
-        "change": "同比增长 41.54%",
-        "changeZh": "同比增长 41.54%",
-        "changeEn": "Up 41.54% year over year"
+          "gsat-sec-companyfacts"
+        ]
       }
     ],
     "revenueMix": [
@@ -715,77 +699,401 @@
     ],
     "trends": [
       {
-        "label": "年度收入",
-        "labelZh": "年度收入",
-        "labelEn": "Annual revenue",
-        "unit": "USD billions",
+        "id": "quarterly-revenue",
+        "label": "Quarterly revenue",
+        "labelZh": "财季收入",
+        "labelEn": "Quarterly revenue",
+        "unit": "USD millions",
+        "cadence": "quarterly",
+        "sourceIds": [
+          "gsat-sec-companyfacts"
+        ],
         "points": [
           {
-            "period": "FY2023",
-            "periodZh": "FY2023",
-            "periodEn": "FY2023",
-            "value": 0.223808
+            "period": "2023-09-30",
+            "periodZh": "截至 2023-09-30 的季度",
+            "periodEn": "Quarter ended 2023-09-30",
+            "value": 57.683,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "FY2024",
-            "periodEn": "FY2024",
-            "value": 0.250349
+            "period": "2024-03-31",
+            "periodZh": "截至 2024-03-31 的季度",
+            "periodEn": "Quarter ended 2024-03-31",
+            "value": 56.48,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "FY2025",
-            "periodEn": "FY2025",
-            "value": 0.272986
+            "period": "2024-06-30",
+            "periodZh": "截至 2024-06-30 的季度",
+            "periodEn": "Quarter ended 2024-06-30",
+            "value": 60.385,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-09-30",
+            "periodZh": "截至 2024-09-30 的季度",
+            "periodEn": "Quarter ended 2024-09-30",
+            "value": 72.307,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-31",
+            "periodZh": "截至 2025-03-31 的季度",
+            "periodEn": "Quarter ended 2025-03-31",
+            "value": 60.032,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-06-30",
+            "periodZh": "截至 2025-06-30 的季度",
+            "periodEn": "Quarter ended 2025-06-30",
+            "value": 67.148,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-30",
+            "periodZh": "截至 2025-09-30 的季度",
+            "periodEn": "Quarter ended 2025-09-30",
+            "value": 73.845,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-31",
+            "periodZh": "截至 2026-03-31 的季度",
+            "periodEn": "Quarter ended 2026-03-31",
+            "value": 70.064,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
           }
-        ],
-        "note": "收入连续增长。",
-        "noteZh": "收入连续增长。",
-        "noteEn": "Revenue increased each year.",
-        "sourceIds": [
-          "gsat-companyfacts"
-        ],
-        "id": "gsat-trend-1",
-        "cadence": "annual"
+        ]
       },
       {
-        "label": "年度经营现金流",
-        "labelZh": "年度经营现金流",
-        "labelEn": "Annual operating cash flow",
+        "id": "quarterly-net-income",
+        "label": "Quarterly net income / loss",
+        "labelZh": "财季净利润 / 净亏损",
+        "labelEn": "Quarterly net income / loss",
         "unit": "USD millions",
+        "cadence": "quarterly",
+        "sourceIds": [
+          "gsat-sec-companyfacts"
+        ],
         "points": [
           {
-            "period": "FY2023",
-            "periodZh": "FY2023",
-            "periodEn": "FY2023",
-            "value": 74.341
+            "period": "2023-09-30",
+            "periodZh": "截至 2023-09-30 的季度",
+            "periodEn": "Quarter ended 2023-09-30",
+            "value": -6.169,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "FY2024",
-            "periodEn": "FY2024",
-            "value": 439.192
+            "period": "2024-03-31",
+            "periodZh": "截至 2024-03-31 的季度",
+            "periodEn": "Quarter ended 2024-03-31",
+            "value": -13.196,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "FY2025",
-            "periodEn": "FY2025",
-            "value": 621.65
+            "period": "2024-06-30",
+            "periodZh": "截至 2024-06-30 的季度",
+            "periodEn": "Quarter ended 2024-06-30",
+            "value": -9.683,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-09-30",
+            "periodZh": "截至 2024-09-30 的季度",
+            "periodEn": "Quarter ended 2024-09-30",
+            "value": 9.934,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-31",
+            "periodZh": "截至 2025-03-31 的季度",
+            "periodEn": "Quarter ended 2025-03-31",
+            "value": -17.331,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-06-30",
+            "periodZh": "截至 2025-06-30 的季度",
+            "periodEn": "Quarter ended 2025-06-30",
+            "value": 19.208,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-30",
+            "periodZh": "截至 2025-09-30 的季度",
+            "periodEn": "Quarter ended 2025-09-30",
+            "value": 1.09,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-31",
+            "periodZh": "截至 2026-03-31 的季度",
+            "periodEn": "Quarter ended 2026-03-31",
+            "value": -17.42,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
           }
-        ],
-        "note": "经营现金流增长明显，需结合批发容量和资本支出周期解读。",
-        "noteZh": "经营现金流增长明显，需结合批发容量和资本支出周期解读。",
-        "noteEn": "Operating cash flow grew materially and should be read alongside wholesale capacity and capital-expenditure cycles.",
+        ]
+      },
+      {
+        "id": "quarterly-cash-from-operations",
+        "label": "Quarterly operating cash flow as reported",
+        "labelZh": "财季按披露周期经营现金流",
+        "labelEn": "Quarterly operating cash flow as reported",
+        "unit": "USD millions",
+        "cadence": "quarterly",
         "sourceIds": [
-          "gsat-companyfacts"
+          "gsat-sec-companyfacts"
         ],
-        "id": "gsat-trend-2",
-        "cadence": "annual"
+        "note": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
+        "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
+        "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
+        "points": [
+          {
+            "period": "2023-09-30",
+            "periodZh": "截至 2023-09-30 的年初至今",
+            "periodEn": "YTD through 2023-09-30",
+            "value": 68.556,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-03-31",
+            "periodZh": "截至 2024-03-31 的季度",
+            "periodEn": "Quarter ended 2024-03-31",
+            "value": 29.818,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-06-30",
+            "periodZh": "截至 2024-06-30 的年初至今",
+            "periodEn": "YTD through 2024-06-30",
+            "value": 66.486,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-09-30",
+            "periodZh": "截至 2024-09-30 的年初至今",
+            "periodEn": "YTD through 2024-09-30",
+            "value": 98.535,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-31",
+            "periodZh": "截至 2025-03-31 的季度",
+            "periodEn": "Quarter ended 2025-03-31",
+            "value": 51.864,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-06-30",
+            "periodZh": "截至 2025-06-30 的年初至今",
+            "periodEn": "YTD through 2025-06-30",
+            "value": 209.741,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-30",
+            "periodZh": "截至 2025-09-30 的年初至今",
+            "periodEn": "YTD through 2025-09-30",
+            "value": 445.762,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-31",
+            "periodZh": "截至 2026-03-31 的季度",
+            "periodEn": "Quarter ended 2026-03-31",
+            "value": 35.227,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "annual-revenue",
+        "label": "Annual revenue",
+        "labelZh": "年度收入",
+        "labelEn": "Annual revenue",
+        "unit": "USD millions",
+        "cadence": "annual",
+        "sourceIds": [
+          "gsat-sec-companyfacts"
+        ],
+        "points": [
+          {
+            "period": "2021-12-31",
+            "periodZh": "截至 2021-12-31 的财年",
+            "periodEn": "Fiscal year ended 2021-12-31",
+            "value": 124.297,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2022-12-31",
+            "periodZh": "截至 2022-12-31 的财年",
+            "periodEn": "Fiscal year ended 2022-12-31",
+            "value": 148.504,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2023-12-31",
+            "periodZh": "截至 2023-12-31 的财年",
+            "periodEn": "Fiscal year ended 2023-12-31",
+            "value": 223.808,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-12-31",
+            "periodZh": "截至 2024-12-31 的财年",
+            "periodEn": "Fiscal year ended 2024-12-31",
+            "value": 250.349,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-12-31",
+            "periodZh": "截至 2025-12-31 的财年",
+            "periodEn": "Fiscal year ended 2025-12-31",
+            "value": 272.986,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "annual-net-income",
+        "label": "Annual net income / loss",
+        "labelZh": "年度净利润 / 净亏损",
+        "labelEn": "Annual net income / loss",
+        "unit": "USD millions",
+        "cadence": "annual",
+        "sourceIds": [
+          "gsat-sec-companyfacts"
+        ],
+        "points": [
+          {
+            "period": "2021-12-31",
+            "periodZh": "截至 2021-12-31 的财年",
+            "periodEn": "Fiscal year ended 2021-12-31",
+            "value": -112.625,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2022-12-31",
+            "periodZh": "截至 2022-12-31 的财年",
+            "periodEn": "Fiscal year ended 2022-12-31",
+            "value": -256.915,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2023-12-31",
+            "periodZh": "截至 2023-12-31 的财年",
+            "periodEn": "Fiscal year ended 2023-12-31",
+            "value": -24.718,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-12-31",
+            "periodZh": "截至 2024-12-31 的财年",
+            "periodEn": "Fiscal year ended 2024-12-31",
+            "value": -63.164,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-12-31",
+            "periodZh": "截至 2025-12-31 的财年",
+            "periodEn": "Fiscal year ended 2025-12-31",
+            "value": -8.651,
+            "sourceIds": [
+              "gsat-sec-companyfacts"
+            ]
+          }
+        ]
       }
     ],
     "revenueMixHistory": []
   },
   "news": [
+    {
+      "date": "2026-05-15",
+      "title": "Latest SEC filing: 8-K",
+      "titleZh": "最新 SEC 文件：8-K",
+      "titleEn": "Latest SEC filing: 8-K",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 8-K filed on 2026-05-15; report date 2026-05-13.",
+      "summaryZh": "SEC submissions 显示公司于 2026-05-15 提交 8-K；报告期为 2026-05-13。",
+      "summaryEn": "SEC submissions show a 8-K filed on 2026-05-15; report date 2026-05-13.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "gsat-sec-submissions"
+      ]
+    },
     {
       "title": "Globalstar 披露 2026 年一季度 10-Q",
       "titleZh": "Globalstar 披露 2026 年一季度 10-Q",
@@ -949,6 +1257,32 @@
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001366868.json",
       "publishedAt": "2026-06-11",
       "accessedAt": "2026-06-11",
+      "type": "sec",
+      "evidenceLevel": "strong",
+      "evidenceLevelZh": "强证据",
+      "evidenceLevelEn": "Strong"
+    },
+    {
+      "id": "gsat-sec-companyfacts",
+      "title": "Globalstar / 全球星 SEC Companyfacts XBRL data",
+      "titleZh": "Globalstar / 全球星 SEC Companyfacts XBRL 数据",
+      "titleEn": "Globalstar / 全球星 SEC Companyfacts XBRL data",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001366868.json",
+      "accessedAt": "2026-07-29",
+      "type": "sec",
+      "evidenceLevel": "strong",
+      "evidenceLevelZh": "强证据",
+      "evidenceLevelEn": "Strong"
+    },
+    {
+      "id": "gsat-sec-submissions",
+      "title": "Globalstar / 全球星 SEC submissions data",
+      "titleZh": "Globalstar / 全球星 SEC submissions 数据",
+      "titleEn": "Globalstar / 全球星 SEC submissions data",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/submissions/CIK0001366868.json",
+      "accessedAt": "2026-07-29",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",

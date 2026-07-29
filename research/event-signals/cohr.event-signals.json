@@ -1,0 +1,110 @@
+{
+  "generatedAt": "2026-07-29T09:59:01.951891Z",
+  "companyId": "cohr",
+  "ticker": "COHR",
+  "query": "(COHR OR Coherent OR \"Coherent 光电\" OR \"COHERENT CORP.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
+  "applied": true,
+  "signals": [
+    {
+      "companyId": "cohr",
+      "ticker": "COHR",
+      "companyName": "Coherent / Coherent 光电",
+      "date": "2026-07-23",
+      "title": "Coherent (COHR) Is Up 13.1% After AI-Driven Q4 2026 Guidance Tops Estimates – Has The Bull Case Changed? - simplywall.st",
+      "sourceName": "simplywall.st",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVjk2ZVp5bS1Ick43aVdFeF9rM29veC1nZ0VhbW9zM2piOUw3QTAwSTFRa0xRNS1aLXNudTFuWXlqdzRzU2syN05ucVkzeTgzVFl6bUpSeWE1Q1JkRXlhdFlPbmV6NEtXUVozTFM3RmNwVGFNeW9YcVVsRURzSUdNTlltN2VtWmg3bzd4SGhiSjJaUHNoVXVJVVdoTzVnbktpMGdfRkRNb25kVmNRMmpFTVZqWWxfNUttTGkzVzJB0gHDAUFVX3lxTE92aGUxSzFKZ0E5eE9vd1NoWEtKNDJnZDJmazM3alhOUVdVT0xjOTlCY1piTUdhdDZhbkhGOEtyMlJVamE1U1JxalNoQ0JGcF92Q1ZGaVNEY2laUGxsM19EejM5b3YybFVQOTFURjFiSkFiSTVmblJwRWpYdHMyaUVJRG5vaW5LejJjZlQxcUU0bGFOaW9ZMDJtS2x0VElEZzRSUlZzaUV4Sm9FN0dISXJxeTJCTFJIem5udlJjaFRYcldXMA?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "COHR",
+        "Coherent"
+      ],
+      "matchedTerms": [
+        "guidance"
+      ],
+      "summary": "Coherent (COHR) Is Up 13.1% After AI-Driven Q4 2026 Guidance Tops Estimates – Has The Bull Case Changed? &nbsp;&nbsp; simplywall.st",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "cohr",
+      "ticker": "COHR",
+      "companyName": "Coherent / Coherent 光电",
+      "date": "2026-07-15",
+      "title": "COHR's Post-Earnings Pullback Has Strengthened the Investment Case - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdDBzRFBjNC01TEhhLVA2QmZsTDFCRXVueVJqOEItOFJqOHJMNEZkclJsaEFsd3Z0Q1RDMTVCY2VmUzJ5MEdFOTdnM2xad0tVdVZtaDg5Yi1QdWNCRFVITWRqRHlvaHJHenRWSXBlR2FGamdVS0UwbFhvc3k0b3BxbFUxSGZOalZ6TEY5VFVNdlI2V2QtR2Q3eGYxOElhOWFKcnJSMzcyWjEyUQ?oc=5",
+      "category": "financing-capex",
+      "categoryZh": "融资/资本开支",
+      "categoryEn": "Financing / capex",
+      "score": 8,
+      "matchedAliases": [
+        "COHR"
+      ],
+      "matchedTerms": [
+        "investment"
+      ],
+      "summary": "COHR's Post-Earnings Pullback Has Strengthened the Investment Case &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响扩产资金、摊薄、资产负债表和现金流压力；需要确认融资条款和资金用途。",
+      "impactEn": "This type of event may affect expansion funding, dilution, balance-sheet risk, and cash-flow pressure; verify financing terms and use of proceeds.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "cohr",
+      "ticker": "COHR",
+      "companyName": "Coherent / Coherent 光电",
+      "date": "2026-07-28",
+      "title": "Coherent, Lumentum, Ciena Stocks Fall After Corning Earnings Trigger Sector Selloff - Benzinga",
+      "sourceName": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb3ZjUFRzUjd0Yi1vNFJmbmlZa3g0dUx4Y1dDbXJpWFVSMU9tMG82TzZBNHVnZlZ6dVB0Vzg1ZWpvcUE5X1hjNURVdVkzZER0VkhSMThwMEJWNUlBRW13WDJrY3gtcVFMR0VneWZFY25rZkdjMW52aTRMWlNFbTFLRDBPV0RPdGJ2RWZubDBGSUQ1UW5LTlBmMlpKYVVhalZXd0k2TEpGMzBjSzZtNkdBbXdubTF1b2w3OHVJeWlaTHZhMGJNUFR6Qm9BeGliUFNfLUE?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "Coherent"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Coherent, Lumentum, Ciena Stocks Fall After Corning Earnings Trigger Sector Selloff &nbsp;&nbsp; Benzinga",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "cohr",
+      "ticker": "COHR",
+      "companyName": "Coherent / Coherent 光电",
+      "date": "2026-07-23",
+      "title": "What to Expect From Coherent's Q4 2026 Earnings Report - Barchart.com",
+      "sourceName": "Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd0hKU0o0TkZXN1EzbEVlVG5ncDRSZkdpNWd6VGx2SVVzZFVYX1B6aURrYjdZRlp5TV85bVFyZUd6c1dXYUFZNl90Nm94blIxZDRINkZyM0VBc3VscVh3QXJhZWFMQ2J5Yjc2b3lIRWxYQnJsd20xbGJ4b1ppU0J3c1lCc0xZWGpGT3JBaHBBdmh6bFRpMGNRc1pvWUNGbDQ?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "Coherent"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "What to Expect From Coherent's Q4 2026 Earnings Report &nbsp;&nbsp; Barchart.com",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    }
+  ]
+}

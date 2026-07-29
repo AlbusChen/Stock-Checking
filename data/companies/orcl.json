@@ -18,7 +18,7 @@
     "企业软件"
   ],
   "homepage": "https://www.oracle.com/",
-  "lastUpdated": "2026-07-01T20:25:41.440832Z",
+  "lastUpdated": "2026-07-29T10:08:38.428864Z",
   "summary": "Oracle 通过 OCI 提供云基础设施、数据库和 AI 训练集群，GPU 云需求使其成为 NVIDIA 数据中心生态的重要下游客户之一。 / Oracle provides cloud infrastructure, databases, and AI training clusters through OCI, making GPU cloud demand an important NVIDIA ecosystem linkage.",
   "summaryZh": "Oracle 通过 OCI 提供云基础设施、数据库和 AI 训练集群，GPU 云需求使其成为 NVIDIA 数据中心生态的重要下游客户之一。",
   "summaryEn": "Oracle provides cloud infrastructure, databases, and AI training clusters through OCI, making GPU cloud demand an important NVIDIA ecosystem linkage.",
@@ -522,9 +522,9 @@
     ]
   },
   "financials": {
-    "latestPeriod": "Latest SEC companyfacts candidates; annual baseline from the latest audited filing.",
-    "latestPeriodZh": "使用 SEC companyfacts 中的最新可核对候选；年度基准来自最近审计年报。",
-    "latestPeriodEn": "Latest SEC companyfacts candidates; annual baseline from the latest audited filing.",
+    "latestPeriod": "Q3 FY2026 / FY2026 baseline",
+    "latestPeriodZh": "Q3 FY2026 / FY2026 baseline；使用 SEC companyfacts 可核验候选",
+    "latestPeriodEn": "Q3 FY2026 / FY2026 baseline; SEC companyfacts-backed candidates",
     "highlights": [
       {
         "label": "Q3 FY2026 revenue",
@@ -534,13 +534,10 @@
         "unit": "USD billions",
         "period": "Quarter ended 2026-02-28",
         "periodZh": "截至 2026-02-28 的季度",
-        "periodEn": "Quarter ended 2026-02-28",
+        "periodEn": "Q3 FY2026",
         "sourceIds": [
           "orcl-sec-companyfacts"
-        ],
-        "change": "+21.7% vs prior comparable period",
-        "changeZh": "较上一可比期间 +21.7%",
-        "changeEn": "+21.7% vs prior comparable period"
+        ]
       },
       {
         "label": "Q3 FY2026 net income / loss",
@@ -550,33 +547,33 @@
         "unit": "USD billions",
         "period": "Quarter ended 2026-02-28",
         "periodZh": "截至 2026-02-28 的季度",
-        "periodEn": "Quarter ended 2026-02-28",
+        "periodEn": "Q3 FY2026",
         "sourceIds": [
           "orcl-sec-companyfacts"
         ]
       },
       {
-        "label": "Q3 FY2026 total assets",
-        "labelZh": "2026 财年第 3 财季 总资产",
-        "labelEn": "Q3 FY2026 total assets",
-        "value": 245.24,
+        "label": "FY2026 total assets",
+        "labelZh": "2026 财年 总资产",
+        "labelEn": "FY2026 total assets",
+        "value": 261.759,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-02-28",
-        "periodZh": "截至 2026-02-28 的季度",
-        "periodEn": "Quarter ended 2026-02-28",
+        "period": "FY2026",
+        "periodZh": "2026 财年",
+        "periodEn": "FY2026",
         "sourceIds": [
           "orcl-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2026 operating cash flow",
-        "labelZh": "2026 财年第 1 财季 经营现金流",
-        "labelEn": "Q1 FY2026 operating cash flow",
-        "value": 8.14,
+        "label": "Q3 FY2026 YTD operating cash flow",
+        "labelZh": "2026 财年第 3 财季 年初至今经营现金流",
+        "labelEn": "Q3 FY2026 YTD operating cash flow",
+        "value": 17.357,
         "unit": "USD billions",
-        "period": "Quarter ended 2025-08-31",
-        "periodZh": "截至 2025-08-31 的季度",
-        "periodEn": "Quarter ended 2025-08-31",
+        "period": "YTD through 2026-02-28",
+        "periodZh": "截至 2026-02-28 的年初至今",
+        "periodEn": "YTD through 2026-02-28",
         "sourceIds": [
           "orcl-sec-companyfacts"
         ]
@@ -603,42 +600,315 @@
     ],
     "trends": [
       {
+        "id": "quarterly-revenue",
+        "label": "Quarterly revenue",
+        "labelZh": "财季收入",
+        "labelEn": "Quarterly revenue",
+        "unit": "USD billions",
+        "cadence": "quarterly",
+        "sourceIds": [
+          "orcl-sec-companyfacts"
+        ],
+        "points": [
+          {
+            "period": "2023-11-30",
+            "periodZh": "截至 2023-11-30 的季度",
+            "periodEn": "Quarter ended 2023-11-30",
+            "value": 12.941,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-02-29",
+            "periodZh": "截至 2024-02-29 的季度",
+            "periodEn": "Quarter ended 2024-02-29",
+            "value": 13.28,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-08-31",
+            "periodZh": "截至 2024-08-31 的季度",
+            "periodEn": "Quarter ended 2024-08-31",
+            "value": 13.307,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-11-30",
+            "periodZh": "截至 2024-11-30 的季度",
+            "periodEn": "Quarter ended 2024-11-30",
+            "value": 14.059,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-02-28",
+            "periodZh": "截至 2025-02-28 的季度",
+            "periodEn": "Quarter ended 2025-02-28",
+            "value": 14.13,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-08-31",
+            "periodZh": "截至 2025-08-31 的季度",
+            "periodEn": "Quarter ended 2025-08-31",
+            "value": 14.926,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-11-30",
+            "periodZh": "截至 2025-11-30 的季度",
+            "periodEn": "Quarter ended 2025-11-30",
+            "value": 16.058,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-02-28",
+            "periodZh": "截至 2026-02-28 的季度",
+            "periodEn": "Quarter ended 2026-02-28",
+            "value": 17.19,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quarterly-net-income",
+        "label": "Quarterly net income / loss",
+        "labelZh": "财季净利润 / 净亏损",
+        "labelEn": "Quarterly net income / loss",
+        "unit": "USD billions",
+        "cadence": "quarterly",
+        "sourceIds": [
+          "orcl-sec-companyfacts"
+        ],
+        "points": [
+          {
+            "period": "2023-11-30",
+            "periodZh": "截至 2023-11-30 的季度",
+            "periodEn": "Quarter ended 2023-11-30",
+            "value": 2.503,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-02-29",
+            "periodZh": "截至 2024-02-29 的季度",
+            "periodEn": "Quarter ended 2024-02-29",
+            "value": 2.401,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-08-31",
+            "periodZh": "截至 2024-08-31 的季度",
+            "periodEn": "Quarter ended 2024-08-31",
+            "value": 2.929,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-11-30",
+            "periodZh": "截至 2024-11-30 的季度",
+            "periodEn": "Quarter ended 2024-11-30",
+            "value": 3.151,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-02-28",
+            "periodZh": "截至 2025-02-28 的季度",
+            "periodEn": "Quarter ended 2025-02-28",
+            "value": 2.936,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-08-31",
+            "periodZh": "截至 2025-08-31 的季度",
+            "periodEn": "Quarter ended 2025-08-31",
+            "value": 2.927,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-11-30",
+            "periodZh": "截至 2025-11-30 的季度",
+            "periodEn": "Quarter ended 2025-11-30",
+            "value": 6.135,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-02-28",
+            "periodZh": "截至 2026-02-28 的季度",
+            "periodEn": "Quarter ended 2026-02-28",
+            "value": 3.721,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quarterly-cash-from-operations",
+        "label": "Quarterly operating cash flow as reported",
+        "labelZh": "财季按披露周期经营现金流",
+        "labelEn": "Quarterly operating cash flow as reported",
+        "unit": "USD billions",
+        "cadence": "quarterly",
+        "sourceIds": [
+          "orcl-sec-companyfacts"
+        ],
+        "note": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
+        "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
+        "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
+        "points": [
+          {
+            "period": "2023-11-30",
+            "periodZh": "截至 2023-11-30 的年初至今",
+            "periodEn": "YTD through 2023-11-30",
+            "value": 7.117,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-02-29",
+            "periodZh": "截至 2024-02-29 的年初至今",
+            "periodEn": "YTD through 2024-02-29",
+            "value": 12.592,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-08-31",
+            "periodZh": "截至 2024-08-31 的季度",
+            "periodEn": "Quarter ended 2024-08-31",
+            "value": 7.427,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-11-30",
+            "periodZh": "截至 2024-11-30 的年初至今",
+            "periodEn": "YTD through 2024-11-30",
+            "value": 8.731,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-02-28",
+            "periodZh": "截至 2025-02-28 的年初至今",
+            "periodEn": "YTD through 2025-02-28",
+            "value": 14.664,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-08-31",
+            "periodZh": "截至 2025-08-31 的季度",
+            "periodEn": "Quarter ended 2025-08-31",
+            "value": 8.14,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-11-30",
+            "periodZh": "截至 2025-11-30 的年初至今",
+            "periodEn": "YTD through 2025-11-30",
+            "value": 10.206,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-02-28",
+            "periodZh": "截至 2026-02-28 的年初至今",
+            "periodEn": "YTD through 2026-02-28",
+            "value": 17.357,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
         "id": "annual-revenue",
         "label": "Annual revenue",
         "labelZh": "年度收入",
         "labelEn": "Annual revenue",
         "unit": "USD billions",
         "cadence": "annual",
-        "note": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "noteZh": "使用 SEC companyfacts 年度序列；分部构成另行复核。",
-        "noteEn": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
         "sourceIds": [
           "orcl-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "FY2023",
-            "periodZh": "2023 财年",
-            "periodEn": "FY2023",
+            "period": "2022-05-31",
+            "periodZh": "截至 2022-05-31 的财年",
+            "periodEn": "Fiscal year ended 2022-05-31",
+            "value": 42.44,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2023-05-31",
+            "periodZh": "截至 2023-05-31 的财年",
+            "periodEn": "Fiscal year ended 2023-05-31",
             "value": 49.954,
             "sourceIds": [
               "orcl-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "2024 财年",
-            "periodEn": "FY2024",
+            "period": "2024-05-31",
+            "periodZh": "截至 2024-05-31 的财年",
+            "periodEn": "Fiscal year ended 2024-05-31",
             "value": 52.961,
             "sourceIds": [
               "orcl-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "2025 财年",
-            "periodEn": "FY2025",
+            "period": "2025-05-31",
+            "periodZh": "截至 2025-05-31 的财年",
+            "periodEn": "Fiscal year ended 2025-05-31",
             "value": 57.399,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-05-31",
+            "periodZh": "截至 2026-05-31 的财年",
+            "periodEn": "Fiscal year ended 2026-05-31",
+            "value": 67.357,
             "sourceIds": [
               "orcl-sec-companyfacts"
             ]
@@ -652,79 +922,51 @@
         "labelEn": "Annual net income / loss",
         "unit": "USD billions",
         "cadence": "annual",
-        "note": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "noteZh": "使用 SEC companyfacts 年度序列；分部构成另行复核。",
-        "noteEn": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
         "sourceIds": [
           "orcl-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "FY2023",
-            "periodZh": "2023 财年",
-            "periodEn": "FY2023",
+            "period": "2022-05-31",
+            "periodZh": "截至 2022-05-31 的财年",
+            "periodEn": "Fiscal year ended 2022-05-31",
+            "value": 6.717,
+            "sourceIds": [
+              "orcl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2023-05-31",
+            "periodZh": "截至 2023-05-31 的财年",
+            "periodEn": "Fiscal year ended 2023-05-31",
             "value": 8.503,
             "sourceIds": [
               "orcl-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "2024 财年",
-            "periodEn": "FY2024",
+            "period": "2024-05-31",
+            "periodZh": "截至 2024-05-31 的财年",
+            "periodEn": "Fiscal year ended 2024-05-31",
             "value": 10.467,
             "sourceIds": [
               "orcl-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "2025 财年",
-            "periodEn": "FY2025",
+            "period": "2025-05-31",
+            "periodZh": "截至 2025-05-31 的财年",
+            "periodEn": "Fiscal year ended 2025-05-31",
             "value": 12.443,
             "sourceIds": [
               "orcl-sec-companyfacts"
             ]
-          }
-        ]
-      },
-      {
-        "id": "annual-assets",
-        "label": "Annual total assets",
-        "labelZh": "年度总资产",
-        "labelEn": "Annual total assets",
-        "unit": "USD billions",
-        "cadence": "annual",
-        "note": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "noteZh": "使用 SEC companyfacts 年度序列；分部构成另行复核。",
-        "noteEn": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "sourceIds": [
-          "orcl-sec-companyfacts"
-        ],
-        "points": [
-          {
-            "period": "FY2023",
-            "periodZh": "2023 财年",
-            "periodEn": "FY2023",
-            "value": 134.384,
-            "sourceIds": [
-              "orcl-sec-companyfacts"
-            ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "2024 财年",
-            "periodEn": "FY2024",
-            "value": 140.976,
-            "sourceIds": [
-              "orcl-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "FY2025",
-            "periodZh": "2025 财年",
-            "periodEn": "FY2025",
-            "value": 168.361,
+            "period": "2026-05-31",
+            "periodZh": "截至 2026-05-31 的财年",
+            "periodEn": "Fiscal year ended 2026-05-31",
+            "value": 17.087,
             "sourceIds": [
               "orcl-sec-companyfacts"
             ]
@@ -811,6 +1053,24 @@
     ]
   },
   "news": [
+    {
+      "date": "2026-06-22",
+      "title": "Latest SEC filing: 10-K",
+      "titleZh": "最新 SEC 文件：10-K",
+      "titleEn": "Latest SEC filing: 10-K",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 10-K filed on 2026-06-22; report date 2026-05-31.",
+      "summaryZh": "SEC submissions 显示公司于 2026-06-22 提交 10-K；报告期为 2026-05-31。",
+      "summaryEn": "SEC submissions show a 10-K filed on 2026-06-22; report date 2026-05-31.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "orcl-sec-submissions"
+      ]
+    },
     {
       "date": "2026-06-10",
       "title": "Recent SEC filing: 8-K",
@@ -932,12 +1192,12 @@
     },
     {
       "id": "orcl-sec-submissions",
-      "title": "ORCL SEC submissions",
-      "titleZh": "ORCL SEC submissions 数据",
-      "titleEn": "ORCL SEC submissions",
+      "title": "Oracle / 甲骨文 SEC submissions data",
+      "titleZh": "Oracle / 甲骨文 SEC submissions 数据",
+      "titleEn": "Oracle / 甲骨文 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0001341439.json",
-      "accessedAt": "2026-06-14",
+      "accessedAt": "2026-07-29",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -945,12 +1205,12 @@
     },
     {
       "id": "orcl-sec-companyfacts",
-      "title": "ORCL SEC companyfacts XBRL data",
-      "titleZh": "ORCL SEC companyfacts XBRL 数据",
-      "titleEn": "ORCL SEC companyfacts XBRL data",
+      "title": "Oracle / 甲骨文 SEC Companyfacts XBRL data",
+      "titleZh": "Oracle / 甲骨文 SEC Companyfacts XBRL 数据",
+      "titleEn": "Oracle / 甲骨文 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json",
-      "accessedAt": "2026-06-14",
+      "accessedAt": "2026-07-29",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",

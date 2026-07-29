@@ -25,6 +25,8 @@ python3 scripts/research_pipeline.py --plan-only
 python3 scripts/research_pipeline.py --watchlist config/research-watchlist.json --output research/drafts
 python3 scripts/research_pipeline.py --target MSFT --market US --output research/drafts
 python3 scripts/research_pipeline.py --target 600519 --market CN --exchange SSE --output research/drafts
+python3 scripts/update_sec_financials.py
+python3 scripts/update_cn_announcements.py
 npm run events:scan
 python3 scripts/update_event_signals.py --lookback-days 7 --apply --min-score 8
 ```
@@ -32,9 +34,11 @@ python3 scripts/update_event_signals.py --lookback-days 7 --apply --min-score 8
 脚本会：
 
 - 对美股：解析 SEC ticker map，拉取 submissions 和 companyfacts，生成最近 filings 与标准财务概念候选；ADR/外国发行人会同时检查 `us-gaap` 与 `ifrs-full`，并保留 SEC XBRL 中披露的报告币种（例如 EUR、TWD），不在流水线内做汇率换算。
-- 对美股季度指标：只保留带 `CYxxxxQx` 或 `CYxxxxQxI` frame 的单季度/期末候选，避免把无 frame 的年初至今值误作单季度。
+- `scripts/update_sec_financials.py` 会把正式公司 JSON 中 SEC 可核验的基础 highlights、趋势图和最近 SEC filing 检查点刷新到最新版本，但不会覆盖主营业务、供应链、下游客户或人工整理的收入构成。
+- 对美股季度指标：优先用 SEC fact 的 `start/end` 持续天数判断单季、年初至今、年度或期末口径；趋势图横轴使用真实报告期截止日，避免把比较期或累计值误标为同一个财季。
 - 对 A 股：查询巨潮公告，初步分类年报、季报、分红、异常波动、投资者关系记录等公告。
 - 当巨潮查询无结果时，对 A 股使用东方财富公告索引做候选发现；正式数据落库前应优先回链交易所或公告 PDF。
+- `scripts/update_cn_announcements.py` 可把已收录 A 股公司的最新公告、公告来源和最新消息线索写回正式 JSON；它不会从公告标题自动推断或改写财务数值。
 - 输出候选稿：`research/drafts/<market>-<ticker>.draft.json`。
 - 记录失败：如果部分公司抓取失败，会写入 `research/drafts/research-failures.json`。
 

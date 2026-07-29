@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-07-02T05:33:09.650583Z",
+  "generatedAt": "2026-07-29T09:58:55.270969Z",
   "companyId": "aapl",
   "ticker": "AAPL",
-  "query": "(AAPL OR \"Apple Inc.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:3d",
-  "applied": false,
+  "query": "(AAPL OR \"Apple Inc.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
+  "applied": true,
   "signals": [
     {
       "companyId": "aapl",
       "ticker": "AAPL",
       "companyName": "Apple Inc.",
-      "date": "2026-07-01",
-      "title": "Reflecting On Consumer Discretionary Stocks’ Q1 Earnings: Apple (NASDAQ:AAPL) - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU3FERGlWa3A1UFUtWjBnSVlJYnRTOGoxbjRFSktJUmxzMy1UWVhxQ3hENk15bWZrdF9CcGpVMUdJVzEzNUxKWnRvOUM1cFd4dkN3eVh6RExJZVBHZWVHdWJlcFlwcEU5WTRlNGt3a2ZQNXVGMHVFUUo2bXNial9xc21LYmFhbWtMU3ZIbTJNQTJBOFpwWmd0YzhoZWJLQUllOUhLMnZSUlM1b0tV?oc=5",
+      "date": "2026-07-29",
+      "title": "Apple Earnings: What To Look For From AAPL - StockStory",
+      "sourceName": "StockStory",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY2JTUUt2YnVJNE5oXzVKSnZqaTByMXkwS0Z2SWZRZ2c2U2x6N1d6ekstQ2x0Yng4emUzXzlLYjVIM0RXSnI4MVpISDlUWElMWTNQVGVnVndJbGFLaG9rcXJOeTFsRFZrQ0k4dkN1S014QkhYWWFsTDFIODF1enlhWGYxSGlzQ2h3akRtTEpVNWticGlkUFI1andyN09lakkweFE?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
@@ -23,7 +23,7 @@
       "matchedTerms": [
         "earnings"
       ],
-      "summary": "Reflecting On Consumer Discretionary Stocks’ Q1 Earnings: Apple (NASDAQ:AAPL) &nbsp;&nbsp; Yahoo Finance",
+      "summary": "Apple Earnings: What To Look For From AAPL &nbsp;&nbsp; StockStory",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -34,10 +34,10 @@
       "companyId": "aapl",
       "ticker": "AAPL",
       "companyName": "Apple Inc.",
-      "date": "2026-06-30",
-      "title": "Tax Refunds Boosting Earnings Potential for Companies Like AAPL - GuruFocus",
-      "sourceName": "GuruFocus",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ3dIUXZUU0t5SHZydUY4MFdFSm5pUXFLM25KZTJmYjZKTmkyTTB2d3ByN1gzR3ZYdmdzaVRNaE51SFhCTHViR3VUZFNRNTZDOGdyekM5UDNZdmJ1WVkxRGVMR09pVEgydGxQbzQ0VnVvOVlqWUFWSWo5OVlRNGdUbkpZcVZwc1RSV0pMUlB6UGMwZl9HTGN5ZExsUDJ6eENaVG0wTA?oc=5",
+      "date": "2026-07-28",
+      "title": "Ahead of earnings, Goldman Sachs hikes AAPL target to $370 - AppleInsider",
+      "sourceName": "AppleInsider",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdVU1QTY1djFtRFFZb1poN2RBNjVmeS1wRkdGdFZ2Z25Wamp3cmJoSmplUnphOFlqc0dPbnc1NU9FOWR3bks3Wk9CX05xcnBwTG1sUzhYMHctRWw3dTNPSzBHR3RVcElVcnF1amZvUnJ3S2xNSE53TUdxelZuQ3I2QXlNY0FJUl9QTy1YaHRZQ1B1dTF1TEplRFZfYjlpX3NC?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
@@ -48,7 +48,7 @@
       "matchedTerms": [
         "earnings"
       ],
-      "summary": "Tax Refunds Boosting Earnings Potential for Companies Like AAPL &nbsp;&nbsp; GuruFocus",
+      "summary": "Ahead of earnings, Goldman Sachs hikes AAPL target to $370 &nbsp;&nbsp; AppleInsider",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -59,10 +59,60 @@
       "companyId": "aapl",
       "ticker": "AAPL",
       "companyName": "Apple Inc.",
-      "date": "2026-06-30",
-      "title": "Dow, S&P 500, Nasdaq Futures Climb On Tech Earnings Optimism: AKAN, AAPL, RDDT, RIVN Stocks In Focus - Stocktwits",
+      "date": "2026-07-26",
+      "title": "Earnings week ahead: AAPL. MSFT, AMZN, META, XOM, PYPL, CVX, F, KO, ABBV, V, QCOM, BA, MO, SOFI, and more - Seeking Alpha",
+      "sourceName": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ01sX2VwVlU3T25SMlRLRDBxcGVvV1gzZlpJVHRlMkQwMkRoSWRrLXV4QjZ1LWpQRmxHd0Z4V25uZkh0VHF1eUhTaWVsTTZvVzAtVEFXTl9FUVB1YThjSktuSzZiZEhQX3ByaHNycHZ4bUpNbHIxSXZyZWtUc1lvY0hQQUZRMDc0c0xITllNNU80WS1MUVpoLV9UZ1FTZUJjbFRZYUNwc2RyZWpoaW9hVGd1U0lGU0pEVm9ta0MtdW1zMm93V2c?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 8,
+      "matchedAliases": [
+        "AAPL"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Earnings week ahead: AAPL. MSFT, AMZN, META, XOM, PYPL, CVX, F, KO, ABBV, V, QCOM, BA, MO, SOFI, and more &nbsp;&nbsp; Seeking Alpha",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "aapl",
+      "ticker": "AAPL",
+      "companyName": "Apple Inc.",
+      "date": "2026-07-25",
+      "title": "AAPL Stock Jumps After Strong Q3 Guidance Shows Signs iPhone Maker Is Resilient To Chip Shortages - Stocktwits",
       "sourceName": "Stocktwits",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSlFBc2U2RGU4YWVianVvbTAtUXVzX2hXQm42ZEt1SXlGRlE0dm1tbXhqRy1zbVVKUnpQVTQyWTJFUFBkdnpLRzdOYm1lTVpSZWJJVXNFVXBzMmRCckFjQ0h2SFNjd2hzTExneS16dUdRZlduekEyNFpsUmNtR25uR2hqa1R0bS1ueDRJRWVuSHVEeUgwLWhuM2tJckMtTW0xZDFaOVlCRHB4RVhzX2hpZnRKZHQ1eHhnQ0xfNg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcXBIQkFLNFhkMlpRMXZrNUsyemQ4dkxaakNDbXJlT09RNDd0aGFYeE4zZXU2eHNKZ0NHTFVLcWZsamhGSk5IY0NqdUp1Z3l5M2xOX2JaRjhQUXJyUW5ZNUtDXzJwMXBVaVdVQ0t3MWFOOG5yRHhCc1hkSmxLQUt2NmFWckt2T1U2eXVFcFlCWlFyb0FobXIwUWNxeWZDbWZsMEQ4NzNhX2JNSDVjT1ZIcUdwS0UtWF84WUtGeXRrV2VqVUFNRmZid1RNT1dySzNTM2VOMEFLTTNDZw?oc=5",
+      "category": "capacity-supply",
+      "categoryZh": "产能/供给",
+      "categoryEn": "Capacity / supply",
+      "score": 8,
+      "matchedAliases": [
+        "AAPL"
+      ],
+      "matchedTerms": [
+        "shortage"
+      ],
+      "summary": "AAPL Stock Jumps After Strong Q3 Guidance Shows Signs iPhone Maker Is Resilient To Chip Shortages &nbsp;&nbsp; Stocktwits",
+      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
+      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "aapl",
+      "ticker": "AAPL",
+      "companyName": "Apple Inc.",
+      "date": "2026-07-23",
+      "title": "Apple (AAPL) Earnings Expected to Grow: Should You Buy? - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSWtJRExPNENSaDQ3WEdqVk1sOXUyNGY5elhlVE1xLXBpcWRnNVY3WXZoZ3drcGkzLWtKQklSR1N2SUUwWnhpTWp1S1RXbU1DbEE1al8wekdHOGpCMmpXNHZuQ1FYVk1kMXlEdGtuWURhS2psb1FvNXBlbVl0aHBxV0dpLWlUTUtWc0xFQXZmalQ5RW9nZ2hTSGdBSFBIYkU?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
@@ -73,7 +123,82 @@
       "matchedTerms": [
         "earnings"
       ],
-      "summary": "Dow, S&P 500, Nasdaq Futures Climb On Tech Earnings Optimism: AKAN, AAPL, RDDT, RIVN Stocks In Focus &nbsp;&nbsp; Stocktwits",
+      "summary": "Apple (AAPL) Earnings Expected to Grow: Should You Buy? &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "aapl",
+      "ticker": "AAPL",
+      "companyName": "Apple Inc.",
+      "date": "2026-07-22",
+      "title": "AAPL P/C at 0.65 into the earnings crush - Moomoo",
+      "sourceName": "Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV1RNaFZIY1RTeWpEX3RETEJ6RElDbEQzdEVRNlp6aFZGVF9JS3NLMEQ0dllhY2M3ZjAzN2lUZkVlMUxZLW1tR2NtRTJGVzVNQU9BUVlfTVh3RncyVkhSUms0QTR2YjJvRkZvU0pVVENWN2tKMGRETmdkcDRTcVJ0cFFuWHJVRWZ6VnZ6dFprWEZHejBaUjlsZkxB?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 8,
+      "matchedAliases": [
+        "AAPL"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "AAPL P/C at 0.65 into the earnings crush &nbsp;&nbsp; Moomoo",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "aapl",
+      "ticker": "AAPL",
+      "companyName": "Apple Inc.",
+      "date": "2026-07-22",
+      "title": "AAPL Stock Alert: HSBC Gives Investors Fresh Reasons to Be Bullish on Apple Before Earnings - Barchart.com",
+      "sourceName": "Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT2Jjalkzc3YtVlBGdmZrOWRwc1d1Y2IyTUExVDBQWk9xcGEzS09ZXzQyM3NtNnU2d2FIWmltbFJibzEyQVVBcHBpM05RR3lwZ0RudU0xNlZGY0JnX0lVSHVqbFdCcW5JTE5Ib2w5WnhhV2VBaHBuUDFLMXQ1LUYyMlQtTTk5X1FEdU1xdFl5eE0zX1JXaUJYZUctd3FBa0hOZnhlNzAtOUYtM2FhMHU3YTRET29jaWNzNXBRVHFobGdIN3c2UDA4ZmFjUmZvVzg?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 8,
+      "matchedAliases": [
+        "AAPL"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "AAPL Stock Alert: HSBC Gives Investors Fresh Reasons to Be Bullish on Apple Before Earnings &nbsp;&nbsp; Barchart.com",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "aapl",
+      "ticker": "AAPL",
+      "companyName": "Apple Inc.",
+      "date": "2026-07-15",
+      "title": "AAPL: Apple Stock Closes at New All-Time High as Traders Expect Bumper Earnings - TradingView",
+      "sourceName": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ2p1X1puT2wzX1ZMZHFDUi1rTnFNcWJMQTBRaElzaWlWTEZYX2ZEQlp3cDBud3lzeEs2Z3BuLURqRnlOLXhBb253eURUNGt0S2N1Z2E1SmN0bzFGRTNpNXI4RFRUajJHQ25rZHV0R21LN2E0eVJHdm9tYlg1ZnMwMFlUR3JFVFBtc3dqWmZKdGJlWktnbkVLWTk1dFRVQ1RXZUxDY2ZNNlo1cU1HdVF2QWVxVk43TXNYbzVIM1JWTHhuTF9vanJFVGEzaTZscEotOWJPUGZCcw?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 8,
+      "matchedAliases": [
+        "AAPL"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "AAPL: Apple Stock Closes at New All-Time High as Traders Expect Bumper Earnings &nbsp;&nbsp; TradingView",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",

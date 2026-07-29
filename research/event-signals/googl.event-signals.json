@@ -1,34 +1,35 @@
 {
-  "generatedAt": "2026-07-02T05:33:16.777294Z",
+  "generatedAt": "2026-07-29T09:59:06.760220Z",
   "companyId": "googl",
   "ticker": "GOOGL",
-  "query": "(GOOGL OR Alphabet OR Google OR 字母表) (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:3d",
-  "applied": false,
+  "query": "(GOOGL OR Alphabet OR Google OR 字母表) (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
+  "applied": true,
   "signals": [
     {
       "companyId": "googl",
       "ticker": "GOOGL",
       "companyName": "Alphabet / Google / 字母表",
-      "date": "2026-07-01",
-      "title": "Meta plans cloud business to rival Amazon and Google - Crypto Briefing",
-      "sourceName": "Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aUTFnbWVTSHJzNmlRekJ5TFM3SEwwMl9Za1JKRWxOZW1iVXNsT3U5Z1FFNlVnekZaR0lhX2w3cVJVYmN2ZjZjclFfM2wzSzZDY1RiRXdmMTJGc3hnQ2xaZ1o0TEE0Y0ppcGlvVFJmRGE3Q0p2SFE?oc=5",
-      "category": "customer-competition",
-      "categoryZh": "客户/竞争格局",
-      "categoryEn": "Customer / competition",
+      "date": "2026-07-22",
+      "title": "Google Earnings, Revenue Top Views As Cloud Growth Accelerates. Search Results In-Line. - Investor's Business Daily",
+      "sourceName": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNlY5QnprTnBMOUFwbzZuX3BBa1dlU05HdGxfcFh5d0NhdFpKTjZLMGh0MHY2eXhYYW5Oa3Y5Z0RkcWppWXl2VEctdUd3ckM1bEE3VE42YnFBSWt5dlgyU0pTcVk5b05BUFNRTFlxYnJKaUxPR1dMcnplQS1CQWV2cGM3UGRuaWVlZENyTzdZckpKb3gweVE?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
       "score": 10,
       "matchedAliases": [
         "GOOGL",
         "Google"
       ],
       "matchedTerms": [
-        "cloud business",
-        "rival"
+        "earnings",
+        "results",
+        "revenue"
       ],
-      "summary": "Meta plans cloud business to rival Amazon and Google &nbsp;&nbsp; Crypto Briefing",
-      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
-      "evidenceLevel": "weak",
+      "summary": "Google Earnings, Revenue Top Views As Cloud Growth Accelerates. Search Results In-Line. &nbsp;&nbsp; Investor's Business Daily",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
     },
@@ -36,24 +37,24 @@
       "companyId": "googl",
       "ticker": "GOOGL",
       "companyName": "Alphabet / Google / 字母表",
-      "date": "2026-07-01",
-      "title": "Meta plots AI cloud business to challenge Amazon, Microsoft and Google - Los Angeles Times",
-      "sourceName": "Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTVZGdlB4blRWcE83MGlTUE5INWdsZkZVekVrc0dsTno5azdvLW9sZDI5UmRBdUt6R2YzRHo4T2pja0tzQnNiNEJIcm0tamN6Y245dGFrV0ZiWGdMSmozaXRfM3BzZXk3cmFOUFROMTJrY0Zrd1d2d1FadHJNRlJPenV3enJ4Si1BdmtOQTI3VktQMXBLRmNGM2JJaWk1MjNqZTltWGRDLVMwRmNJVVZjRGZfZDVJdw?oc=5",
-      "category": "customer-competition",
-      "categoryZh": "客户/竞争格局",
-      "categoryEn": "Customer / competition",
+      "date": "2026-07-23",
+      "title": "Google falls more than 6% on capex growth expectations despite earnings beat - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWEt0UXR4Vjl6UDN6YThSVC1nbE5KOFBHcUdjLW1mRVdmSEFOdi04WV9oSF9iVTJ3Y2F5YWNDM1FVWTM3eW5pX1Fjdi1mQXZ1b3hPQ0RnTnBkTUFkR1NsNUdMLWxqeENHYlFoTVJpemhIVVVLeVlPZDBIanFxdlc5RWdHZ00zd3Ytd2EzQmozczQ3eUFCbHc0TlBzZ05JM2JpNkV1RUtuRU9hVG8wZjNLN2RwTjJ6Y2stNlVJcmN1cmxnSmg2aVlISW1iVUZ2ZUd4?oc=5",
+      "category": "financing-capex",
+      "categoryZh": "融资/资本开支",
+      "categoryEn": "Financing / capex",
       "score": 9,
       "matchedAliases": [
         "GOOGL",
         "Google"
       ],
       "matchedTerms": [
-        "cloud business"
+        "capex"
       ],
-      "summary": "Meta plots AI cloud business to challenge Amazon, Microsoft and Google &nbsp;&nbsp; Los Angeles Times",
-      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
+      "summary": "Google falls more than 6% on capex growth expectations despite earnings beat &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响扩产资金、摊薄、资产负债表和现金流压力；需要确认融资条款和资金用途。",
+      "impactEn": "This type of event may affect expansion funding, dilution, balance-sheet risk, and cash-flow pressure; verify financing terms and use of proceeds.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
@@ -62,24 +63,24 @@
       "companyId": "googl",
       "ticker": "GOOGL",
       "companyName": "Alphabet / Google / 字母表",
-      "date": "2026-07-01",
-      "title": "Watch Meta Is Planning Cloud Business to Take on Amazon, Google - Bloomberg.com",
-      "sourceName": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR2xMbmxiSUJWYllKYkJhSTVmRzJ5NHF3UUFZTmxScmNxTEZOQzV4OEFpOXhOYjg2N0lLdjVXS0pObW5ESkRucFVWblBLOW1hNDR3LS10OEhlNHZuSnpwVUI5VW9JMTNNR0lOYXZ6TjJkQkNuTS1ob0FiUF81RlE2ZHcydl90Y29OaXdZN2V0MUJYc05vdmFuZWRxMlVISDIwNXJ4N3dIWnFNRXF1WFRVQQ?oc=5",
-      "category": "customer-competition",
-      "categoryZh": "客户/竞争格局",
-      "categoryEn": "Customer / competition",
+      "date": "2026-07-22",
+      "title": "Q2 2026 earnings call: Remarks from our CEO - blog.google",
+      "sourceName": "blog.google",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcUdvdmFHb1pYVURUWHFocGdtMVBwQThkSnk5LUtBSVlsZ0ZiQ3VMWUhjc2xLWUxvRzVNNjJlSHdXWVYtcTh5UmpMUHVpLWxFczVXTmxNVUVpZTRCdDhHU2JkS1dhcXV1aXZZTGxUVTkzYVNObDFPUnc4eWJSWlFydXY3bkE3Q0ZjY094M0Nn?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
       "score": 9,
       "matchedAliases": [
         "GOOGL",
         "Google"
       ],
       "matchedTerms": [
-        "cloud business"
+        "earnings"
       ],
-      "summary": "Watch Meta Is Planning Cloud Business to Take on Amazon, Google &nbsp;&nbsp; Bloomberg.com",
-      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
+      "summary": "Q2 2026 earnings call: Remarks from our CEO &nbsp;&nbsp; blog.google",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
@@ -88,25 +89,24 @@
       "companyId": "googl",
       "ticker": "GOOGL",
       "companyName": "Alphabet / Google / 字母表",
-      "date": "2026-06-30",
-      "title": "Google Ads Customer Loyalty Data Can Be Uploaded Via Merchant API - Search Engine Roundtable",
-      "sourceName": "Search Engine Roundtable",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPNVFoWkp2TFJSaWZBMzI1VDJaQnN5NFlRbS1CeWhxMHF6MEp5anl5VVFIVXg1dXp4X1huTFh1Q1dUdTZ3SzMyWXY5MWJFY0J1V3VKMmxKWjc4Z0s3VFpfV19kMnlfbmM4LWhKSGNabjdLMjdZdUoxRFJ3QmVVbkU?oc=5",
-      "category": "contract-order",
-      "categoryZh": "订单/合同",
-      "categoryEn": "Orders / contracts",
-      "score": 9,
+      "date": "2026-07-23",
+      "title": "When AI CapEx Eats Cash: Is Alphabet’s Huge Bet Building a Moat or Sinking Margins? - Barron's",
+      "sourceName": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSjI0MGhTM2Yyb1hsTVJRT083ZWVMbDlIWjE0QU5wNTFCWjg3SFFUbmo0NTlPSVd6TWY0eW1WbEp4MUpNWTR5cWRLYnBIWnRhT2pwMEpTUUl1ZF9Sb2NLQ0UxSWYxM3VnUGtuTDhxM2s3SWhsOG5TS0JZcHFaUXBEOXRKYw?oc=5",
+      "category": "financing-capex",
+      "categoryZh": "融资/资本开支",
+      "categoryEn": "Financing / capex",
+      "score": 7,
       "matchedAliases": [
-        "GOOGL",
-        "Google"
+        "Alphabet"
       ],
       "matchedTerms": [
-        "customer"
+        "capex"
       ],
-      "summary": "Google Ads Customer Loyalty Data Can Be Uploaded Via Merchant API &nbsp;&nbsp; Search Engine Roundtable",
-      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
-      "evidenceLevel": "weak",
+      "summary": "When AI CapEx Eats Cash: Is Alphabet’s Huge Bet Building a Moat or Sinking Margins? &nbsp;&nbsp; Barron's",
+      "impactZh": "这类事件可能影响扩产资金、摊薄、资产负债表和现金流压力；需要确认融资条款和资金用途。",
+      "impactEn": "This type of event may affect expansion funding, dilution, balance-sheet risk, and cash-flow pressure; verify financing terms and use of proceeds.",
+      "evidenceLevel": "medium",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
     },
@@ -114,10 +114,35 @@
       "companyId": "googl",
       "ticker": "GOOGL",
       "companyName": "Alphabet / Google / 字母表",
-      "date": "2026-06-30",
-      "title": "What You Need To Know Ahead of Alphabet’s Earnings Release - Barchart.com",
-      "sourceName": "Barchart.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOazY5cG5FdDcyT3ZWRnFyVG56QlRnenlrNm5hcWVmMzRPd29kZ0wtU1N3OGJCRHNZaU5WdGpFeWZsU0FwalkzckVmTmtrbGdqbC1KUm5LZUI0TXJvd25tSGo3SHltMXo2YTd2VGxnMGZxTnRMNkVCalkzREJXOXN5Rm5taFViR1JCTkx5S0s0bGpzcHFLb1FoSVlNV0lQa29RRk9V?oc=5",
+      "date": "2026-07-21",
+      "title": "Alphabet's Gemini delay, spending worries loom over earnings - Reuters",
+      "sourceName": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOUVlakRjb0pKczZEQ0lZNGNyUGowNkxxcTJ3UlAtRUlEX19rc1JMS3BkVXo3SkQ3a2Y4eG1OcmpNTnJENXJENzktZHA4UW9zQU9kV09yZnR6VUxkNGpLTEROcmZDU2ZqdExLN3AwT0haTUZKZEhmQUl0dkwwckVNY2JtQ05Tc2hpU2YzSVZPZUZCa3piUmZnRVUyNFpyV0hRczJZYVBn?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
+      "matchedAliases": [
+        "Alphabet"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Alphabet's Gemini delay, spending worries loom over earnings &nbsp;&nbsp; Reuters",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "googl",
+      "ticker": "GOOGL",
+      "companyName": "Alphabet / Google / 字母表",
+      "date": "2026-07-22",
+      "title": "Alphabet Earnings Show 950 Million People Now Use Gemini Every Month - Forbes",
+      "sourceName": "Forbes",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWmFWeHRUQ0thTmxHN0lfWGFlX3VfV1YtWDR5YmNnY3RKX3d5UnV0OGVpVktkRjlLNmV4aWQ4YnloZUhtcHpaRU9LcnNZVnYzamtSMHdjMlg4VWdaeWVtWFRjQnN6WVhtcEZVUTFyaTdGNVVoZTB0Sk5nZmlyNmFSMXRJd1hneU00RzlQaGtJOGJYVkZ4VkNmYUt4a1Y0X2N3R1R0alZMX3NMcGVhMUotLUxsZjZhZDhvZkttX0ROek9vMXFoNXZ3?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
@@ -128,7 +153,32 @@
       "matchedTerms": [
         "earnings"
       ],
-      "summary": "What You Need To Know Ahead of Alphabet’s Earnings Release &nbsp;&nbsp; Barchart.com",
+      "summary": "Alphabet Earnings Show 950 Million People Now Use Gemini Every Month &nbsp;&nbsp; Forbes",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "googl",
+      "ticker": "GOOGL",
+      "companyName": "Alphabet / Google / 字母表",
+      "date": "2026-07-20",
+      "title": "Ahead of Earnings, Is Alphabet Stock a Buy, a Sell, or Fairly Valued? - Morningstar",
+      "sourceName": "Morningstar",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM25LRGphY0xTTkhJeXoyN2Qtb004Uld1aFpRbEtxWVR0b1Ria0dLcXZhRUV3SXczQThUTzYzNDlKSHJIdGViN3RwVjhoaGtuSjBXZ1hsS1kzeEY0aXhLaXBtM20tdnhwY1daMjNhbXBrdHZUSG5NcE1KcGc0bG1HdEJZTzQwNTdfanR3b1ZNZFQ5VnBBVUR3bzJwbnRJN0xyYXIzdw?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "Alphabet"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Ahead of Earnings, Is Alphabet Stock a Buy, a Sell, or Fairly Valued? &nbsp;&nbsp; Morningstar",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",

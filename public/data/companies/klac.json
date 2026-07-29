@@ -18,7 +18,7 @@
     "量测"
   ],
   "homepage": "https://www.kla.com/",
-  "lastUpdated": "2026-07-01T20:25:39.013389Z",
+  "lastUpdated": "2026-07-29T10:08:30.775227Z",
   "summary": "KLA 提供检测、量测和制程控制设备，帮助先进晶圆厂提升良率；NVIDIA AI 芯片需求通过先进制程良率和扩产需求间接传导。 / KLA provides inspection, metrology, and process-control tools that help advanced fabs improve yield, giving it indirect exposure to NVIDIA AI chip manufacturing demand.",
   "summaryZh": "KLA 提供检测、量测和制程控制设备，帮助先进晶圆厂提升良率；NVIDIA AI 芯片需求通过先进制程良率和扩产需求间接传导。",
   "summaryEn": "KLA provides inspection, metrology, and process-control tools that help advanced fabs improve yield, giving it indirect exposure to NVIDIA AI chip manufacturing demand.",
@@ -518,25 +518,22 @@
     ]
   },
   "financials": {
-    "latestPeriod": "Latest SEC companyfacts candidates; annual baseline from the latest audited filing.",
-    "latestPeriodZh": "使用 SEC companyfacts 中的最新可核对候选；年度基准来自最近审计年报。",
-    "latestPeriodEn": "Latest SEC companyfacts candidates; annual baseline from the latest audited filing.",
+    "latestPeriod": "Q3 FY2026 / FY2025 baseline",
+    "latestPeriodZh": "Q3 FY2026 / FY2025 baseline；使用 SEC companyfacts 可核验候选",
+    "latestPeriodEn": "Q3 FY2026 / FY2025 baseline; SEC companyfacts-backed candidates",
     "highlights": [
       {
         "label": "Q3 FY2026 revenue",
         "labelZh": "2026 财年第 3 财季 收入",
         "labelEn": "Q3 FY2026 revenue",
-        "value": 3.415,
+        "value": 3.4151,
         "unit": "USD billions",
         "period": "Quarter ended 2026-03-31",
         "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Quarter ended 2026-03-31",
+        "periodEn": "Q3 FY2026",
         "sourceIds": [
           "klac-sec-companyfacts"
-        ],
-        "change": "+11.5% vs prior comparable period",
-        "changeZh": "较上一可比期间 +11.5%",
-        "changeEn": "+11.5% vs prior comparable period"
+        ]
       },
       {
         "label": "Q3 FY2026 net income / loss",
@@ -546,7 +543,7 @@
         "unit": "USD billions",
         "period": "Quarter ended 2026-03-31",
         "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Quarter ended 2026-03-31",
+        "periodEn": "Q3 FY2026",
         "sourceIds": [
           "klac-sec-companyfacts"
         ]
@@ -555,24 +552,24 @@
         "label": "Q3 FY2026 total assets",
         "labelZh": "2026 财年第 3 财季 总资产",
         "labelEn": "Q3 FY2026 total assets",
-        "value": 16.874,
+        "value": 16.8735,
         "unit": "USD billions",
         "period": "Quarter ended 2026-03-31",
         "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Quarter ended 2026-03-31",
+        "periodEn": "Q3 FY2026",
         "sourceIds": [
           "klac-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2026 operating cash flow",
-        "labelZh": "2026 财年第 1 财季 经营现金流",
-        "labelEn": "Q1 FY2026 operating cash flow",
-        "value": 1.162,
+        "label": "Q3 FY2026 YTD operating cash flow",
+        "labelZh": "2026 财年第 3 财季 年初至今经营现金流",
+        "labelEn": "Q3 FY2026 YTD operating cash flow",
+        "value": 3.2366,
         "unit": "USD billions",
-        "period": "Quarter ended 2025-09-30",
-        "periodZh": "截至 2025-09-30 的季度",
-        "periodEn": "Quarter ended 2025-09-30",
+        "period": "YTD through 2026-03-31",
+        "periodZh": "截至 2026-03-31 的年初至今",
+        "periodEn": "YTD through 2026-03-31",
         "sourceIds": [
           "klac-sec-companyfacts"
         ]
@@ -599,42 +596,315 @@
     ],
     "trends": [
       {
+        "id": "quarterly-revenue",
+        "label": "Quarterly revenue",
+        "labelZh": "财季收入",
+        "labelEn": "Quarterly revenue",
+        "unit": "USD billions",
+        "cadence": "quarterly",
+        "sourceIds": [
+          "klac-sec-companyfacts"
+        ],
+        "points": [
+          {
+            "period": "2023-12-31",
+            "periodZh": "截至 2023-12-31 的季度",
+            "periodEn": "Quarter ended 2023-12-31",
+            "value": 2.4867,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-03-31",
+            "periodZh": "截至 2024-03-31 的季度",
+            "periodEn": "Quarter ended 2024-03-31",
+            "value": 2.3598,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-09-30",
+            "periodZh": "截至 2024-09-30 的季度",
+            "periodEn": "Quarter ended 2024-09-30",
+            "value": 2.8415,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-12-31",
+            "periodZh": "截至 2024-12-31 的季度",
+            "periodEn": "Quarter ended 2024-12-31",
+            "value": 3.0769,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-31",
+            "periodZh": "截至 2025-03-31 的季度",
+            "periodEn": "Quarter ended 2025-03-31",
+            "value": 3.063,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-30",
+            "periodZh": "截至 2025-09-30 的季度",
+            "periodEn": "Quarter ended 2025-09-30",
+            "value": 3.2097,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-12-31",
+            "periodZh": "截至 2025-12-31 的季度",
+            "periodEn": "Quarter ended 2025-12-31",
+            "value": 3.2971,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-31",
+            "periodZh": "截至 2026-03-31 的季度",
+            "periodEn": "Quarter ended 2026-03-31",
+            "value": 3.4151,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quarterly-net-income",
+        "label": "Quarterly net income / loss",
+        "labelZh": "财季净利润 / 净亏损",
+        "labelEn": "Quarterly net income / loss",
+        "unit": "USD billions",
+        "cadence": "quarterly",
+        "sourceIds": [
+          "klac-sec-companyfacts"
+        ],
+        "points": [
+          {
+            "period": "2023-12-31",
+            "periodZh": "截至 2023-12-31 的季度",
+            "periodEn": "Quarter ended 2023-12-31",
+            "value": 582.534,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-03-31",
+            "periodZh": "截至 2024-03-31 的季度",
+            "periodEn": "Quarter ended 2024-03-31",
+            "value": 601.541,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-09-30",
+            "periodZh": "截至 2024-09-30 的季度",
+            "periodEn": "Quarter ended 2024-09-30",
+            "value": 945.851,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-12-31",
+            "periodZh": "截至 2024-12-31 的季度",
+            "periodEn": "Quarter ended 2024-12-31",
+            "value": 824.527,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-31",
+            "periodZh": "截至 2025-03-31 的季度",
+            "periodEn": "Quarter ended 2025-03-31",
+            "value": 1.0884,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-30",
+            "periodZh": "截至 2025-09-30 的季度",
+            "periodEn": "Quarter ended 2025-09-30",
+            "value": 1.121,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-12-31",
+            "periodZh": "截至 2025-12-31 的季度",
+            "periodEn": "Quarter ended 2025-12-31",
+            "value": 1.1457,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-31",
+            "periodZh": "截至 2026-03-31 的季度",
+            "periodEn": "Quarter ended 2026-03-31",
+            "value": 1.201,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quarterly-cash-from-operations",
+        "label": "Quarterly operating cash flow as reported",
+        "labelZh": "财季按披露周期经营现金流",
+        "labelEn": "Quarterly operating cash flow as reported",
+        "unit": "USD billions",
+        "cadence": "quarterly",
+        "sourceIds": [
+          "klac-sec-companyfacts"
+        ],
+        "note": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
+        "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
+        "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
+        "points": [
+          {
+            "period": "2023-12-31",
+            "periodZh": "截至 2023-12-31 的年初至今",
+            "periodEn": "YTD through 2023-12-31",
+            "value": 1.506,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-03-31",
+            "periodZh": "截至 2024-03-31 的年初至今",
+            "periodEn": "YTD through 2024-03-31",
+            "value": 2.416,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-09-30",
+            "periodZh": "截至 2024-09-30 的季度",
+            "periodEn": "Quarter ended 2024-09-30",
+            "value": 995.238,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-12-31",
+            "periodZh": "截至 2024-12-31 的年初至今",
+            "periodEn": "YTD through 2024-12-31",
+            "value": 1.8448,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-31",
+            "periodZh": "截至 2025-03-31 的年初至今",
+            "periodEn": "YTD through 2025-03-31",
+            "value": 2.9169,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-30",
+            "periodZh": "截至 2025-09-30 的季度",
+            "periodEn": "Quarter ended 2025-09-30",
+            "value": 1.1616,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-12-31",
+            "periodZh": "截至 2025-12-31 的年初至今",
+            "periodEn": "YTD through 2025-12-31",
+            "value": 2.5292,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-31",
+            "periodZh": "截至 2026-03-31 的年初至今",
+            "periodEn": "YTD through 2026-03-31",
+            "value": 3.2366,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
         "id": "annual-revenue",
         "label": "Annual revenue",
         "labelZh": "年度收入",
         "labelEn": "Annual revenue",
         "unit": "USD billions",
         "cadence": "annual",
-        "note": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "noteZh": "使用 SEC companyfacts 年度序列；分部构成另行复核。",
-        "noteEn": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
         "sourceIds": [
           "klac-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "FY2023",
-            "periodZh": "2023 财年",
-            "periodEn": "FY2023",
-            "value": 10.496,
+            "period": "2021-06-30",
+            "periodZh": "截至 2021-06-30 的财年",
+            "periodEn": "Fiscal year ended 2021-06-30",
+            "value": 6.9187,
             "sourceIds": [
               "klac-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "2024 财年",
-            "periodEn": "FY2024",
-            "value": 9.812,
+            "period": "2022-06-30",
+            "periodZh": "截至 2022-06-30 的财年",
+            "periodEn": "Fiscal year ended 2022-06-30",
+            "value": 9.2119,
             "sourceIds": [
               "klac-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "2025 财年",
-            "periodEn": "FY2025",
-            "value": 12.156,
+            "period": "2023-06-30",
+            "periodZh": "截至 2023-06-30 的财年",
+            "periodEn": "Fiscal year ended 2023-06-30",
+            "value": 10.4961,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-06-30",
+            "periodZh": "截至 2024-06-30 的财年",
+            "periodEn": "Fiscal year ended 2024-06-30",
+            "value": 9.8122,
+            "sourceIds": [
+              "klac-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-06-30",
+            "periodZh": "截至 2025-06-30 的财年",
+            "periodEn": "Fiscal year ended 2025-06-30",
+            "value": 12.1562,
             "sourceIds": [
               "klac-sec-companyfacts"
             ]
@@ -648,79 +918,51 @@
         "labelEn": "Annual net income / loss",
         "unit": "USD billions",
         "cadence": "annual",
-        "note": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "noteZh": "使用 SEC companyfacts 年度序列；分部构成另行复核。",
-        "noteEn": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
         "sourceIds": [
           "klac-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "FY2023",
-            "periodZh": "2023 财年",
-            "periodEn": "FY2023",
-            "value": 3.387,
+            "period": "2021-06-30",
+            "periodZh": "截至 2021-06-30 的财年",
+            "periodEn": "Fiscal year ended 2021-06-30",
+            "value": 2.0783,
             "sourceIds": [
               "klac-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "2024 财年",
-            "periodEn": "FY2024",
-            "value": 2.762,
+            "period": "2022-06-30",
+            "periodZh": "截至 2022-06-30 的财年",
+            "periodEn": "Fiscal year ended 2022-06-30",
+            "value": 3.3218,
             "sourceIds": [
               "klac-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "2025 财年",
-            "periodEn": "FY2025",
-            "value": 4.062,
-            "sourceIds": [
-              "klac-sec-companyfacts"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "annual-assets",
-        "label": "Annual total assets",
-        "labelZh": "年度总资产",
-        "labelEn": "Annual total assets",
-        "unit": "USD billions",
-        "cadence": "annual",
-        "note": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "noteZh": "使用 SEC companyfacts 年度序列；分部构成另行复核。",
-        "noteEn": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "sourceIds": [
-          "klac-sec-companyfacts"
-        ],
-        "points": [
-          {
-            "period": "FY2023",
-            "periodZh": "2023 财年",
-            "periodEn": "FY2023",
-            "value": 14.072,
+            "period": "2023-06-30",
+            "periodZh": "截至 2023-06-30 的财年",
+            "periodEn": "Fiscal year ended 2023-06-30",
+            "value": 3.3873,
             "sourceIds": [
               "klac-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "2024 财年",
-            "periodEn": "FY2024",
-            "value": 15.434,
+            "period": "2024-06-30",
+            "periodZh": "截至 2024-06-30 的财年",
+            "periodEn": "Fiscal year ended 2024-06-30",
+            "value": 2.7619,
             "sourceIds": [
               "klac-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "2025 财年",
-            "periodEn": "FY2025",
-            "value": 16.068,
+            "period": "2025-06-30",
+            "periodZh": "截至 2025-06-30 的财年",
+            "periodEn": "Fiscal year ended 2025-06-30",
+            "value": 4.0616,
             "sourceIds": [
               "klac-sec-companyfacts"
             ]
@@ -808,6 +1050,24 @@
   },
   "news": [
     {
+      "date": "2026-07-28",
+      "title": "Latest SEC filing: 8-K",
+      "titleZh": "最新 SEC 文件：8-K",
+      "titleEn": "Latest SEC filing: 8-K",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 8-K filed on 2026-07-28; report date 2026-07-28.",
+      "summaryZh": "SEC submissions 显示公司于 2026-07-28 提交 8-K；报告期为 2026-07-28。",
+      "summaryEn": "SEC submissions show a 8-K filed on 2026-07-28; report date 2026-07-28.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "klac-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-06-12",
       "title": "Recent SEC filing: 8-K",
       "titleZh": "最新 SEC 文件：8-K",
@@ -827,6 +1087,13 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filedAt": "2026-07-28",
+      "reportDate": "2026-07-28",
+      "title": "8-K filed 2026-07-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920126000024/klac-20260728.htm"
+    },
     {
       "form": "8-K",
       "filedAt": "2026-06-12",
@@ -903,13 +1170,6 @@
       "reportDate": "2025-10-29",
       "title": "8-K filed 2025-10-29",
       "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920125000031/klac-20251029.htm"
-    },
-    {
-      "form": "10-K",
-      "filedAt": "2025-08-08",
-      "reportDate": "2025-06-30",
-      "title": "10-K filed 2025-08-08",
-      "url": "https://www.sec.gov/Archives/edgar/data/319201/000031920125000024/klac-20250630.htm"
     }
   ],
   "sources": [
@@ -928,12 +1188,12 @@
     },
     {
       "id": "klac-sec-submissions",
-      "title": "KLAC SEC submissions",
-      "titleZh": "KLAC SEC submissions 数据",
-      "titleEn": "KLAC SEC submissions",
+      "title": "KLA / 科磊 SEC submissions data",
+      "titleZh": "KLA / 科磊 SEC submissions 数据",
+      "titleEn": "KLA / 科磊 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0000319201.json",
-      "accessedAt": "2026-06-14",
+      "accessedAt": "2026-07-29",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -941,12 +1201,12 @@
     },
     {
       "id": "klac-sec-companyfacts",
-      "title": "KLAC SEC companyfacts XBRL data",
-      "titleZh": "KLAC SEC companyfacts XBRL 数据",
-      "titleEn": "KLAC SEC companyfacts XBRL data",
+      "title": "KLA / 科磊 SEC Companyfacts XBRL data",
+      "titleZh": "KLA / 科磊 SEC Companyfacts XBRL 数据",
+      "titleEn": "KLA / 科磊 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000319201.json",
-      "accessedAt": "2026-06-14",
+      "accessedAt": "2026-07-29",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",

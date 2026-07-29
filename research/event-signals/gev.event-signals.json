@@ -1,0 +1,236 @@
+{
+  "generatedAt": "2026-07-29T09:59:05.907328Z",
+  "companyId": "gev",
+  "ticker": "GEV",
+  "query": "(GEV OR \"GE Vernova\" OR \"GE Vernova Inc.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
+  "applied": true,
+  "signals": [
+    {
+      "companyId": "gev",
+      "ticker": "GEV",
+      "companyName": "GE Vernova / GE Vernova",
+      "date": "2026-07-21",
+      "title": "GE Vernova Earnings: What To Look For From GEV - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWElrLVF2TFo0ZVZZTTlKTGZEZk9HOHF3ODRoX3U5aGRrZkdzNDdXaXlSRG90UDZBNTBDLXdSM2ZYLXR3ZmVpYXpxcVo4ZzFKZ05FMTNvSFJ1ZXZWeEVNT2R1ZWlDWWFBVkNyekE4cDFoVlZOSWRldlpEaUJMZThYTl9STk9GUXN2V20yX2o1UEtORXN2dG1ISQ?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "GEV",
+        "GE Vernova"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "GE Vernova Earnings: What To Look For From GEV &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "gev",
+      "ticker": "GEV",
+      "companyName": "GE Vernova / GE Vernova",
+      "date": "2026-07-22",
+      "title": "GE Vernova Beat Earnings and Raised Guidance. Why the Stock Is Falling Anyway. - Barron's",
+      "sourceName": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GSkdzNW1yS2p3SW9LdjlGRk80c1gzNlBSaUd5aGdfQjE3YXN3UWlqbjkxU0RTYU82N3lJR2VEaHp2SjNPM3NVcHBuLUZqTngxaWIxWXRQYzNsckhPOGJQa0syTHRGd1VEYlZsbXNDaktNanoxb3ItRFhjeW5TQQ?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 8,
+      "matchedAliases": [
+        "GE Vernova"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "guidance"
+      ],
+      "summary": "GE Vernova Beat Earnings and Raised Guidance. Why the Stock Is Falling Anyway. &nbsp;&nbsp; Barron's",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "gev",
+      "ticker": "GEV",
+      "companyName": "GE Vernova / GE Vernova",
+      "date": "2026-07-22",
+      "title": "AI Energy Winner GE Vernova Sinks Below Key Level On Earnings Miss - Investor's Business Daily",
+      "sourceName": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOXBQd21rUkVFcU5tdVdqQ0pmeUh4QVhxU1lqYUJEck1HNFM4ZThpY1NFaVRKNzZyOFZGWGRzSk9xdEtfdEtFdzRGOE9zNldNZTJWWVVkOGwtWkMwTUw0Y2FnRmg4U2tWQWRHdVhOTEVkVW9ud3U3MGpnSDlXdTZKczlzbFprb1NwZ2ZlNXRpM2RYbkxULVJtZnRR?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
+      "matchedAliases": [
+        "GE Vernova"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "AI Energy Winner GE Vernova Sinks Below Key Level On Earnings Miss &nbsp;&nbsp; Investor's Business Daily",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "gev",
+      "ticker": "GEV",
+      "companyName": "GE Vernova / GE Vernova",
+      "date": "2026-07-22",
+      "title": "GE Vernova misses core profit estimates as Wind weakness persists - Reuters",
+      "sourceName": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLTdrWk44THcyUl9yZFNRVEU4Zy0wZ3NHY0dTZWdKWDBqYk92Y2tKSGljRUJkY052UXAwVV96YXp3WExEOUZVNmw2ZGc2Q2hITlNTZnhOM0RlTWJqVGEzMFB6LUt5V3BYTVpydkF1TzRqdnNBWEZuU0F2NEhWRV9vN3VQa1Q2V241T2FWdHJWT3RWUGw4dzJlMkVBdkpLN2RMZmJYcGIzVDFCcHA5MG1BMWkzYTNOeTg2VjRiWDJHdEZkNVZ5anc?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
+      "matchedAliases": [
+        "GE Vernova"
+      ],
+      "matchedTerms": [
+        "profit"
+      ],
+      "summary": "GE Vernova misses core profit estimates as Wind weakness persists &nbsp;&nbsp; Reuters",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "gev",
+      "ticker": "GEV",
+      "companyName": "GE Vernova / GE Vernova",
+      "date": "2026-07-22",
+      "title": "GE Vernova Releases Second Quarter 2026 Financial Results - GE Vernova",
+      "sourceName": "GE Vernova",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM1l3NEllNnhVRHBTWEMxUmplOGRjQ2RmcFc4cTUtNTd3MC1SMFVOanBPMEtjLU5USG9wcXEycDhzeFEwcHBHLWphT2NURktxdVpHN0JxMU9lS3QyMXBpYmVHLW1JMUZmUjZFajBHdExQcjBLa2pIOXVtSEFzdjI0UVFralBxNkFBOHBsOEdkTWdoRTJKeDRfQ2QxVTBhZw?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "GE Vernova"
+      ],
+      "matchedTerms": [
+        "results"
+      ],
+      "summary": "GE Vernova Releases Second Quarter 2026 Financial Results &nbsp;&nbsp; GE Vernova",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "gev",
+      "ticker": "GEV",
+      "companyName": "GE Vernova / GE Vernova",
+      "date": "2026-07-22",
+      "title": "GE Vernova Boosts 2026 Revenue Target - WSJ",
+      "sourceName": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZGNVa25KQUhKbkRCQXdlOHpid2NtZ253R0hCNmRyU0Q4NERDbDFnZGM2QldpNFpMRkhXVXFESGRvN2xSd1BkTkxSTC1xNjk1UTZEM2liNXJudDlMSHN2clJZakpHM3dfNTlxTWdVcHZ1SURad3JPZXlOcGJ2TGlrOXRDMFJIVmtwMGNpbg?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "GE Vernova"
+      ],
+      "matchedTerms": [
+        "revenue"
+      ],
+      "summary": "GE Vernova Boosts 2026 Revenue Target &nbsp;&nbsp; WSJ",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "gev",
+      "ticker": "GEV",
+      "companyName": "GE Vernova / GE Vernova",
+      "date": "2026-07-22",
+      "title": "GE Vernova shares fall as second quarter earnings misses expectations - Investing.com",
+      "sourceName": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ04wZTlJWk1UeG90cnA3b0pOdEpObi1vRjV4dDNYSlBvSHViMjZpYkxhSGV2a3NwbkRFU2x0ZGN2VWpTeXdHYVkwSU41alAxRHlOT3N5THljMXloR24wNm5ZZzI5XzY0cGhDVWxZcWFrR0ttdl9aNmVtaUpia2k1cGdMclMzZTdEc2xla1cteUlQZVVjS3Nqa0cwUGNPc2RDVlZOLTF1TGFBOWlqZHdPUG9YZlAxMmwx?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "GE Vernova"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "GE Vernova shares fall as second quarter earnings misses expectations &nbsp;&nbsp; Investing.com",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "gev",
+      "ticker": "GEV",
+      "companyName": "GE Vernova / GE Vernova",
+      "date": "2026-07-22",
+      "title": "Full Transcript: GE Vernova Q2 2026 Earnings Call - Benzinga",
+      "sourceName": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV3I4ZUFZYU85YTRYQTN5X3FqYXhFVWlYbDRJcjRHcFZlUWl3RWxlMDZJYlhscTl1R3hEbmRLWV9xR0dsYnFMUnBjYmduVm1uTHVIbmpMRHRGcmVmeG5kbE84d1hZN0FjejNYN1NJZHJVTGRNWXM4M3p5LTRMLXJ0SkJzY1MxcGw5ZHltcmRSbksyb0ZmMDdZQw?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "GE Vernova"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Full Transcript: GE Vernova Q2 2026 Earnings Call &nbsp;&nbsp; Benzinga",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "gev",
+      "ticker": "GEV",
+      "companyName": "GE Vernova / GE Vernova",
+      "date": "2026-07-20",
+      "title": "GE Vernova's Next Earnings Report on July 22 Could Send the Stock Soaring. Here's Why. - The Motley Fool",
+      "sourceName": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHc2bW1yNFNvN0tpd0R4RkM1U0E4eXNCWUZ1T0JCU3JSQm5kTFIzSXZJZ3NXUmREZ0lSN1RBTHJuQVlmT2dLY2NiTE4xMW9GVmhtaHhqenRJbUNKUV9JZ1ZuMnBiZ0ZJTUkxLUVtWXhWME1HeF82U0RJRVlfN0tkOE15dWlILWhEVXU5SWJMTFVEUi1OeUxN?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "GE Vernova"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "GE Vernova's Next Earnings Report on July 22 Could Send the Stock Soaring. Here's Why. &nbsp;&nbsp; The Motley Fool",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    }
+  ]
+}

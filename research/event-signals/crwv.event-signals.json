@@ -1,10 +1,62 @@
 {
-  "generatedAt": "2026-07-02T05:33:14.764634Z",
+  "generatedAt": "2026-07-29T09:59:02.784710Z",
   "companyId": "crwv",
   "ticker": "CRWV",
-  "query": "(CRWV OR CoreWeave OR \"CoreWeave AI 云\" OR \"CoreWeave, Inc.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:3d",
-  "applied": false,
+  "query": "(CRWV OR CoreWeave OR \"CoreWeave AI 云\" OR \"CoreWeave, Inc.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
+  "applied": true,
   "signals": [
+    {
+      "companyId": "crwv",
+      "ticker": "CRWV",
+      "companyName": "CoreWeave / CoreWeave AI 云",
+      "date": "2026-07-26",
+      "title": "CoreWeave (NASDAQ: CRWV) Stock Price Sinks Despite $35 Billion Meta Deal As Hyperscaler Competition Intensifies - foreignpolicyjournal.com",
+      "sourceName": "foreignpolicyjournal.com",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVWJKdlZ3UEh1VnhHRGQ0bVdCN1JHQjA1UzBKaGVCR1Y0cnRDdXB6cGNJODBxS210NFZ3dVVMdWJ3QnNRQUFQWjlRdkJXblVYMWx4SHRvZ0RIVkR5ZFRhY2hHbEk5U0dWZFZXelI2OF9pdHdBMjgzRzJyLW5CZWtLbC1SQ2dBZnoyd2c1X1lZZmFXYkk5ekdiNWVyNGt3aFJXTnZHLUxqVEZYdzBtZWZvcmduaUZuazV0WjZoOUFxV0lORTZCbnEwekpkZEU0MGtmb2pURWJ6OUFEcGNqd1lRVEVGVmVlRXBTcnBOMA?oc=5",
+      "category": "customer-competition",
+      "categoryZh": "客户/竞争格局",
+      "categoryEn": "Customer / competition",
+      "score": 9,
+      "matchedAliases": [
+        "CRWV",
+        "CoreWeave"
+      ],
+      "matchedTerms": [
+        "competition"
+      ],
+      "summary": "CoreWeave (NASDAQ: CRWV) Stock Price Sinks Despite $35 Billion Meta Deal As Hyperscaler Competition Intensifies &nbsp;&nbsp; foreignpolicyjournal.com",
+      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
+      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "crwv",
+      "ticker": "CRWV",
+      "companyName": "CoreWeave / CoreWeave AI 云",
+      "date": "2026-07-21",
+      "title": "Is CoreWeave (CRWV) Fairly Valued As Earnings Near And Capex Concerns Persist? - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRk1FakcwUUpqT0V0a0p1Z1VlZkpjNzBPajA5RUN1bm8tRjZqcUh0dzc4X1FiczlzTmZFRjdWUzFhdTFGbnY3RWlKU3lnMmUwWDVwSVh0dVpWN1BHcHFyMWt5MzBjd3N6RC1DVG91SllNS05Tdks0dUY5NHIxWnFwc2V0TlVoX2ZaNWdiS0p0VEJNbTZHSGlwaTlnT0xqS1prd3NVUQ?oc=5",
+      "category": "financing-capex",
+      "categoryZh": "融资/资本开支",
+      "categoryEn": "Financing / capex",
+      "score": 9,
+      "matchedAliases": [
+        "CRWV",
+        "CoreWeave"
+      ],
+      "matchedTerms": [
+        "capex"
+      ],
+      "summary": "Is CoreWeave (CRWV) Fairly Valued As Earnings Near And Capex Concerns Persist? &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响扩产资金、摊薄、资产负债表和现金流压力；需要确认融资条款和资金用途。",
+      "impactEn": "This type of event may affect expansion funding, dilution, balance-sheet risk, and cash-flow pressure; verify financing terms and use of proceeds.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
     {
       "companyId": "crwv",
       "ticker": "CRWV",
@@ -35,10 +87,10 @@
       "companyId": "crwv",
       "ticker": "CRWV",
       "companyName": "CoreWeave / CoreWeave AI 云",
-      "date": "2026-07-01",
-      "title": "Stock Market Today, July 1: CoreWeave Stock Tumbles as Meta Cloud Report Raises Customer Concerns - The Motley Fool",
-      "sourceName": "The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcnZ3ZGpaMWhQZWI3MkxhZlVnZnFMVm91cGV2VE0yb003bnJiUVBmUWk1NDlfX2x3QWNJUWZ3ZUVkLWVldnNSRHJFNEdoeU1ReUozVTJEVU5vRXpCcXFyVUdCbXV2a2VrcjE3bmJJMDBwOXgtUm5rQ01KeVBQbkNQd01hNWU1UlpITjAxUjZBOWtXajZ2OHJFNEc3eU5UQ0xHNWZRNk0xR1F6ZlRGMUxRU1BwbzZEUFpjZkNpWEhqSGNoaHZFR2dhRkZ1UjAzNzFxek05R0dlTmFraGZNaVlYNjVEM2JlMXk3Zl9law?oc=5",
+      "date": "2026-07-28",
+      "title": "CoreWeave Shares Fall 30% in a Month as AI Cloud Valuations Contract - Benzinga",
+      "sourceName": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOTd5cTI4UDlMY3VZWUowcnRRTm14YTVFdFFONzlDbVVPQ2xJMDg1dHVFbzdtaXpPcDhjeWVPcGtRRlZwdDJraXdqRDdWVE1XZzVqZ0h2OGI1bXRJU3N6T180VEQyaW00OGh0NnM3aFlmVU1NLXd4bXVTM1RpQWRDYjluZ2wxUkdJMXJnT2Z6dHdKYk1haThRR2VaSFgzQkhfeTNaX1NhaWR1bUpjU3NfZk5xa0piNlhNbUFuSnZDUkxBZlU3TXMw?oc=5",
       "category": "contract-order",
       "categoryZh": "订单/合同",
       "categoryEn": "Orders / contracts",
@@ -47,61 +99,11 @@
         "CoreWeave"
       ],
       "matchedTerms": [
-        "customer"
+        "contract"
       ],
-      "summary": "Stock Market Today, July 1: CoreWeave Stock Tumbles as Meta Cloud Report Raises Customer Concerns &nbsp;&nbsp; The Motley Fool",
+      "summary": "CoreWeave Shares Fall 30% in a Month as AI Cloud Valuations Contract &nbsp;&nbsp; Benzinga",
       "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
       "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "crwv",
-      "ticker": "CRWV",
-      "companyName": "CoreWeave / CoreWeave AI 云",
-      "date": "2026-07-01",
-      "title": "CoreWeave Stock Drops Sharply on Report of Meta AI Cloud Business - Benzinga",
-      "sourceName": "Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSDFvZ3JvWkNOemR0Y0dhZjBrZHdBZHJwZ1JEdEE4TWhMZHY4QkNNVDd3cXA2RE4tVnk5b1N0SnM2QUpveEZmanNiaHFtZmZaVzlxeE4zdWlYU0x5bXBFb1NjWkdIdTJQb1V6cWVaR0lZWkpUT3dYTzBUV0xzNWpzRFF6Vy00ODEtWngwc05yX05iOUQtLTBhT0hveWxJbTVpNkdhdHJCVE5kdVNTd2NTTl9LS3dNSDJzZExqbnNUWkZFOWU5?oc=5",
-      "category": "customer-competition",
-      "categoryZh": "客户/竞争格局",
-      "categoryEn": "Customer / competition",
-      "score": 6,
-      "matchedAliases": [
-        "CoreWeave"
-      ],
-      "matchedTerms": [
-        "cloud business"
-      ],
-      "summary": "CoreWeave Stock Drops Sharply on Report of Meta AI Cloud Business &nbsp;&nbsp; Benzinga",
-      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "crwv",
-      "ticker": "CRWV",
-      "companyName": "CoreWeave / CoreWeave AI 云",
-      "date": "2026-07-01",
-      "title": "CoreWeave dips 13% on Meta cloud business report - Breakingthenews.net",
-      "sourceName": "Breakingthenews.net",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdFlKU0tFdy1DX0MtcWQyMTNFUUlmekFVU0VoakZXYjVXd3MzSlpkQWFsMy10ODdJWnp4NUZ6ZTBUNU8yWlY1RnNJb3pXVmhIN0wxSnlyY0RqbmgzTXc4dlh3dWxTNWk5MXA0OVNwTk5WQVVoX3pWdlFORzdSSlZMWHV2TUswZDZMNmdjRUhFMTRDZHlCSDAw?oc=5",
-      "category": "customer-competition",
-      "categoryZh": "客户/竞争格局",
-      "categoryEn": "Customer / competition",
-      "score": 6,
-      "matchedAliases": [
-        "CoreWeave"
-      ],
-      "matchedTerms": [
-        "cloud business"
-      ],
-      "summary": "CoreWeave dips 13% on Meta cloud business report &nbsp;&nbsp; Breakingthenews.net",
-      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."

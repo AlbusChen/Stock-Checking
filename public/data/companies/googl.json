@@ -20,7 +20,7 @@
     "AI"
   ],
   "homepage": "https://abc.xyz/",
-  "lastUpdated": "2026-07-01T20:25:37.050766Z",
+  "lastUpdated": "2026-07-29T10:08:26.143882Z",
   "summary": "Alphabet 通过 Google Cloud 和内部 AI 工作负载使用 GPU 与自研 TPU，既是 NVIDIA 数据中心生态客户，也是不完全依赖 NVIDIA 的 AI 平台公司。 / Alphabet uses GPUs and in-house TPUs through Google Cloud and internal AI workloads, making it both an NVIDIA data-center ecosystem customer and an AI platform company with partial in-house alternatives.",
   "summaryZh": "Alphabet 通过 Google Cloud 和内部 AI 工作负载使用 GPU 与自研 TPU，既是 NVIDIA 数据中心生态客户，也是不完全依赖 NVIDIA 的 AI 平台公司。",
   "summaryEn": "Alphabet uses GPUs and in-house TPUs through Google Cloud and internal AI workloads, making it both an NVIDIA data-center ecosystem customer and an AI platform company with partial in-house alternatives.",
@@ -524,61 +524,58 @@
     ]
   },
   "financials": {
-    "latestPeriod": "Latest SEC companyfacts candidates; annual baseline from the latest audited filing.",
-    "latestPeriodZh": "使用 SEC companyfacts 中的最新可核对候选；年度基准来自最近审计年报。",
-    "latestPeriodEn": "Latest SEC companyfacts candidates; annual baseline from the latest audited filing.",
+    "latestPeriod": "Q2 FY2026 / FY2025 baseline",
+    "latestPeriodZh": "Q2 FY2026 / FY2025 baseline；使用 SEC companyfacts 可核验候选",
+    "latestPeriodEn": "Q2 FY2026 / FY2025 baseline; SEC companyfacts-backed candidates",
     "highlights": [
       {
-        "label": "Q1 FY2026 revenue",
-        "labelZh": "2026 财年第 1 财季 收入",
-        "labelEn": "Q1 FY2026 revenue",
-        "value": 109.896,
+        "label": "Q2 FY2026 revenue",
+        "labelZh": "2026 财年第 2 财季 收入",
+        "labelEn": "Q2 FY2026 revenue",
+        "value": 119.796,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Quarter ended 2026-03-31",
-        "sourceIds": [
-          "googl-sec-companyfacts"
-        ],
-        "change": "+21.8% vs prior comparable period",
-        "changeZh": "较上一可比期间 +21.8%",
-        "changeEn": "+21.8% vs prior comparable period"
-      },
-      {
-        "label": "Q1 FY2026 net income / loss",
-        "labelZh": "2026 财年第 1 财季 净利润 / 净亏损",
-        "labelEn": "Q1 FY2026 net income / loss",
-        "value": 62.578,
-        "unit": "USD billions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Quarter ended 2026-03-31",
+        "period": "Quarter ended 2026-06-30",
+        "periodZh": "截至 2026-06-30 的季度",
+        "periodEn": "Q2 FY2026",
         "sourceIds": [
           "googl-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2026 total assets",
-        "labelZh": "2026 财年第 1 财季 总资产",
-        "labelEn": "Q1 FY2026 total assets",
-        "value": 703.919,
+        "label": "Q2 FY2026 net income / loss",
+        "labelZh": "2026 财年第 2 财季 净利润 / 净亏损",
+        "labelEn": "Q2 FY2026 net income / loss",
+        "value": 112.193,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Quarter ended 2026-03-31",
+        "period": "Quarter ended 2026-06-30",
+        "periodZh": "截至 2026-06-30 的季度",
+        "periodEn": "Q2 FY2026",
         "sourceIds": [
           "googl-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2026 operating cash flow",
-        "labelZh": "2026 财年第 1 财季 经营现金流",
-        "labelEn": "Q1 FY2026 operating cash flow",
-        "value": 45.79,
+        "label": "Q2 FY2026 total assets",
+        "labelZh": "2026 财年第 2 财季 总资产",
+        "labelEn": "Q2 FY2026 total assets",
+        "value": 921.983,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Quarter ended 2026-03-31",
+        "period": "Quarter ended 2026-06-30",
+        "periodZh": "截至 2026-06-30 的季度",
+        "periodEn": "Q2 FY2026",
+        "sourceIds": [
+          "googl-sec-companyfacts"
+        ]
+      },
+      {
+        "label": "Q2 FY2026 YTD operating cash flow",
+        "labelZh": "2026 财年第 2 财季 年初至今经营现金流",
+        "labelEn": "Q2 FY2026 YTD operating cash flow",
+        "value": 84.859,
+        "unit": "USD billions",
+        "period": "YTD through 2026-06-30",
+        "periodZh": "截至 2026-06-30 的年初至今",
+        "periodEn": "YTD through 2026-06-30",
         "sourceIds": [
           "googl-sec-companyfacts"
         ]
@@ -605,41 +602,314 @@
     ],
     "trends": [
       {
+        "id": "quarterly-revenue",
+        "label": "Quarterly revenue",
+        "labelZh": "财季收入",
+        "labelEn": "Quarterly revenue",
+        "unit": "USD billions",
+        "cadence": "quarterly",
+        "sourceIds": [
+          "googl-sec-companyfacts"
+        ],
+        "points": [
+          {
+            "period": "2021-06-30",
+            "periodZh": "截至 2021-06-30 的季度",
+            "periodEn": "Quarter ended 2021-06-30",
+            "value": 61.88,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-06-30",
+            "periodZh": "截至 2024-06-30 的季度",
+            "periodEn": "Quarter ended 2024-06-30",
+            "value": 84.742,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-09-30",
+            "periodZh": "截至 2024-09-30 的季度",
+            "periodEn": "Quarter ended 2024-09-30",
+            "value": 88.268,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-31",
+            "periodZh": "截至 2025-03-31 的季度",
+            "periodEn": "Quarter ended 2025-03-31",
+            "value": 90.234,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-06-30",
+            "periodZh": "截至 2025-06-30 的季度",
+            "periodEn": "Quarter ended 2025-06-30",
+            "value": 96.428,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-30",
+            "periodZh": "截至 2025-09-30 的季度",
+            "periodEn": "Quarter ended 2025-09-30",
+            "value": 102.346,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-31",
+            "periodZh": "截至 2026-03-31 的季度",
+            "periodEn": "Quarter ended 2026-03-31",
+            "value": 109.896,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的季度",
+            "periodEn": "Quarter ended 2026-06-30",
+            "value": 119.796,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quarterly-net-income",
+        "label": "Quarterly net income / loss",
+        "labelZh": "财季净利润 / 净亏损",
+        "labelEn": "Quarterly net income / loss",
+        "unit": "USD billions",
+        "cadence": "quarterly",
+        "sourceIds": [
+          "googl-sec-companyfacts"
+        ],
+        "points": [
+          {
+            "period": "2024-03-31",
+            "periodZh": "截至 2024-03-31 的季度",
+            "periodEn": "Quarter ended 2024-03-31",
+            "value": 23.662,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-06-30",
+            "periodZh": "截至 2024-06-30 的季度",
+            "periodEn": "Quarter ended 2024-06-30",
+            "value": 23.619,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-09-30",
+            "periodZh": "截至 2024-09-30 的季度",
+            "periodEn": "Quarter ended 2024-09-30",
+            "value": 26.301,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-31",
+            "periodZh": "截至 2025-03-31 的季度",
+            "periodEn": "Quarter ended 2025-03-31",
+            "value": 34.54,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-06-30",
+            "periodZh": "截至 2025-06-30 的季度",
+            "periodEn": "Quarter ended 2025-06-30",
+            "value": 28.196,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-30",
+            "periodZh": "截至 2025-09-30 的季度",
+            "periodEn": "Quarter ended 2025-09-30",
+            "value": 34.979,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-31",
+            "periodZh": "截至 2026-03-31 的季度",
+            "periodEn": "Quarter ended 2026-03-31",
+            "value": 62.578,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的季度",
+            "periodEn": "Quarter ended 2026-06-30",
+            "value": 112.193,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quarterly-cash-from-operations",
+        "label": "Quarterly operating cash flow as reported",
+        "labelZh": "财季按披露周期经营现金流",
+        "labelEn": "Quarterly operating cash flow as reported",
+        "unit": "USD billions",
+        "cadence": "quarterly",
+        "sourceIds": [
+          "googl-sec-companyfacts"
+        ],
+        "note": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
+        "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
+        "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
+        "points": [
+          {
+            "period": "2024-03-31",
+            "periodZh": "截至 2024-03-31 的季度",
+            "periodEn": "Quarter ended 2024-03-31",
+            "value": 28.848,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-06-30",
+            "periodZh": "截至 2024-06-30 的年初至今",
+            "periodEn": "YTD through 2024-06-30",
+            "value": 55.488,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-09-30",
+            "periodZh": "截至 2024-09-30 的年初至今",
+            "periodEn": "YTD through 2024-09-30",
+            "value": 86.186,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-31",
+            "periodZh": "截至 2025-03-31 的季度",
+            "periodEn": "Quarter ended 2025-03-31",
+            "value": 36.15,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-06-30",
+            "periodZh": "截至 2025-06-30 的年初至今",
+            "periodEn": "YTD through 2025-06-30",
+            "value": 63.897,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-30",
+            "periodZh": "截至 2025-09-30 的年初至今",
+            "periodEn": "YTD through 2025-09-30",
+            "value": 112.311,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-31",
+            "periodZh": "截至 2026-03-31 的季度",
+            "periodEn": "Quarter ended 2026-03-31",
+            "value": 45.79,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的年初至今",
+            "periodEn": "YTD through 2026-06-30",
+            "value": 84.859,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
         "id": "annual-revenue",
         "label": "Annual revenue",
         "labelZh": "年度收入",
         "labelEn": "Annual revenue",
         "unit": "USD billions",
         "cadence": "annual",
-        "note": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "noteZh": "使用 SEC companyfacts 年度序列；分部构成另行复核。",
-        "noteEn": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
         "sourceIds": [
           "googl-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "FY2023",
-            "periodZh": "2023 财年",
-            "periodEn": "FY2023",
+            "period": "2020-12-31",
+            "periodZh": "截至 2020-12-31 的财年",
+            "periodEn": "Fiscal year ended 2020-12-31",
+            "value": 182.527,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2021-12-31",
+            "periodZh": "截至 2021-12-31 的财年",
+            "periodEn": "Fiscal year ended 2021-12-31",
+            "value": 257.637,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2023-12-31",
+            "periodZh": "截至 2023-12-31 的财年",
+            "periodEn": "Fiscal year ended 2023-12-31",
             "value": 307.394,
             "sourceIds": [
               "googl-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "2024 财年",
-            "periodEn": "FY2024",
+            "period": "2024-12-31",
+            "periodZh": "截至 2024-12-31 的财年",
+            "periodEn": "Fiscal year ended 2024-12-31",
             "value": 350.018,
             "sourceIds": [
               "googl-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "2025 财年",
-            "periodEn": "FY2025",
+            "period": "2025-12-31",
+            "periodZh": "截至 2025-12-31 的财年",
+            "periodEn": "Fiscal year ended 2025-12-31",
             "value": 402.836,
             "sourceIds": [
               "googl-sec-companyfacts"
@@ -654,79 +924,51 @@
         "labelEn": "Annual net income / loss",
         "unit": "USD billions",
         "cadence": "annual",
-        "note": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "noteZh": "使用 SEC companyfacts 年度序列；分部构成另行复核。",
-        "noteEn": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
         "sourceIds": [
           "googl-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "FY2023",
-            "periodZh": "2023 财年",
-            "periodEn": "FY2023",
+            "period": "2021-12-31",
+            "periodZh": "截至 2021-12-31 的财年",
+            "periodEn": "Fiscal year ended 2021-12-31",
+            "value": 76.033,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2022-12-31",
+            "periodZh": "截至 2022-12-31 的财年",
+            "periodEn": "Fiscal year ended 2022-12-31",
+            "value": 59.972,
+            "sourceIds": [
+              "googl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2023-12-31",
+            "periodZh": "截至 2023-12-31 的财年",
+            "periodEn": "Fiscal year ended 2023-12-31",
             "value": 73.795,
             "sourceIds": [
               "googl-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "2024 财年",
-            "periodEn": "FY2024",
+            "period": "2024-12-31",
+            "periodZh": "截至 2024-12-31 的财年",
+            "periodEn": "Fiscal year ended 2024-12-31",
             "value": 100.118,
             "sourceIds": [
               "googl-sec-companyfacts"
             ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "2025 财年",
-            "periodEn": "FY2025",
+            "period": "2025-12-31",
+            "periodZh": "截至 2025-12-31 的财年",
+            "periodEn": "Fiscal year ended 2025-12-31",
             "value": 132.17,
-            "sourceIds": [
-              "googl-sec-companyfacts"
-            ]
-          }
-        ]
-      },
-      {
-        "id": "annual-assets",
-        "label": "Annual total assets",
-        "labelZh": "年度总资产",
-        "labelEn": "Annual total assets",
-        "unit": "USD billions",
-        "cadence": "annual",
-        "note": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "noteZh": "使用 SEC companyfacts 年度序列；分部构成另行复核。",
-        "noteEn": "SEC companyfacts annual series; segment-level mix is reviewed separately.",
-        "sourceIds": [
-          "googl-sec-companyfacts"
-        ],
-        "points": [
-          {
-            "period": "FY2023",
-            "periodZh": "2023 财年",
-            "periodEn": "FY2023",
-            "value": 402.392,
-            "sourceIds": [
-              "googl-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "FY2024",
-            "periodZh": "2024 财年",
-            "periodEn": "FY2024",
-            "value": 450.256,
-            "sourceIds": [
-              "googl-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "FY2025",
-            "periodZh": "2025 财年",
-            "periodEn": "FY2025",
-            "value": 595.281,
             "sourceIds": [
               "googl-sec-companyfacts"
             ]
@@ -814,6 +1056,42 @@
   },
   "news": [
     {
+      "date": "2026-07-23",
+      "title": "Latest SEC filing: 10-Q",
+      "titleZh": "最新 SEC 文件：10-Q",
+      "titleEn": "Latest SEC filing: 10-Q",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 10-Q filed on 2026-07-23; report date 2026-06-30.",
+      "summaryZh": "SEC submissions 显示公司于 2026-07-23 提交 10-Q；报告期为 2026-06-30。",
+      "summaryEn": "SEC submissions show a 10-Q filed on 2026-07-23; report date 2026-06-30.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "googl-sec-submissions"
+      ]
+    },
+    {
+      "date": "2026-07-22",
+      "title": "Google Earnings, Revenue Top Views As Cloud Growth Accelerates. Search Results In-Line. - Investor's Business Daily",
+      "titleZh": "外部事件线索：Google Earnings, Revenue Top Views As Cloud Growth Accelerates. Search Results In-Line. - Investor's Business Daily",
+      "titleEn": "Google Earnings, Revenue Top Views As Cloud Growth Accelerates. Search Results In-Line. - Investor's Business Daily",
+      "category": "Earnings / guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "summary": "Google Earnings, Revenue Top Views As Cloud Growth Accelerates. Search Results In-Line. &nbsp;&nbsp; Investor's Business Daily",
+      "summaryZh": "自动发现的外部事件线索：Google Earnings, Revenue Top Views As Cloud Growth Accelerates. Search Results In-Line. - Investor's Business Daily。匹配词：earnings、results、revenue。需要用原始报道、公司公告或监管文件复核。",
+      "summaryEn": "Google Earnings, Revenue Top Views As Cloud Growth Accelerates. Search Results In-Line. &nbsp;&nbsp; Investor's Business Daily",
+      "impact": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "sourceIds": [
+        "event-googl-6c04a35504"
+      ]
+    },
+    {
       "date": "2026-06-11",
       "title": "Recent SEC filing: 8-K",
       "titleZh": "最新 SEC 文件：8-K",
@@ -833,6 +1111,20 @@
     }
   ],
   "filings": [
+    {
+      "form": "10-Q",
+      "filedAt": "2026-07-23",
+      "reportDate": "2026-06-30",
+      "title": "10-Q filed 2026-07-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-07-22",
+      "reportDate": "2026-07-22",
+      "title": "8-K filed 2026-07-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000066/goog-20260722.htm"
+    },
     {
       "form": "8-K",
       "filedAt": "2026-06-11",
@@ -902,23 +1194,23 @@
       "reportDate": "2026-03-30",
       "title": "8-K filed 2026-04-02",
       "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000031/goog-20260330.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-03-06",
-      "reportDate": "2026-03-04",
-      "title": "8-K filed 2026-03-06",
-      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000026/goog-20260304.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-02-13",
-      "reportDate": "2026-02-13",
-      "title": "8-K filed 2026-02-13",
-      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526051423/d946885d8k.htm"
     }
   ],
   "sources": [
+    {
+      "id": "event-googl-6c04a35504",
+      "title": "Google Earnings, Revenue Top Views As Cloud Growth Accelerates. Search Results In-Line. - Investor's Business Daily",
+      "titleZh": "外部事件线索：Google Earnings, Revenue Top Views As Cloud Growth Accelerates. Search Results In-Line. - Investor's Business Daily",
+      "titleEn": "Google Earnings, Revenue Top Views As Cloud Growth Accelerates. Search Results In-Line. - Investor's Business Daily",
+      "publisher": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNlY5QnprTnBMOUFwbzZuX3BBa1dlU05HdGxfcFh5d0NhdFpKTjZLMGh0MHY2eXhYYW5Oa3Y5Z0RkcWppWXl2VEctdUd3ckM1bEE3VE42YnFBSWt5dlgyU0pTcVk5b05BUFNRTFlxYnJKaUxPR1dMcnplQS1CQWV2cGM3UGRuaWVlZENyTzdZckpKb3gweVE?oc=5",
+      "publishedAt": "2026-07-22",
+      "accessedAt": "2026-07-29",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium"
+    },
     {
       "id": "googl-homepage",
       "title": "Alphabet / Google / 字母表 company website",
@@ -934,12 +1226,12 @@
     },
     {
       "id": "googl-sec-submissions",
-      "title": "GOOGL SEC submissions",
-      "titleZh": "GOOGL SEC submissions 数据",
-      "titleEn": "GOOGL SEC submissions",
+      "title": "Alphabet / Google / 字母表 SEC submissions data",
+      "titleZh": "Alphabet / Google / 字母表 SEC submissions 数据",
+      "titleEn": "Alphabet / Google / 字母表 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
-      "accessedAt": "2026-06-14",
+      "accessedAt": "2026-07-29",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -947,12 +1239,12 @@
     },
     {
       "id": "googl-sec-companyfacts",
-      "title": "GOOGL SEC companyfacts XBRL data",
-      "titleZh": "GOOGL SEC companyfacts XBRL 数据",
-      "titleEn": "GOOGL SEC companyfacts XBRL data",
+      "title": "Alphabet / Google / 字母表 SEC Companyfacts XBRL data",
+      "titleZh": "Alphabet / Google / 字母表 SEC Companyfacts XBRL 数据",
+      "titleEn": "Alphabet / Google / 字母表 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
-      "accessedAt": "2026-06-14",
+      "accessedAt": "2026-07-29",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",

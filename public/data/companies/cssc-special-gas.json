@@ -17,7 +17,7 @@
     "电子大宗气体"
   ],
   "homepage": "http://www.pericsg.com/",
-  "lastUpdated": "2026-06-11T22:30:00+08:00",
+  "lastUpdated": "2026-07-29T10:02:26.927843Z",
   "summary": "中船特气是中国船舶集团体系内的电子特种气体和含氟新材料平台，核心产品包括超纯三氟化氮、超纯六氟化钨和三氟甲磺酸系列，下游连接晶圆厂、显示面板和医药/新能源材料客户。",
   "aliases": [
     "中船特气",
@@ -1762,6 +1762,132 @@
   },
   "news": [
     {
+      "date": "2026-07-28",
+      "title": "中船特气:中船特气股票交易异常波动公告",
+      "titleZh": "中船特气:中船特气股票交易异常波动公告",
+      "titleEn": "中船特气:中船特气股票交易异常波动公告",
+      "category": "Risk announcement",
+      "categoryZh": "风险提示",
+      "categoryEn": "Risk announcement",
+      "summary": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
+      "summaryZh": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
+      "summaryEn": "The company released a risk or abnormal-trading announcement; watch valuation, rumor clarification, orders/capacity, and regulatory risk.",
+      "impact": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
+      "impactZh": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
+      "impactEn": "Used as a risk-monitoring lead, not as direct proof of fundamental improvement or deterioration.",
+      "sourceIds": [
+        "cssc-special-gas-ann-2026-07-28-announcement"
+      ]
+    },
+    {
+      "date": "2026-07-24",
+      "title": "中船特气:中船(邯郸)派瑞特种气体股份有限公司投资者关系活动记录表20260721-0723",
+      "titleZh": "中船特气:中船(邯郸)派瑞特种气体股份有限公司投资者关系活动记录表20260721-0723",
+      "titleEn": "中船特气:中船(邯郸)派瑞特种气体股份有限公司投资者关系活动记录表20260721-0723",
+      "category": "Investor relations",
+      "categoryZh": "投资者关系",
+      "categoryEn": "Investor relations",
+      "summary": "公司发布投资者关系或调研记录，可用于追踪客户需求、产能、产品进展和产业链位置。",
+      "summaryZh": "公司发布投资者关系或调研记录，可用于追踪客户需求、产能、产品进展和产业链位置。",
+      "summaryEn": "The company released an investor-relations or research-meeting record; use it to track customer demand, capacity, product progress, and value-chain position.",
+      "impact": "需要阅读原文后再更新供应链、业务和趋势判断。",
+      "impactZh": "需要阅读原文后再更新供应链、业务和趋势判断。",
+      "impactEn": "Read the source before updating supply-chain, business, and trend judgments.",
+      "sourceIds": [
+        "cssc-special-gas-ann-2026-07-24-20260721-0723"
+      ]
+    },
+    {
+      "date": "2026-07-18",
+      "title": "中船特气:中船特气2026年半年度报告",
+      "titleZh": "中船特气:中船特气2026年半年度报告",
+      "titleEn": "中船特气:中船特气2026年半年度报告",
+      "category": "Annual report",
+      "categoryZh": "年报",
+      "categoryEn": "Annual report",
+      "summary": "公司发布定期报告，财务基准、收入结构和经营现金流需要以公告 PDF 为准继续复核。",
+      "summaryZh": "公司发布定期报告，财务基准、收入结构和经营现金流需要以公告 PDF 为准继续复核。",
+      "summaryEn": "The company released a periodic report; financial baseline, revenue mix, and operating cash flow should be reviewed against the announcement PDF.",
+      "impact": "用于提示财报基准可能需要人工更新；数值字段不从公告标题自动推断。",
+      "impactZh": "用于提示财报基准可能需要人工更新；数值字段不从公告标题自动推断。",
+      "impactEn": "Flags that the financial baseline may need manual update; numeric fields are not inferred from announcement titles.",
+      "sourceIds": [
+        "cssc-special-gas-ann-2026-07-18-2026"
+      ]
+    },
+    {
+      "date": "2026-07-10",
+      "title": "中船特气:中船特气股票交易风险提示公告",
+      "titleZh": "中船特气:中船特气股票交易风险提示公告",
+      "titleEn": "中船特气:中船特气股票交易风险提示公告",
+      "category": "Risk announcement",
+      "categoryZh": "风险提示",
+      "categoryEn": "Risk announcement",
+      "summary": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
+      "summaryZh": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
+      "summaryEn": "The company released a risk or abnormal-trading announcement; watch valuation, rumor clarification, orders/capacity, and regulatory risk.",
+      "impact": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
+      "impactZh": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
+      "impactEn": "Used as a risk-monitoring lead, not as direct proof of fundamental improvement or deterioration.",
+      "sourceIds": [
+        "cssc-special-gas-ann-2026-07-10-announcement"
+      ]
+    },
+    {
+      "date": "2026-06-23",
+      "title": "中船特气:中船特气关于股票交易风险提示暨停牌核查的公告",
+      "titleZh": "中船特气:中船特气关于股票交易风险提示暨停牌核查的公告",
+      "titleEn": "中船特气:中船特气关于股票交易风险提示暨停牌核查的公告",
+      "category": "Risk announcement",
+      "categoryZh": "风险提示",
+      "categoryEn": "Risk announcement",
+      "summary": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
+      "summaryZh": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
+      "summaryEn": "The company released a risk or abnormal-trading announcement; watch valuation, rumor clarification, orders/capacity, and regulatory risk.",
+      "impact": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
+      "impactZh": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
+      "impactEn": "Used as a risk-monitoring lead, not as direct proof of fundamental improvement or deterioration.",
+      "sourceIds": [
+        "cssc-special-gas-ann-2026-06-23-announcement"
+      ]
+    },
+    {
+      "date": "2026-06-22",
+      "title": "中船特气:中船特气股票交易风险提示公告",
+      "titleZh": "中船特气:中船特气股票交易风险提示公告",
+      "titleEn": "中船特气:中船特气股票交易风险提示公告",
+      "category": "Risk announcement",
+      "categoryZh": "风险提示",
+      "categoryEn": "Risk announcement",
+      "summary": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
+      "summaryZh": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
+      "summaryEn": "The company released a risk or abnormal-trading announcement; watch valuation, rumor clarification, orders/capacity, and regulatory risk.",
+      "impact": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
+      "impactZh": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
+      "impactEn": "Used as a risk-monitoring lead, not as direct proof of fundamental improvement or deterioration.",
+      "sourceIds": [
+        "cssc-special-gas-ann-2026-06-22-announcement"
+      ]
+    },
+    {
+      "date": "2026-06-12",
+      "title": "中船特气:中船特气股票交易异常波动公告",
+      "titleZh": "中船特气:中船特气股票交易异常波动公告",
+      "titleEn": "中船特气:中船特气股票交易异常波动公告",
+      "category": "Risk announcement",
+      "categoryZh": "风险提示",
+      "categoryEn": "Risk announcement",
+      "summary": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
+      "summaryZh": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
+      "summaryEn": "The company released a risk or abnormal-trading announcement; watch valuation, rumor clarification, orders/capacity, and regulatory risk.",
+      "impact": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
+      "impactZh": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
+      "impactEn": "Used as a risk-monitoring lead, not as direct proof of fundamental improvement or deterioration.",
+      "sourceIds": [
+        "cssc-special-gas-ann-2026-06-12-announcement"
+      ]
+    },
+    {
       "date": "2026-06-11",
       "title": "FY2025 cash dividend implementation announced",
       "titleZh": "披露 2025 年年度权益分派实施公告",
@@ -1777,6 +1903,24 @@
       "impactEn": "Confirms the FY2025 profit-distribution timetable; it does not change operating fundamentals but matters for total-return and ex-dividend tracking.",
       "sourceIds": [
         "csscsg-dividend-20260611"
+      ]
+    },
+    {
+      "date": "2026-06-11",
+      "title": "中船特气:中船特气2025年年度权益分派实施公告",
+      "titleZh": "中船特气:中船特气2025年年度权益分派实施公告",
+      "titleEn": "中船特气:中船特气2025年年度权益分派实施公告",
+      "category": "Dividend",
+      "categoryZh": "分红/权益分派",
+      "categoryEn": "Dividend",
+      "summary": "公司发布公告，作为最新公开信息线索。",
+      "summaryZh": "公司发布公告，作为最新公开信息线索。",
+      "summaryEn": "The company released an announcement, used as a latest public-information lead.",
+      "impact": "需要结合公告全文判断业务影响。",
+      "impactZh": "需要结合公告全文判断业务影响。",
+      "impactEn": "Business impact should be judged from the full announcement.",
+      "sourceIds": [
+        "cssc-special-gas-ann-2026-06-11-2025"
       ]
     },
     {
@@ -1837,30 +1981,88 @@
   ],
   "filings": [
     {
+      "form": "Risk Announcement",
+      "filedAt": "2026-07-28",
+      "reportDate": "",
+      "title": "中船特气:中船特气股票交易异常波动公告",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202607271827388440.html"
+    },
+    {
+      "form": "Investor Relations",
+      "filedAt": "2026-07-24",
+      "reportDate": "",
+      "title": "中船特气:中船(邯郸)派瑞特种气体股份有限公司投资者关系活动记录表20260721-0723",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202607241827323862.html"
+    },
+    {
       "form": "Annual Report",
-      "filedAt": "2026-04-21",
-      "reportDate": "2025-12-31",
-      "title": "中船特气2025年年度报告",
-      "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-04-21/688146_20260421_JKJI.pdf"
+      "filedAt": "2026-07-18",
+      "reportDate": "",
+      "title": "中船特气:中船特气2026年半年度报告",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202607171827057344.html"
     },
     {
-      "form": "Quarterly Report",
-      "filedAt": "2026-04-21",
-      "reportDate": "2026-03-31",
-      "title": "中船特气2026年第一季度报告",
-      "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-04-21/688146_20260421_A21R.pdf"
+      "form": "Risk Announcement",
+      "filedAt": "2026-07-10",
+      "reportDate": "",
+      "title": "中船特气:中船特气股票交易风险提示公告",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202607091826848472.html"
     },
     {
-      "form": "Trading Risk Announcement",
-      "filedAt": "2026-06-09",
-      "title": "中船特气股票交易异常波动暨严重异常波动公告",
-      "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-06-09/688146_20260609_ES1F.pdf"
+      "form": "Risk Announcement",
+      "filedAt": "2026-06-23",
+      "reportDate": "",
+      "title": "中船特气:中船特气关于股票交易风险提示暨停牌核查的公告",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202606221823745011.html"
     },
     {
-      "form": "Dividend Implementation",
+      "form": "Risk Announcement",
+      "filedAt": "2026-06-22",
+      "reportDate": "",
+      "title": "中船特气:中船特气股票交易风险提示公告",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202606211823709336.html"
+    },
+    {
+      "form": "Risk Announcement",
+      "filedAt": "2026-06-12",
+      "reportDate": "",
+      "title": "中船特气:中船特气股票交易异常波动公告",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202606111823463477.html"
+    },
+    {
+      "form": "Dividend",
       "filedAt": "2026-06-11",
-      "title": "中船特气2025年年度权益分派实施公告",
-      "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-06-11/688146_20260611_TEDA.pdf"
+      "reportDate": "",
+      "title": "中船特气:中船特气2025年年度权益分派实施公告",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202606101823424854.html"
+    },
+    {
+      "form": "Risk Announcement",
+      "filedAt": "2026-06-09",
+      "reportDate": "",
+      "title": "中船特气:中船特气股票交易异常波动暨严重异常波动公告",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202606081823364370.html"
+    },
+    {
+      "form": "Risk Announcement",
+      "filedAt": "2026-05-29",
+      "reportDate": "",
+      "title": "中船特气:中船特气股票交易异常波动公告",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202605281822953657.html"
+    },
+    {
+      "form": "Risk Announcement",
+      "filedAt": "2026-05-16",
+      "reportDate": "",
+      "title": "中船特气:中船特气股票交易严重异常波动公告",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202605151822351525.html"
+    },
+    {
+      "form": "Risk Announcement",
+      "filedAt": "2026-05-15",
+      "reportDate": "",
+      "title": "中船特气:中船特气股票交易风险提示公告",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202605141822318780.html"
     }
   ],
   "sources": [
@@ -1947,6 +2149,186 @@
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
       "evidenceLevelEn": "Strong"
+    },
+    {
+      "id": "cssc-special-gas-ann-2026-07-28-announcement",
+      "title": "中船特气:中船特气股票交易异常波动公告",
+      "titleZh": "中船特气:中船特气股票交易异常波动公告",
+      "titleEn": "中船特气:中船特气股票交易异常波动公告",
+      "publisher": "Eastmoney announcement index",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202607271827388440.html",
+      "publishedAt": "2026-07-28",
+      "accessedAt": "2026-07-29",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium",
+      "category": "risk"
+    },
+    {
+      "id": "cssc-special-gas-ann-2026-07-24-20260721-0723",
+      "title": "中船特气:中船(邯郸)派瑞特种气体股份有限公司投资者关系活动记录表20260721-0723",
+      "titleZh": "中船特气:中船(邯郸)派瑞特种气体股份有限公司投资者关系活动记录表20260721-0723",
+      "titleEn": "中船特气:中船(邯郸)派瑞特种气体股份有限公司投资者关系活动记录表20260721-0723",
+      "publisher": "Eastmoney announcement index",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202607241827323862.html",
+      "publishedAt": "2026-07-24",
+      "accessedAt": "2026-07-29",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium",
+      "category": "investor_relations"
+    },
+    {
+      "id": "cssc-special-gas-ann-2026-07-18-2026",
+      "title": "中船特气:中船特气2026年半年度报告",
+      "titleZh": "中船特气:中船特气2026年半年度报告",
+      "titleEn": "中船特气:中船特气2026年半年度报告",
+      "publisher": "Eastmoney announcement index",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202607171827057344.html",
+      "publishedAt": "2026-07-18",
+      "accessedAt": "2026-07-29",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium",
+      "category": "annual_report"
+    },
+    {
+      "id": "cssc-special-gas-ann-2026-07-10-announcement",
+      "title": "中船特气:中船特气股票交易风险提示公告",
+      "titleZh": "中船特气:中船特气股票交易风险提示公告",
+      "titleEn": "中船特气:中船特气股票交易风险提示公告",
+      "publisher": "Eastmoney announcement index",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202607091826848472.html",
+      "publishedAt": "2026-07-10",
+      "accessedAt": "2026-07-29",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium",
+      "category": "risk"
+    },
+    {
+      "id": "cssc-special-gas-ann-2026-06-23-announcement",
+      "title": "中船特气:中船特气关于股票交易风险提示暨停牌核查的公告",
+      "titleZh": "中船特气:中船特气关于股票交易风险提示暨停牌核查的公告",
+      "titleEn": "中船特气:中船特气关于股票交易风险提示暨停牌核查的公告",
+      "publisher": "Eastmoney announcement index",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202606221823745011.html",
+      "publishedAt": "2026-06-23",
+      "accessedAt": "2026-07-29",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium",
+      "category": "risk"
+    },
+    {
+      "id": "cssc-special-gas-ann-2026-06-22-announcement",
+      "title": "中船特气:中船特气股票交易风险提示公告",
+      "titleZh": "中船特气:中船特气股票交易风险提示公告",
+      "titleEn": "中船特气:中船特气股票交易风险提示公告",
+      "publisher": "Eastmoney announcement index",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202606211823709336.html",
+      "publishedAt": "2026-06-22",
+      "accessedAt": "2026-07-29",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium",
+      "category": "risk"
+    },
+    {
+      "id": "cssc-special-gas-ann-2026-06-12-announcement",
+      "title": "中船特气:中船特气股票交易异常波动公告",
+      "titleZh": "中船特气:中船特气股票交易异常波动公告",
+      "titleEn": "中船特气:中船特气股票交易异常波动公告",
+      "publisher": "Eastmoney announcement index",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202606111823463477.html",
+      "publishedAt": "2026-06-12",
+      "accessedAt": "2026-07-29",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium",
+      "category": "risk"
+    },
+    {
+      "id": "cssc-special-gas-ann-2026-06-11-2025",
+      "title": "中船特气:中船特气2025年年度权益分派实施公告",
+      "titleZh": "中船特气:中船特气2025年年度权益分派实施公告",
+      "titleEn": "中船特气:中船特气2025年年度权益分派实施公告",
+      "publisher": "Eastmoney announcement index",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202606101823424854.html",
+      "publishedAt": "2026-06-11",
+      "accessedAt": "2026-07-29",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium",
+      "category": "dividend"
+    },
+    {
+      "id": "cssc-special-gas-ann-2026-06-09-announcement",
+      "title": "中船特气:中船特气股票交易异常波动暨严重异常波动公告",
+      "titleZh": "中船特气:中船特气股票交易异常波动暨严重异常波动公告",
+      "titleEn": "中船特气:中船特气股票交易异常波动暨严重异常波动公告",
+      "publisher": "Eastmoney announcement index",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202606081823364370.html",
+      "publishedAt": "2026-06-09",
+      "accessedAt": "2026-07-29",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium",
+      "category": "risk"
+    },
+    {
+      "id": "cssc-special-gas-ann-2026-05-29-announcement",
+      "title": "中船特气:中船特气股票交易异常波动公告",
+      "titleZh": "中船特气:中船特气股票交易异常波动公告",
+      "titleEn": "中船特气:中船特气股票交易异常波动公告",
+      "publisher": "Eastmoney announcement index",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202605281822953657.html",
+      "publishedAt": "2026-05-29",
+      "accessedAt": "2026-07-29",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium",
+      "category": "risk"
+    },
+    {
+      "id": "cssc-special-gas-ann-2026-05-16-announcement",
+      "title": "中船特气:中船特气股票交易严重异常波动公告",
+      "titleZh": "中船特气:中船特气股票交易严重异常波动公告",
+      "titleEn": "中船特气:中船特气股票交易严重异常波动公告",
+      "publisher": "Eastmoney announcement index",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202605151822351525.html",
+      "publishedAt": "2026-05-16",
+      "accessedAt": "2026-07-29",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium",
+      "category": "risk"
+    },
+    {
+      "id": "cssc-special-gas-ann-2026-05-15-announcement",
+      "title": "中船特气:中船特气股票交易风险提示公告",
+      "titleZh": "中船特气:中船特气股票交易风险提示公告",
+      "titleEn": "中船特气:中船特气股票交易风险提示公告",
+      "publisher": "Eastmoney announcement index",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202605141822318780.html",
+      "publishedAt": "2026-05-15",
+      "accessedAt": "2026-07-29",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium",
+      "category": "risk"
     }
   ],
   "labels": [

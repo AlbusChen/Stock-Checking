@@ -27,7 +27,9 @@ npm run build
 ## 数据更新
 
 - `scripts/research_pipeline.py`：从 SEC EDGAR、巨潮公告等来源生成公司研究候选稿，不直接覆盖正式页面数据。
-- `scripts/update_news.py`：每 12 小时抓取配置的 RSS 动态。
+- `scripts/update_news.py`：手动抓取配置的 RSS 动态；定时触发暂未启用。
+- `scripts/update_sec_financials.py`：手动刷新 SEC 可核验的财务 highlights、趋势图数据和最近 SEC filing 检查点。
+- `scripts/update_cn_announcements.py`：手动刷新已收录 A 股公司的巨潮/东方财富公告线索，不从标题自动推断财务数值。
 - `scripts/apply_bilingual_fields.py`：为指标、新闻、供应链展示字段补齐中英文字段。
 - `scripts/update_sec_filings.py`：刷新 SEC 10-K、10-Q、8-K 链接。
 - `scripts/build_company_index.py`：根据公司 JSON 生成搜索索引。
@@ -38,10 +40,10 @@ GitHub Actions 已包含：
 - `Deploy GitHub Pages`：main 分支构建并发布 Pages。
 - `Generate Research Drafts`：手动生成批量公司研究候选稿；定时触发暂未启用。
 - `Refresh News`：手动刷新新闻与 SEC 元数据；定时触发暂未启用。
-- `Update Volume Breakouts`：A 股放量突破板块，当前启用工作日收盘后的定时任务。
+- `Update Volume Breakouts`：A 股放量突破板块，手动刷新；工作日收盘后的定时任务已暂停。
 - `Weekly Research Refresh`：手动刷新较低频研究元数据；定时触发暂未启用。
 
-公司研究页面上的低频/高频更新频率目前仍是目标设计说明。除放量突破板块外，公司研究、新闻和周度研究自动定时更新会等页面和数据结构进一步完善后再启用。
+公司研究页面上的低频/高频更新频率目前仍是目标设计说明。所有公司研究、新闻、事件线索、周度研究和放量突破自动定时任务都先暂停，只保留 `workflow_dispatch` 手动触发。
 
 ## 扩展公司
 

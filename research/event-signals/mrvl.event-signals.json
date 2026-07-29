@@ -1,0 +1,61 @@
+{
+  "generatedAt": "2026-07-29T09:59:14.027737Z",
+  "companyId": "mrvl",
+  "ticker": "MRVL",
+  "query": "(MRVL OR \"Marvell Technology\" OR 美满电子 OR \"Marvell Technology, Inc.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
+  "applied": true,
+  "signals": [
+    {
+      "companyId": "mrvl",
+      "ticker": "MRVL",
+      "companyName": "Marvell Technology / 美满电子",
+      "date": "2026-07-20",
+      "title": "Q1 Earnings Roundup: Marvell Technology (NASDAQ:MRVL) And The Rest Of The Semiconductor Manufacturing Segment - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUVNUdFpza0VYTkh6UmQzdWZCRjhOeE95TGxCODRMQm1Fa1hrUGpyZnByZEQzaU5nZEVKTFMwWkN4ZThuNC1oTll6aGg0STV2RjR1SUFodVhNTHU0akc0aXZNdmR4SVd2cUFENjNUaXJpNUlZY0RrdVVkUUplSzAzSGNlWjdsekJlNWdhaG93S25TMFZUQ3ZVVXpkZUYyUkxEY1NkQnln?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "MRVL",
+        "Marvell Technology"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Q1 Earnings Roundup: Marvell Technology (NASDAQ:MRVL) And The Rest Of The Semiconductor Manufacturing Segment &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "mrvl",
+      "ticker": "MRVL",
+      "companyName": "Marvell Technology / 美满电子",
+      "date": "2026-07-11",
+      "title": "Marvell (MRVL) Lands 5 Million Photonic Chip Shipments For AI Data Centers - Sahm",
+      "sourceName": "Sahm",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSnJrN2d4THNRWXN1R3NvREVfRE1WeE5KUXJjT3U0Mk1DOThmRmlZcFdYY0w4MXowX0RkcFJYMkFnQ25hNFlEd09YaGp2d0RzczR1OGtVV2VjMTNMdVVkcmpFNDNxRXJhY19BcU5xc2Jhckp6cWRKQVU0dG5PUFJuXzJYV2x2VVB4TG96R2VxSW5aV3JWcFVHeGNHb3hWWXk3eVVnQVFnVUtRVXRsTGVONlhmWGlGUXpTNnRpRlRNTHFOQQ?oc=5",
+      "category": "capacity-supply",
+      "categoryZh": "产能/供给",
+      "categoryEn": "Capacity / supply",
+      "score": 9,
+      "matchedAliases": [
+        "MRVL"
+      ],
+      "matchedTerms": [
+        "data center",
+        "shipment"
+      ],
+      "summary": "Marvell (MRVL) Lands 5 Million Photonic Chip Shipments For AI Data Centers &nbsp;&nbsp; Sahm",
+      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
+      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    }
+  ]
+}

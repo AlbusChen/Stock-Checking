@@ -1,18 +1,43 @@
 {
-  "generatedAt": "2026-07-02T05:33:23.980120Z",
+  "generatedAt": "2026-07-29T09:59:17.322084Z",
   "companyId": "nvda",
   "ticker": "NVDA",
-  "query": "(NVDA OR \"NVIDIA Corporation\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:3d",
-  "applied": false,
+  "query": "(NVDA OR \"NVIDIA Corporation\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
+  "applied": true,
   "signals": [
     {
       "companyId": "nvda",
       "ticker": "NVDA",
       "companyName": "NVIDIA Corporation",
-      "date": "2026-07-02",
-      "title": "NVIDIA Price Forecast: Michael Burry Shorts NVDA, but Analysts See $299 - TradingKey",
-      "sourceName": "TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcllYdFgteHVGLUZYa0d3ckNFSEZLSkNERXo4VDdjM2Q1YUJKSTVnZTluOUZCdnNTRWR0dWJ6OGYyNHFReXFReDFzNThLdmRPb1hfczBlb2Z1U3dnUDlPQmtadGE5bkl0T3ozVmZGZzRXejYtdjcxWkdLS3Z2b2RWYjFRSWhYb05Qd25IcWJWa19TY0U5b3puYUpUOUhKYXIwLTJyWmRoc2pQUXptM3B1TV9CMzA2TS1rMGJhbFlQTE51SmxHTmVhck1pNnliOHVuSjFobEtuNmM?oc=5",
+      "date": "2026-07-27",
+      "title": "NVDA: Nvidia Stock Pops 1% on $250 Billion OpenAI Financing in the Works - TradingView",
+      "sourceName": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOTgzYjhtT2tHamRfYXl2RkVwbjVJTnNSYzBzb3dBU1NkUk9NLWFDSmJuSXZOWU5malp0MHdSQXBrUGJINlNpT0FXdG1QMjB3dTRQUmtuNFM0ME1oZnhEWGNSRXdRZThPQTBzYi02VWZpM2cyR0pZbUFUd3ZsMFVUTVVyU3JPWi1ia1pNeF9yX05BRnkza3YwcXZocEdvTEloajBlbmFKMTZZTGtRd2w0aV9kY3ZlbzlRckVhdWpMUnJwZkw0bGFPQ1pySQ?oc=5",
+      "category": "financing-capex",
+      "categoryZh": "融资/资本开支",
+      "categoryEn": "Financing / capex",
+      "score": 8,
+      "matchedAliases": [
+        "NVDA"
+      ],
+      "matchedTerms": [
+        "financing"
+      ],
+      "summary": "NVDA: Nvidia Stock Pops 1% on $250 Billion OpenAI Financing in the Works &nbsp;&nbsp; TradingView",
+      "impactZh": "这类事件可能影响扩产资金、摊薄、资产负债表和现金流压力；需要确认融资条款和资金用途。",
+      "impactEn": "This type of event may affect expansion funding, dilution, balance-sheet risk, and cash-flow pressure; verify financing terms and use of proceeds.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "nvda",
+      "ticker": "NVDA",
+      "companyName": "NVIDIA Corporation",
+      "date": "2026-07-26",
+      "title": "NVDA Stock Quote Price and Forecast - CNN",
+      "sourceName": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5oakpQaVAtWVg3Rjh6M2FFaExEa1JVeThKN1FIX1p2OG1lWmVaVnhlU3Zsek42ZlRyd055aXc2dGNHa0NxV2RfU1I1dUoweXNi?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
@@ -23,7 +48,7 @@
       "matchedTerms": [
         "forecast"
       ],
-      "summary": "NVIDIA Price Forecast: Michael Burry Shorts NVDA, but Analysts See $299 &nbsp;&nbsp; TradingKey",
+      "summary": "NVDA Stock Quote Price and Forecast &nbsp;&nbsp; CNN",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -34,10 +59,10 @@
       "companyId": "nvda",
       "ticker": "NVDA",
       "companyName": "NVIDIA Corporation",
-      "date": "2026-07-01",
-      "title": "Nvidia (NVDA) Stock: Leading Semiconductor Analyst Predicts 20% Revenue Surge Above Consensus - Blockonomi",
-      "sourceName": "Blockonomi",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOXzlDeVNvakRSMFNfWWMwWWZBeU1oallJNEdvSGdyc0ZBVlVPdGhXeEJxSEd1bzFKajV6MXJlbW9IaWIxcHFEMWxEbktGQVZlZ2ZyMkdhRVRBQ015RW44MUJMSk1IQjk3cmVDT0VoR1plWkItd3FyOFlTdEVJUnd4NUM4c1AtZGZSN3B4bkhsRl95OEVfdW40QTljVUo3UjdvOWt4cnE5eXNzMXhVMFhhYl9FOA?oc=5",
+      "date": "2026-07-23",
+      "title": "Why Nvidia (NVDA) Stock Faces Sell-the-News Risk Following Its Q2 Earnings Report - Barchart.com",
+      "sourceName": "Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZVFIVHFXTEZqWWhFNFFfcDdsSWdIdnVjVmFZMmdYamlnRzZORkxDQ0ppcWIyc3BTMDRpdWh3cHg5WW9HUy1WVml0bjNWWk9McURINFVQWjUtSDlxa0JzN2RtYVV0Ulk3b2dhcjk0dGxfbjY2TmxyUkgtTE5XVlYzTTdGQ2tRRlRWU3lINWY1NWstQkR4bnRzWkl1bzlPWUQ3OVZISzU0ejNEVTVlQjFnbnN0NEdGWlV3RG94c3NjRVk?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
@@ -46,9 +71,9 @@
         "NVDA"
       ],
       "matchedTerms": [
-        "revenue"
+        "earnings"
       ],
-      "summary": "Nvidia (NVDA) Stock: Leading Semiconductor Analyst Predicts 20% Revenue Surge Above Consensus &nbsp;&nbsp; Blockonomi",
+      "summary": "Why Nvidia (NVDA) Stock Faces Sell-the-News Risk Following Its Q2 Earnings Report &nbsp;&nbsp; Barchart.com",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -59,21 +84,46 @@
       "companyId": "nvda",
       "ticker": "NVDA",
       "companyName": "NVIDIA Corporation",
-      "date": "2026-06-30",
-      "title": "Just Ahead Of NVDA Earnings, Beijing Reportedly Tightened The Screws On Another Nvidia Chip - Stocktwits",
-      "sourceName": "Stocktwits",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPa3dYLTNYX2tXbWFLOHVjYzJpbTR0Q0IxdEJxZjJGVzQwc1Yzb0xQVTRGSllySzNaSmVsLVAwNnYzNVRDcEVFUHFrUDUxci05djhET3ZuRUlYUzFzVFRkYjdPdGItRjR6bXJreG5rMnpyOXBwY0hhczhYVW5aVFNkajBLV1RjN3hJSldqbkJoY2ZoZDBIeXpoaUFHTllmTk1pYWtMSUVMMHZVNE5Za053dEk5UXUzTk04MjNuaUZlbXdTclQwcmVtendERTI1UVBhSnlmenNPVVJtN0RoU2ltUXVXdTQ2eHJ3b3hRckJxYTlGbzlQX3dyb1lhSU8?oc=5",
+      "date": "2026-07-17",
+      "title": "Nvidia (NVDA) Earnings Loom as Tech Stocks Face Worst Start Since 2022 - Quiver Quantitative",
+      "sourceName": "Quiver Quantitative",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNFplWkpRQ2RNTGFtdnlJdFAyU1lFbVhhMWp1MXdSQ0hrenR6d2xzdXRiWE83TC1lYVRhTHFBbmhsQ0d6ZTlnY3EzNXNfcEJjeXJRNUtPU0VSX0JGMVBhMHJqSEJNOHdvYVFVeGtNUWl6bXdiR29aWDNKV28zalk2VWtQQk9CNVFIcU9UQjlJNXBUNF9ibUxVLW9UWDlUQU1Bc2NNRG9ydlJXb1RsblE?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
-      "score": 7,
+      "score": 8,
       "matchedAliases": [
         "NVDA"
       ],
       "matchedTerms": [
         "earnings"
       ],
-      "summary": "Just Ahead Of NVDA Earnings, Beijing Reportedly Tightened The Screws On Another Nvidia Chip &nbsp;&nbsp; Stocktwits",
+      "summary": "Nvidia (NVDA) Earnings Loom as Tech Stocks Face Worst Start Since 2022 &nbsp;&nbsp; Quiver Quantitative",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "nvda",
+      "ticker": "NVDA",
+      "companyName": "NVIDIA Corporation",
+      "date": "2026-07-16",
+      "title": "Nvidia: The TSMC Earnings Release Was A Warning Shot (NASDAQ:NVDA) - Seeking Alpha",
+      "sourceName": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmszaGJSY3NiV2trd012c0dLM3V1bnJLZVljNjdBc1BTRmVvRktiVWw1T1lMU2Y5SEVOVDc5N3RtLV9KR01MVEI4RC1TeTlHTGRHU1BLT09BU0NSYmItaWFkb1Nyal84Z1JnTFc1dmpCTkk3anFWb1dKREpHeFJYbEhZMFc3bmx0NmRybHdiOF9oNnIzN0Nv?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 8,
+      "matchedAliases": [
+        "NVDA"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Nvidia: The TSMC Earnings Release Was A Warning Shot (NASDAQ:NVDA) &nbsp;&nbsp; Seeking Alpha",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",

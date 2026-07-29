@@ -39,13 +39,14 @@ def parse_date(value: str | None) -> str:
 
 def bilingual_auto_news(title: str, summary: str) -> dict:
     summary = summary[:260]
+    summary_en = summary or "Automatically fetched item; summary requires manual review."
     return {
         "titleZh": f"自动抓取新闻：{title}",
         "titleEn": title,
         "categoryZh": "新闻",
         "categoryEn": "News",
         "summaryZh": "自动抓取摘要，需人工翻译与复核。" if summary else "自动抓取条目，需人工补充摘要。",
-        "summaryEn": summary,
+        "summaryEn": summary_en,
         "impactZh": "自动抓取条目，需要人工复核业务影响。",
         "impactEn": "Automatically fetched item; business impact requires manual review.",
     }
@@ -131,7 +132,7 @@ def update_report(path: Path) -> bool:
                     "date": item["date"],
                     "title": item["title"],
                     "category": "News",
-                    "summary": item["summary"][:260],
+                    "summary": item["summary"][:260] or localized["summaryZh"],
                     "impact": "自动抓取条目，需要人工复核业务影响。",
                     **localized,
                     "sourceIds": [source_id],

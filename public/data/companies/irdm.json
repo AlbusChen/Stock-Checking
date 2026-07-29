@@ -17,7 +17,7 @@
     "移动卫星服务"
   ],
   "homepage": "https://www.iridium.com/",
-  "lastUpdated": "2026-07-01T20:25:38.664825Z",
+  "lastUpdated": "2026-07-29T10:08:29.532987Z",
   "summary": "Iridium 运营 L-band 低轨卫星通信网络，面向商业、政府、物联网和移动连接市场。相较 SpaceX/Starlink，它是成熟卫星通信运营商的上市样本。",
   "summaryZh": "Iridium 运营 L-band 低轨卫星通信网络，面向商业、政府、物联网和移动连接市场。相较 SpaceX/Starlink，它是成熟卫星通信运营商的上市样本。",
   "summaryEn": "Iridium operates an L-band LEO satellite communications network serving commercial, government, IoT, and mobile-connectivity markets. Relative to SpaceX/Starlink, it is a mature public satellite-operator benchmark.",
@@ -612,77 +612,61 @@
     ]
   },
   "financials": {
-    "latestPeriod": "Q1 2026; annual baseline FY2025",
-    "latestPeriodZh": "2026 年一季度；年度基准为 FY2025",
-    "latestPeriodEn": "Q1 2026; annual baseline FY2025",
+    "latestPeriod": "Q2 FY2026 / FY2025 baseline",
+    "latestPeriodZh": "Q2 FY2026 / FY2025 baseline；使用 SEC companyfacts 可核验候选",
+    "latestPeriodEn": "Q2 FY2026 / FY2025 baseline; SEC companyfacts-backed candidates",
     "highlights": [
       {
-        "label": "Q1 2026 收入",
-        "labelZh": "Q1 2026 收入",
-        "labelEn": "Q1 2026 revenue",
-        "value": 0.219057,
-        "unit": "USD billions",
-        "period": "截至 2026-03-31 的季度",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Quarter ended 2026-03-31",
-        "sourceIds": [
-          "irdm-10q-2026q1",
-          "irdm-companyfacts"
-        ],
-        "change": "同比增长 1.94%",
-        "changeZh": "同比增长 1.94%",
-        "changeEn": "Up 1.94% year over year"
-      },
-      {
-        "label": "Q1 2026 净利润",
-        "labelZh": "Q1 2026 净利润",
-        "labelEn": "Q1 2026 net income",
-        "value": 21.594,
+        "label": "Q2 FY2026 revenue",
+        "labelZh": "2026 财年第 2 财季 收入",
+        "labelEn": "Q2 FY2026 revenue",
+        "value": 225.237,
         "unit": "USD millions",
-        "period": "截至 2026-03-31 的季度",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Quarter ended 2026-03-31",
+        "period": "Quarter ended 2026-06-30",
+        "periodZh": "截至 2026-06-30 的季度",
+        "periodEn": "Q2 FY2026",
         "sourceIds": [
-          "irdm-10q-2026q1",
-          "irdm-companyfacts"
-        ],
-        "change": "同比下降 29.00%",
-        "changeZh": "同比下降 29.00%",
-        "changeEn": "Down 29.00% year over year"
+          "irdm-sec-companyfacts"
+        ]
       },
       {
-        "label": "FY2025 收入",
-        "labelZh": "FY2025 收入",
-        "labelEn": "FY2025 revenue",
-        "value": 0.871659,
-        "unit": "USD billions",
-        "period": "截至 2025-12-31 的年度",
-        "periodZh": "截至 2025-12-31 的年度",
-        "periodEn": "Year ended 2025-12-31",
-        "sourceIds": [
-          "irdm-10k-2025",
-          "irdm-companyfacts"
-        ],
-        "change": "同比增长 4.93%",
-        "changeZh": "同比增长 4.93%",
-        "changeEn": "Up 4.93% year over year"
-      },
-      {
-        "label": "FY2025 经营现金流",
-        "labelZh": "FY2025 经营现金流",
-        "labelEn": "FY2025 operating cash flow",
-        "value": 400.073,
+        "label": "Q2 FY2026 net income / loss",
+        "labelZh": "2026 财年第 2 财季 净利润 / 净亏损",
+        "labelEn": "Q2 FY2026 net income / loss",
+        "value": 9.679,
         "unit": "USD millions",
-        "period": "截至 2025-12-31 的年度",
-        "periodZh": "截至 2025-12-31 的年度",
-        "periodEn": "Year ended 2025-12-31",
+        "period": "Quarter ended 2026-06-30",
+        "periodZh": "截至 2026-06-30 的季度",
+        "periodEn": "Q2 FY2026",
         "sourceIds": [
-          "irdm-10k-2025",
-          "irdm-companyfacts"
-        ],
-        "change": "同比增长 6.42%",
-        "changeZh": "同比增长 6.42%",
-        "changeEn": "Up 6.42% year over year"
+          "irdm-sec-companyfacts"
+        ]
+      },
+      {
+        "label": "Q2 FY2026 total assets",
+        "labelZh": "2026 财年第 2 财季 总资产",
+        "labelEn": "Q2 FY2026 total assets",
+        "value": 2.5651,
+        "unit": "USD billions",
+        "period": "Quarter ended 2026-06-30",
+        "periodZh": "截至 2026-06-30 的季度",
+        "periodEn": "Q2 FY2026",
+        "sourceIds": [
+          "irdm-sec-companyfacts"
+        ]
+      },
+      {
+        "label": "Q2 FY2026 YTD operating cash flow",
+        "labelZh": "2026 财年第 2 财季 年初至今经营现金流",
+        "labelEn": "Q2 FY2026 YTD operating cash flow",
+        "value": 185.762,
+        "unit": "USD millions",
+        "period": "YTD through 2026-06-30",
+        "periodZh": "截至 2026-06-30 的年初至今",
+        "periodEn": "YTD through 2026-06-30",
+        "sourceIds": [
+          "irdm-sec-companyfacts"
+        ]
       }
     ],
     "revenueMix": [
@@ -711,77 +695,401 @@
     ],
     "trends": [
       {
-        "label": "年度收入",
-        "labelZh": "年度收入",
-        "labelEn": "Annual revenue",
-        "unit": "USD billions",
+        "id": "quarterly-revenue",
+        "label": "Quarterly revenue",
+        "labelZh": "财季收入",
+        "labelEn": "Quarterly revenue",
+        "unit": "USD millions",
+        "cadence": "quarterly",
+        "sourceIds": [
+          "irdm-sec-companyfacts"
+        ],
         "points": [
           {
-            "period": "FY2023",
-            "periodZh": "FY2023",
-            "periodEn": "FY2023",
-            "value": 0.790723
+            "period": "2024-03-31",
+            "periodZh": "截至 2024-03-31 的季度",
+            "periodEn": "Quarter ended 2024-03-31",
+            "value": 203.853,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "FY2024",
-            "periodEn": "FY2024",
-            "value": 0.830682
+            "period": "2024-06-30",
+            "periodZh": "截至 2024-06-30 的季度",
+            "periodEn": "Quarter ended 2024-06-30",
+            "value": 201.067,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "FY2025",
-            "periodEn": "FY2025",
-            "value": 0.871659
+            "period": "2024-09-30",
+            "periodZh": "截至 2024-09-30 的季度",
+            "periodEn": "Quarter ended 2024-09-30",
+            "value": 212.771,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-31",
+            "periodZh": "截至 2025-03-31 的季度",
+            "periodEn": "Quarter ended 2025-03-31",
+            "value": 214.878,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-06-30",
+            "periodZh": "截至 2025-06-30 的季度",
+            "periodEn": "Quarter ended 2025-06-30",
+            "value": 216.906,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-30",
+            "periodZh": "截至 2025-09-30 的季度",
+            "periodEn": "Quarter ended 2025-09-30",
+            "value": 226.935,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-31",
+            "periodZh": "截至 2026-03-31 的季度",
+            "periodEn": "Quarter ended 2026-03-31",
+            "value": 219.057,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的季度",
+            "periodEn": "Quarter ended 2026-06-30",
+            "value": 225.237,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
           }
-        ],
-        "note": "年度收入连续增长。",
-        "noteZh": "年度收入连续增长。",
-        "noteEn": "Annual revenue increased each year.",
-        "sourceIds": [
-          "irdm-companyfacts"
-        ],
-        "id": "irdm-trend-1",
-        "cadence": "annual"
+        ]
       },
       {
-        "label": "年度净利润",
-        "labelZh": "年度净利润",
-        "labelEn": "Annual net income",
+        "id": "quarterly-net-income",
+        "label": "Quarterly net income / loss",
+        "labelZh": "财季净利润 / 净亏损",
+        "labelEn": "Quarterly net income / loss",
         "unit": "USD millions",
+        "cadence": "quarterly",
+        "sourceIds": [
+          "irdm-sec-companyfacts"
+        ],
         "points": [
           {
-            "period": "FY2023",
-            "periodZh": "FY2023",
-            "periodEn": "FY2023",
-            "value": 15.415
+            "period": "2024-03-31",
+            "periodZh": "截至 2024-03-31 的季度",
+            "periodEn": "Quarter ended 2024-03-31",
+            "value": 19.653,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "FY2024",
-            "periodEn": "FY2024",
-            "value": 112.776
+            "period": "2024-06-30",
+            "periodZh": "截至 2024-06-30 的季度",
+            "periodEn": "Quarter ended 2024-06-30",
+            "value": 32.336,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "FY2025",
-            "periodEn": "FY2025",
-            "value": 114.372
+            "period": "2024-09-30",
+            "periodZh": "截至 2024-09-30 的季度",
+            "periodEn": "Quarter ended 2024-09-30",
+            "value": 24.446,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-31",
+            "periodZh": "截至 2025-03-31 的季度",
+            "periodEn": "Quarter ended 2025-03-31",
+            "value": 30.412,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-06-30",
+            "periodZh": "截至 2025-06-30 的季度",
+            "periodEn": "Quarter ended 2025-06-30",
+            "value": 21.968,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-30",
+            "periodZh": "截至 2025-09-30 的季度",
+            "periodEn": "Quarter ended 2025-09-30",
+            "value": 37.127,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-31",
+            "periodZh": "截至 2026-03-31 的季度",
+            "periodEn": "Quarter ended 2026-03-31",
+            "value": 21.594,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的季度",
+            "periodEn": "Quarter ended 2026-06-30",
+            "value": 9.679,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
           }
-        ],
-        "note": "成熟卫星运营商样本，盈利能力明显优于仍在建设期的公司。",
-        "noteZh": "成熟卫星运营商样本，盈利能力明显优于仍在建设期的公司。",
-        "noteEn": "A mature satellite-operator sample with profitability well above buildout-stage peers.",
+        ]
+      },
+      {
+        "id": "quarterly-cash-from-operations",
+        "label": "Quarterly operating cash flow as reported",
+        "labelZh": "财季按披露周期经营现金流",
+        "labelEn": "Quarterly operating cash flow as reported",
+        "unit": "USD millions",
+        "cadence": "quarterly",
         "sourceIds": [
-          "irdm-companyfacts"
+          "irdm-sec-companyfacts"
         ],
-        "id": "irdm-trend-2",
-        "cadence": "annual"
+        "note": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
+        "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
+        "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
+        "points": [
+          {
+            "period": "2024-03-31",
+            "periodZh": "截至 2024-03-31 的季度",
+            "periodEn": "Quarter ended 2024-03-31",
+            "value": 71.426,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-06-30",
+            "periodZh": "截至 2024-06-30 的年初至今",
+            "periodEn": "YTD through 2024-06-30",
+            "value": 152.54,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-09-30",
+            "periodZh": "截至 2024-09-30 的年初至今",
+            "periodEn": "YTD through 2024-09-30",
+            "value": 271.166,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-03-31",
+            "periodZh": "截至 2025-03-31 的季度",
+            "periodEn": "Quarter ended 2025-03-31",
+            "value": 61.081,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-06-30",
+            "periodZh": "截至 2025-06-30 的年初至今",
+            "periodEn": "YTD through 2025-06-30",
+            "value": 190.696,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-09-30",
+            "periodZh": "截至 2025-09-30 的年初至今",
+            "periodEn": "YTD through 2025-09-30",
+            "value": 291.478,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-03-31",
+            "periodZh": "截至 2026-03-31 的季度",
+            "periodEn": "Quarter ended 2026-03-31",
+            "value": 71.615,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的年初至今",
+            "periodEn": "YTD through 2026-06-30",
+            "value": 185.762,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "annual-revenue",
+        "label": "Annual revenue",
+        "labelZh": "年度收入",
+        "labelEn": "Annual revenue",
+        "unit": "USD millions",
+        "cadence": "annual",
+        "sourceIds": [
+          "irdm-sec-companyfacts"
+        ],
+        "points": [
+          {
+            "period": "2021-12-31",
+            "periodZh": "截至 2021-12-31 的财年",
+            "periodEn": "Fiscal year ended 2021-12-31",
+            "value": 614.5,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2022-12-31",
+            "periodZh": "截至 2022-12-31 的财年",
+            "periodEn": "Fiscal year ended 2022-12-31",
+            "value": 721.034,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2023-12-31",
+            "periodZh": "截至 2023-12-31 的财年",
+            "periodEn": "Fiscal year ended 2023-12-31",
+            "value": 790.723,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-12-31",
+            "periodZh": "截至 2024-12-31 的财年",
+            "periodEn": "Fiscal year ended 2024-12-31",
+            "value": 830.682,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-12-31",
+            "periodZh": "截至 2025-12-31 的财年",
+            "periodEn": "Fiscal year ended 2025-12-31",
+            "value": 871.659,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "annual-net-income",
+        "label": "Annual net income / loss",
+        "labelZh": "年度净利润 / 净亏损",
+        "labelEn": "Annual net income / loss",
+        "unit": "USD millions",
+        "cadence": "annual",
+        "sourceIds": [
+          "irdm-sec-companyfacts"
+        ],
+        "points": [
+          {
+            "period": "2021-12-31",
+            "periodZh": "截至 2021-12-31 的财年",
+            "periodEn": "Fiscal year ended 2021-12-31",
+            "value": -9.319,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2022-12-31",
+            "periodZh": "截至 2022-12-31 的财年",
+            "periodEn": "Fiscal year ended 2022-12-31",
+            "value": 8.722,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2023-12-31",
+            "periodZh": "截至 2023-12-31 的财年",
+            "periodEn": "Fiscal year ended 2023-12-31",
+            "value": 15.415,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-12-31",
+            "periodZh": "截至 2024-12-31 的财年",
+            "periodEn": "Fiscal year ended 2024-12-31",
+            "value": 112.776,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-12-31",
+            "periodZh": "截至 2025-12-31 的财年",
+            "periodEn": "Fiscal year ended 2025-12-31",
+            "value": 114.372,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          }
+        ]
       }
     ],
     "revenueMixHistory": []
   },
   "news": [
+    {
+      "date": "2026-07-22",
+      "title": "Latest SEC filing: 8-K",
+      "titleZh": "最新 SEC 文件：8-K",
+      "titleEn": "Latest SEC filing: 8-K",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 8-K filed on 2026-07-22; report date 2026-07-22.",
+      "summaryZh": "SEC submissions 显示公司于 2026-07-22 提交 8-K；报告期为 2026-07-22。",
+      "summaryEn": "SEC submissions show a 8-K filed on 2026-07-22; report date 2026-07-22.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "irdm-sec-submissions"
+      ]
+    },
     {
       "title": "Iridium 披露 2026 年一季度 10-Q",
       "titleZh": "Iridium 披露 2026 年一季度 10-Q",
@@ -822,6 +1130,27 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filedAt": "2026-07-22",
+      "reportDate": "2026-07-22",
+      "title": "8-K filed 2026-07-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000046/irdm-20260722.htm"
+    },
+    {
+      "form": "10-Q",
+      "filedAt": "2026-07-22",
+      "reportDate": "2026-06-30",
+      "title": "10-Q filed 2026-07-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000045/irdm-20260630.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-07-07",
+      "reportDate": "2026-07-02",
+      "title": "8-K filed 2026-07-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000110465926081335/tm2619278d14_8k.htm"
+    },
     {
       "form": "8-K",
       "filedAt": "2026-06-29",
@@ -884,27 +1213,6 @@
       "reportDate": "2026-02-12",
       "title": "8-K filed 2026-02-12",
       "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000008/irdm-20260212.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-12-04",
-      "reportDate": "2025-12-04",
-      "title": "8-K filed 2025-12-04",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881925000012/irdm-20251204.htm"
-    },
-    {
-      "form": "10-Q",
-      "filedAt": "2025-10-23",
-      "reportDate": "2025-09-30",
-      "title": "10-Q filed 2025-10-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881925000009/irdm-20250930.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-10-23",
-      "reportDate": "2025-10-23",
-      "title": "8-K filed 2025-10-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881925000008/irdm-20251023.htm"
     }
   ],
   "sources": [
@@ -945,6 +1253,32 @@
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001418819.json",
       "publishedAt": "2026-06-11",
       "accessedAt": "2026-06-11",
+      "type": "sec",
+      "evidenceLevel": "strong",
+      "evidenceLevelZh": "强证据",
+      "evidenceLevelEn": "Strong"
+    },
+    {
+      "id": "irdm-sec-companyfacts",
+      "title": "Iridium Communications / 铱星通信 SEC Companyfacts XBRL data",
+      "titleZh": "Iridium Communications / 铱星通信 SEC Companyfacts XBRL 数据",
+      "titleEn": "Iridium Communications / 铱星通信 SEC Companyfacts XBRL data",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001418819.json",
+      "accessedAt": "2026-07-29",
+      "type": "sec",
+      "evidenceLevel": "strong",
+      "evidenceLevelZh": "强证据",
+      "evidenceLevelEn": "Strong"
+    },
+    {
+      "id": "irdm-sec-submissions",
+      "title": "Iridium Communications / 铱星通信 SEC submissions data",
+      "titleZh": "Iridium Communications / 铱星通信 SEC submissions 数据",
+      "titleEn": "Iridium Communications / 铱星通信 SEC submissions data",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/submissions/CIK0001418819.json",
+      "accessedAt": "2026-07-29",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",

@@ -1,30 +1,54 @@
 {
-  "generatedAt": "2026-07-02T05:33:19.208837Z",
+  "generatedAt": "2026-07-29T09:59:09.334320Z",
   "companyId": "intc",
   "ticker": "INTC",
-  "query": "(INTC OR \"Intel Corporation\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:3d",
-  "applied": false,
+  "query": "(INTC OR \"Intel Corporation\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
+  "applied": true,
   "signals": [
     {
       "companyId": "intc",
       "ticker": "INTC",
       "companyName": "Intel Corporation",
-      "date": "2026-06-30",
-      "title": "INTC Stock Soars Past Its 2000’s Record Closing Price After Q2 Earnings Guidance Roars Past Wall Street Estimates - Stocktwits",
-      "sourceName": "Stocktwits",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOci03VUZxUGNtaGEyVjNFNlFWWjN1c1FBcU10RVNnNHFJRW0ydjdoZnpLN0E4NjB6clpFMWthMG1nb3VvaEcwamdKakF1T3pYX3VlVmRhU0F1c09wM3JCM3c1Q0Y4UG9kZThySVJXWEZySmdfYTB3N09GMTdfblJlSDFOZ3pndjZwT0Q5VVUtMVBlb1ZXM2RFTGxpaHNSTWlqWG1SR2xQdkxpOHM0VGR6X1lFdEhyMzg1UFFEWEpSMUFvcmwtVk9GVnJkVWJ0MkNrekU4UjFVWFRncjJJZVdhMEFXVWdIUmNjbDBDVEFPSm5ROExJX2JCQjl6WXdDeVJFTmRnczZiM1A?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 9,
+      "date": "2026-07-23",
+      "title": "Is Intel (INTC) a 'Buy' Ahead of Its Upcoming Earnings Announcement? - Zacks Investment Research",
+      "sourceName": "Zacks Investment Research",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQejFnT2U3TEo1NlpzZDNyYXBwN1kwWUk3SFVzY3hEdUVsWDhoRTdWb3V0VnZPbDRmcTJwT0RoMUtteGpJUk5jQnh2QUE1NjhkSGNNc0E5YUF6c1ctVjZuWE8wbkMwSjVPMl9PM1lPeEhvRXN2LTlkblpVeHFOX1dIa0dnRWFxUmt6djRmZWREZTBkM2tMSUEtNXlsbVN5b1dHZE5ZbkNlUQ?oc=5",
+      "category": "financing-capex",
+      "categoryZh": "融资/资本开支",
+      "categoryEn": "Financing / capex",
+      "score": 8,
       "matchedAliases": [
         "INTC"
       ],
       "matchedTerms": [
-        "earnings",
-        "guidance"
+        "investment"
       ],
-      "summary": "INTC Stock Soars Past Its 2000’s Record Closing Price After Q2 Earnings Guidance Roars Past Wall Street Estimates &nbsp;&nbsp; Stocktwits",
+      "summary": "Is Intel (INTC) a 'Buy' Ahead of Its Upcoming Earnings Announcement? &nbsp;&nbsp; Zacks Investment Research",
+      "impactZh": "这类事件可能影响扩产资金、摊薄、资产负债表和现金流压力；需要确认融资条款和资金用途。",
+      "impactEn": "This type of event may affect expansion funding, dilution, balance-sheet risk, and cash-flow pressure; verify financing terms and use of proceeds.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "intc",
+      "ticker": "INTC",
+      "companyName": "Intel Corporation",
+      "date": "2026-07-20",
+      "title": "Is Intel (INTC) Stock a Buy Before Q2 Earnings? - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV3lSMGtBd2M3cTNBUzdzaVp5eWNlQl95V0NLV0lYZEtqU0lKWUFITXd2V1IzZG9fUHl4aUVhSElTb1BFdWk2bVhxb1BpTHp0NDg5MjdzVXN6UzVSa3VvRnc5ZXJ3Z0F0dllsUDIxbUZTQWtnU1Bta082cFgtRmVKSzFWYVJ4Y2l1YVBUU3ZoQXhzQQ?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 8,
+      "matchedAliases": [
+        "INTC"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Is Intel (INTC) Stock a Buy Before Q2 Earnings? &nbsp;&nbsp; Yahoo Finance",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -35,10 +59,10 @@
       "companyId": "intc",
       "ticker": "INTC",
       "companyName": "Intel Corporation",
-      "date": "2026-07-01",
-      "title": "Intel (NASDAQ:INTC) still trades at a 37% premium despite stock slide ahead of July results - TechStock²",
-      "sourceName": "TechStock²",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT1ctRWpDR2wwdHc1dW5RY0NGeFViQXJOTFFjLVpyUlNtbEp2SWdrc2VVNFdnV3FvZnNKTnNOREVFYjBOQnQtUG5HV0xCWUJhbmFMeW9ZQTBwNFpIMlVYWllUNUM4MVAwdFNZek84TVRBMFNfZnNHcDFyY0dzZnVCbHdoaXFDdmJDUXcyN2RJQks3RFhSNmhTX2hPckVic1JpRnRKaXVkZTVGQlhs?oc=5",
+      "date": "2026-07-17",
+      "title": "Intel's Q2 Earnings Will Impress (Upgrade) (NASDAQ:INTC) - Seeking Alpha",
+      "sourceName": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVG82c1FoQUhLOWdBOFg5MS1qM0E5V3M4RjZaOENaaG9vVGtwU2ctTWw2TVZFNVkxcndVSTdVTk80UjBQMVd1aGFfVElycW5NTU4yTW1aX3B4M2h6WmtsRDVpRUNWNkVjQi1WMUdJZ2VyRnNoc0pZZEd2Uzgwc3VJZW95ekkwUQ?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
@@ -47,9 +71,34 @@
         "INTC"
       ],
       "matchedTerms": [
-        "results"
+        "earnings"
       ],
-      "summary": "Intel (NASDAQ:INTC) still trades at a 37% premium despite stock slide ahead of July results &nbsp;&nbsp; TechStock²",
+      "summary": "Intel's Q2 Earnings Will Impress (Upgrade) (NASDAQ:INTC) &nbsp;&nbsp; Seeking Alpha",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "intc",
+      "ticker": "INTC",
+      "companyName": "Intel Corporation",
+      "date": "2026-07-16",
+      "title": "Intel (INTC) Projected to Release Earnings on Thursday - MarketBeat",
+      "sourceName": "MarketBeat",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbHhJeG1oQVZTcmpJZEhwUWFDcV9fN0s4QnljLUtRa3FsNDc5bDR6dWROLXNmTklEdXRlbnpTRkpGQWRHYS1Qek5LZWFTQ3J4NEM2N1VmRDJtS0F3YVBMZWl2YzQ3WFdLWVcxMUp5azNkMjMyTl9uMW1KY3pTb0hYWERUUFpmemJiSDNENUZzOWJhNElWNWFmN2hUcW1Nb0Z0RXhVeGJIVkdCdw?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 8,
+      "matchedAliases": [
+        "INTC"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Intel (INTC) Projected to Release Earnings on Thursday &nbsp;&nbsp; MarketBeat",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",

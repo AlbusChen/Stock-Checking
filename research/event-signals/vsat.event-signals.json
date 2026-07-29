@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-07-02T05:33:29.462809Z",
+  "generatedAt": "2026-07-29T09:59:27.055861Z",
   "companyId": "vsat",
   "ticker": "VSAT",
-  "query": "(VSAT OR Viasat OR 维亚萨特 OR \"Viasat, Inc.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:3d",
-  "applied": false,
+  "query": "(VSAT OR Viasat OR 维亚萨特 OR \"Viasat, Inc.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
+  "applied": true,
   "signals": [
     {
       "companyId": "vsat",
       "ticker": "VSAT",
       "companyName": "Viasat / 维亚萨特",
       "date": "2026-07-01",
-      "title": "Viasat (VSAT) Secures New Award to Deliver Dual-Band Satellite System - Insider Monkey",
-      "sourceName": "Insider Monkey",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNGJZcjVvcUlPS1puUzBwMFpnMi1oODNESjhpaHZNczFjVUpMdzZ4azk1Qm1USld1akxFSGJXeHE2YVBUVlF0LWlxOU1VSDczaGd3M0tTYXRJZWs3QTgwSXZpNUZ4bHJQUWg4ZjZGaldUdW9VX2RLaWNvTVFKZ09hZElQQ2hLZUVKYk1fQTJBbDdZM2pJYmNrejJYaEhFS0xVa1VJOXpKUHczUU02NnBCd3dQa1dJdml60gG4AUFVX3lxTE00YllyNW9xSU9LWm5TMHAwWmcyLWg4M0RKOGlodk1zMWNVSkx3NnhrOTVCbVRKV3VqTEVIYld4cTZhUFRWUXQtaXE5TVVINzNoZ3czS1NhdEllazdBODBJdmk1RnhsclBRaDhmNkZqV1R1b1VfZEtpY29NUUpnT2FkSVBDaEtlRUpiTV9BMkFsN1kzakliY2t6MlhoSEVLTFVrVUk5ekpQdzNRTTY2cEJ3d1BrV0l2aXo?oc=5",
+      "title": "Viasat (VSAT) Secures New Award to Deliver Dual-Band Satellite System - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWJQMC11aFQzb0IwQUxYWVp3dEx3Qm1iOTFGaEZkODBmRzl5RV9OUXhxS2dKWV8xQ3ZpeXBYQUkyVnlKamtSSG40Z2pKaUI4cUc0NUNIamFHZHJXMlVlbVU2QkFaY2phTWR6bVpaWXdpUFlmZXdhdGNEN21va2hZd0lXMlJERDlyMTk5M1pCSlhWWFptSkZva2Rn?oc=5",
       "category": "regulatory-policy",
       "categoryZh": "政策/监管",
       "categoryEn": "Policy / regulation",
@@ -24,7 +24,7 @@
       "matchedTerms": [
         "ban"
       ],
-      "summary": "Viasat (VSAT) Secures New Award to Deliver Dual-Band Satellite System &nbsp;&nbsp; Insider Monkey",
+      "summary": "Viasat (VSAT) Secures New Award to Deliver Dual-Band Satellite System &nbsp;&nbsp; Yahoo Finance",
       "impactZh": "这类事件可能影响可销售市场、供应链路径、客户采购和合规成本；需要优先核对监管原文。",
       "impactEn": "This type of event may affect addressable markets, supply-chain routing, customer procurement, and compliance costs; prioritize original regulatory text.",
       "evidenceLevel": "weak",
@@ -35,23 +35,48 @@
       "companyId": "vsat",
       "ticker": "VSAT",
       "companyName": "Viasat / 维亚萨特",
-      "date": "2026-06-30",
-      "title": "Viasat stock jumps as Space Force wins fuel bullish analyst outlook - Invezz",
-      "sourceName": "Invezz",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNT3hSX2pEaE5Jd0k2OFBrV0R5YnJSckJYUFJxOHNqck1qODVya256M3p1UkMwNGJXQ1d3WUxNMjlXS3ByakhYQWFTWHd3T2tUVEozbWpTX2dTSEJWVHNqUFB0Qk5WVWFnbUU0V0pkQ0NLWXhmUE1FVzY3VjFGXzlNdWx4RkN4U1BMWGM2dGZaLXloTFM0OWhWb1ZLZUFLYzFFdUpBcnJB?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
+      "date": "2026-07-26",
+      "title": "VSAT Stock Hits Seven-Year High On Securing Department of War contract - Stocktwits",
+      "sourceName": "Stocktwits",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbnNCVU5pN0xtWkhiZHpGMVVjQmdqT0VvVnczdExVUDVtU3EzYWw2OU5fbnYtR2xxRkFzSlFYRVBBenNFeEVPNk1LNldleno0ZmttU0lmTmxTd05NTHpxU1lVMGtSS1d3aHhtbEhPZWxnQWhpemV1c2JfTGY3dnNvanFCaWgxdmJpQzVKNmtxb0tRVWRteUlaWDkxSmpVNG1xeElfRmstQ1JVNWE3TXpyN0M3MTBINFo5QlJVRUJwQWFQbnU2elhKa1NZWlZhZE0?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 8,
+      "matchedAliases": [
+        "VSAT"
+      ],
+      "matchedTerms": [
+        "contract"
+      ],
+      "summary": "VSAT Stock Hits Seven-Year High On Securing Department of War contract &nbsp;&nbsp; Stocktwits",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "vsat",
+      "ticker": "VSAT",
+      "companyName": "Viasat / 维亚萨特",
+      "date": "2026-07-28",
+      "title": "Viasat: We have $291M in satellite manufacturing payments to 2031, and $510M in capacity leases on other satellites - Space Intel Report",
+      "sourceName": "Space Intel Report",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMU9uV2tCYTBaLTZCUkNPZ3hnN3lXSk5xa1ZZd0p3Ty16TUFlM25IbW9iZmR3ODdlTS11RHhKYkF3U2RLaFVQR19ud1JvLTgzalFJMEQyOElsNzNaUUoxZzR6RWFfdE9md09LSUNjSk0wTjdDSGZuNk83ZjhVYmZSUVlELTVOcFU0aEdodFpYZmM0WFF0cm9BVlVPUXZNSHVpNmJPc0NhYnh1NWp3WmtwR0Y4RVpDRHBHZWVFX19rQkpDM1JCdnF2aTZCTS0zZnF5RkswX2N0N1J5V3BHR3c?oc=5",
+      "category": "capacity-supply",
+      "categoryZh": "产能/供给",
+      "categoryEn": "Capacity / supply",
       "score": 6,
       "matchedAliases": [
         "Viasat"
       ],
       "matchedTerms": [
-        "outlook"
+        "capacity"
       ],
-      "summary": "Viasat stock jumps as Space Force wins fuel bullish analyst outlook &nbsp;&nbsp; Invezz",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "summary": "Viasat: We have $291M in satellite manufacturing payments to 2031, and $510M in capacity leases on other satellites &nbsp;&nbsp; Space Intel Report",
+      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
+      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."

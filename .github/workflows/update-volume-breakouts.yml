@@ -2,9 +2,12 @@ name: Refresh A-share Volume Breakouts
 
 on:
   workflow_dispatch:
-  schedule:
-    # Runs after the China A-share close. 09:30 UTC is 17:30 in China/Singapore.
-    - cron: "30 9 * * 1-5"
+
+  # Scheduled runs are paused while company data is refreshed and reviewed.
+  # To enable later:
+  # schedule:
+  #   # Runs after the China A-share close. 09:30 UTC is 17:30 in China/Singapore.
+  #   - cron: "30 9 * * 1-5"
 
 permissions:
   contents: write

@@ -1,0 +1,8 @@
+{
+  "generatedAt": "2026-07-29T09:59:11.668653Z",
+  "companyId": "lite",
+  "ticker": "LITE",
+  "query": "(LITE OR Lumentum OR \"Lumentum 光通信\" OR \"Lumentum Holdings Inc.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
+  "applied": true,
+  "signals": []
+}

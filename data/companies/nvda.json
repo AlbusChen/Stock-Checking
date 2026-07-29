@@ -17,7 +17,7 @@
     "Autonomous systems"
   ],
   "homepage": "https://www.nvidia.com/",
-  "lastUpdated": "2026-07-01T20:25:40.806678Z",
+  "lastUpdated": "2026-07-29T10:08:37.065244Z",
   "summary": "AI 数据中心平台是收入主轴，关注 Blackwell/Rubin 放量、HBM 与先进封装供给、出口限制和客户集中度。",
   "updateCadence": {
     "最新动态": "12 小时",
@@ -1993,67 +1993,55 @@
     "highlights": [
       {
         "label": "Q1 FY2027 revenue",
+        "labelZh": "2027 财年第 1 财季 收入",
+        "labelEn": "Q1 FY2027 revenue",
         "value": 81.615,
         "unit": "USD billions",
         "period": "Quarter ended 2026-04-26",
-        "change": "up 85% YoY",
-        "sourceIds": [
-          "nvda-q1-fy2027"
-        ],
-        "labelZh": "2027 财年第一财季收入",
-        "labelEn": "Q1 FY2027 revenue",
         "periodZh": "截至 2026-04-26 的季度",
-        "periodEn": "Quarter ended 2026-04-26",
-        "changeZh": "同比增长 85%",
-        "changeEn": "up 85% YoY"
+        "periodEn": "Q1 FY2027",
+        "sourceIds": [
+          "nvda-sec-companyfacts"
+        ]
       },
       {
-        "label": "Q1 FY2027 Data Center",
-        "value": 75.2,
+        "label": "Q1 FY2027 net income / loss",
+        "labelZh": "2027 财年第 1 财季 净利润 / 净亏损",
+        "labelEn": "Q1 FY2027 net income / loss",
+        "value": 58.321,
         "unit": "USD billions",
         "period": "Quarter ended 2026-04-26",
-        "change": "up 92% YoY",
-        "sourceIds": [
-          "nvda-q1-fy2027"
-        ],
-        "labelZh": "2027 财年第一财季数据中心收入",
-        "labelEn": "Q1 FY2027 Data Center",
         "periodZh": "截至 2026-04-26 的季度",
-        "periodEn": "Quarter ended 2026-04-26",
-        "changeZh": "同比增长 92%",
-        "changeEn": "up 92% YoY"
+        "periodEn": "Q1 FY2027",
+        "sourceIds": [
+          "nvda-sec-companyfacts"
+        ]
       },
       {
-        "label": "FY2026 revenue",
-        "value": 215.938,
+        "label": "Q1 FY2027 total assets",
+        "labelZh": "2027 财年第 1 财季 总资产",
+        "labelEn": "Q1 FY2027 total assets",
+        "value": 259.474,
         "unit": "USD billions",
-        "period": "FY2026",
-        "change": "up 65% YoY",
+        "period": "Quarter ended 2026-04-26",
+        "periodZh": "截至 2026-04-26 的季度",
+        "periodEn": "Q1 FY2027",
         "sourceIds": [
-          "nvda-fy2026-results"
-        ],
-        "labelZh": "2026 财年收入",
-        "labelEn": "FY2026 revenue",
-        "periodZh": "2026 财年",
-        "periodEn": "FY2026",
-        "changeZh": "同比增长 65%",
-        "changeEn": "up 65% YoY"
+          "nvda-sec-companyfacts"
+        ]
       },
       {
-        "label": "Q1 FY2027 GAAP gross margin",
-        "value": 74.9,
-        "unit": "percent",
+        "label": "Q1 FY2027 operating cash flow",
+        "labelZh": "2027 财年第 1 财季 经营现金流",
+        "labelEn": "Q1 FY2027 operating cash flow",
+        "value": 50.344,
+        "unit": "USD billions",
         "period": "Quarter ended 2026-04-26",
-        "change": "74.9%",
-        "sourceIds": [
-          "nvda-q1-fy2027"
-        ],
-        "labelZh": "2027 财年第一财季 GAAP 毛利率",
-        "labelEn": "Q1 FY2027 GAAP gross margin",
         "periodZh": "截至 2026-04-26 的季度",
-        "periodEn": "Quarter ended 2026-04-26",
-        "changeZh": "74.9%",
-        "changeEn": "74.9%"
+        "periodEn": "Q1 FY2027",
+        "sourceIds": [
+          "nvda-sec-companyfacts"
+        ]
       }
     ],
     "revenueMix": [
@@ -2092,8 +2080,8 @@
         "noteEn": "Covers PCs, gaming, workstations, automotive, robotics, and AI-RAN."
       }
     ],
-    "latestPeriodZh": "2027 财年第一财季 / 2026 财年基准",
-    "latestPeriodEn": "Q1 FY2027 / FY2026 baseline",
+    "latestPeriodZh": "Q1 FY2027 / FY2026 baseline；使用 SEC companyfacts 可核验候选",
+    "latestPeriodEn": "Q1 FY2027 / FY2026 baseline; SEC companyfacts-backed candidates",
     "trends": [
       {
         "id": "quarterly-revenue",
@@ -2102,123 +2090,253 @@
         "labelEn": "Quarterly revenue",
         "unit": "USD billions",
         "cadence": "quarterly",
-        "note": "Q4 values are derived from full-year revenue minus the first three reported quarters.",
-        "noteZh": "第四财季数值由全年收入减前三个已披露财季推得。",
-        "noteEn": "Q4 values are derived from full-year revenue minus the first three reported quarters.",
         "sourceIds": [
-          "nvda-sec-companyfacts",
-          "nvda-q1-fy2027",
-          "nvda-fy2026-results",
-          "nvda-10k-2026"
+          "nvda-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "Q4 FY2025",
-            "periodZh": "25财年Q4",
-            "periodEn": "Q4 FY2025",
-            "value": 39.331,
+            "period": "2023-10-29",
+            "periodZh": "截至 2023-10-29 的季度",
+            "periodEn": "Quarter ended 2023-10-29",
+            "value": 18.12,
             "sourceIds": [
-              "nvda-10k-2026"
+              "nvda-sec-companyfacts"
             ]
           },
           {
-            "period": "Q1 FY2026",
-            "periodZh": "26财年Q1",
-            "periodEn": "Q1 FY2026",
-            "value": 44.062
-          },
-          {
-            "period": "Q2 FY2026",
-            "periodZh": "26财年Q2",
-            "periodEn": "Q2 FY2026",
-            "value": 46.743
-          },
-          {
-            "period": "Q3 FY2026",
-            "periodZh": "26财年Q3",
-            "periodEn": "Q3 FY2026",
-            "value": 57.006
-          },
-          {
-            "period": "Q4 FY2026",
-            "periodZh": "26财年Q4",
-            "periodEn": "Q4 FY2026",
-            "value": 68.127,
+            "period": "2024-04-28",
+            "periodZh": "截至 2024-04-28 的季度",
+            "periodEn": "Quarter ended 2024-04-28",
+            "value": 26.044,
             "sourceIds": [
-              "nvda-fy2026-results"
+              "nvda-sec-companyfacts"
             ]
           },
           {
-            "period": "Q1 FY2027",
-            "periodZh": "27财年Q1",
-            "periodEn": "Q1 FY2027",
+            "period": "2024-07-28",
+            "periodZh": "截至 2024-07-28 的季度",
+            "periodEn": "Quarter ended 2024-07-28",
+            "value": 30.04,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-10-27",
+            "periodZh": "截至 2024-10-27 的季度",
+            "periodEn": "Quarter ended 2024-10-27",
+            "value": 35.082,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-04-27",
+            "periodZh": "截至 2025-04-27 的季度",
+            "periodEn": "Quarter ended 2025-04-27",
+            "value": 44.062,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-07-27",
+            "periodZh": "截至 2025-07-27 的季度",
+            "periodEn": "Quarter ended 2025-07-27",
+            "value": 46.743,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-10-26",
+            "periodZh": "截至 2025-10-26 的季度",
+            "periodEn": "Quarter ended 2025-10-26",
+            "value": 57.006,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-04-26",
+            "periodZh": "截至 2026-04-26 的季度",
+            "periodEn": "Quarter ended 2026-04-26",
             "value": 81.615,
             "sourceIds": [
-              "nvda-q1-fy2027"
+              "nvda-sec-companyfacts"
             ]
           }
         ]
       },
       {
-        "id": "quarterly-gaap-gross-margin",
-        "label": "Quarterly GAAP gross margin",
-        "labelZh": "财季 GAAP 毛利率",
-        "labelEn": "Quarterly GAAP gross margin",
-        "unit": "percent",
+        "id": "quarterly-net-income",
+        "label": "Quarterly net income / loss",
+        "labelZh": "财季净利润 / 净亏损",
+        "labelEn": "Quarterly net income / loss",
+        "unit": "USD billions",
         "cadence": "quarterly",
-        "note": "Q1 FY2026 gross margin includes NVIDIA's H20-related charge impact.",
-        "noteZh": "2026 财年第一财季毛利率包含 NVIDIA 披露的 H20 相关费用影响。",
-        "noteEn": "Q1 FY2026 gross margin includes NVIDIA's H20-related charge impact.",
         "sourceIds": [
-          "nvda-sec-companyfacts",
-          "nvda-q1-fy2027",
-          "nvda-fy2026-results",
-          "nvda-10k-2026"
+          "nvda-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "Q4 FY2025",
-            "periodZh": "25财年Q4",
-            "periodEn": "Q4 FY2025",
-            "value": 73.04,
+            "period": "2023-10-29",
+            "periodZh": "截至 2023-10-29 的季度",
+            "periodEn": "Quarter ended 2023-10-29",
+            "value": 9.243,
             "sourceIds": [
-              "nvda-10k-2026"
+              "nvda-sec-companyfacts"
             ]
           },
           {
-            "period": "Q1 FY2026",
-            "periodZh": "26财年Q1",
-            "periodEn": "Q1 FY2026",
-            "value": 60.52
-          },
-          {
-            "period": "Q2 FY2026",
-            "periodZh": "26财年Q2",
-            "periodEn": "Q2 FY2026",
-            "value": 72.43
-          },
-          {
-            "period": "Q3 FY2026",
-            "periodZh": "26财年Q3",
-            "periodEn": "Q3 FY2026",
-            "value": 73.41
-          },
-          {
-            "period": "Q4 FY2026",
-            "periodZh": "26财年Q4",
-            "periodEn": "Q4 FY2026",
-            "value": 75.0,
+            "period": "2024-04-28",
+            "periodZh": "截至 2024-04-28 的季度",
+            "periodEn": "Quarter ended 2024-04-28",
+            "value": 14.881,
             "sourceIds": [
-              "nvda-fy2026-results"
+              "nvda-sec-companyfacts"
             ]
           },
           {
-            "period": "Q1 FY2027",
-            "periodZh": "27财年Q1",
-            "periodEn": "Q1 FY2027",
-            "value": 74.93,
+            "period": "2024-07-28",
+            "periodZh": "截至 2024-07-28 的季度",
+            "periodEn": "Quarter ended 2024-07-28",
+            "value": 16.599,
             "sourceIds": [
-              "nvda-q1-fy2027"
+              "nvda-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-10-27",
+            "periodZh": "截至 2024-10-27 的季度",
+            "periodEn": "Quarter ended 2024-10-27",
+            "value": 19.309,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-04-27",
+            "periodZh": "截至 2025-04-27 的季度",
+            "periodEn": "Quarter ended 2025-04-27",
+            "value": 18.775,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-07-27",
+            "periodZh": "截至 2025-07-27 的季度",
+            "periodEn": "Quarter ended 2025-07-27",
+            "value": 26.422,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-10-26",
+            "periodZh": "截至 2025-10-26 的季度",
+            "periodEn": "Quarter ended 2025-10-26",
+            "value": 31.91,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-04-26",
+            "periodZh": "截至 2026-04-26 的季度",
+            "periodEn": "Quarter ended 2026-04-26",
+            "value": 58.321,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "quarterly-cash-from-operations",
+        "label": "Quarterly operating cash flow as reported",
+        "labelZh": "财季按披露周期经营现金流",
+        "labelEn": "Quarterly operating cash flow as reported",
+        "unit": "USD billions",
+        "cadence": "quarterly",
+        "sourceIds": [
+          "nvda-sec-companyfacts"
+        ],
+        "note": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
+        "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
+        "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
+        "points": [
+          {
+            "period": "2023-10-29",
+            "periodZh": "截至 2023-10-29 的年初至今",
+            "periodEn": "YTD through 2023-10-29",
+            "value": 16.591,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-04-28",
+            "periodZh": "截至 2024-04-28 的季度",
+            "periodEn": "Quarter ended 2024-04-28",
+            "value": 15.345,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-07-28",
+            "periodZh": "截至 2024-07-28 的年初至今",
+            "periodEn": "YTD through 2024-07-28",
+            "value": 29.833,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-10-27",
+            "periodZh": "截至 2024-10-27 的年初至今",
+            "periodEn": "YTD through 2024-10-27",
+            "value": 47.46,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-04-27",
+            "periodZh": "截至 2025-04-27 的季度",
+            "periodEn": "Quarter ended 2025-04-27",
+            "value": 27.414,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-07-27",
+            "periodZh": "截至 2025-07-27 的年初至今",
+            "periodEn": "YTD through 2025-07-27",
+            "value": 42.779,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-10-26",
+            "periodZh": "截至 2025-10-26 的年初至今",
+            "periodEn": "YTD through 2025-10-26",
+            "value": 66.53,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-04-26",
+            "periodZh": "截至 2026-04-26 的季度",
+            "periodEn": "Quarter ended 2026-04-26",
+            "value": 50.344,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
             ]
           }
         ]
@@ -2226,49 +2344,115 @@
       {
         "id": "annual-revenue",
         "label": "Annual revenue",
-        "labelZh": "财年收入",
+        "labelZh": "年度收入",
         "labelEn": "Annual revenue",
         "unit": "USD billions",
         "cadence": "annual",
-        "note": "Annual revenue in USD billions.",
-        "noteZh": "年度收入，单位为十亿美元。",
-        "noteEn": "Annual revenue in USD billions.",
         "sourceIds": [
-          "nvda-sec-companyfacts",
-          "nvda-10k-2026"
+          "nvda-sec-companyfacts"
         ],
         "points": [
           {
-            "period": "FY2022",
-            "periodZh": "22财年",
-            "periodEn": "FY2022",
-            "value": 26.914
+            "period": "2022-01-30",
+            "periodZh": "截至 2022-01-30 的财年",
+            "periodEn": "Fiscal year ended 2022-01-30",
+            "value": 26.914,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
           },
           {
-            "period": "FY2023",
-            "periodZh": "23财年",
-            "periodEn": "FY2023",
-            "value": 26.974
+            "period": "2023-01-29",
+            "periodZh": "截至 2023-01-29 的财年",
+            "periodEn": "Fiscal year ended 2023-01-29",
+            "value": 26.974,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
           },
           {
-            "period": "FY2024",
-            "periodZh": "24财年",
-            "periodEn": "FY2024",
-            "value": 60.922
+            "period": "2024-01-28",
+            "periodZh": "截至 2024-01-28 的财年",
+            "periodEn": "Fiscal year ended 2024-01-28",
+            "value": 60.922,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
           },
           {
-            "period": "FY2025",
-            "periodZh": "25财年",
-            "periodEn": "FY2025",
-            "value": 130.497
+            "period": "2025-01-26",
+            "periodZh": "截至 2025-01-26 的财年",
+            "periodEn": "Fiscal year ended 2025-01-26",
+            "value": 130.497,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
           },
           {
-            "period": "FY2026",
-            "periodZh": "26财年",
-            "periodEn": "FY2026",
+            "period": "2026-01-25",
+            "periodZh": "截至 2026-01-25 的财年",
+            "periodEn": "Fiscal year ended 2026-01-25",
             "value": 215.938,
             "sourceIds": [
-              "nvda-10k-2026"
+              "nvda-sec-companyfacts"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "annual-net-income",
+        "label": "Annual net income / loss",
+        "labelZh": "年度净利润 / 净亏损",
+        "labelEn": "Annual net income / loss",
+        "unit": "USD billions",
+        "cadence": "annual",
+        "sourceIds": [
+          "nvda-sec-companyfacts"
+        ],
+        "points": [
+          {
+            "period": "2022-01-30",
+            "periodZh": "截至 2022-01-30 的财年",
+            "periodEn": "Fiscal year ended 2022-01-30",
+            "value": 9.752,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2023-01-29",
+            "periodZh": "截至 2023-01-29 的财年",
+            "periodEn": "Fiscal year ended 2023-01-29",
+            "value": 4.368,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2024-01-28",
+            "periodZh": "截至 2024-01-28 的财年",
+            "periodEn": "Fiscal year ended 2024-01-28",
+            "value": 29.76,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2025-01-26",
+            "periodZh": "截至 2025-01-26 的财年",
+            "periodEn": "Fiscal year ended 2025-01-26",
+            "value": 72.88,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-01-25",
+            "periodZh": "截至 2026-01-25 的财年",
+            "periodEn": "Fiscal year ended 2026-01-25",
+            "value": 120.067,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
             ]
           }
         ]
@@ -2436,6 +2620,24 @@
   },
   "news": [
     {
+      "date": "2026-07-02",
+      "title": "Latest SEC filing: 8-K",
+      "titleZh": "最新 SEC 文件：8-K",
+      "titleEn": "Latest SEC filing: 8-K",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 8-K filed on 2026-07-02; report date 2026-06-28.",
+      "summaryZh": "SEC submissions 显示公司于 2026-07-02 提交 8-K；报告期为 2026-06-28。",
+      "summaryEn": "SEC submissions show a 8-K filed on 2026-07-02; report date 2026-06-28.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "nvda-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-05-31",
       "title": "NVIDIA 与 Microsoft 推动个人 AI Windows PC",
       "category": "Product / Ecosystem",
@@ -2491,6 +2693,13 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filedAt": "2026-07-02",
+      "reportDate": "2026-06-28",
+      "title": "8-K filed 2026-07-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000060/nvda-20260628.htm"
+    },
     {
       "form": "8-K",
       "filedAt": "2026-06-30",
@@ -2567,13 +2776,6 @@
       "reportDate": "2025-10-26",
       "title": "10-Q filed 2025-11-19",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-11-19",
-      "reportDate": "2025-11-19",
-      "title": "8-K filed 2025-11-19",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000228/nvda-20251119.htm"
     }
   ],
   "sources": [
@@ -2649,12 +2851,12 @@
     },
     {
       "id": "nvda-sec-companyfacts",
-      "title": "NVIDIA SEC Companyfacts XBRL data",
-      "titleZh": "NVIDIA SEC Companyfacts XBRL 数据",
-      "titleEn": "NVIDIA SEC Companyfacts XBRL data",
+      "title": "NVIDIA Corporation SEC Companyfacts XBRL data",
+      "titleZh": "NVIDIA Corporation SEC Companyfacts XBRL 数据",
+      "titleEn": "NVIDIA Corporation SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
-      "accessedAt": "2026-06-08",
+      "accessedAt": "2026-07-29",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -2684,6 +2886,19 @@
       "accessedAt": "2026-06-08",
       "type": "company",
       "publishedAt": "2025-08-11",
+      "evidenceLevel": "strong",
+      "evidenceLevelZh": "强证据",
+      "evidenceLevelEn": "Strong"
+    },
+    {
+      "id": "nvda-sec-submissions",
+      "title": "NVIDIA Corporation SEC submissions data",
+      "titleZh": "NVIDIA Corporation SEC submissions 数据",
+      "titleEn": "NVIDIA Corporation SEC submissions data",
+      "publisher": "SEC EDGAR",
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "accessedAt": "2026-07-29",
+      "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
       "evidenceLevelEn": "Strong"

@@ -1,31 +1,108 @@
 {
-  "generatedAt": "2026-07-02T05:33:13.271919Z",
+  "generatedAt": "2026-07-29T09:59:00.419811Z",
   "companyId": "asts",
   "ticker": "ASTS",
-  "query": "(ASTS OR \"AST SpaceMobile\" OR \"AST 太空移动\" OR \"AST SpaceMobile, Inc.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:3d",
-  "applied": false,
+  "query": "(ASTS OR \"AST SpaceMobile\" OR \"AST 太空移动\" OR \"AST SpaceMobile, Inc.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
+  "applied": true,
   "signals": [
     {
       "companyId": "asts",
       "ticker": "ASTS",
       "companyName": "AST SpaceMobile / AST 太空移动",
-      "date": "2026-07-01",
-      "title": "ASTS Stock Faces Launch Pressure: BlueBird 8-10 Shipment Clock Ticks Ahead Of Earnings Next Week - Stocktwits",
+      "date": "2026-07-29",
+      "title": "ASTS Stock Rises As Q1 Earnings Loom: Execs Tout Growing Government Demand And New Texas Factory’s Capacity - Stocktwits",
       "sourceName": "Stocktwits",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjRCTEVaV1NwZE5IOTgwbkdBa2VweUw2Z3hXcHNFN3RuZGFBWERvUVlzaGVsUGJhUFNHbURBNkdzS1BEOXpPX2ZhSmdEWGRwVkpiMzd4TS02ckxfb3RaRm9zSVhPNm1Qb3l2SzNKY1V3ZWhQTUNnazBXYkhOV1YyTEdwN2p4OEQ3bTROeV90bzJheHJBVm9VbWVCVlhHM2FKU3k4MVR3ZlhheVBNN3ZTa1hFUzFMenlPX2ZIYzAtdjQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdHViZVhhTnFnb3dEZk1qblJqTDZGdFFTbFVzcmoyaEpGc3ljVFNoTmtzT3RrQnp0ZlM4Z05jeXBxQkFNNVFOUEZqUGpaM2tOQmd3MzRKR2RqUGg3amF1Nkk3Q0hGOUI1SHhoM0c5YWtNUXZEYk9LT0pjWFFIM3V0MXpjM2ViOUstbUJMYjc5Uzd5OEhJWGE4aTdicVQ2UHVoN3IwZ2d5Y1l6YTh3N1NkeExKekZ2OXZkelE?oc=5",
       "category": "capacity-supply",
       "categoryZh": "产能/供给",
       "categoryEn": "Capacity / supply",
-      "score": 8,
+      "score": 9,
       "matchedAliases": [
         "ASTS"
       ],
       "matchedTerms": [
-        "shipment"
+        "capacity",
+        "factory"
       ],
-      "summary": "ASTS Stock Faces Launch Pressure: BlueBird 8-10 Shipment Clock Ticks Ahead Of Earnings Next Week &nbsp;&nbsp; Stocktwits",
+      "summary": "ASTS Stock Rises As Q1 Earnings Loom: Execs Tout Growing Government Demand And New Texas Factory’s Capacity &nbsp;&nbsp; Stocktwits",
       "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
       "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "asts",
+      "ticker": "ASTS",
+      "companyName": "AST SpaceMobile / AST 太空移动",
+      "date": "2026-07-25",
+      "title": "ASTS Stock Crashes As Elaborate Satellite Launch Plans Fail To Outpower Earnings, Revenue Miss - Stocktwits",
+      "sourceName": "Stocktwits",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNnBkU25FazdqNGZzZk1TVG55YmR2YTNRTDRLQU5oSVVRV2ZfNWFLS2JYWTM3NXJsSWRLSWE1V0ktaFVCclhTNExqcjF0dldfZDVaMUM5Yzl0cjJZOEd6RnQ3ZEdiM2o1ZkRGOWVnREkySHB3b0RabHhTamRyYkc3TFotejNrMXJrRFlVWDVnQ0RVTlNLRktzWmRBdXJkSGcxWThOX1hDaWpxeFR3X1cyaEN1bEZnWHlsZ3pMRTNnRnpHQXc1NXpzanRIU0V0cWcxVnUwMjc2enB0ZFBKVmI2WF8zdXdqc1Bab0pGN3BR?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "ASTS"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "revenue"
+      ],
+      "summary": "ASTS Stock Crashes As Elaborate Satellite Launch Plans Fail To Outpower Earnings, Revenue Miss &nbsp;&nbsp; Stocktwits",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "asts",
+      "ticker": "ASTS",
+      "companyName": "AST SpaceMobile / AST 太空移动",
+      "date": "2026-07-23",
+      "title": "AST SpaceMobile's 50% Pullback Is A Buying Opportunity, Says Clear Street Ahead Of Q2 Earnings - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY2RNMUVRTkhScmh3czhQZjZGcVQySlFSWnNSZ1pqd1R2S0JNQTRqY2NPV2hmTDJKVHNzSEJ1Smd2MXVJamduYVVORUlXdkZPUFBKaUEwSExfVFRRLTJjSEloRWswcnhuZjR5b3V0Q1VaNkdKcmtoSmxyNXpyb1E0TkxZY1J3Ukl0WDBwcFpsNnUwdWgtUG92b1p5TzdMYk9wRnc?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "AST SpaceMobile"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "AST SpaceMobile's 50% Pullback Is A Buying Opportunity, Says Clear Street Ahead Of Q2 Earnings &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "asts",
+      "ticker": "ASTS",
+      "companyName": "AST SpaceMobile / AST 太空移动",
+      "date": "2026-07-16",
+      "title": "AST SpaceMobile vs. Rocket Lab: Which Stock Is The Superior SpaceX Competitor? - The Motley Fool",
+      "sourceName": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaUdOZjNCanNqNWRNYjEySDRwSHk3eGhZd0cxeWZ0Uk1abjhGWFFOcS11d0NYRDc5YUVhY0xmdXBic1NJX2drUDJXTnNUaXlHaGZId1Axb1hCWmRiMC0wTnpyUWlhTmVaX2xhX1pjX0lSQm5LS3FMN1RWTy10cjl3a0lGY2RxSFRvcmh4N1V4WndsbXQ0ZVU2Uw?oc=5",
+      "category": "customer-competition",
+      "categoryZh": "客户/竞争格局",
+      "categoryEn": "Customer / competition",
+      "score": 6,
+      "matchedAliases": [
+        "AST SpaceMobile"
+      ],
+      "matchedTerms": [
+        "competitor"
+      ],
+      "summary": "AST SpaceMobile vs. Rocket Lab: Which Stock Is The Superior SpaceX Competitor? &nbsp;&nbsp; The Motley Fool",
+      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
+      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."

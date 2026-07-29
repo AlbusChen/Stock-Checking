@@ -1,8 +1,217 @@
 {
-  "generatedAt": "2026-07-02T05:33:28.983771Z",
+  "generatedAt": "2026-07-29T09:59:25.504125Z",
   "companyId": "tsm",
   "ticker": "TSM",
-  "query": "(TSM OR TSMC OR 台积电) (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:3d",
-  "applied": false,
-  "signals": []
+  "query": "(TSM OR TSMC OR 台积电) (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
+  "applied": true,
+  "signals": [
+    {
+      "companyId": "tsm",
+      "ticker": "TSM",
+      "companyName": "TSMC / 台积电",
+      "date": "2026-07-16",
+      "title": "TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. - Barron's",
+      "sourceName": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GTmt4d2xkaWZta21vTENaWXp2akozT0s1VFU0NlNiTm0zajg4VUhkSlJIX19VMEJHa2ZPVS1pbVBHNGg0VzRnUUotaGNvSlRpcFJFNHMxT3pvdjFqbEVaRTlpbnIzSmI2Zjl3RVE5V2ZxT3ZtTUE?oc=5",
+      "category": "customer-competition",
+      "categoryZh": "客户/竞争格局",
+      "categoryEn": "Customer / competition",
+      "score": 10,
+      "matchedAliases": [
+        "TSM",
+        "TSMC"
+      ],
+      "matchedTerms": [
+        "threat"
+      ],
+      "summary": "TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. &nbsp;&nbsp; Barron's",
+      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
+      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "tsm",
+      "ticker": "TSM",
+      "companyName": "TSMC / 台积电",
+      "date": "2026-07-14",
+      "title": "TSMC seen riding AI boom to fifth straight quarter of record profit - Reuters",
+      "sourceName": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXNNZTY0OFNsNFNDUVliQ081ZU9neVBvcHVpSS1FQ21uNFlKZ3lKTTN0R1VnQlRITnRlOU5TemY5bERQUExjcFBwVU5yejVyQWJ0ZjU0aW1UdDdiWXdlRjhsUFNpUy1BcC1BRXhtTnRkWXZ1a19xYXU0MDRoUTdFdWtJUHNIcDI2QUVDaW8zQlByaTRmejV1c1c1eFRqMFBZZGRqc05KVDFaRENCME9FTHFQdnRTc0U?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "TSM",
+        "TSMC"
+      ],
+      "matchedTerms": [
+        "profit"
+      ],
+      "summary": "TSMC seen riding AI boom to fifth straight quarter of record profit &nbsp;&nbsp; Reuters",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "tsm",
+      "ticker": "TSM",
+      "companyName": "TSMC / 台积电",
+      "date": "2026-07-13",
+      "title": "TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue - CNBC",
+      "sourceName": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYkpaR2xMRU44OFdXYWtKVkxDbGpiTmlMVFNQelU2RXBwVXlDVWpEdmlva3lidXJ4MmEzUXNQUzNHV2dtNjJjb1BoRHVKeUFSd1Y3dWY3ZDY4RjRqcjA2VkVqWmpneE1yam5DQklBTUE1M29FRDlLOS0zOE9KLThHQUJ6Tm11dk9HUU1sOVdBN3FsLXPSAZgBQVVfeXFMTXNpeUxkaGhJbkhLZG81S1Bpcmxzc3lMQU1Vb0RUeVFUUk9RY1JfMno2VmVNSUVZZTFUWEhtVzhaTlhQaWM3TU9FT0hEMnVXZUY2TGdZLTZRMGh2VUV1R3VaYmxod1VkOWtuQlFkazMyMTJONHVaRFY2Mmw0WV9teFRfTldWY0hVclhjR2hhV0VZSGZEWTE2S1k?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 10,
+      "matchedAliases": [
+        "TSM",
+        "TSMC"
+      ],
+      "matchedTerms": [
+        "contract"
+      ],
+      "summary": "TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue &nbsp;&nbsp; CNBC",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "tsm",
+      "ticker": "TSM",
+      "companyName": "TSMC / 台积电",
+      "date": "2026-07-23",
+      "title": "TSMC Arizona expansion could make it Phoenix’s largest water customer - AZ Family",
+      "sourceName": "AZ Family",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa2NwYldHTktPWFl5anlTM0ZRLWdjTm50aWtLWkVtNm9SaGdSYmNDZWd5S051bGV0ejNMc24yNEZVUTlVVy1heElkaTJoNGF5eE9Udy03MG5tbl9SeWJQczZVUGZaanUwN3NVSUpmb1NQU01vZmZfaGpiUmRfaGJDZDNZelBJLTRsZHNjaXNWdU1qaTQ3NjBWRGtJMVdXSDduTEU3VkFveFHSAbwBQVVfeXFMTklNOVpDUmR1Zm5MZHkza1l6a1pjRHprWWdZYmZIN2JMeXlITVlONENJdC1iSFVFeUZtQVlPS1R3N1g3SmhOanlOeE5Cb0cwQ3pySVE1aHlmV2tkY056VFlPcDh5Ynd1dHVVeDlyUE5kTG5FdVBzSjdzSFVkajVtVWdKcmdpVmJYdWUzcVR4cXVUVDUzRmFrLURDMFoxV1NuU3hfd2FNZGlkTHZxMlBaaGZWWjRPc0RmRnF0QTA?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 9,
+      "matchedAliases": [
+        "TSM",
+        "TSMC"
+      ],
+      "matchedTerms": [
+        "customer"
+      ],
+      "summary": "TSMC Arizona expansion could make it Phoenix’s largest water customer &nbsp;&nbsp; AZ Family",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "tsm",
+      "ticker": "TSM",
+      "companyName": "TSMC / 台积电",
+      "date": "2026-07-22",
+      "title": "TSMC Q2 Earnings Call: What It Means for SMH - VanEck",
+      "sourceName": "VanEck",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS0dXY3pPZkJsbFlvRVdJNUYtTTdDLWJ4Z3U1NUhPYU50UHEtbEZkdktXOE5jZU94emd6TVhpTzlGN3R4Mmt1b2FvbjBzMS1KRWtTa3dhbnRDYUYyc1E4WlBmU25pRmZmWDZfclowRkhyd0ZTQVlqQWxuOGZnY0xHT2cxaTBRMFB2VkRpZkgyN0VHR2YxaGRmMlg1NWFZckk?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "TSM",
+        "TSMC"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "TSMC Q2 Earnings Call: What It Means for SMH &nbsp;&nbsp; VanEck",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "tsm",
+      "ticker": "TSM",
+      "companyName": "TSMC / 台积电",
+      "date": "2026-07-16",
+      "title": "TSMC to Invest a Further $100 Billion in U.S. After AI Fuels Surge in Earnings - WSJ",
+      "sourceName": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR2F6a01DSDV3TC10TENhU0VkUXppaXNkTGswdHFnb0tSOS1PM2pTajEzY3JmNEtCU2ktSUlEZWpDUWMxMHdtSmFYNVBLcF9rQlF6ZTkxanRkYXdYWmh3cV9aT0lqOF94amZ0OUhWQWdKUnBoRi1Tb0pxNi1BYnhJZGJtalAwN19INnp6bE1R?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "TSM",
+        "TSMC"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "TSMC to Invest a Further $100 Billion in U.S. After AI Fuels Surge in Earnings &nbsp;&nbsp; WSJ",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "tsm",
+      "ticker": "TSM",
+      "companyName": "TSMC / 台积电",
+      "date": "2026-07-16",
+      "title": "Taiwan computer chipmaker TSMC pledges another $100 billion to expand US chipmaking capacity - AP News",
+      "sourceName": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOT2MzZG5oUVN6dDFLX0dtWk5GNXdoakNILXBqRmZsUlQ5NzdEbk1aZTlxcU9xWl9lS1NBLWNwb0JfbWctbUwxeFBKMlNMeVN6UEZmbF95NlRIRVFZbDN2SW9VZjFzUHpTYTljR21GU2xrM1JtRU9ETTFBMnhFeHBQcHRKQzRIV202RWdYZXFmektSalBDckxITVRFeDJNZw?oc=5",
+      "category": "capacity-supply",
+      "categoryZh": "产能/供给",
+      "categoryEn": "Capacity / supply",
+      "score": 9,
+      "matchedAliases": [
+        "TSM",
+        "TSMC"
+      ],
+      "matchedTerms": [
+        "capacity"
+      ],
+      "summary": "Taiwan computer chipmaker TSMC pledges another $100 billion to expand US chipmaking capacity &nbsp;&nbsp; AP News",
+      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
+      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "tsm",
+      "ticker": "TSM",
+      "companyName": "TSMC / 台积电",
+      "date": "2026-07-09",
+      "title": "TSMC Q2 Earnings Preview: Why Should You Buy TSM Stock Before July 16? - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbEt1Qk5vM3VPWUo2TVJ1RC1hXzE1ZDByMjlZUUVmMm5Ld0lSdF9ubnNKbFFrNGxoVkYwUU5RRWwzTDA5YWRJUURBQVNxcDZNWDZ3WTF3SDdpei1jakdtZF9mVWdyNEw5eGF3Mk45OHk3QTBGdElMeGptOGJFa24xbDNQSlRHMER0WXZTT01PblYyd01vUHV2MA?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "TSM",
+        "TSMC"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "TSMC Q2 Earnings Preview: Why Should You Buy TSM Stock Before July 16? &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    }
+  ]
 }

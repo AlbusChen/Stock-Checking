@@ -1,0 +1,112 @@
+{
+  "generatedAt": "2026-07-29T09:58:58.770077Z",
+  "companyId": "anet",
+  "ticker": "ANET",
+  "query": "(ANET OR \"Arista Networks\" OR \"Arista 网络\" OR \"Arista Networks, Inc.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
+  "applied": true,
+  "signals": [
+    {
+      "companyId": "anet",
+      "ticker": "ANET",
+      "companyName": "Arista Networks / Arista 网络",
+      "date": "2026-07-28",
+      "title": "Arista Networks (ANET) On Rising Earnings Optimism Is It Still A Bargain - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdEdzMFJrcTY3SHlNNkxoNGlQSUhuOUsxUEptOGR5SERBQTNEVm9SeTlXZmNIc3N3WHVQQVlUOGtFc3VIdDc3blphWU5BQlZMbHNGWHpkSTRmd0xZZERWQUR1OTlTM1RITVVEdVRVdm9IMGxTT3NQTEVaNXluV09XdW1MeHhxR0dtTUMxaUtSdFBFbEd6SGV3dERNTU5LdDBzeHln?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "ANET",
+        "Arista Networks"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Arista Networks (ANET) On Rising Earnings Optimism Is It Still A Bargain &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "anet",
+      "ticker": "ANET",
+      "companyName": "Arista Networks / Arista 网络",
+      "date": "2026-07-28",
+      "title": "Arista Networks (ANET) Q1 2026 Earnings Call Transcript - Fortune",
+      "sourceName": "Fortune",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnd0lra00wYUNPUjJiSnNuMThXcnpUTnFybDZqRHh2a2FySHU2S0tKdm81MXlRbEJaWEZPVFF0eXJ5N3Qzak5ZNF9mQ0tHd05ObEstRE85Nm4xQW13LUp1OS1zNmdCek85R0l6YXB3?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "ANET",
+        "Arista Networks"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Arista Networks (ANET) Q1 2026 Earnings Call Transcript &nbsp;&nbsp; Fortune",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "anet",
+      "ticker": "ANET",
+      "companyName": "Arista Networks / Arista 网络",
+      "date": "2026-07-28",
+      "title": "Arista Networks (ANET) Earnings Expected to Grow: Should You Buy? - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTE9wa0hfaGhjd21ENDVIbkgyTl9zR2stY1NuQnF5YnB1eFFRQ0hVWG5ZSkZaMmhYaXZSdEpaME85TXpWT2trVkhYSkpSQjRJS3dmZ3NnVWZYVnZLU2tVSDRzTk1Mak5vdU4ySHkwNk1uVDRGR0tWZ05NSnpSc0ZtekZrYS1CUHhCdzNPZGZrSFZudGE3UGR1QmNMR3RyenRtTDRnY2NR?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "ANET",
+        "Arista Networks"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Arista Networks (ANET) Earnings Expected to Grow: Should You Buy? &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "anet",
+      "ticker": "ANET",
+      "companyName": "Arista Networks / Arista 网络",
+      "date": "2026-07-14",
+      "title": "What to Expect From Arista Networks' Q2 2026 Earnings Report - Barchart.com",
+      "sourceName": "Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV0JtZlQtaUNzX25vdk42NnFOYjdLaFZHMGRvcmpTQ0JxcXRycFdtWEx1UjN2T1VHMnRiTDhLNTZ0cktYRl9fQ1h4MGxES1htZHEzekdvWkFjaVprSFlaVU5QRWlCbTEzVldmZ0VwZmRLZU51M0pNalFENGRBRklZcXFDQ18teHIyNngwU293eUZqbUJ5YVhnbmlCY2RSU1JOOEllck5R?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "Arista Networks"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "What to Expect From Arista Networks' Q2 2026 Earnings Report &nbsp;&nbsp; Barchart.com",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    }
+  ]
+}

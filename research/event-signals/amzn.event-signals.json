@@ -1,59 +1,32 @@
 {
-  "generatedAt": "2026-07-02T05:33:11.890993Z",
+  "generatedAt": "2026-07-29T09:58:57.851638Z",
   "companyId": "amzn",
   "ticker": "AMZN",
-  "query": "(AMZN OR Amazon OR 亚马逊 OR \"AMAZON COM INC\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:3d",
-  "applied": false,
+  "query": "(AMZN OR Amazon OR 亚马逊 OR \"AMAZON COM INC\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
+  "applied": true,
   "signals": [
     {
       "companyId": "amzn",
       "ticker": "AMZN",
       "companyName": "Amazon / 亚马逊",
-      "date": "2026-07-01",
-      "title": "Amazon (AMZN) Launches $1 Billion AI Engineering Unit Inside Customer Organizations - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQjZZSzlmSmVBZF9nUHJfS3ZaTWs3UFdQWkVCSTdKOWppc2c3THVZbzd4YzU0N0NQeUZXUDdiMWJ2bU9lM3VjZVBJYjVNMEN6SjNmRGNmeWtaYi15ZThWRGs5Vi12QmxLYjhpaFQxamJ2R0ZUUmNCaENGZ0phX1pYRFRBR2w2N3otVWJzZFNRdkRITkZYX1UxcTN3?oc=5",
-      "category": "contract-order",
-      "categoryZh": "订单/合同",
-      "categoryEn": "Orders / contracts",
-      "score": 9,
-      "matchedAliases": [
-        "AMZN",
-        "Amazon"
-      ],
-      "matchedTerms": [
-        "customer"
-      ],
-      "summary": "Amazon (AMZN) Launches $1 Billion AI Engineering Unit Inside Customer Organizations &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "amzn",
-      "ticker": "AMZN",
-      "companyName": "Amazon / 亚马逊",
-      "date": "2026-07-01",
-      "title": "Meta plans cloud business to rival Amazon and Google - Crypto Briefing",
-      "sourceName": "Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aUTFnbWVTSHJzNmlRekJ5TFM3SEwwMl9Za1JKRWxOZW1iVXNsT3U5Z1FFNlVnekZaR0lhX2w3cVJVYmN2ZjZjclFfM2wzSzZDY1RiRXdmMTJGc3hnQ2xaZ1o0TEE0Y0ppcGlvVFJmRGE3Q0p2SFE?oc=5",
-      "category": "customer-competition",
-      "categoryZh": "客户/竞争格局",
-      "categoryEn": "Customer / competition",
+      "date": "2026-07-28",
+      "title": "Here’s How Much Amazon Stock Is Expected to Move After Earnings - Investopedia",
+      "sourceName": "Investopedia",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN2FNNlg3bzdfUGs1OExFNHlzNFhjTmd1Y05uMWtyRWFpZVJSTmo3QWpVQUY1MFROQ1BucWd1cEppZFZibjVFczhLWjNKeC1uWFpsQW9Ca0x0aFdwcDFvaUhWRUJyVVdSblZGMUZWR2JEcThRQ0JULXBSSDBRWEsxaXNTV1ZNcUUwRzE5Z3JLcGRQcEdCS2ItZzZaMFZ5SUp1S2xxV3JaWlBSLVhoM3ZrbUlRYTU4VFM1?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
       "score": 7,
       "matchedAliases": [
         "Amazon"
       ],
       "matchedTerms": [
-        "cloud business",
-        "rival"
+        "earnings"
       ],
-      "summary": "Meta plans cloud business to rival Amazon and Google &nbsp;&nbsp; Crypto Briefing",
-      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
-      "evidenceLevel": "weak",
+      "summary": "Here’s How Much Amazon Stock Is Expected to Move After Earnings &nbsp;&nbsp; Investopedia",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
     },
@@ -61,85 +34,10 @@
       "companyId": "amzn",
       "ticker": "AMZN",
       "companyName": "Amazon / 亚马逊",
-      "date": "2026-07-01",
-      "title": "Meta plots AI cloud business to challenge Amazon, Microsoft and Google - Los Angeles Times",
-      "sourceName": "Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTVZGdlB4blRWcE83MGlTUE5INWdsZkZVekVrc0dsTno5azdvLW9sZDI5UmRBdUt6R2YzRHo4T2pja0tzQnNiNEJIcm0tamN6Y245dGFrV0ZiWGdMSmozaXRfM3BzZXk3cmFOUFROMTJrY0Zrd1d2d1FadHJNRlJPenV3enJ4Si1BdmtOQTI3VktQMXBLRmNGM2JJaWk1MjNqZTltWGRDLVMwRmNJVVZjRGZfZDVJdw?oc=5",
-      "category": "customer-competition",
-      "categoryZh": "客户/竞争格局",
-      "categoryEn": "Customer / competition",
-      "score": 6,
-      "matchedAliases": [
-        "Amazon"
-      ],
-      "matchedTerms": [
-        "cloud business"
-      ],
-      "summary": "Meta plots AI cloud business to challenge Amazon, Microsoft and Google &nbsp;&nbsp; Los Angeles Times",
-      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "amzn",
-      "ticker": "AMZN",
-      "companyName": "Amazon / 亚马逊",
-      "date": "2026-07-01",
-      "title": "Watch Meta Is Planning Cloud Business to Take on Amazon, Google - Bloomberg.com",
-      "sourceName": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR2xMbmxiSUJWYllKYkJhSTVmRzJ5NHF3UUFZTmxScmNxTEZOQzV4OEFpOXhOYjg2N0lLdjVXS0pObW5ESkRucFVWblBLOW1hNDR3LS10OEhlNHZuSnpwVUI5VW9JMTNNR0lOYXZ6TjJkQkNuTS1ob0FiUF81RlE2ZHcydl90Y29OaXdZN2V0MUJYc05vdmFuZWRxMlVISDIwNXJ4N3dIWnFNRXF1WFRVQQ?oc=5",
-      "category": "customer-competition",
-      "categoryZh": "客户/竞争格局",
-      "categoryEn": "Customer / competition",
-      "score": 6,
-      "matchedAliases": [
-        "Amazon"
-      ],
-      "matchedTerms": [
-        "cloud business"
-      ],
-      "summary": "Watch Meta Is Planning Cloud Business to Take on Amazon, Google &nbsp;&nbsp; Bloomberg.com",
-      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "amzn",
-      "ticker": "AMZN",
-      "companyName": "Amazon / 亚马逊",
-      "date": "2026-07-01",
-      "title": "Data centre of the month: Scaling Amazon’s Missouri data centre - capacityglobal.com",
-      "sourceName": "capacityglobal.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9SU2lHc1J1N2gtdTBXMWxtNG1RNkk5YWVKTUE5OTdLWENSbTdadnpUbW1fM3FEM1F4a0ZiTXFDNFVaaFV0TmtXNHY1ekdIcFRieENmOXZsaEpPc1M1X05zR2dvUFJsODV2VFJQRjFjM09GMWF5VzlPVUlMMFkzdw?oc=5",
-      "category": "capacity-supply",
-      "categoryZh": "产能/供给",
-      "categoryEn": "Capacity / supply",
-      "score": 6,
-      "matchedAliases": [
-        "Amazon"
-      ],
-      "matchedTerms": [
-        "capacity"
-      ],
-      "summary": "Data centre of the month: Scaling Amazon’s Missouri data centre &nbsp;&nbsp; capacityglobal.com",
-      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
-      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "amzn",
-      "ticker": "AMZN",
-      "companyName": "Amazon / 亚马逊",
-      "date": "2026-06-30",
-      "title": "AWS invests $1 billion to embed AI forward deployed engineers with customers - About Amazon",
-      "sourceName": "About Amazon",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVGxHaGRiWTh1QVRMMFJoSlpIWFFJUl9nWGNTN0xTWDVlWHZXMlI3Y3VlUW10Smh3VFNCdG5PT1YwNWpnOUZDYmR4OFpjcWZidURlc1hGM3BVM1pwX05IQVA2VkgzbDZLYXpWUUt2MEJuVFNGRFNMWmxXY2thdlZtWmcxNzJIMHM?oc=5",
+      "date": "2026-07-28",
+      "title": "Build a contract compliance search system with Amazon OpenSearch - Amazon Web Services (AWS)",
+      "sourceName": "Amazon Web Services (AWS)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcm1XbmlpaFgtbVVXSm9lWTRVWGhYa3NxWUIwV1U2eTJZU1UtWXBqYXc0Z0NNUUdaUGpoV3NndHpXT05qWHlKNzN3RHM5bnJPOU9pVGNjOXBkdldfQkpTdUUxXzhoQlptVWJINjAxeVNQend3bzlYVGdfbDV5Um12YmhNWTFuMUxwVzZxQ2p5U3ZlZHNUb0E5N3JPVklocnhPRlo5M1RR?oc=5",
       "category": "contract-order",
       "categoryZh": "订单/合同",
       "categoryEn": "Orders / contracts",
@@ -148,11 +46,211 @@
         "Amazon"
       ],
       "matchedTerms": [
-        "customer"
+        "contract"
       ],
-      "summary": "AWS invests $1 billion to embed AI forward deployed engineers with customers &nbsp;&nbsp; About Amazon",
+      "summary": "Build a contract compliance search system with Amazon OpenSearch &nbsp;&nbsp; Amazon Web Services (AWS)",
       "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
       "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "amzn",
+      "ticker": "AMZN",
+      "companyName": "Amazon / 亚马逊",
+      "date": "2026-07-27",
+      "title": "Going Into Earnings, Is Amazon Stock a Buy, a Sell, or Fairly Valued? - Morningstar",
+      "sourceName": "Morningstar",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYVhlWkV1eFFZaGlyQVJZQjNONzRicU5DR0xkVHRYXzFRX3BFTm5vWGVfTF9ZcURwMkJhXzNnci1xOXBUV1FNSUZ4VzNLSGltWjcweFFwT0NaNEM0R01XaE55TXF2NkpENjJ6RjdDQkNFQTJaU2NIbXZKZjAzZm13M3NSM1N0Nm1vRDRqT3I1VFI0b21fcC0zSnNZNmxjOEVqakh0LTNnNmdWRUE?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "Amazon"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Going Into Earnings, Is Amazon Stock a Buy, a Sell, or Fairly Valued? &nbsp;&nbsp; Morningstar",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "amzn",
+      "ticker": "AMZN",
+      "companyName": "Amazon / 亚马逊",
+      "date": "2026-07-27",
+      "title": "Why Microsoft, Meta, and Amazon earnings could crush the S&P 500 - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS3d6YTkyMTJRdUI5OFBrVEFOWTVtOHI0enpuYjVCNkF3MWFzZUlBa240bFJXTTMtcXI3WGN5czNGTUVLdWtNZjlQSWlzbU5xWDItdy1rTWp2cERWYW5XeUtoNEh1T1B0QW9pckdhS2hyemtkUGFPb3FTd3lnLVJ1eVpMWHMxXzZMWkNzUmYwWlBiZkNaRlNBT1dIOWZURjVTZXlTQjlkVWl5dW96eU4yc2dGNUU1T1cyanc?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "Amazon"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Why Microsoft, Meta, and Amazon earnings could crush the S&P 500 &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "amzn",
+      "ticker": "AMZN",
+      "companyName": "Amazon / 亚马逊",
+      "date": "2026-07-27",
+      "title": "Amazon.com's Next Earnings Report on July 30 Could Sink the Stock. Here's Why. - The Motley Fool",
+      "sourceName": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGlwQVhXYlhDRm4xeERkcjFyeURYdVEwMEpFV25hYmo2UkNLUkNaZV9vMjh0TDExNnF1SVdrdXNjUHhqc0NrVjdVSlh0TmI4QW9YUjViU183MWYzaE5xVlUwY0dBT2dBTTR4bVZUc09oLWgzVl9PbFR6bHlrVFRSb1VjOGZNeDlIQVpDcm1KZGhaVHl3TFFwOE42Tkdqd18zV3RlOFNHM1lqQjlzLVVQSWlWNGFUS1AwNGc?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "Amazon"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Amazon.com's Next Earnings Report on July 30 Could Sink the Stock. Here's Why. &nbsp;&nbsp; The Motley Fool",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "amzn",
+      "ticker": "AMZN",
+      "companyName": "Amazon / 亚马逊",
+      "date": "2026-07-26",
+      "title": "Amazon Stock Just Hit a Major Hurdle Ahead of Earnings - Barchart.com",
+      "sourceName": "Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR09FYkNUc2ZqTEt1cmI1N0lVV0YwZW1RUmJqNFNRb055bEd3d2NwVUxPSkhNMk9Vby05Z0pGYzdZRkp4SmlSZTFBek93R3UyMHZCSXp5dDJlWHhuNUhiSFcxMG8tbjljRGxQazZPSFpmNmNCS21rcVAtQVQ1ZnZONGpWUDlScmtFTDUwLVFPYnNja0lLWU5mbldxSGFSVU0?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "Amazon"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Amazon Stock Just Hit a Major Hurdle Ahead of Earnings &nbsp;&nbsp; Barchart.com",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "amzn",
+      "ticker": "AMZN",
+      "companyName": "Amazon / 亚马逊",
+      "date": "2026-07-25",
+      "title": "Amazon earnings preview: Q2 2026 - S&P Global",
+      "sourceName": "S&P Global",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3JWXzBJdEhXeHVaME52YkQxMFdGUVFFM09ON2dCclZPbUYwSWRXMGdHbFRwTzloWHhTcEcxeGxZXzRvX09HQ3daZWRqRWowUV9lLUUzeHpoXy1tUjRuVUliVENvQ0hMR3FaRXQtb09mX2h3ZGMteHFOYjhiV2R2SkdLS3U4Z05DcTg4Mk9ucFl2cEdFQWtObHhlaTUya0lvMnNTeWlqTFdhbFZGWTZJ?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "Amazon"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Amazon earnings preview: Q2 2026 &nbsp;&nbsp; S&P Global",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "amzn",
+      "ticker": "AMZN",
+      "companyName": "Amazon / 亚马逊",
+      "date": "2026-07-24",
+      "title": "Amazon stock slides as Prime Day data reveals shopper shift ahead of earnings - thestreet.com",
+      "sourceName": "thestreet.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLXJTZ0JSejBDVUE0NDlsbjlQZkNtZWpPRVBvcjMtcDJ4VWJ6c3oxX0kzMzR5NUhEN2ZuaVlpZm40LVlSQkNhckdqcWJBeHR5TVFncVNma04ycHFDaDhhbjdSX0Z1Q0xyZXRKNzJfRDZXUTl2TUNVVGRJVHJWNFUwM1ZzNjZBeGFSZzJRRWFXWVJsM1ZObWlueGZCU2Rmb05TNXc0X3F0Tlg4TDQ3NXk3blRjdw?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "Amazon"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Amazon stock slides as Prime Day data reveals shopper shift ahead of earnings &nbsp;&nbsp; thestreet.com",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "amzn",
+      "ticker": "AMZN",
+      "companyName": "Amazon / 亚马逊",
+      "date": "2026-07-24",
+      "title": "What Amazon's Chart Tells Us Ahead of Next Week's Earnings - Moomoo",
+      "sourceName": "Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMkZhSnlBOXhXVTdseW1SejdoejdtRWl5UzFmNTMtYW1HRi0wX1pjaU5fWktxTUlNVGhsbzdwU1pSa2JFeXRhSmxjQkUxMm1xTlZ5eXZmXzFfRXJpenlMRWN0NV84bkZ2eGxyMG5MaWRPeGZ3MW9tOVFXUUhlUFktTERtbVZYV3FfTTVYak1wUEpUN2JSZU5kSmU3SHBXYkpCYkVV?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "Amazon"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "What Amazon's Chart Tells Us Ahead of Next Week's Earnings &nbsp;&nbsp; Moomoo",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "amzn",
+      "ticker": "AMZN",
+      "companyName": "Amazon / 亚马逊",
+      "date": "2026-07-23",
+      "title": "Amazon Falls 4% as Senate China Probe and AI-Spending Jitters Weigh Ahead of Earnings - 24/7 Wall St.",
+      "sourceName": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUlVHOWQ0VVhDM09zSXB4bGJ6Z2Ewam53OTFwSnN1RnpKLURnQk9PQ0RIdVBxa01kRHdDaTBJZ20xSzlkZjJfVlV0OGJIdVl6Q1pBQS1xa1ZQd0hVd0dIVEF0N0FJbVlwU193VElrT280UmV2RzhZZ295SEtGRWlDN2VoX0lkLVBFei1EeG9FdjEwd3RUd29nWUNZOXRrX2FiNXBGdFJ3OThCaWxrYV8tUDVJMm1ueU1jTUdfQWxJWnh4UWtqSFdj?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "Amazon"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Amazon Falls 4% as Senate China Probe and AI-Spending Jitters Weigh Ahead of Earnings &nbsp;&nbsp; 24/7 Wall St.",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
