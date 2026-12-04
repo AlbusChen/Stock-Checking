@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-29T09:58:56.156730Z",
+  "generatedAt": "2026-12-04T10:22:21.709092Z",
   "companyId": "amat",
   "ticker": "AMAT",
   "query": "(AMAT OR \"Applied Materials\" OR 应用材料 OR \"APPLIED MATERIALS INC\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
@@ -9,48 +9,24 @@
       "companyId": "amat",
       "ticker": "AMAT",
       "companyName": "Applied Materials / 应用材料",
-      "date": "2026-07-23",
-      "title": "AMAT/KLAC/LRCX Earnings Preview | Who's Getting the Biggest Order Book? - Moomoo",
-      "sourceName": "Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc2JOa2JRbUI2UHhDUXhYaWpQN2laOEdDbWJjYmpNMlBXRE1YWGJQQmNGbU90VU92UDMxZDNpblF2cHJkM0hOX0RFRFJNM3llRWpRVlA5YWowRFY3Qnh0anY0SGpJSGU5cUdrZlNRa2UzdkhPN01ON01MRFk0MnIzbVdmeHBpcTVRa204LU9sbF9kbUMwcjlWd2NYcTFNWEE0SS1Bb1FWQ0x2VFU3Tmp1Xw?oc=5",
-      "category": "contract-order",
-      "categoryZh": "订单/合同",
-      "categoryEn": "Orders / contracts",
-      "score": 9,
-      "matchedAliases": [
-        "AMAT",
-        "DE"
-      ],
-      "matchedTerms": [
-        "order"
-      ],
-      "summary": "AMAT/KLAC/LRCX Earnings Preview | Who's Getting the Biggest Order Book? &nbsp;&nbsp; Moomoo",
-      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "amat",
-      "ticker": "AMAT",
-      "companyName": "Applied Materials / 应用材料",
-      "date": "2026-07-16",
-      "title": "Applied Materials (AMAT) Stock Looks Above Fair Value Even As Earnings Look About Right - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVk9zT1N3TV9uTUc3VFBGVVctVGxWUHlkZklKNUtXaTZ6aDl6MmFDRHhlYVhLMUJfUUl4ekd3Sm9TaWRXRnJXenhLOHRIYWo1QlY4TlY0REVWTTVLUUhKYm1IdnhMR2JfM05tZ2lyWkVhak84NW56QXFreXZyNmRZMzBkR09XNDJ3OFI0NHFzUVhLUjllcml2TkdxRDJ4aWpl?oc=5",
+      "date": "2026-12-01",
+      "title": "Applied Materials: Stronger Earnings, Bigger Margins, More Upside (NASDAQ:AMAT) - Seeking Alpha",
+      "sourceName": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWmw5eWp2aTYwUy1OMjdSSHUya0o4c0E3X1pYYzM4cGV3R1JTbHpHUnlvdzdYbEcwNXJaZXZCM0Jra2lHUDRpdl9nbE1HWU9hTkl0UnotNjI1WlhmbXFYNVhlZUF5Q2RDYUJnakIzQzhfNC0yQ2lCc2tDZ1hKZU9MbV91V3pqdTR5S3ZiZGhoS1BSeEJfTVJjZDBnTjdveWU2ODVRa05sQUN6LWxxQ0E?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
-      "score": 9,
+      "score": 10,
       "matchedAliases": [
         "AMAT",
-        "Applied Materials"
+        "Applied Materials",
+        "DE"
       ],
       "matchedTerms": [
-        "earnings"
+        "earnings",
+        "margin"
       ],
-      "summary": "Applied Materials (AMAT) Stock Looks Above Fair Value Even As Earnings Look About Right &nbsp;&nbsp; Yahoo Finance",
+      "summary": "Applied Materials: Stronger Earnings, Bigger Margins, More Upside (NASDAQ:AMAT) &nbsp;&nbsp; Seeking Alpha",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -61,23 +37,151 @@
       "companyId": "amat",
       "ticker": "AMAT",
       "companyName": "Applied Materials / 应用材料",
-      "date": "2026-07-07",
-      "title": "Intel and Applied Materials Dive 10%, AMD Craters 8% as Samsung Earnings Trigger Chip Selloff - 24/7 Wall St.",
-      "sourceName": "24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTXNNVnlfdi1fcEg1YVdVVGJvdmQ2amIteUpfeWlVdHIyZ1lUOWpYY2dxdzVuSDNiZW1OXzJEQlhDcHlCT1ZmWDRQSUhyc3I5aDRkZnVSZU5BWlVsY3N3ejczV1JEM0c1bmZ1a0hNc2JqQU5Ub3I1MTF0c2ZhRmxCdzdLUThoMWFxTVo2bnRGMlRySzM5T2o2MkhWcGlodnVpZTRrcGlDdEhIazlGQWIwU0libWxSZk5iem5TNUQ3ajRwWWpxaWs5VzJKcW1oMm8?oc=5",
+      "date": "2026-11-20",
+      "title": "Applied Materials Earnings Recap: Strong Results and Guidance Point to Solid Year Ahead - Morningstar",
+      "sourceName": "Morningstar",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVEJBT2YxaW50elhQck5iN3NlcmV0LU9QQmlOb25RamZPRk5oRzBrellsbnpLdHhmQ1A5WUlaOFZ6VnRsb01DdVBuekM1OEVJS2o1b2pXUHBKVWw3MHF0MlB5N1k2VmZfa1VhNHFMM2N6dVFqRVBQcTFfN2pRaW9lRWNHNXg4VkxDdXRaNlNBRGp4MU93ZFZMYU9LNHVwdmI4YjI3VTRoZkh0bEtJbllULUZQZUI?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
+      "score": 8,
+      "matchedAliases": [
+        "Applied Materials"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "results",
+        "guidance"
+      ],
+      "summary": "Applied Materials Earnings Recap: Strong Results and Guidance Point to Solid Year Ahead &nbsp;&nbsp; Morningstar",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "amat",
+      "ticker": "AMAT",
+      "companyName": "Applied Materials / 应用材料",
+      "date": "2026-11-13",
+      "title": "Applied (AMAT) Q4 2026 Earnings Call Transcript - The Motley Fool",
+      "sourceName": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFlzMGhObEtiQzJqaDlaanZVZ04tcy0tVktnblhlLUNFaW9EUmY3cDJBM2tYZlRkc1hOc2NzWTFxc1JyaGxVQTlIN0lGeExsMUZ6anJGTTFrbGNVOEFGQmRUS3hEcmsxZ1RwTEgwS3JHYnUzMU9QVU04ZDdZd1VsdUtITGJycFNROXJMYTNnbm5ONFJGUHgyeHo5dmFCSG53ek9EWjg1aw?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 8,
+      "matchedAliases": [
+        "AMAT"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Applied (AMAT) Q4 2026 Earnings Call Transcript &nbsp;&nbsp; The Motley Fool",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "amat",
+      "ticker": "AMAT",
+      "companyName": "Applied Materials / 应用材料",
+      "date": "2026-11-09",
+      "title": "AMAT to Post Q4 Earnings: Time to Buy, Sell or Hold the Stock? - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ2Qyb2cyX2hSVER5UnZnd1JPbHpob0piVkFPWGM3b2JjLUJnY3ljdk53UGs3SDJfY09fWjkzTS02cUdIcFdZUEJJdGw5c0RVaXVoMWc0SkdvTVVrYlU5cGFXbTBHUG1XUF9ZcGZjN3kzbklZVXJ0Sm5hcTdpbDZXS2l0OFlReFNUN05IVUVJaXBJcmVWYWc?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 8,
+      "matchedAliases": [
+        "AMAT"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "AMAT to Post Q4 Earnings: Time to Buy, Sell or Hold the Stock? &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "amat",
+      "ticker": "AMAT",
+      "companyName": "Applied Materials / 应用材料",
+      "date": "2026-11-13",
+      "title": "Applied Materials’ Earnings Beat Gets Lukewarm Reception as Nvidia Fallout Lingers - Barron's",
+      "sourceName": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeS1uT2otZDN5U3JxZ0t2N0ZuQktrelF1NUVhMDgxaEl5WC0xN2pqcHRid3BiUktKbkc1T1BlalNsMkkwVmRLbjNyS0dSUkk0YlBORENuSFdibkRxaFJTSlhmY2V4RUozQ2pKOEx4OXZlZTZZbzBfLUV0VXd0UjdBWGxlV0JkWm8?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
+      "matchedAliases": [
+        "Applied Materials"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Applied Materials’ Earnings Beat Gets Lukewarm Reception as Nvidia Fallout Lingers &nbsp;&nbsp; Barron's",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "amat",
+      "ticker": "AMAT",
+      "companyName": "Applied Materials / 应用材料",
+      "date": "2026-11-12",
+      "title": "Applied Materials Earnings Are Imminent; These Most Accurate Analysts Revise Forecasts Ahead Of Earnings Call - Benzinga",
+      "sourceName": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNVC1uMm9zdVBZYmxfUlJDLUJYWGhfWXc0VEFWZWQ5X2QwbV9DamFqSWJlRDl5WDRfRjBTZnFFVFhaTEdYdU1DS2RPN2xJZnI3dElCcERoMTJpTGJUOHBkVHFTV3g0czQ4VUdNZS0wd3FrdXFlZy11ZlMxcjJYSU9zODRyREhJdkt5Y3FPQUlvbjVFUzY1X05OSGlJLXE1eHBLMGp1R2xQUFo0aHBNeG9FMENJSk9hOFdhOTJXZE5UNlhRZ1NybWlSRlpScFBZS2pNSmxubExsRklRbnFNUlhycENhcjYxMWVqZmE0US1iX1JEamJ6LTc0MXhGczNtaGdsZ1RCTm96N0VDYUN0R2JQbVM0Yw?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
+      "matchedAliases": [
+        "Applied Materials"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "forecast"
+      ],
+      "summary": "Applied Materials Earnings Are Imminent; These Most Accurate Analysts Revise Forecasts Ahead Of Earnings Call &nbsp;&nbsp; Benzinga",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "amat",
+      "ticker": "AMAT",
+      "companyName": "Applied Materials / 应用材料",
+      "date": "2026-12-01",
+      "title": "Applied Materials: A $64 Billion Capacity Plan At 17x Earnings - Seeking Alpha",
+      "sourceName": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcm1YU3U3VmlsaEZZRTdvRkJsUk9ybkI4eDlfb3lEZThhZmpESjZfR3NwR01DeGVxWkpSamVfbjJOSW92S2lKeWI0RzZ5b3J4TXdTZVI0dVc1TnlqMTBMVjJvWmpycHdXcGVEYmNGZGJlVnEzd19VRERTZVdza01helBhOUM2OVptZm9BTVlQTnFScnA4QVB0ZlBMODlYemFFNExZ?oc=5",
+      "category": "capacity-supply",
+      "categoryZh": "产能/供给",
+      "categoryEn": "Capacity / supply",
       "score": 6,
       "matchedAliases": [
         "Applied Materials"
       ],
       "matchedTerms": [
-        "earnings"
+        "capacity"
       ],
-      "summary": "Intel and Applied Materials Dive 10%, AMD Craters 8% as Samsung Earnings Trigger Chip Selloff &nbsp;&nbsp; 24/7 Wall St.",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "summary": "Applied Materials: A $64 Billion Capacity Plan At 17x Earnings &nbsp;&nbsp; Seeking Alpha",
+      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
+      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."

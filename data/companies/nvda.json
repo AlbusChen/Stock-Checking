@@ -17,7 +17,7 @@
     "Autonomous systems"
   ],
   "homepage": "https://www.nvidia.com/",
-  "lastUpdated": "2026-07-29T10:08:37.065244Z",
+  "lastUpdated": "2026-12-04T10:19:39.838477Z",
   "summary": "AI 数据中心平台是收入主轴，关注 Blackwell/Rubin 放量、HBM 与先进封装供给、出口限制和客户集中度。",
   "updateCadence": {
     "最新动态": "12 小时",
@@ -1989,56 +1989,56 @@
     ]
   },
   "financials": {
-    "latestPeriod": "Q1 FY2027 / FY2026 baseline",
+    "latestPeriod": "Q2 FY2027 / FY2026 baseline",
     "highlights": [
       {
-        "label": "Q1 FY2027 revenue",
-        "labelZh": "2027 财年第 1 财季 收入",
-        "labelEn": "Q1 FY2027 revenue",
-        "value": 81.615,
+        "label": "Q2 FY2027 revenue",
+        "labelZh": "Q2 FY2027 revenue",
+        "labelEn": "Q2 FY2027 revenue",
+        "value": 96.221,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-04-26",
-        "periodZh": "截至 2026-04-26 的季度",
-        "periodEn": "Q1 FY2027",
+        "period": "Quarter ended 2026-07-26",
+        "periodZh": "Quarter ended 2026-07-26",
+        "periodEn": "Quarter ended 2026-07-26",
         "sourceIds": [
           "nvda-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2027 net income / loss",
-        "labelZh": "2027 财年第 1 财季 净利润 / 净亏损",
-        "labelEn": "Q1 FY2027 net income / loss",
-        "value": 58.321,
+        "label": "Q2 FY2027 net income / loss",
+        "labelZh": "Q2 FY2027 net income / loss",
+        "labelEn": "Q2 FY2027 net income / loss",
+        "value": 59.688,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-04-26",
-        "periodZh": "截至 2026-04-26 的季度",
-        "periodEn": "Q1 FY2027",
+        "period": "Quarter ended 2026-07-26",
+        "periodZh": "Quarter ended 2026-07-26",
+        "periodEn": "Quarter ended 2026-07-26",
         "sourceIds": [
           "nvda-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2027 total assets",
-        "labelZh": "2027 财年第 1 财季 总资产",
-        "labelEn": "Q1 FY2027 total assets",
-        "value": 259.474,
+        "label": "Q2 FY2027 total assets",
+        "labelZh": "Q2 FY2027 total assets",
+        "labelEn": "Q2 FY2027 total assets",
+        "value": 320.272,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-04-26",
-        "periodZh": "截至 2026-04-26 的季度",
-        "periodEn": "Q1 FY2027",
+        "period": "Quarter ended 2026-07-26",
+        "periodZh": "Quarter ended 2026-07-26",
+        "periodEn": "Quarter ended 2026-07-26",
         "sourceIds": [
           "nvda-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2027 operating cash flow",
-        "labelZh": "2027 财年第 1 财季 经营现金流",
-        "labelEn": "Q1 FY2027 operating cash flow",
-        "value": 50.344,
+        "label": "Q2 FY2027 YTD operating cash flow",
+        "labelZh": "Q2 FY2027 YTD operating cash flow",
+        "labelEn": "Q2 FY2027 YTD operating cash flow",
+        "value": 74.421,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-04-26",
-        "periodZh": "截至 2026-04-26 的季度",
-        "periodEn": "Q1 FY2027",
+        "period": "YTD through 2026-07-26",
+        "periodZh": "YTD through 2026-07-26",
+        "periodEn": "YTD through 2026-07-26",
         "sourceIds": [
           "nvda-sec-companyfacts"
         ]
@@ -2080,8 +2080,8 @@
         "noteEn": "Covers PCs, gaming, workstations, automotive, robotics, and AI-RAN."
       }
     ],
-    "latestPeriodZh": "Q1 FY2027 / FY2026 baseline；使用 SEC companyfacts 可核验候选",
-    "latestPeriodEn": "Q1 FY2027 / FY2026 baseline; SEC companyfacts-backed candidates",
+    "latestPeriodZh": "Q2 FY2027 / FY2026 baseline",
+    "latestPeriodEn": "Q2 FY2027 / FY2026 baseline",
     "trends": [
       {
         "id": "quarterly-revenue",
@@ -2094,15 +2094,6 @@
           "nvda-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2023-10-29",
-            "periodZh": "截至 2023-10-29 的季度",
-            "periodEn": "Quarter ended 2023-10-29",
-            "value": 18.12,
-            "sourceIds": [
-              "nvda-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-04-28",
             "periodZh": "截至 2024-04-28 的季度",
@@ -2165,6 +2156,15 @@
             "sourceIds": [
               "nvda-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-07-26",
+            "periodZh": "截至 2026-07-26 的季度",
+            "periodEn": "Quarter ended 2026-07-26",
+            "value": 96.221,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -2179,15 +2179,6 @@
           "nvda-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2023-10-29",
-            "periodZh": "截至 2023-10-29 的季度",
-            "periodEn": "Quarter ended 2023-10-29",
-            "value": 9.243,
-            "sourceIds": [
-              "nvda-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-04-28",
             "periodZh": "截至 2024-04-28 的季度",
@@ -2250,6 +2241,15 @@
             "sourceIds": [
               "nvda-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-07-26",
+            "periodZh": "截至 2026-07-26 的季度",
+            "periodEn": "Quarter ended 2026-07-26",
+            "value": 59.688,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -2267,15 +2267,6 @@
         "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
         "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
         "points": [
-          {
-            "period": "2023-10-29",
-            "periodZh": "截至 2023-10-29 的年初至今",
-            "periodEn": "YTD through 2023-10-29",
-            "value": 16.591,
-            "sourceIds": [
-              "nvda-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-04-28",
             "periodZh": "截至 2024-04-28 的季度",
@@ -2335,6 +2326,15 @@
             "periodZh": "截至 2026-04-26 的季度",
             "periodEn": "Quarter ended 2026-04-26",
             "value": 50.344,
+            "sourceIds": [
+              "nvda-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-07-26",
+            "periodZh": "截至 2026-07-26 的年初至今",
+            "periodEn": "YTD through 2026-07-26",
+            "value": 74.421,
             "sourceIds": [
               "nvda-sec-companyfacts"
             ]
@@ -2620,18 +2620,36 @@
   },
   "news": [
     {
+      "date": "2026-11-23",
+      "title": "Latest SEC filing: 8-K",
+      "titleZh": "Latest SEC filing: 8-K",
+      "titleEn": "Latest SEC filing: 8-K",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 8-K filed on 2026-11-23; report date 2026-11-22.",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-11-23; report date 2026-11-22.",
+      "summaryEn": "SEC submissions show a 8-K filed on 2026-11-23; report date 2026-11-22.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "nvda-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-07-02",
       "title": "Latest SEC filing: 8-K",
-      "titleZh": "最新 SEC 文件：8-K",
+      "titleZh": "Latest SEC filing: 8-K",
       "titleEn": "Latest SEC filing: 8-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 8-K filed on 2026-07-02; report date 2026-06-28.",
-      "summaryZh": "SEC submissions 显示公司于 2026-07-02 提交 8-K；报告期为 2026-06-28。",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-07-02; report date 2026-06-28.",
       "summaryEn": "SEC submissions show a 8-K filed on 2026-07-02; report date 2026-06-28.",
       "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
-      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "sourceIds": [
         "nvda-sec-submissions"
@@ -2695,6 +2713,55 @@
   "filings": [
     {
       "form": "8-K",
+      "filedAt": "2026-11-23",
+      "reportDate": "2026-11-22",
+      "title": "8-K filed 2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-11-17",
+      "reportDate": "2026-11-17",
+      "title": "8-K filed 2026-11-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/nvda-20261117.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-11-12",
+      "reportDate": "2026-11-11",
+      "title": "8-K filed 2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-09-03",
+      "reportDate": "2026-09-02",
+      "title": "8-K filed 2026-09-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm"
+    },
+    {
+      "form": "10-Q",
+      "filedAt": "2026-08-26",
+      "reportDate": "2026-07-26",
+      "title": "10-Q filed 2026-08-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-08-26",
+      "reportDate": "2026-08-26",
+      "title": "8-K filed 2026-08-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000073/nvda-20260826.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-08-17",
+      "reportDate": "2026-08-17",
+      "title": "8-K filed 2026-08-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm"
+    },
+    {
+      "form": "8-K",
       "filedAt": "2026-07-02",
       "reportDate": "2026-06-28",
       "title": "8-K filed 2026-07-02",
@@ -2727,55 +2794,6 @@
       "reportDate": "2026-05-20",
       "title": "8-K filed 2026-05-20",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000051/nvda-20260520.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-05-08",
-      "reportDate": "2026-05-07",
-      "title": "8-K filed 2026-05-08",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000028/nvda-20260507.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-04-27",
-      "reportDate": "2026-04-24",
-      "title": "8-K filed 2026-04-27",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000026/nvda-20260424.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-03-06",
-      "reportDate": "2026-03-02",
-      "title": "8-K filed 2026-03-06",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000024/nvda-20260302.htm"
-    },
-    {
-      "form": "10-K",
-      "filedAt": "2026-02-25",
-      "reportDate": "2026-01-25",
-      "title": "10-K filed 2026-02-25",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-02-25",
-      "reportDate": "2026-02-25",
-      "title": "8-K filed 2026-02-25",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/nvda-20260225.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-01-23",
-      "reportDate": "2026-01-20",
-      "title": "8-K filed 2026-01-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000003/nvda-20260120.htm"
-    },
-    {
-      "form": "10-Q",
-      "filedAt": "2025-11-19",
-      "reportDate": "2025-10-26",
-      "title": "10-Q filed 2025-11-19",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/nvda-20251026.htm"
     }
   ],
   "sources": [
@@ -2852,11 +2870,11 @@
     {
       "id": "nvda-sec-companyfacts",
       "title": "NVIDIA Corporation SEC Companyfacts XBRL data",
-      "titleZh": "NVIDIA Corporation SEC Companyfacts XBRL 数据",
+      "titleZh": "NVIDIA Corporation SEC Companyfacts XBRL data",
       "titleEn": "NVIDIA Corporation SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -2865,7 +2883,7 @@
     {
       "id": "nvda-blackwell-ultra-2025",
       "title": "NVIDIA Blackwell Ultra AI Factory Platform Paves Way for Age of AI Reasoning",
-      "titleZh": "NVIDIA Blackwell Ultra AI 工厂平台发布",
+      "titleZh": "NVIDIA Blackwell Ultra AI Factory Platform Paves Way for Age of AI Reasoning",
       "titleEn": "NVIDIA Blackwell Ultra AI Factory Platform Paves Way for Age of AI Reasoning",
       "publisher": "NVIDIA Investor Relations",
       "url": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Blackwell-Ultra-AI-Factory-Platform-Paves-Way-for-Age-of-AI-Reasoning/default.aspx",
@@ -2879,7 +2897,7 @@
     {
       "id": "nvda-rtx-pro-systems-2025",
       "title": "NVIDIA RTX PRO Servers With Blackwell Coming to World's Most Popular Enterprise Systems",
-      "titleZh": "NVIDIA RTX PRO Blackwell 服务器进入主流企业系统",
+      "titleZh": "NVIDIA RTX PRO Servers With Blackwell Coming to World's Most Popular Enterprise Systems",
       "titleEn": "NVIDIA RTX PRO Servers With Blackwell Coming to World's Most Popular Enterprise Systems",
       "publisher": "NVIDIA Investor Relations",
       "url": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-RTX-PRO-Servers-With-Blackwell-Coming-to-Worlds-Most-Popular-Enterprise-Systems/",
@@ -2893,11 +2911,11 @@
     {
       "id": "nvda-sec-submissions",
       "title": "NVIDIA Corporation SEC submissions data",
-      "titleZh": "NVIDIA Corporation SEC submissions 数据",
+      "titleZh": "NVIDIA Corporation SEC submissions data",
       "titleEn": "NVIDIA Corporation SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0001045810.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",

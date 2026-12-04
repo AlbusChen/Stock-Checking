@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-29T09:59:04.229388Z",
+  "generatedAt": "2026-12-04T10:22:24.247723Z",
   "companyId": "dell",
   "ticker": "DELL",
   "query": "(DELL OR \"Dell Technologies\" OR 戴尔科技 OR \"Dell Technologies Inc.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
@@ -9,23 +9,22 @@
       "companyId": "dell",
       "ticker": "DELL",
       "companyName": "Dell Technologies / 戴尔科技",
-      "date": "2026-07-29",
-      "title": "Constant Guidance Financial LLC Buys Shares of 4,018 Dell Technologies Inc. $DELL - MarketBeat",
-      "sourceName": "MarketBeat",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTVBJbmVJNkY5U2tWQl9ZTkNScWJSRnhKLUZsTV9QTUNTTG1ubU5kSFVLU3hRMlVadUdIOVBkZ1BsakY0RzNzdC1MbExNaHFLUHRaTkJtNFVja1ZCOHpfeG9rQmw4LTZ2RkRBRFBlaVlqZHZSUzdnYXJXQ2N2TUM4MHRubENZa2VxNDh4X2d1S0RRRW92TElvdnNsVGNHbWZyelczd3p1T0hPUnI5ZnZUR0dqYjBCYndZWDR1bXpNUmhxUHNGbWYxLXB0dXRJZ3RTRTNzMEFn?oc=5",
+      "date": "2026-12-02",
+      "title": "Dell Technologies (DELL) Lifted Guidance, Is The Stock Still Cheap? - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYXRXN1FWU2V4dEwtTThiLWdxQ3hsaW1vX3NuS3MzOGxHd3JscjRwbG1FSVVEVFppaGhBT01RdGpVYVJfbVRYYkI3ejVTSC1PM3hvaURDNGVlbEEwR0R4SlE2cTVvdFJDS3B0Nl9hQjR6OGtWZUhLTGFfOFppS1E2aVhOVExJZlJNRGk5UVVOenhtOXZVTWtOY0pEbFJBc1dDR1JJUVVn?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
-      "score": 10,
+      "score": 9,
       "matchedAliases": [
         "DELL",
-        "Dell Technologies",
-        "Dell Technologies Inc."
+        "Dell Technologies"
       ],
       "matchedTerms": [
         "guidance"
       ],
-      "summary": "Constant Guidance Financial LLC Buys Shares of 4,018 Dell Technologies Inc. $DELL &nbsp;&nbsp; MarketBeat",
+      "summary": "Dell Technologies (DELL) Lifted Guidance, Is The Stock Still Cheap? &nbsp;&nbsp; Yahoo Finance",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -36,24 +35,24 @@
       "companyId": "dell",
       "ticker": "DELL",
       "companyName": "Dell Technologies / 戴尔科技",
-      "date": "2026-07-29",
-      "title": "Q1 Earnings Highs And Lows: Dell (NYSE:DELL) Vs The Rest Of The Hardware & Infrastructure Stocks - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWklSNmJOZkw0QzlZTk01c0luQjBjRnB3QWlIWWVobVN4d1Q4YzZ6d29QT0c1T0hiVEZPQ1kwYXpLbE5TWGIxam5DNFNWVTF0WW9IbnMtUVI5SHdrV3lfYW94ZldvcVlaOVNGLTREeEIxWWtRQkltYVpTbDF1MnpYUkpITEJqR3E3ZlpiM2JDV0o3MzNvOVE4?oc=5",
+      "date": "2026-11-25",
+      "title": "Dell Delivered Strong Earnings but at the Wrong Time for the Stock - Barron's",
+      "sourceName": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55MEZwd3dvejJKRkJhZjk0SkJuUDBNTTJudWNnMHdmVWE5Qk1MUUVpZ3pmQi10WG80M3NqRWZEN1kzWWlTUWVZNU95MWRjVVRacHNQcWp1SFFNLWl6MEp2YkFqMFpza1hpM1NiUU5hS2hWWXZNZmc?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
-      "score": 8,
+      "score": 9,
       "matchedAliases": [
         "DELL"
       ],
       "matchedTerms": [
         "earnings"
       ],
-      "summary": "Q1 Earnings Highs And Lows: Dell (NYSE:DELL) Vs The Rest Of The Hardware & Infrastructure Stocks &nbsp;&nbsp; Yahoo Finance",
+      "summary": "Dell Delivered Strong Earnings but at the Wrong Time for the Stock &nbsp;&nbsp; Barron's",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
+      "evidenceLevel": "medium",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
     },
@@ -61,24 +60,24 @@
       "companyId": "dell",
       "ticker": "DELL",
       "companyName": "Dell Technologies / 戴尔科技",
-      "date": "2026-07-28",
-      "title": "Rio Dell Seeks Funding for New Animal Shelter After Miranda's Rescue Contract Terminated - Redwood News",
-      "sourceName": "Redwood News",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSFlvdnJQQ0ExbjFrUHFyY192aEc5cGpSSjlJMUZkQmVFR1djNHRseS1laXhRSlMyWkU3bDdETzQwcUs2emJMb0NFRDI4QVBPS205cjFpWXpNWHAzaDlLWU5iYnIwVHM5c2ZVd2ZuX1dSM09uTHR3WW9yUG9MZzRBbzBEWW1EdVBNOHVIbXF4b3JKSjRac1p0VHUzYUlyRFI4UkR3aDhDeGxSUEU1VldQMHhfNHBUUDNJSlVucG5halJ5VDlHd2x6M3RWY2Z6aFVpb2ZJQVl1d0lERTZaRE0tZ29kTU1IS1FHM04yTmRaT2RRSlpGTzVUTGg1NlZoOU4yWndJdDd3?oc=5",
-      "category": "contract-order",
-      "categoryZh": "订单/合同",
-      "categoryEn": "Orders / contracts",
-      "score": 8,
+      "date": "2026-11-24",
+      "title": "Dell earnings beat on AI strength, company authorizes $25 billion buyback - CNBC",
+      "sourceName": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zMHE5bDhwdEJfa19fcjIxendtcFRoNDQ4OUJRcjlYdVVjN3R4cEZKSVRFTk16VDBPQW1NZXZGRk1yb0FOTm8zSEJUVDQyNU94RUFWaGVuRVZiRWNDajZGOWtPVnYyR1Z0QXl6M3RFcmFUOFnSAXhBVV95cUxOQjBwdGtodEVkTHJEcnZEMzVmRjVPM056UXpSeWtQZnRMQzUyb0p2VWFjeWNEVTZiVW94R1NUZ21zQjVvbVdZRGJ0c0ZrQW5uU2lmcHhpU2wwWEUzTTNpSjUxMU0xc1VmZDNNNU9MSDNJcFNxallNWXM?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
       "matchedAliases": [
         "DELL"
       ],
       "matchedTerms": [
-        "contract"
+        "earnings"
       ],
-      "summary": "Rio Dell Seeks Funding for New Animal Shelter After Miranda's Rescue Contract Terminated &nbsp;&nbsp; Redwood News",
-      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
-      "evidenceLevel": "weak",
+      "summary": "Dell earnings beat on AI strength, company authorizes $25 billion buyback &nbsp;&nbsp; CNBC",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
     },
@@ -86,10 +85,35 @@
       "companyId": "dell",
       "ticker": "DELL",
       "companyName": "Dell Technologies / 戴尔科技",
-      "date": "2026-07-28",
-      "title": "Dell (NYSE:DELL) stock slides as AI-server customer concentration comes into focus - TechStock²",
-      "sourceName": "TechStock²",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVi1lWGVyTFE5RjBfQzZLcWNuYUM1WTM2OG81SmlOYVIxcGtzRVdZTjZMaWZpUVBPa09aekU2b0RsN2hDNERWZDRMME5YQUVxVlFUempodm5scDcwZ1A0alliaTdHVXNUcWJzb0pEN2JmTUZJYUNYbTlZSVc3ZHBtZFVsWFB6Rl9WUzVwZHJoOUo0YlZvR2tuM3Y2OTAtRUlobkE?oc=5",
+      "date": "2026-11-24",
+      "title": "Dell lifts annual forecasts after record quarter on surging AI server demand - Reuters",
+      "sourceName": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZG1EVmJTYUpyMnJPVzlHNE9xZFZpYmZHdkZBOTgtSllCbnRLQnNuUWtLNktuYXJqZms4Tl85T2I2dU41UmEzTWpPY0Z6TU5uaVJJZWZxLXhVcWxSa0h6cUh5bkpSdk9VdDN5QlIzb3hSLUhRV0FaM2FrVzlkUDJoN2FaeUxKOEhlN2RsZ1VoUUUwNHdTcWp6cV9BNE90ejFEVWRTcWtnbW9XV1A0VEhnSDRhMWVhbkFia1E?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "DELL"
+      ],
+      "matchedTerms": [
+        "forecast"
+      ],
+      "summary": "Dell lifts annual forecasts after record quarter on surging AI server demand &nbsp;&nbsp; Reuters",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "dell",
+      "ticker": "DELL",
+      "companyName": "Dell Technologies / 戴尔科技",
+      "date": "2026-12-03",
+      "title": "From Customer Zero to the agentic enterprise: Dell charts the economics of AI - SiliconANGLE",
+      "sourceName": "SiliconANGLE",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeG92bDJ4VXRkaHJOa2EtbWlVZjJDbmV3d1hzM3hDZkR6bDBWV044bm9uc1A2U1c1NWJ6OURkZU1KT2w3Q2dCYkdiWHR4VGR3cFdqaWU0Q3NsRkIwQ0lmby1ZYmM4Y3FDdmpMV3JmbjdnRG1sY1NBNzJaaWtVV1hOYTQ4Zy1xVTNYOG9WSDU1OEFQdERCdlVaalZQUmg?oc=5",
       "category": "contract-order",
       "categoryZh": "订单/合同",
       "categoryEn": "Orders / contracts",
@@ -100,9 +124,34 @@
       "matchedTerms": [
         "customer"
       ],
-      "summary": "Dell (NYSE:DELL) stock slides as AI-server customer concentration comes into focus &nbsp;&nbsp; TechStock²",
+      "summary": "From Customer Zero to the agentic enterprise: Dell charts the economics of AI &nbsp;&nbsp; SiliconANGLE",
       "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
       "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "dell",
+      "ticker": "DELL",
+      "companyName": "Dell Technologies / 戴尔科技",
+      "date": "2026-11-25",
+      "title": "Dell Earnings: Record Quarter Lifts Estimates, but We Cut Fair Value on AI Cycle Risk - Morningstar",
+      "sourceName": "Morningstar",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeFlCQ0ZCdkJXTFdMekxyVF83c3pkUVAyMUZnN2kzRmZxcS1sUmVMVlI3V3VKN3FOUVZpb0k1M25wUGEwWU9RSHFmQnc1ZXlsQ1ZJNlNpQ054R09pZS1meDQ0RUluZS1XWjg0UDAzOVpiQ2xUdjRaYlVtazgtZU55WjR5TlR0UGw5Y0dENVpYWXpIV0tybklodmRSYjRMSmNhc0tORHZlanU1QXROVEItdg?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 8,
+      "matchedAliases": [
+        "DELL"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Dell Earnings: Record Quarter Lifts Estimates, but We Cut Fair Value on AI Cycle Risk &nbsp;&nbsp; Morningstar",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."

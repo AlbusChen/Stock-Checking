@@ -1,8 +1,110 @@
 {
-  "generatedAt": "2026-07-29T09:59:11.668653Z",
+  "generatedAt": "2026-12-04T10:22:26.563291Z",
   "companyId": "lite",
   "ticker": "LITE",
   "query": "(LITE OR Lumentum OR \"Lumentum 光通信\" OR \"Lumentum Holdings Inc.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
   "applied": true,
-  "signals": []
+  "signals": [
+    {
+      "companyId": "lite",
+      "ticker": "LITE",
+      "companyName": "Lumentum / Lumentum 光通信",
+      "date": "2026-12-02",
+      "title": "Marvell Stock Falls After Earnings as Details of $115 Billion Lumentum Bet Emerge - Barron's",
+      "sourceName": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9TWHNxOUpBNmtFeWoxT3haYTMzYlFfSEp4RGpFT3VjZXlhbkxUV2g5cm43XzU4aXlyZWJHeWlIR1A0UExsVDhsTUItV0RZc2VINXZZVUFVZlY5dTJhWXFVMWlQWlJZLXF4eDV6aXB4YXRaUWJvYXdKM2lR?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
+      "matchedAliases": [
+        "Lumentum"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Marvell Stock Falls After Earnings as Details of $115 Billion Lumentum Bet Emerge &nbsp;&nbsp; Barron's",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "lite",
+      "ticker": "LITE",
+      "companyName": "Lumentum / Lumentum 光通信",
+      "date": "2026-12-01",
+      "title": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings - MarketWatch",
+      "sourceName": "MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUUJrU1dfQ25femZiZWlfUGZYaklmRVFwVmEtLThNa1VFQi1lWXVJZXI1N20xQXQtZWw2NFA4RG1XV1dLYmpsQ1U4eENFVzlqSG5fUlZ4NzV5VENfb2tuczlXRHVmQ1dOdHNfOEJIU0RVMFgtd0xFZ2w2UnZ6SUxVYWtMWGVrMTJ5UGUzRUZfWVY4a2FJZEV1ZnczMzluTmJsQnJlblRaYk1DUnllNUU0SmZTS195RHc?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 7,
+      "matchedAliases": [
+        "Lumentum"
+      ],
+      "matchedTerms": [
+        "deal"
+      ],
+      "summary": "Marvell’s stock falls as pending Lumentum deal clouds over upbeat earnings &nbsp;&nbsp; MarketWatch",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "lite",
+      "ticker": "LITE",
+      "companyName": "Lumentum / Lumentum 光通信",
+      "date": "2026-12-01",
+      "title": "Marvell slides amid in-line Q3 results, guidance; updates Lumentum deal (MRVL:NASDAQ) - Seeking Alpha",
+      "sourceName": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX3BFNDdCTHBndmZoSFdCNnhxZ0VieVBVNEdFMjJCNHFNcm90OE8tV2k2a0hXUDBEdVhBZ2JYdjhiQlp2VkYtUVFqQVRkS2NaNnpOaFFVZDBSMW1VQnpuT0pnLVFYdFdQVEdBeWVDa3l0TWxnSGduUVdLWGRDam1RQ3g3dnhGWl83REZqa25TVHhGT0cwYkhLRnlRQlk2dzBNWDFhV0ljeUFiMG8?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
+      "matchedAliases": [
+        "Lumentum"
+      ],
+      "matchedTerms": [
+        "results",
+        "guidance"
+      ],
+      "summary": "Marvell slides amid in-line Q3 results, guidance; updates Lumentum deal (MRVL:NASDAQ) &nbsp;&nbsp; Seeking Alpha",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "lite",
+      "ticker": "LITE",
+      "companyName": "Lumentum / Lumentum 光通信",
+      "date": "2026-12-01",
+      "title": "Marvell and Lumentum Gain 3% as Investors Await Earnings and an Update on the $115 Billion Deal; Coherent Rises 5% - 24/7 Wall St.",
+      "sourceName": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdnFla2hwUFlLeWdzZkJMMUpnZExwS05HWFpjNWluc2h1Y21GamExYXg4MXNZU3lLSzZoSTFwZ0RybkhvX214UWwxOUU3Q04xeEZoeDBlOUd6Nl9iT0xvNUtIdDhkYnRSTkpvUEUyUTM2VHloT2J1S25LR0hyNlRnWUNoMzhJN1FHNmhwUEpGZUJPNGxkQjRtSzA2VzZoVmk3VG1FZ0hueGNKZ3FlUmtqaWFTaFFneHNGNTZIbzFfSndPZG5MZ19tNmlMdHJNeEZ6aFBHYi1jSDljU29YNWZuMGVYM2FXc1NGMWc?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 6,
+      "matchedAliases": [
+        "Lumentum"
+      ],
+      "matchedTerms": [
+        "deal"
+      ],
+      "summary": "Marvell and Lumentum Gain 3% as Investors Await Earnings and an Update on the $115 Billion Deal; Coherent Rises 5% &nbsp;&nbsp; 24/7 Wall St.",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    }
+  ]
 }

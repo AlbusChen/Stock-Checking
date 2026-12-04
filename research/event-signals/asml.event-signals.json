@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-29T09:58:59.658268Z",
+  "generatedAt": "2026-12-04T10:22:22.739942Z",
   "companyId": "asml",
   "ticker": "ASML",
   "query": "(ASML OR \"ASML Holding\" OR 阿斯麦 OR \"ASML HOLDING NV\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
@@ -9,23 +9,23 @@
       "companyId": "asml",
       "ticker": "ASML",
       "companyName": "ASML Holding / 阿斯麦",
-      "date": "2026-07-28",
-      "title": "ASML Falls as New China Competition Concerns Overshadow Recent Strong Guidance - Quiver Quantitative",
-      "sourceName": "Quiver Quantitative",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTDRNclkwbDhad3dqcnA1d2RpclM0WWZORXV3VDVGbDUwb2pqYTJuRW84anBGY0Fab1pfZWxreDg3bm9NcXQ5WnNjeTdHX043WE5QWG1tWHZNUHRpR1prQ2F3YmUxV2w3SVlYcUMtUkZHeEd5bGRDbk8xZDd2akl6ZVJsTmUwSkFsaXg4UTBDR3puenZrZWhqVEp1QUNxdGdSeW1xRlMzTU9sWWQ3RGYzcA?oc=5",
-      "category": "customer-competition",
-      "categoryZh": "客户/竞争格局",
-      "categoryEn": "Customer / competition",
+      "date": "2026-12-03",
+      "title": "ASML Terafab order: report cites possible 100 EUV tools - NeoTeo",
+      "sourceName": "NeoTeo",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV1VvNk9VUXltNXkwTmZSMFFKSzYtZko1bDZEWGRiR1JHQ0o1Nmc5VDBCeWR1UFlkcnBRZWtHU3Zyb2dyZU4xU0ZEdVpnQ1hJWGY3V0xXR2dRWUJzX3E1SVZWTFFuNmlpSWEwa3hYb3ZycEV1cWhJcEFodWFYbkhjc1VHR2NFeTNL?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
       "score": 8,
       "matchedAliases": [
         "ASML"
       ],
       "matchedTerms": [
-        "competition"
+        "order"
       ],
-      "summary": "ASML Falls as New China Competition Concerns Overshadow Recent Strong Guidance &nbsp;&nbsp; Quiver Quantitative",
-      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
+      "summary": "ASML Terafab order: report cites possible 100 EUV tools &nbsp;&nbsp; NeoTeo",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
@@ -34,10 +34,60 @@
       "companyId": "asml",
       "ticker": "ASML",
       "companyName": "ASML Holding / 阿斯麦",
-      "date": "2026-07-28",
-      "title": "ASML Looks 35.1% Overvalued on GF Value™ as Q2 2026 Earnings Imp - GuruFocus",
-      "sourceName": "GuruFocus",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSlkyT2gtcS1pS2k2YWxITVB5Vk1wOXRlazhKU3FPa0w2R3JPS1NGR2puM1VNY2lHZ0lNVG1Id2FfRTFxLUtCcjBWbTQ0UlQ3dDcyVmZnYXo1QTl4RTdPT2xUX0duZUdFaFM1dEl1b2F4bGFCOXl3cVdZUkswWWJEMW5obzBTMWsxR0dxcWZTb3NHRm9nZzM2RWMwX0l3VnpxZF9HOUpLaw?oc=5",
+      "date": "2026-12-02",
+      "title": "The Real AI Bottleneck Isn’t New Fabs—It’s ASML Slots Priced Into 2030 - 24/7 Wall St.",
+      "sourceName": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbnA1TXl0TXdJZlN6c18yZnk1cG9qS2UzYVVtcklOYUxwRm90cnBQdWphMDJzN2R3WndlSWtISWUtVUNhYkJMXy00NERWZjF5bDNzY2J3cWREQjNsYmFLeHRXbzJTSXJyeGlpODBEMmZfZ3NJSl9KS3ZGMFF6eFVvSlcyVmtKQ0MzOW1nSDRvSkxBOWR5aDFJRzVFRS0xZ3ZlVVRxbUo3cUw4X0h2ZFd2cmd3?oc=5",
+      "category": "capacity-supply",
+      "categoryZh": "产能/供给",
+      "categoryEn": "Capacity / supply",
+      "score": 8,
+      "matchedAliases": [
+        "ASML"
+      ],
+      "matchedTerms": [
+        "fab"
+      ],
+      "summary": "The Real AI Bottleneck Isn’t New Fabs—It’s ASML Slots Priced Into 2030 &nbsp;&nbsp; 24/7 Wall St.",
+      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
+      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "asml",
+      "ticker": "ASML",
+      "companyName": "ASML Holding / 阿斯麦",
+      "date": "2026-12-02",
+      "title": "ASML rides the AI memory boom as chipmakers race to build capacity - Crypto Briefing",
+      "sourceName": "Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MQXQ3d1B6TUpOdFlNWTJWQjlBRHg3aDM5TDVzYmVMTHZrRk5kRklvYmd3WmZkMWFQZEtIM0hSYXhOcGh5RlJIUm5ReHJTTUhIRE9BM19wUE55amJfaG5TQ19JLWxwTGx6QTlXNA?oc=5",
+      "category": "capacity-supply",
+      "categoryZh": "产能/供给",
+      "categoryEn": "Capacity / supply",
+      "score": 8,
+      "matchedAliases": [
+        "ASML"
+      ],
+      "matchedTerms": [
+        "capacity"
+      ],
+      "summary": "ASML rides the AI memory boom as chipmakers race to build capacity &nbsp;&nbsp; Crypto Briefing",
+      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
+      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "asml",
+      "ticker": "ASML",
+      "companyName": "ASML Holding / 阿斯麦",
+      "date": "2026-12-01",
+      "title": "ASML's Revenue Likely to Fall Due to the MATCH Act: Reason to Worry? - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQem9GNkFKamNTNUhWa2tpQ1RnNDl5c2dQa1JnZF9GSmlqcmpucER2TEVNRDhLQkpVODBZTkhFOVRFemJKVVRFU1I2NS00S0czQVA1QnlBaHdJMF9LVWhCWUdPbDB5YTBxdXhILWhnTFE0dFZTdDVMVUh1U3BFcGhHcjBrZ0JxNFJVMmpib2taWGFiWEV4?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
@@ -46,9 +96,9 @@
         "ASML"
       ],
       "matchedTerms": [
-        "earnings"
+        "revenue"
       ],
-      "summary": "ASML Looks 35.1% Overvalued on GF Value™ as Q2 2026 Earnings Imp &nbsp;&nbsp; GuruFocus",
+      "summary": "ASML's Revenue Likely to Fall Due to the MATCH Act: Reason to Worry? &nbsp;&nbsp; Yahoo Finance",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -59,23 +109,23 @@
       "companyId": "asml",
       "ticker": "ASML",
       "companyName": "ASML Holding / 阿斯麦",
-      "date": "2026-07-25",
-      "title": "The West may have created ASML’s biggest competitor - Medium",
-      "sourceName": "Medium",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN3lDSklfZUhBQ21lS2NycDlIYlNWd0htOWVTZUhsTVVfVkZ3bmlUeUxTeHJodE1fbnd4SWRfalVVQWFTTnVIWG04dURxdW51bkhpem0taklvRHQ1bWVZdXMyby1wUk1Qa3ZLUmQ3TGw4VmVsTEIyd2Rpam5FMTIxUkxldGhPQ0Y2TVVkTGFyN0syWnJqX3BKdXFqUQ?oc=5",
-      "category": "customer-competition",
-      "categoryZh": "客户/竞争格局",
-      "categoryEn": "Customer / competition",
+      "date": "2026-11-30",
+      "title": "ASML can expect pressure on profits due to the MATCH Act - Techzine Global",
+      "sourceName": "Techzine Global",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbXFncnYtQ3FEa2MxMHV5cFYyWTdmT2d1VHRlbTZRSlJ2ZnhPbnRDV0JxVXJZS3RxSF9CSTJKb2dNM0JnZEZzZVR4MEhZeWFyQTk0WUNDQkhocnNuREpBQ0hNVGdhMmhvLVk1QTRzMDFxUlpzLXVXdnFFTnBDZmhJVEtKRmplMUxYVlBwNTZDSUJJeG5RVE9ORWlObnNKbUhWQkNvODFkeHQwd3ZNTHlQWkx3?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
       "score": 8,
       "matchedAliases": [
         "ASML"
       ],
       "matchedTerms": [
-        "competitor"
+        "profit"
       ],
-      "summary": "The West may have created ASML’s biggest competitor &nbsp;&nbsp; Medium",
-      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
+      "summary": "ASML can expect pressure on profits due to the MATCH Act &nbsp;&nbsp; Techzine Global",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."

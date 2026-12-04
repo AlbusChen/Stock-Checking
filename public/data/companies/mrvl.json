@@ -20,7 +20,7 @@
     "光互连 DSP"
   ],
   "homepage": "https://www.marvell.com/",
-  "lastUpdated": "2026-07-29T10:08:34.022870Z",
+  "lastUpdated": "2026-12-04T10:19:35.687560Z",
   "summary": "Marvell 提供数据中心网络、定制芯片和光互连相关半导体，是 AI 集群网络和定制加速器链条的重要公司。 / Marvell provides data-center networking, custom silicon, and optical-interconnect semiconductors, making it important in AI cluster networking and custom-accelerator chains.",
   "summaryZh": "Marvell 提供数据中心网络、定制芯片和光互连相关半导体，是 AI 集群网络和定制加速器链条的重要公司。",
   "summaryEn": "Marvell provides data-center networking, custom silicon, and optical-interconnect semiconductors, making it important in AI cluster networking and custom-accelerator chains.",
@@ -58,7 +58,7 @@
     "segments": [
       {
         "name": "Total revenue",
-        "nameZh": "总收入",
+        "nameZh": "Total revenue",
         "nameEn": "Total revenue",
         "revenue": 8.195,
         "unit": "USD billions",
@@ -68,7 +68,7 @@
         "share": 100,
         "note": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "noteZh": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
-        "noteEn": "The batch draft uses only verifiable total revenue; segment revenue split requires later manual annual-report table review.",
+        "noteEn": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "sourceIds": [
           "mrvl-sec-companyfacts"
         ]
@@ -213,7 +213,7 @@
       {
         "level": 0,
         "title": "Target company",
-        "titleZh": "目标公司",
+        "titleZh": "Target company",
         "titleEn": "Target company",
         "companies": [
           "Marvell Technology / 美满电子"
@@ -225,7 +225,7 @@
             "nameEn": "Marvell Technology, Inc.",
             "relationship": "目标公司；本页围绕其 NVIDIA 相关供应链位置进行整理。",
             "relationshipZh": "目标公司；本页围绕其 NVIDIA 相关供应链位置进行整理。",
-            "relationshipEn": "Target company; this page maps its NVIDIA-related supply-chain position.",
+            "relationshipEn": "Marvell Technology / 美满电子 is tracked in the Target company layer for 数据中心芯片 / data-center silicon, 网络与存储芯片 / networking and storage chips, 定制芯片 / custom silicon. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "数据中心芯片 / data-center silicon",
               "网络与存储芯片 / networking and storage chips",
@@ -282,13 +282,13 @@
           "高端 PCB、连接器和电源材料"
         ],
         "materialsEn": [
-          "High-speed switching silicon and SerDes IP",
-          "Optical components, lasers, and fiber materials",
-          "High-end PCBs, connectors, and power materials"
+          "高速交换芯片和 SerDes IP",
+          "光器件、激光器和光纤材料",
+          "高端 PCB、连接器和电源材料"
         ],
         "notes": "目标公司本身；上市公司代码和行情链接已核对。",
         "notesZh": "目标公司本身；上市公司代码和行情链接已核对。",
-        "notesEn": "Target company itself; listed ticker and quote link reviewed.",
+        "notesEn": "目标公司本身；上市公司代码和行情链接已核对。",
         "confidence": "high",
         "sourceIds": [
           "mrvl-homepage",
@@ -298,7 +298,7 @@
       {
         "level": 1,
         "title": "Key upstream inputs",
-        "titleZh": "关键上游投入",
+        "titleZh": "Key upstream inputs",
         "titleEn": "Key upstream inputs",
         "companies": [
           "NVIDIA and accelerator platforms / NVIDIA 与加速计算平台",
@@ -311,7 +311,7 @@
             "nameEn": "NVIDIA and accelerator platforms",
             "relationship": "GPU 集群扩张带来高速网络、光互连、交换芯片和云网络需求。",
             "relationshipZh": "GPU 集群扩张带来高速网络、光互连、交换芯片和云网络需求。",
-            "relationshipEn": "GPU cluster expansion drives demand for high-speed networking, optical interconnects, switching silicon, and cloud networking.",
+            "relationshipEn": "NVIDIA and accelerator platforms / NVIDIA 与加速计算平台 is tracked in the Key upstream inputs layer for GPU 集群互连, 以太网交换, 光互连. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "GPU 集群互连",
               "以太网交换",
@@ -323,9 +323,9 @@
               "光互连"
             ],
             "productsServicesEn": [
-              "GPU cluster interconnect",
-              "Ethernet switching",
-              "optical interconnect"
+              "GPU 集群互连",
+              "以太网交换",
+              "光互连"
             ],
             "listing": {
               "status": "listed",
@@ -358,7 +358,7 @@
             "nameEn": "Cloud and data-center customers",
             "relationship": "大规模训练和推理集群需要高速网络、光模块和数据中心互连。",
             "relationshipZh": "大规模训练和推理集群需要高速网络、光模块和数据中心互连。",
-            "relationshipEn": "Large training and inference clusters require high-speed networking, optical modules, and data-center interconnects.",
+            "relationshipEn": "Cloud and data-center customers / 云与数据中心客户 is tracked in the Key upstream inputs layer for 云网络, 数据中心互连, AI 集群网络. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "云网络",
               "数据中心互连",
@@ -370,15 +370,15 @@
               "AI 集群网络"
             ],
             "productsServicesEn": [
-              "cloud networking",
-              "data-center interconnect",
-              "AI cluster networking"
+              "云网络",
+              "数据中心互连",
+              "AI 集群网络"
             ],
             "listing": {
               "status": "unknown",
               "note": "客户群体分散，需继续拆解具体客户。",
               "noteZh": "客户群体分散，需继续拆解具体客户。",
-              "noteEn": "Customer base is broad and requires further customer-level review."
+              "noteEn": "客户群体分散，需继续拆解具体客户。"
             },
             "confidence": "medium",
             "sourceIds": [
@@ -413,13 +413,13 @@
           "高端 PCB、连接器和电源材料"
         ],
         "materialsEn": [
-          "High-speed switching silicon and SerDes IP",
-          "Optical components, lasers, and fiber materials",
-          "High-end PCBs, connectors, and power materials"
+          "高速交换芯片和 SerDes IP",
+          "光器件、激光器和光纤材料",
+          "高端 PCB、连接器和电源材料"
         ],
         "notes": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
         "notesZh": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
-        "notesEn": "Lists the most important upstream inputs for NVIDIA-related business; exact purchase shares require further manual work.",
+        "notesEn": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
         "confidence": "medium",
         "sourceIds": [
           "mrvl-homepage",
@@ -431,10 +431,10 @@
       {
         "name": "高速交换芯片和 SerDes IP",
         "nameZh": "高速交换芯片和 SerDes IP",
-        "nameEn": "High-speed switching silicon and SerDes IP",
+        "nameEn": "高速交换芯片和 SerDes IP",
         "usedIn": "用于 AI 数据中心交换、路由和高速互连。",
         "usedInZh": "用于 AI 数据中心交换、路由和高速互连。",
-        "usedInEn": "Used in AI data-center switching, routing, and high-speed interconnects.",
+        "usedInEn": "用于 AI 数据中心交换、路由和高速互连。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -446,22 +446,22 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "光器件、激光器和光纤材料",
         "nameZh": "光器件、激光器和光纤材料",
-        "nameEn": "Optical components, lasers, and fiber materials",
+        "nameEn": "光器件、激光器和光纤材料",
         "usedIn": "用于光模块、数据中心光互连和长距离通信。",
         "usedInZh": "用于光模块、数据中心光互连和长距离通信。",
-        "usedInEn": "Used in optical modules, data-center optical interconnects, and long-haul communications.",
+        "usedInEn": "用于光模块、数据中心光互连和长距离通信。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -473,22 +473,22 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "高端 PCB、连接器和电源材料",
         "nameZh": "高端 PCB、连接器和电源材料",
-        "nameEn": "High-end PCBs, connectors, and power materials",
+        "nameEn": "高端 PCB、连接器和电源材料",
         "usedIn": "用于交换机、光模块、服务器和机柜互连。",
         "usedInZh": "用于交换机、光模块、服务器和机柜互连。",
-        "usedInEn": "Used in switches, optical modules, servers, and rack interconnects.",
+        "usedInEn": "用于交换机、光模块、服务器和机柜互连。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -500,13 +500,13 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       }
     ],
@@ -584,58 +584,58 @@
     }
   },
   "financials": {
-    "latestPeriod": "Q1 FY2027 / FY2026 baseline",
-    "latestPeriodZh": "Q1 FY2027 / FY2026 baseline；使用 SEC companyfacts 可核验候选",
-    "latestPeriodEn": "Q1 FY2027 / FY2026 baseline; SEC companyfacts-backed candidates",
+    "latestPeriod": "Q3 FY2027 / FY2026 baseline",
+    "latestPeriodZh": "Q3 FY2027 / FY2026 baseline",
+    "latestPeriodEn": "Q3 FY2027 / FY2026 baseline",
     "highlights": [
       {
-        "label": "Q1 FY2027 revenue",
-        "labelZh": "2027 财年第 1 财季 收入",
-        "labelEn": "Q1 FY2027 revenue",
-        "value": 2.4178,
+        "label": "Q3 FY2027 revenue",
+        "labelZh": "Q3 FY2027 revenue",
+        "labelEn": "Q3 FY2027 revenue",
+        "value": 3.1552,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-05-02",
-        "periodZh": "截至 2026-05-02 的季度",
-        "periodEn": "Q1 FY2027",
+        "period": "Quarter ended 2026-10-31",
+        "periodZh": "Quarter ended 2026-10-31",
+        "periodEn": "Quarter ended 2026-10-31",
         "sourceIds": [
           "mrvl-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2027 net income / loss",
-        "labelZh": "2027 财年第 1 财季 净利润 / 净亏损",
-        "labelEn": "Q1 FY2027 net income / loss",
-        "value": 34.5,
+        "label": "Q3 FY2027 net income / loss",
+        "labelZh": "Q3 FY2027 net income / loss",
+        "labelEn": "Q3 FY2027 net income / loss",
+        "value": 693.1,
         "unit": "USD millions",
-        "period": "Quarter ended 2026-05-02",
-        "periodZh": "截至 2026-05-02 的季度",
-        "periodEn": "Q1 FY2027",
+        "period": "Quarter ended 2026-10-31",
+        "periodZh": "Quarter ended 2026-10-31",
+        "periodEn": "Quarter ended 2026-10-31",
         "sourceIds": [
           "mrvl-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2027 total assets",
-        "labelZh": "2027 财年第 1 财季 总资产",
-        "labelEn": "Q1 FY2027 total assets",
-        "value": 26.9445,
+        "label": "Q3 FY2027 total assets",
+        "labelZh": "Q3 FY2027 total assets",
+        "labelEn": "Q3 FY2027 total assets",
+        "value": 28.474,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-05-02",
-        "periodZh": "截至 2026-05-02 的季度",
-        "periodEn": "Q1 FY2027",
+        "period": "Quarter ended 2026-10-31",
+        "periodZh": "Quarter ended 2026-10-31",
+        "periodEn": "Quarter ended 2026-10-31",
         "sourceIds": [
           "mrvl-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2027 operating cash flow",
-        "labelZh": "2027 财年第 1 财季 经营现金流",
-        "labelEn": "Q1 FY2027 operating cash flow",
-        "value": 638.8,
-        "unit": "USD millions",
-        "period": "Quarter ended 2026-05-02",
-        "periodZh": "截至 2026-05-02 的季度",
-        "periodEn": "Q1 FY2027",
+        "label": "Q3 FY2027 YTD operating cash flow",
+        "labelZh": "Q3 FY2027 YTD operating cash flow",
+        "labelEn": "Q3 FY2027 YTD operating cash flow",
+        "value": 2.0198,
+        "unit": "USD billions",
+        "period": "YTD through 2026-10-31",
+        "periodZh": "YTD through 2026-10-31",
+        "periodEn": "YTD through 2026-10-31",
         "sourceIds": [
           "mrvl-sec-companyfacts"
         ]
@@ -644,7 +644,7 @@
     "revenueMix": [
       {
         "name": "Total revenue",
-        "nameZh": "总收入",
+        "nameZh": "Total revenue",
         "nameEn": "Total revenue",
         "revenue": 8.195,
         "unit": "USD billions",
@@ -654,7 +654,7 @@
         "share": 100,
         "note": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "noteZh": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
-        "noteEn": "The batch draft uses only verifiable total revenue; segment revenue split requires later manual annual-report table review.",
+        "noteEn": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "sourceIds": [
           "mrvl-sec-companyfacts"
         ]
@@ -672,24 +672,6 @@
           "mrvl-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2023-10-28",
-            "periodZh": "截至 2023-10-28 的季度",
-            "periodEn": "Quarter ended 2023-10-28",
-            "value": 1.4186,
-            "sourceIds": [
-              "mrvl-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2024-05-04",
-            "periodZh": "截至 2024-05-04 的季度",
-            "periodEn": "Quarter ended 2024-05-04",
-            "value": 1.1609,
-            "sourceIds": [
-              "mrvl-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-08-03",
             "periodZh": "截至 2024-08-03 的季度",
@@ -743,6 +725,24 @@
             "sourceIds": [
               "mrvl-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-08-01",
+            "periodZh": "截至 2026-08-01 的季度",
+            "periodEn": "Quarter ended 2026-08-01",
+            "value": 2.7393,
+            "sourceIds": [
+              "mrvl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-10-31",
+            "periodZh": "截至 2026-10-31 的季度",
+            "periodEn": "Quarter ended 2026-10-31",
+            "value": 3.1552,
+            "sourceIds": [
+              "mrvl-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -757,24 +757,6 @@
           "mrvl-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2023-10-28",
-            "periodZh": "截至 2023-10-28 的季度",
-            "periodEn": "Quarter ended 2023-10-28",
-            "value": -164.3,
-            "sourceIds": [
-              "mrvl-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2024-05-04",
-            "periodZh": "截至 2024-05-04 的季度",
-            "periodEn": "Quarter ended 2024-05-04",
-            "value": -215.6,
-            "sourceIds": [
-              "mrvl-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-08-03",
             "periodZh": "截至 2024-08-03 的季度",
@@ -828,6 +810,24 @@
             "sourceIds": [
               "mrvl-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-08-01",
+            "periodZh": "截至 2026-08-01 的季度",
+            "periodEn": "Quarter ended 2026-08-01",
+            "value": 308.0,
+            "sourceIds": [
+              "mrvl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-10-31",
+            "periodZh": "截至 2026-10-31 的季度",
+            "periodEn": "Quarter ended 2026-10-31",
+            "value": 693.1,
+            "sourceIds": [
+              "mrvl-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -836,7 +836,7 @@
         "label": "Quarterly operating cash flow as reported",
         "labelZh": "财季按披露周期经营现金流",
         "labelEn": "Quarterly operating cash flow as reported",
-        "unit": "USD millions",
+        "unit": "USD billions",
         "cadence": "quarterly",
         "sourceIds": [
           "mrvl-sec-companyfacts"
@@ -845,24 +845,6 @@
         "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
         "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
         "points": [
-          {
-            "period": "2023-10-28",
-            "periodZh": "截至 2023-10-28 的年初至今",
-            "periodEn": "YTD through 2023-10-28",
-            "value": 823.9,
-            "sourceIds": [
-              "mrvl-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2024-05-04",
-            "periodZh": "截至 2024-05-04 的季度",
-            "periodEn": "Quarter ended 2024-05-04",
-            "value": 324.5,
-            "sourceIds": [
-              "mrvl-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-08-03",
             "periodZh": "截至 2024-08-03 的年初至今",
@@ -913,6 +895,24 @@
             "periodZh": "截至 2026-05-02 的季度",
             "periodEn": "Quarter ended 2026-05-02",
             "value": 638.8,
+            "sourceIds": [
+              "mrvl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-08-01",
+            "periodZh": "截至 2026-08-01 的年初至今",
+            "periodEn": "YTD through 2026-08-01",
+            "value": 1.2443,
+            "sourceIds": [
+              "mrvl-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-10-31",
+            "periodZh": "截至 2026-10-31 的年初至今",
+            "periodEn": "YTD through 2026-10-31",
+            "value": 2.0198,
             "sourceIds": [
               "mrvl-sec-companyfacts"
             ]
@@ -1141,18 +1141,36 @@
   },
   "news": [
     {
+      "date": "2026-12-01",
+      "title": "Latest SEC filing: 10-Q",
+      "titleZh": "Latest SEC filing: 10-Q",
+      "titleEn": "Latest SEC filing: 10-Q",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 10-Q filed on 2026-12-01; report date 2026-10-31.",
+      "summaryZh": "SEC submissions show a 10-Q filed on 2026-12-01; report date 2026-10-31.",
+      "summaryEn": "SEC submissions show a 10-Q filed on 2026-12-01; report date 2026-10-31.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "mrvl-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-07-09",
       "title": "Latest SEC filing: 8-K",
-      "titleZh": "最新 SEC 文件：8-K",
+      "titleZh": "Latest SEC filing: 8-K",
       "titleEn": "Latest SEC filing: 8-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 8-K filed on 2026-07-09; report date 2026-07-09.",
-      "summaryZh": "SEC submissions 显示公司于 2026-07-09 提交 8-K；报告期为 2026-07-09。",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-07-09; report date 2026-07-09.",
       "summaryEn": "SEC submissions show a 8-K filed on 2026-07-09; report date 2026-07-09.",
       "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
-      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "sourceIds": [
         "mrvl-sec-submissions"
@@ -1161,16 +1179,16 @@
     {
       "date": "2026-06-25",
       "title": "Recent SEC filing: 8-K",
-      "titleZh": "最新 SEC 文件：8-K",
+      "titleZh": "Recent SEC filing: 8-K",
       "titleEn": "Recent SEC filing: 8-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 8-K filed on 2026-06-25; report date 2026-06-25.",
-      "summaryZh": "SEC submissions 显示公司于 2026-06-25 提交 8-K；报告期为 2026-06-25。",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-06-25; report date 2026-06-25.",
       "summaryEn": "SEC submissions show a 8-K filed on 2026-06-25; report date 2026-06-25.",
       "impact": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
-      "impactZh": "作为本批次最新公开文件检查点；每日定时刷新仍未启用。",
+      "impactZh": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
       "impactEn": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
       "sourceIds": [
         "mrvl-sec-submissions"
@@ -1178,6 +1196,76 @@
     }
   ],
   "filings": [
+    {
+      "form": "10-Q",
+      "filedAt": "2026-12-01",
+      "reportDate": "2026-10-31",
+      "title": "10-Q filed 2026-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-12-01",
+      "reportDate": "2026-12-01",
+      "title": "8-K filed 2026-12-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630233d3_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-11-12",
+      "reportDate": "2026-11-11",
+      "title": "8-K filed 2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000026/mrvl-20261111.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-11-02",
+      "reportDate": "2026-11-01",
+      "title": "8-K filed 2026-11-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442717/d352474d8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-11-02",
+      "reportDate": "2026-11-01",
+      "title": "8-K filed 2026-11-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187d8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-10-23",
+      "reportDate": "2026-10-22",
+      "title": "8-K filed 2026-10-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526430424/d147430d8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-09-25",
+      "reportDate": "2026-09-25",
+      "title": "8-K filed 2026-09-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026063592/mrvl-20260925.htm"
+    },
+    {
+      "form": "10-Q",
+      "filedAt": "2026-08-28",
+      "reportDate": "2026-08-01",
+      "title": "10-Q filed 2026-08-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/mrvl-20260801.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-08-27",
+      "reportDate": "2026-08-27",
+      "title": "8-K filed 2026-08-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000022/mrvl-20260827.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-08-19",
+      "reportDate": "2026-08-18",
+      "title": "8-K filed 2026-08-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526356217/d412696d8k.htm"
+    },
     {
       "form": "8-K",
       "filedAt": "2026-07-09",
@@ -1191,83 +1279,13 @@
       "reportDate": "2026-06-25",
       "title": "8-K filed 2026-06-25",
       "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026045564/mrvl-20260625.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-06-11",
-      "reportDate": "2026-06-10",
-      "title": "8-K filed 2026-06-11",
-      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526267688/d151562d8k.htm"
-    },
-    {
-      "form": "10-Q",
-      "filedAt": "2026-05-28",
-      "reportDate": "2026-05-02",
-      "title": "10-Q filed 2026-05-28",
-      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000019/mrvl-20260502.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-05-27",
-      "reportDate": "2026-05-27",
-      "title": "8-K filed 2026-05-27",
-      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000014/mrvl-20260527.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-04-15",
-      "reportDate": "2026-04-15",
-      "title": "8-K filed 2026-04-15",
-      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526157134/d123910d8k.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-03-31",
-      "reportDate": "2026-03-31",
-      "title": "8-K filed 2026-03-31",
-      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526134462/d113606d8k.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-03-19",
-      "reportDate": "2026-03-19",
-      "title": "8-K filed 2026-03-19",
-      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026019851/mrvl-20260319.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-03-19",
-      "reportDate": "2026-03-19",
-      "title": "8-K filed 2026-03-19",
-      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526115987/d55652d8k.htm"
-    },
-    {
-      "form": "10-K",
-      "filedAt": "2026-03-11",
-      "reportDate": "2026-01-31",
-      "title": "10-K filed 2026-03-11",
-      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-03-05",
-      "reportDate": "2026-03-05",
-      "title": "8-K filed 2026-03-05",
-      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000006/mrvl-20260305.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-02-18",
-      "reportDate": "2026-02-18",
-      "title": "8-K filed 2026-02-18",
-      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526055923/d101840d8k.htm"
     }
   ],
   "sources": [
     {
       "id": "mrvl-homepage",
       "title": "Marvell Technology / 美满电子 company website",
-      "titleZh": "Marvell Technology / 美满电子 公司官网",
+      "titleZh": "Marvell Technology / 美满电子 company website",
       "titleEn": "Marvell Technology / 美满电子 company website",
       "publisher": "Marvell Technology / 美满电子",
       "url": "https://www.marvell.com/",
@@ -1280,11 +1298,11 @@
     {
       "id": "mrvl-sec-submissions",
       "title": "Marvell Technology / 美满电子 SEC submissions data",
-      "titleZh": "Marvell Technology / 美满电子 SEC submissions 数据",
+      "titleZh": "Marvell Technology / 美满电子 SEC submissions data",
       "titleEn": "Marvell Technology / 美满电子 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0001835632.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1293,11 +1311,11 @@
     {
       "id": "mrvl-sec-companyfacts",
       "title": "Marvell Technology / 美满电子 SEC Companyfacts XBRL data",
-      "titleZh": "Marvell Technology / 美满电子 SEC Companyfacts XBRL 数据",
+      "titleZh": "Marvell Technology / 美满电子 SEC Companyfacts XBRL data",
       "titleEn": "Marvell Technology / 美满电子 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001835632.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1306,7 +1324,7 @@
     {
       "id": "mrvl-nasdaq-quote",
       "title": "MRVL Nasdaq quote page",
-      "titleZh": "MRVL Nasdaq 行情页面",
+      "titleZh": "MRVL Nasdaq quote page",
       "titleEn": "MRVL Nasdaq quote page",
       "publisher": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/stocks/mrvl",
@@ -1319,7 +1337,7 @@
     {
       "id": "nvidia-10k-2026",
       "title": "NVIDIA FY2026 Form 10-K",
-      "titleZh": "NVIDIA 2026 财年 10-K 年报",
+      "titleZh": "NVIDIA FY2026 Form 10-K",
       "titleEn": "NVIDIA FY2026 Form 10-K",
       "publisher": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
@@ -1332,7 +1350,7 @@
     {
       "id": "nvidia-rtx-pro-systems-2025",
       "title": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
-      "titleZh": "NVIDIA RTX PRO Blackwell 服务器进入企业系统生态",
+      "titleZh": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
       "titleEn": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
       "publisher": "NVIDIA Investor Relations",
       "url": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-RTX-PRO-Servers-With-Blackwell-Coming-to-Worlds-Most-Popular-Enterprise-Systems/",

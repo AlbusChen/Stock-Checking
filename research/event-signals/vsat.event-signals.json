@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-29T09:59:27.055861Z",
+  "generatedAt": "2026-12-04T10:22:31.545851Z",
   "companyId": "vsat",
   "ticker": "VSAT",
   "query": "(VSAT OR Viasat OR 维亚萨特 OR \"Viasat, Inc.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
@@ -9,24 +9,24 @@
       "companyId": "vsat",
       "ticker": "VSAT",
       "companyName": "Viasat / 维亚萨特",
-      "date": "2026-07-01",
-      "title": "Viasat (VSAT) Secures New Award to Deliver Dual-Band Satellite System - Yahoo Finance",
+      "date": "2026-11-05",
+      "title": "Viasat (NASDAQ:VSAT) reports sales below analyst estimates in Q3 CY2026 earnings - Yahoo Finance",
       "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWJQMC11aFQzb0IwQUxYWVp3dEx3Qm1iOTFGaEZkODBmRzl5RV9OUXhxS2dKWV8xQ3ZpeXBYQUkyVnlKamtSSG40Z2pKaUI4cUc0NUNIamFHZHJXMlVlbVU2QkFaY2phTWR6bVpaWXdpUFlmZXdhdGNEN21va2hZd0lXMlJERDlyMTk5M1pCSlhWWFptSkZva2Rn?oc=5",
-      "category": "regulatory-policy",
-      "categoryZh": "政策/监管",
-      "categoryEn": "Policy / regulation",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZXUxNXJTNXVUTHVrREthQUJHVWJNUk00NXgzd3JNTklQYVY0UjhNbHBkRXFuYjBTY1dYLVFwaHFXLXRiYWJ0ZXRpMHVDek5NX0VNSjF5dUQ4Tlh2RUVGMlJpZVdva19nZC1vTnQ1NHZ3bFdUUTdnbzdZS1VKX2lJRGVpQ2dIWEh2OHhWbmtyczlTYmlfQWRQQTk4MFJTUQ?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
       "score": 9,
       "matchedAliases": [
         "VSAT",
         "Viasat"
       ],
       "matchedTerms": [
-        "ban"
+        "earnings"
       ],
-      "summary": "Viasat (VSAT) Secures New Award to Deliver Dual-Band Satellite System &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响可销售市场、供应链路径、客户采购和合规成本；需要优先核对监管原文。",
-      "impactEn": "This type of event may affect addressable markets, supply-chain routing, customer procurement, and compliance costs; prioritize original regulatory text.",
+      "summary": "Viasat (NASDAQ:VSAT) reports sales below analyst estimates in Q3 CY2026 earnings &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
@@ -35,21 +35,21 @@
       "companyId": "vsat",
       "ticker": "VSAT",
       "companyName": "Viasat / 维亚萨特",
-      "date": "2026-07-26",
-      "title": "VSAT Stock Hits Seven-Year High On Securing Department of War contract - Stocktwits",
-      "sourceName": "Stocktwits",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbnNCVU5pN0xtWkhiZHpGMVVjQmdqT0VvVnczdExVUDVtU3EzYWw2OU5fbnYtR2xxRkFzSlFYRVBBenNFeEVPNk1LNldleno0ZmttU0lmTmxTd05NTHpxU1lVMGtSS1d3aHhtbEhPZWxnQWhpemV1c2JfTGY3dnNvanFCaWgxdmJpQzVKNmtxb0tRVWRteUlaWDkxSmpVNG1xeElfRmstQ1JVNWE3TXpyN0M3MTBINFo5QlJVRUJwQWFQbnU2elhKa1NZWlZhZE0?oc=5",
+      "date": "2026-11-11",
+      "title": "Viasat wins $450 million Space Force contract for space data network operations - Military Aerospace",
+      "sourceName": "Military Aerospace",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYk9rVjlyT1VoUHJpWHkxbGVReC1pR0ZLRzRoQmYwaGxwRkdYVzMwOXBWdERpc1NETDRHZWlueWdUNTROMk93aGdSYlJOX1V4UHhOS0I0QmxGNktwU1JVZkVlbnI5R2JXei1Ma0YwNG1pYThvTmpKd2NPUzBQNms4ODVxYTJfNkI4aGRJSEZ5amd1cUZrR2VzUEFJWWhRNVl3ZjQ2dXVTQldFb3RqV1JTal9BVG1ZWVROUWJ2TFgwUDJSaXBoeXVXNWJJdEFhY3lFaHNnOFlZSkthaVVE?oc=5",
       "category": "contract-order",
       "categoryZh": "订单/合同",
       "categoryEn": "Orders / contracts",
-      "score": 8,
+      "score": 6,
       "matchedAliases": [
-        "VSAT"
+        "Viasat"
       ],
       "matchedTerms": [
         "contract"
       ],
-      "summary": "VSAT Stock Hits Seven-Year High On Securing Department of War contract &nbsp;&nbsp; Stocktwits",
+      "summary": "Viasat wins $450 million Space Force contract for space data network operations &nbsp;&nbsp; Military Aerospace",
       "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
       "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
       "evidenceLevel": "weak",
@@ -60,23 +60,148 @@
       "companyId": "vsat",
       "ticker": "VSAT",
       "companyName": "Viasat / 维亚萨特",
-      "date": "2026-07-28",
-      "title": "Viasat: We have $291M in satellite manufacturing payments to 2031, and $510M in capacity leases on other satellites - Space Intel Report",
-      "sourceName": "Space Intel Report",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMU9uV2tCYTBaLTZCUkNPZ3hnN3lXSk5xa1ZZd0p3Ty16TUFlM25IbW9iZmR3ODdlTS11RHhKYkF3U2RLaFVQR19ud1JvLTgzalFJMEQyOElsNzNaUUoxZzR6RWFfdE9md09LSUNjSk0wTjdDSGZuNk83ZjhVYmZSUVlELTVOcFU0aEdodFpYZmM0WFF0cm9BVlVPUXZNSHVpNmJPc0NhYnh1NWp3WmtwR0Y4RVpDRHBHZWVFX19rQkpDM1JCdnF2aTZCTS0zZnF5RkswX2N0N1J5V3BHR3c?oc=5",
-      "category": "capacity-supply",
-      "categoryZh": "产能/供给",
-      "categoryEn": "Capacity / supply",
+      "date": "2026-11-10",
+      "title": "NASA Awards Viasat Contract for Ka-Band Space Relay Development - The Fast Mode",
+      "sourceName": "The Fast Mode",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRHhKbmdQLVpFR0pycnVGajZrYUtOQndlcHktQi1qWjk0Ql80czdkczhCTzRwRVIwMFZXUGthMzRmYXhxaG1QYnVPOV90Mkt2d1I3RUdNZXNzRW5pY1QwcUxSOVl5NUl6el93QXpTNzFwei04blI2eDZ0akF1QXhjdC01c0FHaTF5dDFVa2ZDNFNtbkRUZmZLeEt0OWcyZmdLbVBmOWNQUmNPb09MVjhPd0I1SjE4X3JtN1E?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
       "score": 6,
       "matchedAliases": [
         "Viasat"
       ],
       "matchedTerms": [
-        "capacity"
+        "contract"
       ],
-      "summary": "Viasat: We have $291M in satellite manufacturing payments to 2031, and $510M in capacity leases on other satellites &nbsp;&nbsp; Space Intel Report",
-      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
-      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
+      "summary": "NASA Awards Viasat Contract for Ka-Band Space Relay Development &nbsp;&nbsp; The Fast Mode",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "vsat",
+      "ticker": "VSAT",
+      "companyName": "Viasat / 维亚萨特",
+      "date": "2026-11-09",
+      "title": "Viasat Wins Phase 1 NASA NEXUS Contract Valued up to $460.9M for Ka-Band Space Relays - SatNews Publishers",
+      "sourceName": "SatNews Publishers",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaHNfVFpfOHdJU0Jxd3pCZUpFVkdGRjNqdE02ckZkVGdqb1RYWXpaaG4zWEh3cmlRVEZhRkYzV3JlajYxT25iVVVXQ0pLN2xIZFAwQzZsWmtLdVp6SmlxYkk3UUt6cGxvd3hiNU5zcWM3a3l1LXJTSEVvMlRkaVU1bUtlQ1BOYnpUeDBDaUJfMUZCZ0M3VlJyNGk1UUNzYXQ5alZIVDZMZlJaU0Z2SzNDbjJZMGhzSHc?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 6,
+      "matchedAliases": [
+        "Viasat"
+      ],
+      "matchedTerms": [
+        "contract"
+      ],
+      "summary": "Viasat Wins Phase 1 NASA NEXUS Contract Valued up to $460.9M for Ka-Band Space Relays &nbsp;&nbsp; SatNews Publishers",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "vsat",
+      "ticker": "VSAT",
+      "companyName": "Viasat / 维亚萨特",
+      "date": "2026-11-06",
+      "title": "Viasat wins Space Force network operations contract worth up to $450 million - SpaceNews",
+      "sourceName": "SpaceNews",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMFU5Y1FxZktOdDYtWmI1Ql9COXdHV2pGWHdESGRFTDl6elNBTElEMUdfUDNhTnh1Qy0zSXBlX2FUOS1DRnhwX3hka181aWh5REF0UllVRjJ2UUx3ZUhsbmJJRGo2ZHBxZ0Q1cE9Ta1dZcXNMTXY5YUVfMHZJbFp0bkRTVk9WSHloRXBjSEs4b0xJZEMtQVp0SUs0MkprTk0?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 6,
+      "matchedAliases": [
+        "Viasat"
+      ],
+      "matchedTerms": [
+        "contract"
+      ],
+      "summary": "Viasat wins Space Force network operations contract worth up to $450 million &nbsp;&nbsp; SpaceNews",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "vsat",
+      "ticker": "VSAT",
+      "companyName": "Viasat / 维亚萨特",
+      "date": "2026-11-06",
+      "title": "Viasat Receives Up to $450 Million Contract for SDN-B Mission Operations Center - Via Satellite",
+      "sourceName": "Via Satellite",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWW96bFVscTZfeXBpT0RXQV9aUlVVMnZaQ0JEQzVEU1c5T0VKZEthQjdiYmVSUU9vWnBjdDJEeVdTLS1GYUJfcDB2aFRwSThxQUotNjl5ZmloUjRnZVlSMzVlZEJuNEttYTJaTEdRUzh6LTRTUHl6UXVFc2ktblBETnhzMGROV3FzVUFEM3BTUHJvNDJFcFhaQmZMY0xVckQyeHJNRG1TYnpfV0RIMTAwT2hfTE1VQVBhN3JBSTFhNGR5SUVwRmQtcUtvWjVHdHhrV2pTY0d3c0Y?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 6,
+      "matchedAliases": [
+        "Viasat"
+      ],
+      "matchedTerms": [
+        "contract"
+      ],
+      "summary": "Viasat Receives Up to $450 Million Contract for SDN-B Mission Operations Center &nbsp;&nbsp; Via Satellite",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "vsat",
+      "ticker": "VSAT",
+      "companyName": "Viasat / 维亚萨特",
+      "date": "2026-11-06",
+      "title": "Viasat Receives Up to $450 Million Contract for SDN-B Mission Operations Center - Defense Daily",
+      "sourceName": "Defense Daily",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa2w2dUoxWHpsVi0yVXlpeHNDN0czVEIzNmVuamtzd3JFQUYtajA2UUx1VmhxeHQ3bWFXQXI0YUpsX3p1dWpnb2Rxcno1VUxTZ0pQQWJNejBLbkFvc2h3eUpFT3Vub0RpQ1l4a0pNNEFYZ19HdTA3ZExhLU1YV1hDSGt1a0NzVjZaa1MtcEVUNmt3LTFKVmZJN1RocC1oQU12NHg2c0VPNW00TS0tZ2NIX1pOR1I?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 6,
+      "matchedAliases": [
+        "Viasat"
+      ],
+      "matchedTerms": [
+        "contract"
+      ],
+      "summary": "Viasat Receives Up to $450 Million Contract for SDN-B Mission Operations Center &nbsp;&nbsp; Defense Daily",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "vsat",
+      "ticker": "VSAT",
+      "companyName": "Viasat / 维亚萨特",
+      "date": "2026-11-06",
+      "title": "Viasat Wins $450M Space Force Contract to Build SDN Mission Operations Center - GovCon Wire",
+      "sourceName": "GovCon Wire",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUjNyUW05Wmd0MzdWVHhhZ3BfR1JfVkJ4ZVBwblJ1N2ZyQlhDN1ZkMjc1cUYxWVJKSEpSSXpBaEh4ZUc2NHZ4MTRTY0NqMmVMMHBGaEYxUnR0aHdBV05HU25vSFZrMXdJVGFBWjZVM1JGMzRUMENtT1J5S3lNeEtOcFpIYXg2MHBCQ2c?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 6,
+      "matchedAliases": [
+        "Viasat"
+      ],
+      "matchedTerms": [
+        "contract"
+      ],
+      "summary": "Viasat Wins $450M Space Force Contract to Build SDN Mission Operations Center &nbsp;&nbsp; GovCon Wire",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."

@@ -20,7 +20,7 @@
     "基础设施软件"
   ],
   "homepage": "https://www.broadcom.com/",
-  "lastUpdated": "2026-07-29T10:08:22.057559Z",
+  "lastUpdated": "2026-12-04T10:19:22.505507Z",
   "summary": "Broadcom 是半导体与基础设施软件公司，AI 相关性集中在定制 AI ASIC、网络/互连芯片和 VMware 软件现金流。",
   "summaryZh": "Broadcom 是半导体与基础设施软件公司，AI 相关性集中在定制 AI ASIC、网络/互连芯片和 VMware 软件现金流。",
   "summaryEn": "Broadcom is a semiconductor and infrastructure software company with AI exposure centered on custom AI ASICs, networking/interconnect silicon, and VMware software cash flow.",
@@ -199,7 +199,7 @@
             "nameEn": "Broadcom",
             "relationship": "目标公司本体；负责半导体解决方案、定制 AI ASIC、网络芯片和基础设施软件。",
             "relationshipZh": "目标公司本体；负责半导体解决方案、定制 AI ASIC、网络芯片和基础设施软件。",
-            "relationshipEn": "目标公司本体；负责半导体解决方案、定制 AI ASIC、网络芯片和基础设施软件。",
+            "relationshipEn": "Broadcom is tracked in the 半导体与基础设施软件平台 layer for AI ASIC, Ethernet/networking chips, VMware infrastructure software. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "AI ASIC",
               "Ethernet/networking chips",
@@ -283,7 +283,7 @@
             "nameEn": "Foundry and OSAT ecosystem",
             "relationship": "为 Broadcom 高端半导体产品提供晶圆制造、封装和测试。",
             "relationshipZh": "为 Broadcom 高端半导体产品提供晶圆制造、封装和测试。",
-            "relationshipEn": "为 Broadcom 高端半导体产品提供晶圆制造、封装和测试。",
+            "relationshipEn": "Foundry and OSAT ecosystem is tracked in the 代工、封装、基板和高速材料 layer for advanced wafers, packaging/test, substrates. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "advanced wafers",
               "packaging/test",
@@ -366,8 +366,8 @@
           "设备与制造产能"
         ],
         "upstreamEn": [
-          "Minerals, chemicals, and wafer materials",
-          "Equipment and manufacturing capacity"
+          "矿产/化工/晶圆材料",
+          "设备与制造产能"
         ],
         "risk": "先进制程供应和出口限制会影响产能。",
         "riskZh": "先进制程供应和出口限制会影响产能。",
@@ -390,8 +390,8 @@
           "设备与制造产能"
         ],
         "upstreamEn": [
-          "Minerals, chemicals, and wafer materials",
-          "Equipment and manufacturing capacity"
+          "矿产/化工/晶圆材料",
+          "设备与制造产能"
         ],
         "risk": "高端基板交付周期和良率会影响出货。",
         "riskZh": "高端基板交付周期和良率会影响出货。",
@@ -401,58 +401,58 @@
     ]
   },
   "financials": {
-    "latestPeriod": "Q2 FY2026 / FY2025 baseline",
-    "latestPeriodZh": "Q2 FY2026 / FY2025 baseline；使用 SEC companyfacts 可核验候选",
-    "latestPeriodEn": "Q2 FY2026 / FY2025 baseline; SEC companyfacts-backed candidates",
+    "latestPeriod": "Q3 FY2026 / FY2025 baseline",
+    "latestPeriodZh": "Q3 FY2026 / FY2025 baseline",
+    "latestPeriodEn": "Q3 FY2026 / FY2025 baseline",
     "highlights": [
       {
-        "label": "Q2 FY2026 revenue",
-        "labelZh": "2026 财年第 2 财季 收入",
-        "labelEn": "Q2 FY2026 revenue",
-        "value": 22.187,
+        "label": "Q3 FY2026 revenue",
+        "labelZh": "Q3 FY2026 revenue",
+        "labelEn": "Q3 FY2026 revenue",
+        "value": 29.591,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-05-03",
-        "periodZh": "截至 2026-05-03 的季度",
-        "periodEn": "Q2 FY2026",
+        "period": "Quarter ended 2026-08-02",
+        "periodZh": "Quarter ended 2026-08-02",
+        "periodEn": "Quarter ended 2026-08-02",
         "sourceIds": [
           "avgo-sec-companyfacts"
         ]
       },
       {
-        "label": "Q2 FY2026 net income / loss",
-        "labelZh": "2026 财年第 2 财季 净利润 / 净亏损",
-        "labelEn": "Q2 FY2026 net income / loss",
-        "value": 9.31,
+        "label": "Q3 FY2026 net income / loss",
+        "labelZh": "Q3 FY2026 net income / loss",
+        "labelEn": "Q3 FY2026 net income / loss",
+        "value": 13.088,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-05-03",
-        "periodZh": "截至 2026-05-03 的季度",
-        "periodEn": "Q2 FY2026",
+        "period": "Quarter ended 2026-08-02",
+        "periodZh": "Quarter ended 2026-08-02",
+        "periodEn": "Quarter ended 2026-08-02",
         "sourceIds": [
           "avgo-sec-companyfacts"
         ]
       },
       {
-        "label": "Q2 FY2026 total assets",
-        "labelZh": "2026 财年第 2 财季 总资产",
-        "labelEn": "Q2 FY2026 total assets",
-        "value": 179.158,
+        "label": "Q3 FY2026 total assets",
+        "labelZh": "Q3 FY2026 total assets",
+        "labelEn": "Q3 FY2026 total assets",
+        "value": 188.148,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-05-03",
-        "periodZh": "截至 2026-05-03 的季度",
-        "periodEn": "Q2 FY2026",
+        "period": "Quarter ended 2026-08-02",
+        "periodZh": "Quarter ended 2026-08-02",
+        "periodEn": "Quarter ended 2026-08-02",
         "sourceIds": [
           "avgo-sec-companyfacts"
         ]
       },
       {
-        "label": "Q2 FY2026 YTD operating cash flow",
-        "labelZh": "2026 财年第 2 财季 年初至今经营现金流",
-        "labelEn": "Q2 FY2026 YTD operating cash flow",
-        "value": 18.753,
+        "label": "Q3 FY2026 YTD operating cash flow",
+        "labelZh": "Q3 FY2026 YTD operating cash flow",
+        "labelEn": "Q3 FY2026 YTD operating cash flow",
+        "value": 32.95,
         "unit": "USD billions",
-        "period": "YTD through 2026-05-03",
-        "periodZh": "截至 2026-05-03 的年初至今",
-        "periodEn": "YTD through 2026-05-03",
+        "period": "YTD through 2026-08-02",
+        "periodZh": "YTD through 2026-08-02",
+        "periodEn": "YTD through 2026-08-02",
         "sourceIds": [
           "avgo-sec-companyfacts"
         ]
@@ -470,15 +470,6 @@
           "avgo-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2024-02-04",
-            "periodZh": "截至 2024-02-04 的季度",
-            "periodEn": "Quarter ended 2024-02-04",
-            "value": 11.961,
-            "sourceIds": [
-              "avgo-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-05-05",
             "periodZh": "截至 2024-05-05 的季度",
@@ -541,6 +532,15 @@
             "sourceIds": [
               "avgo-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-08-02",
+            "periodZh": "截至 2026-08-02 的季度",
+            "periodEn": "Quarter ended 2026-08-02",
+            "value": 29.591,
+            "sourceIds": [
+              "avgo-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -555,15 +555,6 @@
           "avgo-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2024-02-04",
-            "periodZh": "截至 2024-02-04 的季度",
-            "periodEn": "Quarter ended 2024-02-04",
-            "value": 1.325,
-            "sourceIds": [
-              "avgo-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-05-05",
             "periodZh": "截至 2024-05-05 的季度",
@@ -626,6 +617,15 @@
             "sourceIds": [
               "avgo-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-08-02",
+            "periodZh": "截至 2026-08-02 的季度",
+            "periodEn": "Quarter ended 2026-08-02",
+            "value": 13.088,
+            "sourceIds": [
+              "avgo-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -643,15 +643,6 @@
         "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
         "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
         "points": [
-          {
-            "period": "2024-02-04",
-            "periodZh": "截至 2024-02-04 的季度",
-            "periodEn": "Quarter ended 2024-02-04",
-            "value": 4.815,
-            "sourceIds": [
-              "avgo-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-05-05",
             "periodZh": "截至 2024-05-05 的年初至今",
@@ -711,6 +702,15 @@
             "periodZh": "截至 2026-05-03 的年初至今",
             "periodEn": "YTD through 2026-05-03",
             "value": 18.753,
+            "sourceIds": [
+              "avgo-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-08-02",
+            "periodZh": "截至 2026-08-02 的年初至今",
+            "periodEn": "YTD through 2026-08-02",
+            "value": 32.95,
             "sourceIds": [
               "avgo-sec-companyfacts"
             ]
@@ -845,7 +845,9 @@
         "sourceIds": [
           "avgo-q2-2026",
           "avgo-10k-2025"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": ""
       },
       {
         "name": "基础设施软件",
@@ -857,24 +859,44 @@
         "sourceIds": [
           "avgo-q2-2026",
           "avgo-10k-2025"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": ""
       }
     ]
   },
   "news": [
     {
+      "date": "2026-10-27",
+      "title": "Latest SEC filing: 8-K",
+      "titleZh": "Latest SEC filing: 8-K",
+      "titleEn": "Latest SEC filing: 8-K",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 8-K filed on 2026-10-27; report date 2026-10-26.",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-10-27; report date 2026-10-26.",
+      "summaryEn": "SEC submissions show a 8-K filed on 2026-10-27; report date 2026-10-26.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "avgo-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-07-06",
       "title": "Latest SEC filing: 8-K",
-      "titleZh": "最新 SEC 文件：8-K",
+      "titleZh": "Latest SEC filing: 8-K",
       "titleEn": "Latest SEC filing: 8-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 8-K filed on 2026-07-06; report date 2026-07-06.",
-      "summaryZh": "SEC submissions 显示公司于 2026-07-06 提交 8-K；报告期为 2026-07-06。",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-07-06; report date 2026-07-06.",
       "summaryEn": "SEC submissions show a 8-K filed on 2026-07-06; report date 2026-07-06.",
       "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
-      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "sourceIds": [
         "avgo-sec-submissions"
@@ -883,23 +905,44 @@
     {
       "date": "2026-06-09",
       "title": "Broadcom filed Q2 FY2026 Form 10-Q",
-      "titleZh": "Broadcom 提交 2026 财年第二财季 10-Q",
+      "titleZh": "Broadcom filed Q2 FY2026 Form 10-Q",
       "titleEn": "Broadcom filed Q2 FY2026 Form 10-Q",
       "category": "Filing",
-      "categoryZh": "公告",
+      "categoryZh": "Filing",
       "categoryEn": "Filing",
       "summary": "Q2 FY2026 收入 221.87 亿美元，利润 93.10 亿美元，经营利润 107.88 亿美元。",
       "summaryZh": "Q2 FY2026 收入 221.87 亿美元，利润 93.10 亿美元，经营利润 107.88 亿美元。",
-      "summaryEn": "Q2 FY2026 revenue was $22.187B, profit was $9.310B, and operating income was $10.788B.",
+      "summaryEn": "Q2 FY2026 收入 221.87 亿美元，利润 93.10 亿美元，经营利润 107.88 亿美元。",
       "impact": "AI ASIC、网络芯片和基础设施软件仍是核心观察线。",
       "impactZh": "AI ASIC、网络芯片和基础设施软件仍是核心观察线。",
-      "impactEn": "AI ASICs, networking chips, and infrastructure software remain core watch items.",
+      "impactEn": "AI ASIC、网络芯片和基础设施软件仍是核心观察线。",
       "sourceIds": [
         "avgo-q2-2026"
       ]
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filedAt": "2026-10-27",
+      "reportDate": "2026-10-26",
+      "title": "8-K filed 2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526434271/d148323d8k.htm"
+    },
+    {
+      "form": "10-Q",
+      "filedAt": "2026-09-10",
+      "reportDate": "2026-08-02",
+      "title": "10-Q filed 2026-09-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-09-02",
+      "reportDate": "2026-09-02",
+      "title": "8-K filed 2026-09-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-20260902.htm"
+    },
     {
       "form": "8-K",
       "filedAt": "2026-07-06",
@@ -962,27 +1005,6 @@
       "reportDate": "2026-02-01",
       "title": "10-Q filed 2026-03-11",
       "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000016/avgo-20260201.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-03-04",
-      "reportDate": "2026-03-04",
-      "title": "8-K filed 2026-03-04",
-      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000011/avgo-20260304.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-03-02",
-      "reportDate": "2026-02-24",
-      "title": "8-K filed 2026-03-02",
-      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526085656/d305325d8k.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-01-13",
-      "reportDate": "2026-01-13",
-      "title": "8-K filed 2026-01-13",
-      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526011731/d104560d8k.htm"
     }
   ],
   "sources": [
@@ -1031,11 +1053,11 @@
     {
       "id": "avgo-sec-companyfacts",
       "title": "Broadcom / 博通 SEC Companyfacts XBRL data",
-      "titleZh": "Broadcom / 博通 SEC Companyfacts XBRL 数据",
+      "titleZh": "Broadcom / 博通 SEC Companyfacts XBRL data",
       "titleEn": "Broadcom / 博通 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1044,11 +1066,11 @@
     {
       "id": "avgo-sec-submissions",
       "title": "Broadcom / 博通 SEC submissions data",
-      "titleZh": "Broadcom / 博通 SEC submissions 数据",
+      "titleZh": "Broadcom / 博通 SEC submissions data",
       "titleEn": "Broadcom / 博通 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0001730168.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",

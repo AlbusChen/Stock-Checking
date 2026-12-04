@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-29T09:59:16.604966Z",
+  "generatedAt": "2026-12-04T10:22:28.137462Z",
   "companyId": "nbis",
   "ticker": "NBIS",
   "query": "(NBIS OR Nebius OR \"Nebius AI 云\" OR \"Nebius Group N.V.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
@@ -9,10 +9,62 @@
       "companyId": "nbis",
       "ticker": "NBIS",
       "companyName": "Nebius / Nebius AI 云",
-      "date": "2026-07-28",
-      "title": "Nebius earnings up next as AI deals clash with profit concerns - Investing.com",
-      "sourceName": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQODFFNnEyOGJKd096MG9iZzJGNTRFX0JFd0JfRkRlcThfZV84NVQ1RlFKWFNVN0MyNDY4V256S1cwclhib3NFdndwTGNvR1NaN3NHYWl4R2h6blRlaF9wcFQ0dEg1YW1fbC1wRGMxaVlRZ21oQmxMYmJSclg0dlZsQ0F2TGgyQWFTR3BfeVgtVl8wSURWSHdUQmY4WThoOUlMczZOeWYyclB0WHVhUFI0cFZTNzJrUQ?oc=5",
+      "date": "2026-11-12",
+      "title": "Nebius pares back 2026 revenue forecast on capacity delays, shares slump - Reuters",
+      "sourceName": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLVRoTHBBUU1FdUNaczFGcWo3MVRBRGZaWndRSXQ3NG45WG03cW1YM1dqRzQ3N3Z6VHNQMjZjRmEzV3MwOU9PckpOM25TYWZMTDNNTXZSNjBidE4yaUFYMjhWOTlEUzZLdjJvZjZUN0I0cDYwbThQMS1CdjViaEdsVUwwZDcyMHhCWHVQUVliaEZ6N1lacFdPT29DeU9qemY2OWg1Qm1wdw?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 8,
+      "matchedAliases": [
+        "Nebius"
+      ],
+      "matchedTerms": [
+        "forecast",
+        "revenue"
+      ],
+      "summary": "Nebius pares back 2026 revenue forecast on capacity delays, shares slump &nbsp;&nbsp; Reuters",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "nbis",
+      "ticker": "NBIS",
+      "companyName": "Nebius / Nebius AI 云",
+      "date": "2026-11-12",
+      "title": "Nebius Stock Plummets After Earnings as CEO Warns of Revenue Delay - Barron's",
+      "sourceName": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FWHlJeHh0OVJrUlZ3bHhVTkJIeFFQcWg4a1hkZERkVzR2eU9GNTNHVHBsY2hHaXliZjBqQXJIQ0VLbUVaeHlBM3ZQWllrdURxRjdpZDBHTDlBdk9PMklWMFdnMFdoVlFkc2FUbHEyRHhoOVdMMFNJSg?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 8,
+      "matchedAliases": [
+        "Nebius"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "revenue"
+      ],
+      "summary": "Nebius Stock Plummets After Earnings as CEO Warns of Revenue Delay &nbsp;&nbsp; Barron's",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "nbis",
+      "ticker": "NBIS",
+      "companyName": "Nebius / Nebius AI 云",
+      "date": "2026-11-13",
+      "title": "Nebius Earnings Topped Estimates. Why Shares Sold Off. - Investor's Business Daily",
+      "sourceName": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdThPYXEzTWRUR3RubFZ0enJHV1FtamVjS2p3OUpKMXAxOG5sZzBaeFJnUXZ0SXNGVU9uSWV4RnY5eV9kV3NWMXZjZmRQSUpLRGZCdURkNXN5UGZadE9fNWk0bmJrMXNxZjhNV2h1Z1JNQ3RLdHU1RFAzV1l0cVV0YTBjX3pPc2hOU0tBOA?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
@@ -21,13 +73,12 @@
         "Nebius"
       ],
       "matchedTerms": [
-        "earnings",
-        "profit"
+        "earnings"
       ],
-      "summary": "Nebius earnings up next as AI deals clash with profit concerns &nbsp;&nbsp; Investing.com",
+      "summary": "Nebius Earnings Topped Estimates. Why Shares Sold Off. &nbsp;&nbsp; Investor's Business Daily",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
+      "evidenceLevel": "medium",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
     },
@@ -35,51 +86,24 @@
       "companyId": "nbis",
       "ticker": "NBIS",
       "companyName": "Nebius / Nebius AI 云",
-      "date": "2026-07-15",
-      "title": "Nebius introduces business model to scale AI cloud globally through infrastructure partnerships - Business Wire",
-      "sourceName": "Business Wire",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPR05XNlFjOWZGSHJpUHBBQW1nWmRMVE81XzhqaVNYdnJoNDB2eDhXX185OWRzQm1CX0VfX2p1MFZSUFdEaDZ0Q1BfcV9FbjBmeHRpRkFBZERTYWdlaUx3Yng4dmFTbUlkbzA3dkZoRG9JMGh1YjJPbHVBd0dURWplMkdJVld3NFB0Z0RpQ0gzc2xMYmw1U21XeW9NYndGeDBSVVBneW1yN3drck81QWhCeFBwQzFTQVFJTGUtTVp1TnFqUDA3cFh0RHhldko2WnZTOXlmNUFic1JIOF9aRk5jRmcyYTVFZTA?oc=5",
-      "category": "contract-order",
-      "categoryZh": "订单/合同",
-      "categoryEn": "Orders / contracts",
-      "score": 7,
-      "matchedAliases": [
-        "Nebius",
-        "AI cloud"
-      ],
-      "matchedTerms": [
-        "partnership"
-      ],
-      "summary": "Nebius introduces business model to scale AI cloud globally through infrastructure partnerships &nbsp;&nbsp; Business Wire",
-      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "nbis",
-      "ticker": "NBIS",
-      "companyName": "Nebius / Nebius AI 云",
-      "date": "2026-07-15",
-      "title": "AI startup Reflection signs $1bn capacity agreement with Nebius - Data Center Dynamics",
-      "sourceName": "Data Center Dynamics",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb1FtcmVuY2NnVkliWGxqYkpnVE93UFloN1RGUktEaTZCRGxHejA1WVZHZGp0MlVxRGcydWJ3X2FzM3djTDFRVzFna0UwSDNtYy1RV183eEVEUUZydC1ObDZSTGV1SS11TkM5a01MTGhGQmljekFXWUVpTlY5R0FrUHJ3Mktjczhpc0lIbmowV2NXTUNFcjZsNnhvQW1qLTNxeUtMTUloLU5pUQ?oc=5",
-      "category": "capacity-supply",
-      "categoryZh": "产能/供给",
-      "categoryEn": "Capacity / supply",
+      "date": "2026-11-12",
+      "title": "Nebius falls 16% as company expects increased 2026 capex spend, issues weak outlook - CNBC",
+      "sourceName": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83ZXJVYWtlckdZSFQtN1YzNmgtenEyNVl6RnNEYjVYNDFqcS1rS2hmTjF5MGFBM1pLTkpCa1k3SXZiQTVqc3kwbVlCLVE5YXBBOGg0aXE4Wmc0ZmpPNDZfYUZkVjBJRjNsSTJDTlB4Qm1URlhmLXfSAXtBVV95cUxPUVUtT0JGRUhZVUEtNUNiZ3FxS3VTd1FJMThVMmxQWG96UWhQZlIwbTIzeHpqRk1zZ1d2SVMtZ0YyV1k4Z1g5d1Budk15NXl5Z0lQT3Y1YTFDWEV3b1VVd1d5WnRzOFhqcTViU0d4R0llaG1LUWcxcTlseEE?oc=5",
+      "category": "financing-capex",
+      "categoryZh": "融资/资本开支",
+      "categoryEn": "Financing / capex",
       "score": 7,
       "matchedAliases": [
         "Nebius"
       ],
       "matchedTerms": [
-        "capacity",
-        "data center"
+        "capex"
       ],
-      "summary": "AI startup Reflection signs $1bn capacity agreement with Nebius &nbsp;&nbsp; Data Center Dynamics",
-      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
-      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
-      "evidenceLevel": "weak",
+      "summary": "Nebius falls 16% as company expects increased 2026 capex spend, issues weak outlook &nbsp;&nbsp; CNBC",
+      "impactZh": "这类事件可能影响扩产资金、摊薄、资产负债表和现金流压力；需要确认融资条款和资金用途。",
+      "impactEn": "This type of event may affect expansion funding, dilution, balance-sheet risk, and cash-flow pressure; verify financing terms and use of proceeds.",
+      "evidenceLevel": "medium",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
     },
@@ -87,35 +111,10 @@
       "companyId": "nbis",
       "ticker": "NBIS",
       "companyName": "Nebius / Nebius AI 云",
-      "date": "2026-07-16",
-      "title": "Nebius lands $1 billion AI deal as one major risk looms - thestreet.com",
-      "sourceName": "thestreet.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVnlGVVlpSVdoS1hVMzZpdWxOM1NYQloyVDdvVkxKX0tzUVFTQmlIMVZzVHJiR2VpUnMyVHRoOWd4MzVkbnlObnZvNmRnRVo3THZZOWlCR2J3V0ZSN3dWMzRLX3MxdUhHeEVBNjJEcGZOVEJFSldSYlBkXzQyTXV6STZodUM3WVg4RFdsR194czNoNlFwMkFoQmQyLWx6Zw?oc=5",
-      "category": "contract-order",
-      "categoryZh": "订单/合同",
-      "categoryEn": "Orders / contracts",
-      "score": 6,
-      "matchedAliases": [
-        "Nebius"
-      ],
-      "matchedTerms": [
-        "deal"
-      ],
-      "summary": "Nebius lands $1 billion AI deal as one major risk looms &nbsp;&nbsp; thestreet.com",
-      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "nbis",
-      "ticker": "NBIS",
-      "companyName": "Nebius / Nebius AI 云",
-      "date": "2026-07-14",
-      "title": "Nebius to Sell $1 Billion in AI Capacity to Reflection - Bloomberg.com",
-      "sourceName": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZy1NYmpYOVNkLXNUcEhqMEpmYlAwR2RaMkxTUzhIZDVTMWhXS3RGYk93TEF0eklRTzVjY190WWhDRTlha01UazVweEJQN2VNNnNzSW9zU3Y0bHNLeVU2RDIySDR2SzFnYjRlMm5RZnV5VU5zcG9hNVFqSGNYQkh6R0lLczh5ZTlvOWhDTkFYcTVTUTNoTXZOaFUtRU00NWtNZ0dJV21TT3pPYWFVbDdSc0FB?oc=5",
+      "date": "2026-12-01",
+      "title": "Nebius' $7B-Plus ARR Ambition: Is Capacity Expansion on Track? - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS3QzZUNiODNPaFNzNlZDcTROdi1xa0kxdXBCTXN3TWljWVpPR0dyMU1xQ2xBZXp2X3YtTVpwelNVeVFpNXZmQi1oMmpFQWhQUlFZdF9EUzRBMV9wc1ZJNm5STGlzWGVvODJ4cC05UFc3R3MzVjllVHYtd0xhalBoaWFvTXhkRnNCMWZpSXNEMEk0OUJMUXc?oc=5",
       "category": "capacity-supply",
       "categoryZh": "产能/供给",
       "categoryEn": "Capacity / supply",
@@ -126,9 +125,59 @@
       "matchedTerms": [
         "capacity"
       ],
-      "summary": "Nebius to Sell $1 Billion in AI Capacity to Reflection &nbsp;&nbsp; Bloomberg.com",
+      "summary": "Nebius' $7B-Plus ARR Ambition: Is Capacity Expansion on Track? &nbsp;&nbsp; Yahoo Finance",
       "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
       "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "nbis",
+      "ticker": "NBIS",
+      "companyName": "Nebius / Nebius AI 云",
+      "date": "2026-11-13",
+      "title": "Nebius Earnings: Customers Prefund the Build of a Bill That Comes Due Later - Morningstar",
+      "sourceName": "Morningstar",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOHVSajZ0OTlhZGM4U1RYUlM5YmhMaTNYODEyU3M4ZE5WbjdwczdVVmlYMjlpdWJ0YVR2UWoxcEs4NmIyM0lPbGlQeTE5Y2NCRGgwYTZYTHFTM19odUVXS2s1SGd0RS1aUERaMnVjZ1U5ZTJZY0RiaWtCTFc4SzYwQ3BaZ1dVZ2p1cnNJVGg5OE5MckgtWnlBOUlsdDRTcGtjZGc?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 6,
+      "matchedAliases": [
+        "Nebius"
+      ],
+      "matchedTerms": [
+        "customer"
+      ],
+      "summary": "Nebius Earnings: Customers Prefund the Build of a Bill That Comes Due Later &nbsp;&nbsp; Morningstar",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "nbis",
+      "ticker": "NBIS",
+      "companyName": "Nebius / Nebius AI 云",
+      "date": "2026-11-12",
+      "title": "Nebius Lowers Outlook, Addresses Worries Over Financing AI Buildout - WSJ",
+      "sourceName": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbHFWV0xZLWlDZVlxN0xkY2QwYnFzQjBNQzFUb0UtMWQ2S2FKd1BSSVpLYnN2RGlFaHQ3eHd5cFh2R21ReTBXbGVuWjZHYWVOUHpEd2hfZER4NWM1c1lrTDlVb2dndk50c1hMU3Fka0VxVXBqSFJxOG1ZbDJsLVVCVzZGdlEwMHpFQWRwMDgyNDRNdERNbnRnZ2luY1JQSEJ2SUdWS1JEZFFoVVFldmVXWFRHMA?oc=5",
+      "category": "financing-capex",
+      "categoryZh": "融资/资本开支",
+      "categoryEn": "Financing / capex",
+      "score": 6,
+      "matchedAliases": [
+        "Nebius"
+      ],
+      "matchedTerms": [
+        "financing"
+      ],
+      "summary": "Nebius Lowers Outlook, Addresses Worries Over Financing AI Buildout &nbsp;&nbsp; WSJ",
+      "impactZh": "这类事件可能影响扩产资金、摊薄、资产负债表和现金流压力；需要确认融资条款和资金用途。",
+      "impactEn": "This type of event may affect expansion funding, dilution, balance-sheet risk, and cash-flow pressure; verify financing terms and use of proceeds.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."

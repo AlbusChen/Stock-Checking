@@ -20,7 +20,7 @@
     "机器人"
   ],
   "homepage": "https://www.tesla.com/",
-  "lastUpdated": "2026-07-29T10:08:43.170469Z",
+  "lastUpdated": "2026-12-04T10:19:48.324978Z",
   "summary": "Tesla 是电动车、储能和 AI/自动驾驶平台公司；核心变量是交付增长、汽车毛利率、储能爬坡、FSD/Robotaxi/机器人商业化和电池/算力供应链。",
   "summaryZh": "Tesla 是电动车、储能和 AI/自动驾驶平台公司；核心变量是交付增长、汽车毛利率、储能爬坡、FSD/Robotaxi/机器人商业化和电池/算力供应链。",
   "summaryEn": "Tesla is an EV, energy-storage, and AI/autonomy platform company; key variables include delivery growth, automotive margins, storage ramp, FSD/Robotaxi/robotics commercialization, and battery/compute supply chains.",
@@ -198,7 +198,7 @@
             "nameEn": "Tesla",
             "relationship": "目标公司本体；负责整车、能源系统、自动驾驶软件和机器人平台。",
             "relationshipZh": "目标公司本体；负责整车、能源系统、自动驾驶软件和机器人平台。",
-            "relationshipEn": "目标公司本体；负责整车、能源系统、自动驾驶软件和机器人平台。",
+            "relationshipEn": "Tesla is tracked in the 电动车、能源与 AI 平台 layer for 电动车, 储能系统, 自动驾驶/机器人. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "电动车",
               "储能系统",
@@ -283,7 +283,7 @@
             "nameEn": "Panasonic / LG Energy Solution / CATL",
             "relationship": "电池电芯和相关材料供应商，是整车成本、续航和储能交付的重要约束。",
             "relationshipZh": "电池电芯和相关材料供应商，是整车成本、续航和储能交付的重要约束。",
-            "relationshipEn": "电池电芯和相关材料供应商，是整车成本、续航和储能交付的重要约束。",
+            "relationshipEn": "Panasonic / LG Energy Solution / CATL is tracked in the 电池材料、功率半导体与制造设备 layer for 动力电池, 储能电池, 电池材料. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "动力电池",
               "储能电池",
@@ -325,7 +325,7 @@
             "nameEn": "NVIDIA and custom AI compute suppliers",
             "relationship": "自动驾驶训练、车端推理和机器人训练需要 GPU/AI 加速器和数据中心资源。",
             "relationshipZh": "自动驾驶训练、车端推理和机器人训练需要 GPU/AI 加速器和数据中心资源。",
-            "relationshipEn": "自动驾驶训练、车端推理和机器人训练需要 GPU/AI 加速器和数据中心资源。",
+            "relationshipEn": "NVIDIA / custom AI compute suppliers is tracked in the 电池材料、功率半导体与制造设备 layer for GPU/AI 加速器, 训练算力, 车端芯片. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "GPU/AI 加速器",
               "训练算力",
@@ -418,8 +418,8 @@
           "设备与制造产能"
         ],
         "upstreamEn": [
-          "Minerals, chemicals, and wafer materials",
-          "Equipment and manufacturing capacity"
+          "矿产/化工/晶圆材料",
+          "设备与制造产能"
         ],
         "risk": "价格、供给和地缘风险会影响成本和交付。",
         "riskZh": "价格、供给和地缘风险会影响成本和交付。",
@@ -442,8 +442,8 @@
           "设备与制造产能"
         ],
         "upstreamEn": [
-          "Minerals, chemicals, and wafer materials",
-          "Equipment and manufacturing capacity"
+          "矿产/化工/晶圆材料",
+          "设备与制造产能"
         ],
         "risk": "功率器件供给和良率会影响电驱效率与成本。",
         "riskZh": "功率器件供给和良率会影响电驱效率与成本。",
@@ -453,58 +453,58 @@
     ]
   },
   "financials": {
-    "latestPeriod": "Q2 FY2026 / FY2025 baseline",
-    "latestPeriodZh": "Q2 FY2026 / FY2025 baseline；使用 SEC companyfacts 可核验候选",
-    "latestPeriodEn": "Q2 FY2026 / FY2025 baseline; SEC companyfacts-backed candidates",
+    "latestPeriod": "Q3 FY2026 / FY2025 baseline",
+    "latestPeriodZh": "Q3 FY2026 / FY2025 baseline",
+    "latestPeriodEn": "Q3 FY2026 / FY2025 baseline",
     "highlights": [
       {
-        "label": "Q2 FY2026 revenue",
-        "labelZh": "2026 财年第 2 财季 收入",
-        "labelEn": "Q2 FY2026 revenue",
-        "value": 28.236,
+        "label": "Q3 FY2026 revenue",
+        "labelZh": "Q3 FY2026 revenue",
+        "labelEn": "Q3 FY2026 revenue",
+        "value": 28.046,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-06-30",
-        "periodZh": "截至 2026-06-30 的季度",
-        "periodEn": "Q2 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "tsla-sec-companyfacts"
         ]
       },
       {
-        "label": "Q2 FY2026 net income / loss",
-        "labelZh": "2026 财年第 2 财季 净利润 / 净亏损",
-        "labelEn": "Q2 FY2026 net income / loss",
-        "value": 1.114,
-        "unit": "USD billions",
-        "period": "Quarter ended 2026-06-30",
-        "periodZh": "截至 2026-06-30 的季度",
-        "periodEn": "Q2 FY2026",
+        "label": "Q3 FY2026 net income / loss",
+        "labelZh": "Q3 FY2026 net income / loss",
+        "labelEn": "Q3 FY2026 net income / loss",
+        "value": 787.0,
+        "unit": "USD millions",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "tsla-sec-companyfacts"
         ]
       },
       {
-        "label": "Q2 FY2026 total assets",
-        "labelZh": "2026 财年第 2 财季 总资产",
-        "labelEn": "Q2 FY2026 total assets",
-        "value": 148.524,
+        "label": "Q3 FY2026 total assets",
+        "labelZh": "Q3 FY2026 total assets",
+        "labelEn": "Q3 FY2026 total assets",
+        "value": 157.517,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-06-30",
-        "periodZh": "截至 2026-06-30 的季度",
-        "periodEn": "Q2 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "tsla-sec-companyfacts"
         ]
       },
       {
-        "label": "Q2 FY2026 YTD operating cash flow",
-        "labelZh": "2026 财年第 2 财季 年初至今经营现金流",
-        "labelEn": "Q2 FY2026 YTD operating cash flow",
-        "value": 8.634,
+        "label": "Q3 FY2026 YTD operating cash flow",
+        "labelZh": "Q3 FY2026 YTD operating cash flow",
+        "labelEn": "Q3 FY2026 YTD operating cash flow",
+        "value": 14.897,
         "unit": "USD billions",
-        "period": "YTD through 2026-06-30",
-        "periodZh": "截至 2026-06-30 的年初至今",
-        "periodEn": "YTD through 2026-06-30",
+        "period": "YTD through 2026-09-30",
+        "periodZh": "YTD through 2026-09-30",
+        "periodEn": "YTD through 2026-09-30",
         "sourceIds": [
           "tsla-sec-companyfacts"
         ]
@@ -522,15 +522,6 @@
           "tsla-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2024-03-31",
-            "periodZh": "截至 2024-03-31 的季度",
-            "periodEn": "Quarter ended 2024-03-31",
-            "value": 21.301,
-            "sourceIds": [
-              "tsla-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的季度",
@@ -593,6 +584,15 @@
             "sourceIds": [
               "tsla-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的季度",
+            "periodEn": "Quarter ended 2026-09-30",
+            "value": 28.046,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -601,21 +601,12 @@
         "label": "Quarterly net income / loss",
         "labelZh": "财季净利润 / 净亏损",
         "labelEn": "Quarterly net income / loss",
-        "unit": "USD billions",
+        "unit": "USD millions",
         "cadence": "quarterly",
         "sourceIds": [
           "tsla-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2024-03-31",
-            "periodZh": "截至 2024-03-31 的季度",
-            "periodEn": "Quarter ended 2024-03-31",
-            "value": 1.39,
-            "sourceIds": [
-              "tsla-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的季度",
@@ -678,6 +669,15 @@
             "sourceIds": [
               "tsla-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的季度",
+            "periodEn": "Quarter ended 2026-09-30",
+            "value": 787.0,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -695,15 +695,6 @@
         "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
         "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
         "points": [
-          {
-            "period": "2024-03-31",
-            "periodZh": "截至 2024-03-31 的季度",
-            "periodEn": "Quarter ended 2024-03-31",
-            "value": 242.0,
-            "sourceIds": [
-              "tsla-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的年初至今",
@@ -763,6 +754,15 @@
             "periodZh": "截至 2026-06-30 的年初至今",
             "periodEn": "YTD through 2026-06-30",
             "value": 8.634,
+            "sourceIds": [
+              "tsla-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的年初至今",
+            "periodEn": "YTD through 2026-09-30",
+            "value": 14.897,
             "sourceIds": [
               "tsla-sec-companyfacts"
             ]
@@ -897,7 +897,9 @@
         "sourceIds": [
           "tsla-q1-2026",
           "tsla-10k-2025"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": ""
       },
       {
         "name": "能源发电与储能",
@@ -909,7 +911,9 @@
         "sourceIds": [
           "tsla-q1-2026",
           "tsla-10k-2025"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": ""
       },
       {
         "name": "服务及其他/软件",
@@ -921,24 +925,44 @@
         "sourceIds": [
           "tsla-q1-2026",
           "tsla-10k-2025"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": ""
       }
     ]
   },
   "news": [
     {
+      "date": "2026-10-22",
+      "title": "Latest SEC filing: 10-Q",
+      "titleZh": "Latest SEC filing: 10-Q",
+      "titleEn": "Latest SEC filing: 10-Q",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 10-Q filed on 2026-10-22; report date 2026-09-30.",
+      "summaryZh": "SEC submissions show a 10-Q filed on 2026-10-22; report date 2026-09-30.",
+      "summaryEn": "SEC submissions show a 10-Q filed on 2026-10-22; report date 2026-09-30.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "tsla-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-07-23",
       "title": "Latest SEC filing: 10-Q",
-      "titleZh": "最新 SEC 文件：10-Q",
+      "titleZh": "Latest SEC filing: 10-Q",
       "titleEn": "Latest SEC filing: 10-Q",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 10-Q filed on 2026-07-23; report date 2026-06-30.",
-      "summaryZh": "SEC submissions 显示公司于 2026-07-23 提交 10-Q；报告期为 2026-06-30。",
+      "summaryZh": "SEC submissions show a 10-Q filed on 2026-07-23; report date 2026-06-30.",
       "summaryEn": "SEC submissions show a 10-Q filed on 2026-07-23; report date 2026-06-30.",
       "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
-      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "sourceIds": [
         "tsla-sec-submissions"
@@ -947,17 +971,17 @@
     {
       "date": "2026-07-22",
       "title": "Tesla misses on earnings, as free cash flow turns negative and margins slide - CNBC",
-      "titleZh": "外部事件线索：Tesla misses on earnings, as free cash flow turns negative and margins slide - CNBC",
+      "titleZh": "Tesla misses on earnings, as free cash flow turns negative and margins slide - CNBC",
       "titleEn": "Tesla misses on earnings, as free cash flow turns negative and margins slide - CNBC",
       "category": "Earnings / guidance",
-      "categoryZh": "业绩/指引",
+      "categoryZh": "Earnings / guidance",
       "categoryEn": "Earnings / guidance",
       "summary": "Tesla misses on earnings, as free cash flow turns negative and margins slide &nbsp;&nbsp; CNBC",
-      "summaryZh": "自动发现的外部事件线索：Tesla misses on earnings, as free cash flow turns negative and margins slide - CNBC。匹配词：earnings、margin。需要用原始报道、公司公告或监管文件复核。",
+      "summaryZh": "Tesla misses on earnings, as free cash flow turns negative and margins slide &nbsp;&nbsp; CNBC",
       "summaryEn": "Tesla misses on earnings, as free cash flow turns negative and margins slide &nbsp;&nbsp; CNBC",
       "impact": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "impactEn": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "sourceIds": [
         "event-tsla-b58b8f32be"
       ]
@@ -965,23 +989,51 @@
     {
       "date": "2026-04-23",
       "title": "Tesla filed Q1 2026 Form 10-Q",
-      "titleZh": "Tesla 提交 2026 年第一季度 10-Q",
+      "titleZh": "Tesla filed Q1 2026 Form 10-Q",
       "titleEn": "Tesla filed Q1 2026 Form 10-Q",
       "category": "Filing",
-      "categoryZh": "公告",
+      "categoryZh": "Filing",
       "categoryEn": "Filing",
       "summary": "Q1 2026 收入 223.87 亿美元，净利润 4.77 亿美元，经营现金流 39.37 亿美元。",
       "summaryZh": "Q1 2026 收入 223.87 亿美元，净利润 4.77 亿美元，经营现金流 39.37 亿美元。",
-      "summaryEn": "Q1 2026 revenue was $22.387B, net income was $0.477B, and operating cash flow was $3.937B.",
+      "summaryEn": "Q1 2026 收入 223.87 亿美元，净利润 4.77 亿美元，经营现金流 39.37 亿美元。",
       "impact": "交付、价格、毛利率和 AI/储能资本开支仍是后续跟踪重点。",
       "impactZh": "交付、价格、毛利率和 AI/储能资本开支仍是后续跟踪重点。",
-      "impactEn": "Deliveries, pricing, margins, and AI/storage capex remain key follow-up items.",
+      "impactEn": "交付、价格、毛利率和 AI/储能资本开支仍是后续跟踪重点。",
       "sourceIds": [
         "tsla-q1-2026"
       ]
     }
   ],
   "filings": [
+    {
+      "form": "10-Q",
+      "filedAt": "2026-10-22",
+      "reportDate": "2026-09-30",
+      "title": "10-Q filed 2026-10-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-10-21",
+      "reportDate": "2026-10-21",
+      "title": "8-K filed 2026-10-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066738/tsla-20261021.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-10-02",
+      "reportDate": "2026-10-02",
+      "title": "8-K filed 2026-10-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026064366/tsla-20261002.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-09-29",
+      "reportDate": "2026-09-29",
+      "title": "8-K filed 2026-09-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026063820/tsla-20260929.htm"
+    },
     {
       "form": "10-Q",
       "filedAt": "2026-07-23",
@@ -1037,41 +1089,13 @@
       "reportDate": "2026-01-28",
       "title": "8-K filed 2026-01-28",
       "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003837/tsla-20260128.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-01-02",
-      "reportDate": "2026-01-02",
-      "title": "8-K filed 2026-01-02",
-      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026000016/tsla-20260102.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-11-07",
-      "reportDate": "2025-11-06",
-      "title": "8-K filed 2025-11-07",
-      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465925108507/tm2530590d1_8k.htm"
-    },
-    {
-      "form": "10-Q",
-      "filedAt": "2025-10-23",
-      "reportDate": "2025-09-30",
-      "title": "10-Q filed 2025-10-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045968/tsla-20250930.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-10-22",
-      "reportDate": "2025-10-22",
-      "title": "8-K filed 2025-10-22",
-      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045861/tsla-20251022.htm"
     }
   ],
   "sources": [
     {
       "id": "event-tsla-b58b8f32be",
       "title": "Tesla misses on earnings, as free cash flow turns negative and margins slide - CNBC",
-      "titleZh": "外部事件线索：Tesla misses on earnings, as free cash flow turns negative and margins slide - CNBC",
+      "titleZh": "Tesla misses on earnings, as free cash flow turns negative and margins slide - CNBC",
       "titleEn": "Tesla misses on earnings, as free cash flow turns negative and margins slide - CNBC",
       "publisher": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01YUI4bnRzTWNFcFNkV0t4aXZpV1NiSkpkb2RDa0FPaE10cHd2anViVTY1azdqQVNPN2N1eWJoalhZSjd6MmxCSTVmNHpUZTRjZ2ozSG5DR0o4Wkc0VzdhcDhFeEtCbTc1bUU3UnE1em9CNURubDFpQkJfONIBgAFBVV95cUxNWG5oWG9wRWpjZERicThsN1dIQUZTSlo2bE5qQlZMcXpLY2VZNXRRWmhDdnFObm5RdmF3c2hRN1lmUmlSWFF6WnFHWW9sc1VoM3lfcUJwWjNIaU55RU9ycy1iTm9zWmtIUTZEY0dpT1pkLTVEMnhrUWpGQ1I5NkZHXw?oc=5",
@@ -1127,11 +1151,11 @@
     {
       "id": "tsla-sec-companyfacts",
       "title": "Tesla / 特斯拉 SEC Companyfacts XBRL data",
-      "titleZh": "Tesla / 特斯拉 SEC Companyfacts XBRL 数据",
+      "titleZh": "Tesla / 特斯拉 SEC Companyfacts XBRL data",
       "titleEn": "Tesla / 特斯拉 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1140,11 +1164,11 @@
     {
       "id": "tsla-sec-submissions",
       "title": "Tesla / 特斯拉 SEC submissions data",
-      "titleZh": "Tesla / 特斯拉 SEC submissions 数据",
+      "titleZh": "Tesla / 特斯拉 SEC submissions data",
       "titleEn": "Tesla / 特斯拉 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0001318605.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",

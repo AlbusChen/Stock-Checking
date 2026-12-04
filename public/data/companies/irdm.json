@@ -17,7 +17,7 @@
     "移动卫星服务"
   ],
   "homepage": "https://www.iridium.com/",
-  "lastUpdated": "2026-07-29T10:08:29.532987Z",
+  "lastUpdated": "2026-12-04T10:19:31.400877Z",
   "summary": "Iridium 运营 L-band 低轨卫星通信网络，面向商业、政府、物联网和移动连接市场。相较 SpaceX/Starlink，它是成熟卫星通信运营商的上市样本。",
   "summaryZh": "Iridium 运营 L-band 低轨卫星通信网络，面向商业、政府、物联网和移动连接市场。相较 SpaceX/Starlink，它是成熟卫星通信运营商的上市样本。",
   "summaryEn": "Iridium operates an L-band LEO satellite communications network serving commercial, government, IoT, and mobile-connectivity markets. Relative to SpaceX/Starlink, it is a mature public satellite-operator benchmark.",
@@ -40,24 +40,32 @@
       {
         "name": "商业服务",
         "nameZh": "商业服务",
-        "nameEn": "Commercial services",
+        "nameEn": "商业服务",
         "description": "面向企业、海事、航空、物联网和个人连接需求。",
         "descriptionZh": "面向企业、海事、航空、物联网和个人连接需求。",
         "descriptionEn": "Serves enterprise, maritime, aviation, IoT, and personal connectivity demand.",
         "sourceIds": [
           "irdm-10k-2025"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": "",
+        "noteZh": "",
+        "noteEn": ""
       },
       {
         "name": "政府服务",
         "nameZh": "政府服务",
-        "nameEn": "Government services",
+        "nameEn": "政府服务",
         "description": "向政府客户提供安全移动卫星通信与相关服务。",
         "descriptionZh": "向政府客户提供安全移动卫星通信与相关服务。",
         "descriptionEn": "Provides secure mobile satellite communications and related services to government customers.",
         "sourceIds": [
           "irdm-10k-2025"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": "",
+        "noteZh": "",
+        "noteEn": ""
       }
     ],
     "description": "公司提供移动语音/数据、宽带、物联网、政府通信和相关工程服务。",
@@ -110,7 +118,7 @@
       {
         "id": "tier-0",
         "title": "Target company",
-        "titleZh": "目标公司",
+        "titleZh": "Target company",
         "titleEn": "Target company",
         "entities": [
           {
@@ -119,7 +127,7 @@
             "nameEn": "Iridium Communications Inc.",
             "relationship": "目标公司；公司提供移动语音/数据、宽带、物联网、政府通信和相关工程服务。",
             "relationshipZh": "目标公司；公司提供移动语音/数据、宽带、物联网、政府通信和相关工程服务。",
-            "relationshipEn": "Target company; The company provides mobile voice/data, broadband, IoT, government communications, and related engineering services.",
+            "relationshipEn": "Iridium Communications / 铱星通信 is tracked in the Target company layer for 商业服务, 政府服务. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "商业服务",
               "政府服务"
@@ -129,8 +137,8 @@
               "政府服务"
             ],
             "productsServicesEn": [
-              "Commercial services",
-              "Government services"
+              "商业服务",
+              "政府服务"
             ],
             "sourceIds": [
               "irdm-10k-2025"
@@ -175,13 +183,13 @@
           "电池材料"
         ],
         "materialsEn": [
-          "RF semiconductor materials",
-          "Antenna metals and ceramics",
-          "Battery materials"
+          "射频半导体材料",
+          "天线金属与陶瓷",
+          "电池材料"
         ],
         "notes": "目标公司本身。",
         "notesZh": "目标公司本身。",
-        "notesEn": "Target company itself.",
+        "notesEn": "目标公司本身。",
         "confidence": "high",
         "sourceIds": [
           "irdm-10k-2025"
@@ -190,7 +198,7 @@
       {
         "id": "tier-1",
         "title": "Critical upstream inputs",
-        "titleZh": "关键上游投入",
+        "titleZh": "Critical upstream inputs",
         "titleEn": "Critical upstream inputs",
         "entities": [
           {
@@ -199,7 +207,7 @@
             "nameEn": "Satellite, launch, and ground-network supply chain",
             "relationship": "支撑卫星平台、入轨服务、地面站/网关、网络运营和服务可用性；具体企业需合同披露后逐项确认。",
             "relationshipZh": "支撑卫星平台、入轨服务、地面站/网关、网络运营和服务可用性；具体企业需合同披露后逐项确认。",
-            "relationshipEn": "Supports satellite platforms, access to orbit, ground stations/gateways, network operations, and service availability; specific companies should be confirmed contract by contract when disclosed.",
+            "relationshipEn": "卫星、发射与地面网络供应链 is tracked in the Critical upstream inputs layer for 卫星平台, 发射服务, 地面站与网关. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "卫星平台",
               "发射服务",
@@ -211,9 +219,9 @@
               "地面站与网关"
             ],
             "productsServicesEn": [
-              "satellite platforms",
-              "launch services",
-              "ground stations and gateways"
+              "卫星平台",
+              "发射服务",
+              "地面站与网关"
             ],
             "sourceIds": [
               "irdm-10k-2025"
@@ -240,7 +248,7 @@
             "nameEn": "Terminal, antenna, RF, and communications-module supply chain",
             "relationship": "终端设备、天线、调制解调器、射频部件和通信芯片模组是连接服务落地的关键投入。",
             "relationshipZh": "终端设备、天线、调制解调器、射频部件和通信芯片模组是连接服务落地的关键投入。",
-            "relationshipEn": "Terminals, antennas, modems, RF components, and communications chip modules are key inputs for connectivity services.",
+            "relationshipEn": "终端、天线、射频与通信模组供应链 is tracked in the Critical upstream inputs layer for 用户终端, 天线/RF 部件, 通信模组. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "用户终端",
               "天线/RF 部件",
@@ -252,9 +260,9 @@
               "通信模组"
             ],
             "productsServicesEn": [
-              "user terminals",
-              "antenna/RF components",
-              "communications modules"
+              "用户终端",
+              "天线/RF 部件",
+              "通信模组"
             ],
             "sourceIds": [
               "irdm-10k-2025"
@@ -296,13 +304,13 @@
           "电池材料"
         ],
         "materialsEn": [
-          "RF semiconductor materials",
-          "Antenna metals and ceramics",
-          "Battery materials"
+          "射频半导体材料",
+          "天线金属与陶瓷",
+          "电池材料"
         ],
         "notes": "供应商以类别呈现；具名上市公司需在合同或年报明确披露后再升级。",
         "notesZh": "供应商以类别呈现；具名上市公司需在合同或年报明确披露后再升级。",
-        "notesEn": "Suppliers are shown by category; named listed companies should be upgraded only after contract or annual-report disclosure.",
+        "notesEn": "供应商以类别呈现；具名上市公司需在合同或年报明确披露后再升级。",
         "confidence": "medium",
         "sourceIds": [
           "irdm-10k-2025"
@@ -313,10 +321,10 @@
       {
         "name": "射频半导体材料",
         "nameZh": "射频半导体材料",
-        "nameEn": "RF semiconductor materials",
+        "nameEn": "射频半导体材料",
         "usedIn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "usedInZh": "用于卫星平台、天线、射频链路、终端或电源系统。",
-        "usedInEn": "Used in satellite platforms, antennas, RF links, terminals, or power systems.",
+        "usedInEn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯材料/特种化学品加工"
@@ -326,21 +334,21 @@
           "高纯材料/特种化学品加工"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity materials and specialty-chemical processing"
+          "矿产开采与冶炼",
+          "高纯材料/特种化学品加工"
         ],
         "risk": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "riskZh": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
-        "riskEn": "Availability can be affected by price, qualification cycles, geopolitical supply, and space-grade reliability requirements.",
+        "riskEn": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "天线金属与陶瓷",
         "nameZh": "天线金属与陶瓷",
-        "nameEn": "Antenna metals and ceramics",
+        "nameEn": "天线金属与陶瓷",
         "usedIn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "usedInZh": "用于卫星平台、天线、射频链路、终端或电源系统。",
-        "usedInEn": "Used in satellite platforms, antennas, RF links, terminals, or power systems.",
+        "usedInEn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯材料/特种化学品加工"
@@ -350,21 +358,21 @@
           "高纯材料/特种化学品加工"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity materials and specialty-chemical processing"
+          "矿产开采与冶炼",
+          "高纯材料/特种化学品加工"
         ],
         "risk": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "riskZh": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
-        "riskEn": "Availability can be affected by price, qualification cycles, geopolitical supply, and space-grade reliability requirements.",
+        "riskEn": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "电池材料",
         "nameZh": "电池材料",
-        "nameEn": "Battery materials",
+        "nameEn": "电池材料",
         "usedIn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "usedInZh": "用于卫星平台、天线、射频链路、终端或电源系统。",
-        "usedInEn": "Used in satellite platforms, antennas, RF links, terminals, or power systems.",
+        "usedInEn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯材料/特种化学品加工"
@@ -374,21 +382,21 @@
           "高纯材料/特种化学品加工"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity materials and specialty-chemical processing"
+          "矿产开采与冶炼",
+          "高纯材料/特种化学品加工"
         ],
         "risk": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "riskZh": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
-        "riskEn": "Availability can be affected by price, qualification cycles, geopolitical supply, and space-grade reliability requirements.",
+        "riskEn": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "航天器结构材料",
         "nameZh": "航天器结构材料",
-        "nameEn": "Spacecraft structural materials",
+        "nameEn": "航天器结构材料",
         "usedIn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "usedInZh": "用于卫星平台、天线、射频链路、终端或电源系统。",
-        "usedInEn": "Used in satellite platforms, antennas, RF links, terminals, or power systems.",
+        "usedInEn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯材料/特种化学品加工"
@@ -398,12 +406,12 @@
           "高纯材料/特种化学品加工"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity materials and specialty-chemical processing"
+          "矿产开采与冶炼",
+          "高纯材料/特种化学品加工"
         ],
         "risk": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "riskZh": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
-        "riskEn": "Availability can be affected by price, qualification cycles, geopolitical supply, and space-grade reliability requirements.",
+        "riskEn": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "confidence": "medium"
       }
     ],
@@ -612,58 +620,58 @@
     ]
   },
   "financials": {
-    "latestPeriod": "Q2 FY2026 / FY2025 baseline",
-    "latestPeriodZh": "Q2 FY2026 / FY2025 baseline；使用 SEC companyfacts 可核验候选",
-    "latestPeriodEn": "Q2 FY2026 / FY2025 baseline; SEC companyfacts-backed candidates",
+    "latestPeriod": "Q3 FY2026 / FY2025 baseline",
+    "latestPeriodZh": "Q3 FY2026 / FY2025 baseline",
+    "latestPeriodEn": "Q3 FY2026 / FY2025 baseline",
     "highlights": [
       {
-        "label": "Q2 FY2026 revenue",
-        "labelZh": "2026 财年第 2 财季 收入",
-        "labelEn": "Q2 FY2026 revenue",
-        "value": 225.237,
+        "label": "Q3 FY2026 revenue",
+        "labelZh": "Q3 FY2026 revenue",
+        "labelEn": "Q3 FY2026 revenue",
+        "value": 245.733,
         "unit": "USD millions",
-        "period": "Quarter ended 2026-06-30",
-        "periodZh": "截至 2026-06-30 的季度",
-        "periodEn": "Q2 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "irdm-sec-companyfacts"
         ]
       },
       {
-        "label": "Q2 FY2026 net income / loss",
-        "labelZh": "2026 财年第 2 财季 净利润 / 净亏损",
-        "labelEn": "Q2 FY2026 net income / loss",
-        "value": 9.679,
+        "label": "Q3 FY2026 net income / loss",
+        "labelZh": "Q3 FY2026 net income / loss",
+        "labelEn": "Q3 FY2026 net income / loss",
+        "value": 106.896,
         "unit": "USD millions",
-        "period": "Quarter ended 2026-06-30",
-        "periodZh": "截至 2026-06-30 的季度",
-        "periodEn": "Q2 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "irdm-sec-companyfacts"
         ]
       },
       {
-        "label": "Q2 FY2026 total assets",
-        "labelZh": "2026 财年第 2 财季 总资产",
-        "labelEn": "Q2 FY2026 total assets",
-        "value": 2.5651,
+        "label": "Q3 FY2026 total assets",
+        "labelZh": "Q3 FY2026 total assets",
+        "labelEn": "Q3 FY2026 total assets",
+        "value": 3.082,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-06-30",
-        "periodZh": "截至 2026-06-30 的季度",
-        "periodEn": "Q2 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "irdm-sec-companyfacts"
         ]
       },
       {
-        "label": "Q2 FY2026 YTD operating cash flow",
-        "labelZh": "2026 财年第 2 财季 年初至今经营现金流",
-        "labelEn": "Q2 FY2026 YTD operating cash flow",
-        "value": 185.762,
+        "label": "Q3 FY2026 YTD operating cash flow",
+        "labelZh": "Q3 FY2026 YTD operating cash flow",
+        "labelEn": "Q3 FY2026 YTD operating cash flow",
+        "value": 281.706,
         "unit": "USD millions",
-        "period": "YTD through 2026-06-30",
-        "periodZh": "截至 2026-06-30 的年初至今",
-        "periodEn": "YTD through 2026-06-30",
+        "period": "YTD through 2026-09-30",
+        "periodZh": "YTD through 2026-09-30",
+        "periodEn": "YTD through 2026-09-30",
         "sourceIds": [
           "irdm-sec-companyfacts"
         ]
@@ -673,24 +681,28 @@
       {
         "name": "商业服务",
         "nameZh": "商业服务",
-        "nameEn": "Commercial services",
+        "nameEn": "商业服务",
         "note": "连接服务覆盖海事、航空、物联网和企业用户；分部收入需进一步逐表复核后再入历史图。",
         "noteZh": "连接服务覆盖海事、航空、物联网和企业用户；分部收入需进一步逐表复核后再入历史图。",
-        "noteEn": "Connectivity services cover maritime, aviation, IoT, and enterprise users; segment revenue should be table-checked before adding historical mix charts.",
+        "noteEn": "连接服务覆盖海事、航空、物联网和企业用户；分部收入需进一步逐表复核后再入历史图。",
         "sourceIds": [
           "irdm-10k-2025"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": ""
       },
       {
         "name": "政府服务",
         "nameZh": "政府服务",
-        "nameEn": "Government services",
+        "nameEn": "政府服务",
         "note": "政府通信是成熟卫星运营商的重要下游需求。",
         "noteZh": "政府通信是成熟卫星运营商的重要下游需求。",
-        "noteEn": "Government communications are an important downstream demand source for a mature satellite operator.",
+        "noteEn": "政府通信是成熟卫星运营商的重要下游需求。",
         "sourceIds": [
           "irdm-10k-2025"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": ""
       }
     ],
     "trends": [
@@ -705,15 +717,6 @@
           "irdm-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2024-03-31",
-            "periodZh": "截至 2024-03-31 的季度",
-            "periodEn": "Quarter ended 2024-03-31",
-            "value": 203.853,
-            "sourceIds": [
-              "irdm-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的季度",
@@ -776,6 +779,15 @@
             "sourceIds": [
               "irdm-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的季度",
+            "periodEn": "Quarter ended 2026-09-30",
+            "value": 245.733,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -790,15 +802,6 @@
           "irdm-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2024-03-31",
-            "periodZh": "截至 2024-03-31 的季度",
-            "periodEn": "Quarter ended 2024-03-31",
-            "value": 19.653,
-            "sourceIds": [
-              "irdm-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的季度",
@@ -861,6 +864,15 @@
             "sourceIds": [
               "irdm-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的季度",
+            "periodEn": "Quarter ended 2026-09-30",
+            "value": 106.896,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -878,15 +890,6 @@
         "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
         "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
         "points": [
-          {
-            "period": "2024-03-31",
-            "periodZh": "截至 2024-03-31 的季度",
-            "periodEn": "Quarter ended 2024-03-31",
-            "value": 71.426,
-            "sourceIds": [
-              "irdm-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的年初至今",
@@ -946,6 +949,15 @@
             "periodZh": "截至 2026-06-30 的年初至今",
             "periodEn": "YTD through 2026-06-30",
             "value": 185.762,
+            "sourceIds": [
+              "irdm-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的年初至今",
+            "periodEn": "YTD through 2026-09-30",
+            "value": 281.706,
             "sourceIds": [
               "irdm-sec-companyfacts"
             ]
@@ -1073,18 +1085,36 @@
   },
   "news": [
     {
+      "date": "2026-12-03",
+      "title": "Latest SEC filing: 8-K",
+      "titleZh": "Latest SEC filing: 8-K",
+      "titleEn": "Latest SEC filing: 8-K",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 8-K filed on 2026-12-03; report date 2026-12-03.",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-12-03; report date 2026-12-03.",
+      "summaryEn": "SEC submissions show a 8-K filed on 2026-12-03; report date 2026-12-03.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "irdm-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-07-22",
       "title": "Latest SEC filing: 8-K",
-      "titleZh": "最新 SEC 文件：8-K",
+      "titleZh": "Latest SEC filing: 8-K",
       "titleEn": "Latest SEC filing: 8-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 8-K filed on 2026-07-22; report date 2026-07-22.",
-      "summaryZh": "SEC submissions 显示公司于 2026-07-22 提交 8-K；报告期为 2026-07-22。",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-07-22; report date 2026-07-22.",
       "summaryEn": "SEC submissions show a 8-K filed on 2026-07-22; report date 2026-07-22.",
       "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
-      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "sourceIds": [
         "irdm-sec-submissions"
@@ -1093,17 +1123,17 @@
     {
       "title": "Iridium 披露 2026 年一季度 10-Q",
       "titleZh": "Iridium 披露 2026 年一季度 10-Q",
-      "titleEn": "Iridium filed Q1 2026 Form 10-Q",
+      "titleEn": "Iridium 披露 2026 年一季度 10-Q",
       "date": "2026-04-23",
       "category": "财务披露",
       "categoryZh": "财务披露",
-      "categoryEn": "Financial filing",
+      "categoryEn": "财务披露",
       "summary": "Q1 2026 收入为 2.19057 亿美元，净利润为 2,159.4 万美元。",
       "summaryZh": "Q1 2026 收入为 2.19057 亿美元，净利润为 2,159.4 万美元。",
-      "summaryEn": "Q1 2026 revenue was $219.057 million and net income was $21.594 million.",
+      "summaryEn": "Q1 2026 收入为 2.19057 亿美元，净利润为 2,159.4 万美元。",
       "impact": "为 Starlink 可比分析提供成熟卫星通信运营商参照。",
       "impactZh": "为 Starlink 可比分析提供成熟卫星通信运营商参照。",
-      "impactEn": "Provides a mature satellite-communications operator benchmark for Starlink comparison.",
+      "impactEn": "为 Starlink 可比分析提供成熟卫星通信运营商参照。",
       "sourceIds": [
         "irdm-10q-2026q1",
         "irdm-companyfacts"
@@ -1112,17 +1142,17 @@
     {
       "title": "FY2025 收入与现金流增长",
       "titleZh": "FY2025 收入与现金流增长",
-      "titleEn": "FY2025 revenue and cash flow increased",
+      "titleEn": "FY2025 收入与现金流增长",
       "date": "2026-02-12",
       "category": "年度业绩",
       "categoryZh": "年度业绩",
-      "categoryEn": "Annual results",
+      "categoryEn": "年度业绩",
       "summary": "FY2025 收入为 8.71659 亿美元，经营现金流为 4.00073 亿美元。",
       "summaryZh": "FY2025 收入为 8.71659 亿美元，经营现金流为 4.00073 亿美元。",
-      "summaryEn": "FY2025 revenue was $871.659 million and operating cash flow was $400.073 million.",
+      "summaryEn": "FY2025 收入为 8.71659 亿美元，经营现金流为 4.00073 亿美元。",
       "impact": "显示成熟卫星服务业务的现金生成能力。",
       "impactZh": "显示成熟卫星服务业务的现金生成能力。",
-      "impactEn": "Shows cash-generation capability in a mature satellite-services business.",
+      "impactEn": "显示成熟卫星服务业务的现金生成能力。",
       "sourceIds": [
         "irdm-10k-2025",
         "irdm-companyfacts"
@@ -1130,6 +1160,55 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filedAt": "2026-12-03",
+      "reportDate": "2026-12-03",
+      "title": "8-K filed 2026-12-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000055/irdm-20261203.htm"
+    },
+    {
+      "form": "10-Q",
+      "filedAt": "2026-10-20",
+      "reportDate": "2026-09-30",
+      "title": "10-Q filed 2026-10-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000052/irdm-20260930.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-10-20",
+      "reportDate": "2026-10-20",
+      "title": "8-K filed 2026-10-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000053/irdm-20261020.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-09-24",
+      "reportDate": "2026-09-24",
+      "title": "8-K filed 2026-09-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326014464/dp253851_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-09-18",
+      "reportDate": "2026-09-18",
+      "title": "8-K filed 2026-09-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326014197/dp253526_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-09-15",
+      "reportDate": "2026-09-15",
+      "title": "8-K filed 2026-09-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326013945/dp253331_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-08-10",
+      "reportDate": "2026-08-10",
+      "title": "8-K filed 2026-08-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000048/irdm-20260810.htm"
+    },
     {
       "form": "8-K",
       "filedAt": "2026-07-22",
@@ -1164,55 +1243,6 @@
       "reportDate": "2026-05-20",
       "title": "8-K filed 2026-05-20",
       "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000036/irdm-20260520.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-05-14",
-      "reportDate": "2026-05-13",
-      "title": "8-K filed 2026-05-14",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000032/irdm-20260513.htm"
-    },
-    {
-      "form": "10-Q",
-      "filedAt": "2026-04-23",
-      "reportDate": "2026-03-31",
-      "title": "10-Q filed 2026-04-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000026/irdm-20260331.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-04-23",
-      "reportDate": "2026-04-23",
-      "title": "8-K filed 2026-04-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000027/irdm-20260423.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-03-05",
-      "reportDate": "2026-03-05",
-      "title": "8-K filed 2026-03-05",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000016/irdm-20260305.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-02-27",
-      "reportDate": "2026-02-26",
-      "title": "8-K filed 2026-02-27",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000014/irdm-20260226.htm"
-    },
-    {
-      "form": "10-K",
-      "filedAt": "2026-02-12",
-      "reportDate": "2025-12-31",
-      "title": "10-K filed 2026-02-12",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000009/irdm-20251231.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-02-12",
-      "reportDate": "2026-02-12",
-      "title": "8-K filed 2026-02-12",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000141881926000008/irdm-20260212.htm"
     }
   ],
   "sources": [
@@ -1261,11 +1291,11 @@
     {
       "id": "irdm-sec-companyfacts",
       "title": "Iridium Communications / 铱星通信 SEC Companyfacts XBRL data",
-      "titleZh": "Iridium Communications / 铱星通信 SEC Companyfacts XBRL 数据",
+      "titleZh": "Iridium Communications / 铱星通信 SEC Companyfacts XBRL data",
       "titleEn": "Iridium Communications / 铱星通信 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001418819.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1274,11 +1304,11 @@
     {
       "id": "irdm-sec-submissions",
       "title": "Iridium Communications / 铱星通信 SEC submissions data",
-      "titleZh": "Iridium Communications / 铱星通信 SEC submissions 数据",
+      "titleZh": "Iridium Communications / 铱星通信 SEC submissions data",
       "titleEn": "Iridium Communications / 铱星通信 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0001418819.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",

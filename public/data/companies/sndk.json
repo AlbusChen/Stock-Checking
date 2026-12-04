@@ -18,7 +18,7 @@
     "消费存储"
   ],
   "homepage": "https://www.sandisk.com/",
-  "lastUpdated": "2026-07-29T10:08:42.510151Z",
+  "lastUpdated": "2026-12-04T10:19:46.726022Z",
   "summary": "Sandisk 是 NAND 闪存和 SSD 公司，AI 数据中心企业 SSD 需求、NAND 价格周期和长期客户协议是核心变量。",
   "summaryZh": "Sandisk 是 NAND 闪存和 SSD 公司，AI 数据中心企业 SSD 需求、NAND 价格周期和长期客户协议是核心变量。",
   "summaryEn": "Sandisk is a NAND flash and SSD company; AI data-center enterprise SSD demand, NAND pricing cycles, and long-term customer agreements are the key variables.",
@@ -198,7 +198,7 @@
             "nameEn": "Sandisk",
             "relationship": "目标公司本体；提供 NAND 闪存、SSD、移动和消费存储产品。",
             "relationshipZh": "目标公司本体；提供 NAND 闪存、SSD、移动和消费存储产品。",
-            "relationshipEn": "目标公司本体；提供 NAND 闪存、SSD、移动和消费存储产品。",
+            "relationshipEn": "Sandisk is tracked in the NAND 闪存与 SSD 产品平台 layer for NAND flash, enterprise SSDs, consumer storage. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "NAND flash",
               "enterprise SSDs",
@@ -282,7 +282,7 @@
             "nameEn": "NAND manufacturing and controller ecosystem",
             "relationship": "提供 NAND 晶圆、控制器、固件和制造/测试能力。",
             "relationshipZh": "提供 NAND 晶圆、控制器、固件和制造/测试能力。",
-            "relationshipEn": "提供 NAND 晶圆、控制器、固件和制造/测试能力。",
+            "relationshipEn": "NAND manufacturing and controller ecosystem is tracked in the NAND 制造、控制器和材料 layer for NAND wafers, controllers, test and packaging. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "NAND wafers",
               "controllers",
@@ -365,8 +365,8 @@
           "设备与制造产能"
         ],
         "upstreamEn": [
-          "Minerals, chemicals, and wafer materials",
-          "Equipment and manufacturing capacity"
+          "矿产/化工/晶圆材料",
+          "设备与制造产能"
         ],
         "risk": "材料供应、价格和良率会影响 NAND 成本。",
         "riskZh": "材料供应、价格和良率会影响 NAND 成本。",
@@ -389,8 +389,8 @@
           "设备与制造产能"
         ],
         "upstreamEn": [
-          "Minerals, chemicals, and wafer materials",
-          "Equipment and manufacturing capacity"
+          "矿产/化工/晶圆材料",
+          "设备与制造产能"
         ],
         "risk": "控制器供给和封装测试产能影响企业 SSD 交付。",
         "riskZh": "控制器供给和封装测试产能影响企业 SSD 交付。",
@@ -400,58 +400,58 @@
     ]
   },
   "financials": {
-    "latestPeriod": "Q3 FY2026 / FY2025 baseline",
-    "latestPeriodZh": "Q3 FY2026 / FY2025 baseline；使用 SEC companyfacts 可核验候选",
-    "latestPeriodEn": "Q3 FY2026 / FY2025 baseline; SEC companyfacts-backed candidates",
+    "latestPeriod": "Q1 FY2027 / FY2026 baseline",
+    "latestPeriodZh": "2027 财年第一财季 / 2026 财年基准",
+    "latestPeriodEn": "Q1 FY2027 / FY2026 baseline",
     "highlights": [
       {
-        "label": "Q3 FY2026 revenue",
-        "labelZh": "2026 财年第 3 财季 收入",
-        "labelEn": "Q3 FY2026 revenue",
-        "value": 5.95,
+        "label": "Q1 FY2027 revenue",
+        "labelZh": "2027 财年第一财季收入",
+        "labelEn": "Q1 FY2027 revenue",
+        "value": 11.031,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-04-03",
-        "periodZh": "截至 2026-04-03 的季度",
-        "periodEn": "Q3 FY2026",
+        "period": "Quarter ended 2026-10-02",
+        "periodZh": "Quarter ended 2026-10-02",
+        "periodEn": "Quarter ended 2026-10-02",
         "sourceIds": [
           "sndk-sec-companyfacts"
         ]
       },
       {
-        "label": "Q3 FY2026 net income / loss",
-        "labelZh": "2026 财年第 3 财季 净利润 / 净亏损",
-        "labelEn": "Q3 FY2026 net income / loss",
-        "value": 3.615,
+        "label": "Q1 FY2027 net income / loss",
+        "labelZh": "Q1 FY2027 net income / loss",
+        "labelEn": "Q1 FY2027 net income / loss",
+        "value": 8.101,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-04-03",
-        "periodZh": "截至 2026-04-03 的季度",
-        "periodEn": "Q3 FY2026",
+        "period": "Quarter ended 2026-10-02",
+        "periodZh": "Quarter ended 2026-10-02",
+        "periodEn": "Quarter ended 2026-10-02",
         "sourceIds": [
           "sndk-sec-companyfacts"
         ]
       },
       {
-        "label": "Q3 FY2026 total assets",
-        "labelZh": "2026 财年第 3 财季 总资产",
-        "labelEn": "Q3 FY2026 total assets",
-        "value": 17.075,
+        "label": "Q1 FY2027 total assets",
+        "labelZh": "Q1 FY2027 total assets",
+        "labelEn": "Q1 FY2027 total assets",
+        "value": 25.793,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-04-03",
-        "periodZh": "截至 2026-04-03 的季度",
-        "periodEn": "Q3 FY2026",
+        "period": "Quarter ended 2026-10-02",
+        "periodZh": "Quarter ended 2026-10-02",
+        "periodEn": "Quarter ended 2026-10-02",
         "sourceIds": [
           "sndk-sec-companyfacts"
         ]
       },
       {
-        "label": "Q3 FY2026 YTD operating cash flow",
-        "labelZh": "2026 财年第 3 财季 年初至今经营现金流",
-        "labelEn": "Q3 FY2026 YTD operating cash flow",
-        "value": 4.545,
+        "label": "Q1 FY2027 operating cash flow",
+        "labelZh": "Q1 FY2027 operating cash flow",
+        "labelEn": "Q1 FY2027 operating cash flow",
+        "value": 6.363,
         "unit": "USD billions",
-        "period": "YTD through 2026-04-03",
-        "periodZh": "截至 2026-04-03 的年初至今",
-        "periodEn": "YTD through 2026-04-03",
+        "period": "Quarter ended 2026-10-02",
+        "periodZh": "Quarter ended 2026-10-02",
+        "periodEn": "Quarter ended 2026-10-02",
         "sourceIds": [
           "sndk-sec-companyfacts"
         ]
@@ -469,15 +469,6 @@
           "sndk-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2023-12-29",
-            "periodZh": "截至 2023-12-29 的季度",
-            "periodEn": "Quarter ended 2023-12-29",
-            "value": 1.665,
-            "sourceIds": [
-              "sndk-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-03-29",
             "periodZh": "截至 2024-03-29 的季度",
@@ -540,6 +531,15 @@
             "sourceIds": [
               "sndk-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-10-02",
+            "periodZh": "截至 2026-10-02 的季度",
+            "periodEn": "Quarter ended 2026-10-02",
+            "value": 11.031,
+            "sourceIds": [
+              "sndk-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -554,15 +554,6 @@
           "sndk-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2023-12-29",
-            "periodZh": "截至 2023-12-29 的季度",
-            "periodEn": "Quarter ended 2023-12-29",
-            "value": -301.0,
-            "sourceIds": [
-              "sndk-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-03-29",
             "periodZh": "截至 2024-03-29 的季度",
@@ -625,6 +616,15 @@
             "sourceIds": [
               "sndk-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-10-02",
+            "periodZh": "截至 2026-10-02 的季度",
+            "periodEn": "Quarter ended 2026-10-02",
+            "value": 8.101,
+            "sourceIds": [
+              "sndk-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -642,15 +642,6 @@
         "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
         "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
         "points": [
-          {
-            "period": "2023-12-29",
-            "periodZh": "截至 2023-12-29 的年初至今",
-            "periodEn": "YTD through 2023-12-29",
-            "value": -167.0,
-            "sourceIds": [
-              "sndk-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-03-29",
             "periodZh": "截至 2024-03-29 的年初至今",
@@ -713,6 +704,15 @@
             "sourceIds": [
               "sndk-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-10-02",
+            "periodZh": "截至 2026-10-02 的季度",
+            "periodEn": "Quarter ended 2026-10-02",
+            "value": 6.363,
+            "sourceIds": [
+              "sndk-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -750,6 +750,15 @@
             "periodZh": "截至 2025-06-27 的财年",
             "periodEn": "Fiscal year ended 2025-06-27",
             "value": 7.355,
+            "sourceIds": [
+              "sndk-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-07-03",
+            "periodZh": "截至 2026-07-03 的财年",
+            "periodEn": "Fiscal year ended 2026-07-03",
+            "value": 20.248,
             "sourceIds": [
               "sndk-sec-companyfacts"
             ]
@@ -793,6 +802,15 @@
             "sourceIds": [
               "sndk-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-07-03",
+            "periodZh": "截至 2026-07-03 的财年",
+            "periodEn": "Fiscal year ended 2026-07-03",
+            "value": 11.433,
+            "sourceIds": [
+              "sndk-sec-companyfacts"
+            ]
           }
         ]
       }
@@ -808,7 +826,9 @@
         "sourceIds": [
           "sndk-q3-2026",
           "sndk-10k-2025"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": ""
       },
       {
         "name": "客户端/消费闪存",
@@ -820,25 +840,45 @@
         "sourceIds": [
           "sndk-q3-2026",
           "sndk-10k-2025"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": ""
       }
     ]
   },
   "news": [
     {
+      "date": "2026-11-19",
+      "title": "Latest SEC filing: 8-K",
+      "titleZh": "Latest SEC filing: 8-K",
+      "titleEn": "Latest SEC filing: 8-K",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 8-K filed on 2026-11-19; report date 2026-11-19.",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-11-19; report date 2026-11-19.",
+      "summaryEn": "SEC submissions show a 8-K filed on 2026-11-19; report date 2026-11-19.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "sndk-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-07-01",
       "title": "Sandisk’s and Micron’s stocks sink as the rotation trade builds, but supply shortages should limit losses - MarketWatch",
-      "titleZh": "外部事件线索：Sandisk’s and Micron’s stocks sink as the rotation trade builds, but supply shortages should limit losses - MarketWatch",
+      "titleZh": "Sandisk’s and Micron’s stocks sink as the rotation trade builds, but supply shortages should limit losses - MarketWatch",
       "titleEn": "Sandisk’s and Micron’s stocks sink as the rotation trade builds, but supply shortages should limit losses - MarketWatch",
       "category": "Capacity / supply",
-      "categoryZh": "产能/供给",
+      "categoryZh": "Capacity / supply",
       "categoryEn": "Capacity / supply",
       "summary": "Sandisk’s and Micron’s stocks sink as the rotation trade builds, but supply shortages should limit losses &nbsp;&nbsp; MarketWatch",
-      "summaryZh": "自动发现的外部事件线索：Sandisk’s and Micron’s stocks sink as the rotation trade builds, but supply shortages should limit losses - MarketWatch。匹配词：supply、shortage。需要用原始报道、公司公告或监管文件复核。",
+      "summaryZh": "Sandisk’s and Micron’s stocks sink as the rotation trade builds, but supply shortages should limit losses &nbsp;&nbsp; MarketWatch",
       "summaryEn": "Sandisk’s and Micron’s stocks sink as the rotation trade builds, but supply shortages should limit losses &nbsp;&nbsp; MarketWatch",
       "impact": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
       "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
-      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
+      "impactEn": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
       "sourceIds": [
         "event-sndk-c5fa0a676e"
       ]
@@ -846,16 +886,16 @@
     {
       "date": "2026-05-15",
       "title": "Latest SEC filing: 8-K",
-      "titleZh": "最新 SEC 文件：8-K",
+      "titleZh": "Latest SEC filing: 8-K",
       "titleEn": "Latest SEC filing: 8-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 8-K filed on 2026-05-15; report date 2026-05-14.",
-      "summaryZh": "SEC submissions 显示公司于 2026-05-15 提交 8-K；报告期为 2026-05-14。",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-05-15; report date 2026-05-14.",
       "summaryEn": "SEC submissions show a 8-K filed on 2026-05-15; report date 2026-05-14.",
       "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
-      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "sourceIds": [
         "sndk-sec-submissions"
@@ -864,23 +904,79 @@
     {
       "date": "2026-05-01",
       "title": "Sandisk filed Q3 FY2026 Form 10-Q",
-      "titleZh": "Sandisk 提交 2026 财年第三财季 10-Q",
+      "titleZh": "Sandisk filed Q3 FY2026 Form 10-Q",
       "titleEn": "Sandisk filed Q3 FY2026 Form 10-Q",
       "category": "Filing",
-      "categoryZh": "公告",
+      "categoryZh": "Filing",
       "categoryEn": "Filing",
       "summary": "Q3 FY2026 收入 59.50 亿美元，净利润 36.15 亿美元，经营利润 41.11 亿美元。",
       "summaryZh": "Q3 FY2026 收入 59.50 亿美元，净利润 36.15 亿美元，经营利润 41.11 亿美元。",
-      "summaryEn": "Q3 FY2026 revenue was $5.950B, net income was $3.615B, and operating income was $4.111B.",
+      "summaryEn": "Q3 FY2026 收入 59.50 亿美元，净利润 36.15 亿美元，经营利润 41.11 亿美元。",
       "impact": "NAND/SSD 价格和企业 SSD 需求是后续核心跟踪变量。",
       "impactZh": "NAND/SSD 价格和企业 SSD 需求是后续核心跟踪变量。",
-      "impactEn": "NAND/SSD pricing and enterprise SSD demand are the key follow-up variables.",
+      "impactEn": "NAND/SSD 价格和企业 SSD 需求是后续核心跟踪变量。",
       "sourceIds": [
         "sndk-q3-2026"
       ]
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filedAt": "2026-11-19",
+      "reportDate": "2026-11-19",
+      "title": "8-K filed 2026-11-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026075127/sndk-20261119.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-11-18",
+      "reportDate": "2026-11-17",
+      "title": "8-K filed 2026-11-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026074848/sndk-20261117.htm"
+    },
+    {
+      "form": "10-Q",
+      "filedAt": "2026-10-30",
+      "reportDate": "2026-10-02",
+      "title": "10-Q filed 2026-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/sndk-20261002.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-10-29",
+      "reportDate": "2026-10-29",
+      "title": "8-K filed 2026-10-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068243/sndk-20261029.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-09-16",
+      "reportDate": "2026-09-10",
+      "title": "8-K filed 2026-09-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026062267/sndk-20260910.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-09-11",
+      "reportDate": "2026-09-09",
+      "title": "8-K filed 2026-09-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/2023554/000119312526389293/d138343d8k.htm"
+    },
+    {
+      "form": "10-K",
+      "filedAt": "2026-08-17",
+      "reportDate": "2026-07-03",
+      "title": "10-K filed 2026-08-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026057406/sndk-20260703.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-08-05",
+      "reportDate": "2026-08-05",
+      "title": "8-K filed 2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026053346/sndk-20260805.htm"
+    },
     {
       "form": "8-K",
       "filedAt": "2026-05-15",
@@ -908,69 +1004,13 @@
       "reportDate": "2026-03-25",
       "title": "8-K filed 2026-03-25",
       "url": "https://www.sec.gov/Archives/edgar/data/2023554/000119312526122705/d136592d8k.htm"
-    },
-    {
-      "form": "10-Q",
-      "filedAt": "2026-01-30",
-      "reportDate": "2026-01-02",
-      "title": "10-Q filed 2026-01-30",
-      "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026004407/sndk-20260102.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-01-29",
-      "reportDate": "2026-01-29",
-      "title": "8-K filed 2026-01-29",
-      "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026004121/sndk-20260129.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-01-02",
-      "reportDate": "2025-12-30",
-      "title": "8-K filed 2026-01-02",
-      "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026000127/sndk-20251230.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-11-20",
-      "reportDate": "2025-11-18",
-      "title": "8-K filed 2025-11-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/2023554/000119312525289885/d97202d8k.htm"
-    },
-    {
-      "form": "10-Q",
-      "filedAt": "2025-11-07",
-      "reportDate": "2025-10-03",
-      "title": "10-Q filed 2025-11-07",
-      "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828025050698/sndk-20251003.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-11-06",
-      "reportDate": "2025-11-06",
-      "title": "8-K filed 2025-11-06",
-      "url": "https://www.sec.gov/Archives/edgar/data/2023554/000162828025050180/sndk-20251106.htm"
-    },
-    {
-      "form": "10-K",
-      "filedAt": "2025-08-21",
-      "reportDate": "2025-06-27",
-      "title": "10-K filed 2025-08-21",
-      "url": "https://www.sec.gov/Archives/edgar/data/2023554/000202355425000034/sndk-20250627.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-08-14",
-      "reportDate": "2025-08-14",
-      "title": "8-K filed 2025-08-14",
-      "url": "https://www.sec.gov/Archives/edgar/data/2023554/000119312525180782/d926236d8k.htm"
     }
   ],
   "sources": [
     {
       "id": "event-sndk-c5fa0a676e",
       "title": "Sandisk’s and Micron’s stocks sink as the rotation trade builds, but supply shortages should limit losses - MarketWatch",
-      "titleZh": "外部事件线索：Sandisk’s and Micron’s stocks sink as the rotation trade builds, but supply shortages should limit losses - MarketWatch",
+      "titleZh": "Sandisk’s and Micron’s stocks sink as the rotation trade builds, but supply shortages should limit losses - MarketWatch",
       "titleEn": "Sandisk’s and Micron’s stocks sink as the rotation trade builds, but supply shortages should limit losses - MarketWatch",
       "publisher": "MarketWatch",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYjdLaHBXeklPektNa0dPdUJtWUVWVlBKMTNqVkxMQnZqZ29HMmFfdFppcGFlYzROSC1Ic1hrUlZ2N1c4SEZlenNCSjE5TlQxVk5tR2lkdGJHYlRjSmhqY0xtWVU1RTgyZmZIM002OXJ3T0NFR3U5dXFuSHlVb0tRZmM0NTBPNEFWckNyTld6dzNKa3c4Zm5DNGYzV29PbXNwR1A2R3NIODRzMnlUUG9BcGcyTnN0cG8xdjVUNEZoU19SY3BnQXFsenNTS18wclIxdl83Z1VMX3V5ZWJIdUE?oc=5",
@@ -1026,11 +1066,11 @@
     {
       "id": "sndk-sec-companyfacts",
       "title": "Sandisk / 闪迪 SEC Companyfacts XBRL data",
-      "titleZh": "Sandisk / 闪迪 SEC Companyfacts XBRL 数据",
+      "titleZh": "Sandisk / 闪迪 SEC Companyfacts XBRL data",
       "titleEn": "Sandisk / 闪迪 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002023554.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1039,11 +1079,11 @@
     {
       "id": "sndk-sec-submissions",
       "title": "Sandisk / 闪迪 SEC submissions data",
-      "titleZh": "Sandisk / 闪迪 SEC submissions 数据",
+      "titleZh": "Sandisk / 闪迪 SEC submissions data",
       "titleEn": "Sandisk / 闪迪 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0002023554.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",

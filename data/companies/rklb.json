@@ -17,7 +17,7 @@
     "空间系统"
   ],
   "homepage": "https://www.rocketlabusa.com/",
-  "lastUpdated": "2026-07-29T10:08:40.802931Z",
+  "lastUpdated": "2026-12-04T10:19:44.477554Z",
   "summary": "Rocket Lab 是一家上市航天公司，业务覆盖 Electron 发射服务、Neutron 研发以及卫星/航天器系统。SpaceX 上市后，Rocket Lab 更适合作为发射与空间系统环节的公开可比/竞争样本。",
   "summaryZh": "Rocket Lab 是一家上市航天公司，业务覆盖 Electron 发射服务、Neutron 研发以及卫星/航天器系统。SpaceX 上市后，Rocket Lab 更适合作为发射与空间系统环节的公开可比/竞争样本。",
   "summaryEn": "Rocket Lab is a public space company with Electron launch services, Neutron development, and spacecraft/space-systems businesses. After the SpaceX listing, Rocket Lab is better treated as a public comparable/competitor for the launch and space-systems layer.",
@@ -41,24 +41,32 @@
       {
         "name": "发射服务",
         "nameZh": "发射服务",
-        "nameEn": "Launch Services",
+        "nameEn": "发射服务",
         "description": "Electron 小型运载火箭商业发射，并推进 Neutron 中型运载火箭研发。",
         "descriptionZh": "Electron 小型运载火箭商业发射，并推进 Neutron 中型运载火箭研发。",
         "descriptionEn": "Commercial Electron small-launch missions and Neutron medium-launch development.",
         "sourceIds": [
           "rklb-10k-2025"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": "",
+        "noteZh": "",
+        "noteEn": ""
       },
       {
         "name": "空间系统",
         "nameZh": "空间系统",
-        "nameEn": "Space Systems",
+        "nameEn": "空间系统",
         "description": "航天器、卫星组件、任务运营与相关空间系统产品。",
         "descriptionZh": "航天器、卫星组件、任务运营与相关空间系统产品。",
         "descriptionEn": "Spacecraft, satellite components, mission operations, and related space-system products.",
         "sourceIds": [
           "rklb-10k-2025"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": "",
+        "noteZh": "",
+        "noteEn": ""
       }
     ],
     "description": "公司通过发射服务与空间系统两条主线服务商业、政府和国防航天客户。",
@@ -111,7 +119,7 @@
       {
         "id": "tier-0",
         "title": "Target company",
-        "titleZh": "目标公司",
+        "titleZh": "Target company",
         "titleEn": "Target company",
         "entities": [
           {
@@ -120,7 +128,7 @@
             "nameEn": "Rocket Lab Corp",
             "relationship": "目标公司；公司通过发射服务与空间系统两条主线服务商业、政府和国防航天客户。",
             "relationshipZh": "目标公司；公司通过发射服务与空间系统两条主线服务商业、政府和国防航天客户。",
-            "relationshipEn": "Target company; The company serves commercial, government, and defense space customers through launch services and space systems.",
+            "relationshipEn": "Rocket Lab / 火箭实验室 is tracked in the Target company layer for 发射服务, 空间系统. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "发射服务",
               "空间系统"
@@ -130,8 +138,8 @@
               "空间系统"
             ],
             "productsServicesEn": [
-              "Launch Services",
-              "Space Systems"
+              "发射服务",
+              "空间系统"
             ],
             "sourceIds": [
               "rklb-10k-2025"
@@ -176,13 +184,13 @@
           "碳纤维复合材料"
         ],
         "materialsEn": [
-          "Aluminum alloys",
-          "Titanium and nickel alloys",
-          "Carbon fiber composites"
+          "铝合金",
+          "钛与镍基合金",
+          "碳纤维复合材料"
         ],
         "notes": "目标公司本身。",
         "notesZh": "目标公司本身。",
-        "notesEn": "Target company itself.",
+        "notesEn": "目标公司本身。",
         "confidence": "high",
         "sourceIds": [
           "rklb-10k-2025"
@@ -191,7 +199,7 @@
       {
         "id": "tier-1",
         "title": "Critical upstream inputs",
-        "titleZh": "关键上游投入",
+        "titleZh": "Critical upstream inputs",
         "titleEn": "Critical upstream inputs",
         "entities": [
           {
@@ -200,7 +208,7 @@
             "nameEn": "Space-grade electronics and semiconductor suppliers",
             "relationship": "为火箭、航天器与地面系统提供航电、传感器、射频、计算与电源相关部件；具体供应商需逐项披露后确认。",
             "relationshipZh": "为火箭、航天器与地面系统提供航电、传感器、射频、计算与电源相关部件；具体供应商需逐项披露后确认。",
-            "relationshipEn": "Provide avionics, sensors, RF, compute, and power-related components for rockets, spacecraft, and ground systems; specific suppliers should be confirmed when individually disclosed.",
+            "relationshipEn": "航天级电子与半导体供应商 is tracked in the Critical upstream inputs layer for 航电与控制电子, 射频/通信部件, 电源管理与传感器. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "航电与控制电子",
               "射频/通信部件",
@@ -212,9 +220,9 @@
               "电源管理与传感器"
             ],
             "productsServicesEn": [
-              "avionics and control electronics",
-              "RF/communications components",
-              "power management and sensors"
+              "航电与控制电子",
+              "射频/通信部件",
+              "电源管理与传感器"
             ],
             "sourceIds": [
               "rklb-10k-2025"
@@ -241,7 +249,7 @@
             "nameEn": "Propellant, metals, and composite-material supply chain",
             "relationship": "火箭发动机、箭体结构和航天器平台需要推进剂、铝/钛/镍基材料、碳纤维与复合材料；这是上游原材料层。",
             "relationshipZh": "火箭发动机、箭体结构和航天器平台需要推进剂、铝/钛/镍基材料、碳纤维与复合材料；这是上游原材料层。",
-            "relationshipEn": "Rocket engines, vehicle structures, and spacecraft platforms require propellants, aluminum/titanium/nickel alloys, carbon fiber, and composites; this is the upstream raw-material layer.",
+            "relationshipEn": "推进剂、金属与复合材料供应链 is tracked in the Critical upstream inputs layer for 推进剂, 铝/钛/镍合金, 碳纤维与复合材料. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "推进剂",
               "铝/钛/镍合金",
@@ -253,9 +261,9 @@
               "碳纤维与复合材料"
             ],
             "productsServicesEn": [
-              "propellants",
-              "aluminum/titanium/nickel alloys",
-              "carbon fiber and composites"
+              "推进剂",
+              "铝/钛/镍合金",
+              "碳纤维与复合材料"
             ],
             "sourceIds": [
               "rklb-10k-2025"
@@ -297,13 +305,13 @@
           "碳纤维复合材料"
         ],
         "materialsEn": [
-          "Aluminum alloys",
-          "Titanium and nickel alloys",
-          "Carbon fiber composites"
+          "铝合金",
+          "钛与镍基合金",
+          "碳纤维复合材料"
         ],
         "notes": "供应商以类别呈现；具名上市公司需在合同或年报明确披露后再升级。",
         "notesZh": "供应商以类别呈现；具名上市公司需在合同或年报明确披露后再升级。",
-        "notesEn": "Suppliers are shown by category; named listed companies should be upgraded only after contract or annual-report disclosure.",
+        "notesEn": "供应商以类别呈现；具名上市公司需在合同或年报明确披露后再升级。",
         "confidence": "medium",
         "sourceIds": [
           "rklb-10k-2025"
@@ -314,10 +322,10 @@
       {
         "name": "铝合金",
         "nameZh": "铝合金",
-        "nameEn": "Aluminum alloys",
+        "nameEn": "铝合金",
         "usedIn": "用于火箭结构、发动机、航天器平台或推进系统。",
         "usedInZh": "用于火箭结构、发动机、航天器平台或推进系统。",
-        "usedInEn": "Used in rocket structures, engines, spacecraft platforms, or propulsion systems.",
+        "usedInEn": "用于火箭结构、发动机、航天器平台或推进系统。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯材料/特种化学品加工"
@@ -327,21 +335,21 @@
           "高纯材料/特种化学品加工"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity materials and specialty-chemical processing"
+          "矿产开采与冶炼",
+          "高纯材料/特种化学品加工"
         ],
         "risk": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "riskZh": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
-        "riskEn": "Availability can be affected by price, qualification cycles, geopolitical supply, and space-grade reliability requirements.",
+        "riskEn": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "钛与镍基合金",
         "nameZh": "钛与镍基合金",
-        "nameEn": "Titanium and nickel alloys",
+        "nameEn": "钛与镍基合金",
         "usedIn": "用于火箭结构、发动机、航天器平台或推进系统。",
         "usedInZh": "用于火箭结构、发动机、航天器平台或推进系统。",
-        "usedInEn": "Used in rocket structures, engines, spacecraft platforms, or propulsion systems.",
+        "usedInEn": "用于火箭结构、发动机、航天器平台或推进系统。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯材料/特种化学品加工"
@@ -351,21 +359,21 @@
           "高纯材料/特种化学品加工"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity materials and specialty-chemical processing"
+          "矿产开采与冶炼",
+          "高纯材料/特种化学品加工"
         ],
         "risk": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "riskZh": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
-        "riskEn": "Availability can be affected by price, qualification cycles, geopolitical supply, and space-grade reliability requirements.",
+        "riskEn": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "碳纤维复合材料",
         "nameZh": "碳纤维复合材料",
-        "nameEn": "Carbon fiber composites",
+        "nameEn": "碳纤维复合材料",
         "usedIn": "用于火箭结构、发动机、航天器平台或推进系统。",
         "usedInZh": "用于火箭结构、发动机、航天器平台或推进系统。",
-        "usedInEn": "Used in rocket structures, engines, spacecraft platforms, or propulsion systems.",
+        "usedInEn": "用于火箭结构、发动机、航天器平台或推进系统。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯材料/特种化学品加工"
@@ -375,21 +383,21 @@
           "高纯材料/特种化学品加工"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity materials and specialty-chemical processing"
+          "矿产开采与冶炼",
+          "高纯材料/特种化学品加工"
         ],
         "risk": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "riskZh": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
-        "riskEn": "Availability can be affected by price, qualification cycles, geopolitical supply, and space-grade reliability requirements.",
+        "riskEn": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "火箭推进剂",
         "nameZh": "火箭推进剂",
-        "nameEn": "Rocket propellants",
+        "nameEn": "火箭推进剂",
         "usedIn": "用于火箭结构、发动机、航天器平台或推进系统。",
         "usedInZh": "用于火箭结构、发动机、航天器平台或推进系统。",
-        "usedInEn": "Used in rocket structures, engines, spacecraft platforms, or propulsion systems.",
+        "usedInEn": "用于火箭结构、发动机、航天器平台或推进系统。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯材料/特种化学品加工"
@@ -399,12 +407,12 @@
           "高纯材料/特种化学品加工"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity materials and specialty-chemical processing"
+          "矿产开采与冶炼",
+          "高纯材料/特种化学品加工"
         ],
         "risk": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "riskZh": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
-        "riskEn": "Availability can be affected by price, qualification cycles, geopolitical supply, and space-grade reliability requirements.",
+        "riskEn": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "confidence": "medium"
       }
     ],
@@ -613,58 +621,58 @@
     ]
   },
   "financials": {
-    "latestPeriod": "Q1 FY2026 / FY2025 baseline",
-    "latestPeriodZh": "Q1 FY2026 / FY2025 baseline；使用 SEC companyfacts 可核验候选",
-    "latestPeriodEn": "Q1 FY2026 / FY2025 baseline; SEC companyfacts-backed candidates",
+    "latestPeriod": "Q3 FY2026 / FY2025 baseline",
+    "latestPeriodZh": "Q3 FY2026 / FY2025 baseline",
+    "latestPeriodEn": "Q3 FY2026 / FY2025 baseline",
     "highlights": [
       {
-        "label": "Q1 FY2026 revenue",
-        "labelZh": "2026 财年第 1 财季 收入",
-        "labelEn": "Q1 FY2026 revenue",
-        "value": 200.348,
+        "label": "Q3 FY2026 revenue",
+        "labelZh": "Q3 FY2026 revenue",
+        "labelEn": "Q3 FY2026 revenue",
+        "value": 267.834,
         "unit": "USD millions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Q1 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "rklb-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2026 net income / loss",
-        "labelZh": "2026 财年第 1 财季 净利润 / 净亏损",
-        "labelEn": "Q1 FY2026 net income / loss",
-        "value": -45.022,
+        "label": "Q3 FY2026 net income / loss",
+        "labelZh": "Q3 FY2026 net income / loss",
+        "labelEn": "Q3 FY2026 net income / loss",
+        "value": -79.677,
         "unit": "USD millions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Q1 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "rklb-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2026 total assets",
-        "labelZh": "2026 财年第 1 财季 总资产",
-        "labelEn": "Q1 FY2026 total assets",
-        "value": 2.8199,
+        "label": "Q3 FY2026 total assets",
+        "labelZh": "Q3 FY2026 total assets",
+        "labelEn": "Q3 FY2026 total assets",
+        "value": 6.5687,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Q1 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "rklb-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2026 operating cash flow",
-        "labelZh": "2026 财年第 1 财季 经营现金流",
-        "labelEn": "Q1 FY2026 operating cash flow",
-        "value": -50.332,
+        "label": "Q3 FY2026 YTD operating cash flow",
+        "labelZh": "Q3 FY2026 YTD operating cash flow",
+        "labelEn": "Q3 FY2026 YTD operating cash flow",
+        "value": -127.254,
         "unit": "USD millions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Q1 FY2026",
+        "period": "YTD through 2026-09-30",
+        "periodZh": "YTD through 2026-09-30",
+        "periodEn": "YTD through 2026-09-30",
         "sourceIds": [
           "rklb-sec-companyfacts"
         ]
@@ -674,24 +682,28 @@
       {
         "name": "发射服务",
         "nameZh": "发射服务",
-        "nameEn": "Launch Services",
+        "nameEn": "发射服务",
         "note": "发射客户购买进入轨道能力；本次批量流程未录入未经复核的分部收入数值。",
         "noteZh": "发射客户购买进入轨道能力；本次批量流程未录入未经复核的分部收入数值。",
-        "noteEn": "Launch customers buy access to orbit; this batch does not record unreviewed segment revenue figures.",
+        "noteEn": "发射客户购买进入轨道能力；本次批量流程未录入未经复核的分部收入数值。",
         "sourceIds": [
           "rklb-10k-2025"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": ""
       },
       {
         "name": "空间系统",
         "nameZh": "空间系统",
-        "nameEn": "Space Systems",
+        "nameEn": "空间系统",
         "note": "包括航天器、卫星组件和任务支持，是 SpaceX 主题下的空间系统可比环节。",
         "noteZh": "包括航天器、卫星组件和任务支持，是 SpaceX 主题下的空间系统可比环节。",
-        "noteEn": "Includes spacecraft, satellite components, and mission support; this is the space-systems comparable layer for the SpaceX theme.",
+        "noteEn": "包括航天器、卫星组件和任务支持，是 SpaceX 主题下的空间系统可比环节。",
         "sourceIds": [
           "rklb-10k-2025"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": ""
       }
     ],
     "trends": [
@@ -706,24 +718,6 @@
           "rklb-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2023-09-30",
-            "periodZh": "截至 2023-09-30 的季度",
-            "periodEn": "Quarter ended 2023-09-30",
-            "value": 67.661,
-            "sourceIds": [
-              "rklb-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2024-03-31",
-            "periodZh": "截至 2024-03-31 的季度",
-            "periodEn": "Quarter ended 2024-03-31",
-            "value": 92.767,
-            "sourceIds": [
-              "rklb-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的季度",
@@ -777,6 +771,24 @@
             "sourceIds": [
               "rklb-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的季度",
+            "periodEn": "Quarter ended 2026-06-30",
+            "value": 234.066,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的季度",
+            "periodEn": "Quarter ended 2026-09-30",
+            "value": 267.834,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -791,24 +803,6 @@
           "rklb-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2023-09-30",
-            "periodZh": "截至 2023-09-30 的季度",
-            "periodEn": "Quarter ended 2023-09-30",
-            "value": -40.568,
-            "sourceIds": [
-              "rklb-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2024-03-31",
-            "periodZh": "截至 2024-03-31 的季度",
-            "periodEn": "Quarter ended 2024-03-31",
-            "value": -44.26,
-            "sourceIds": [
-              "rklb-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的季度",
@@ -862,6 +856,24 @@
             "sourceIds": [
               "rklb-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的季度",
+            "periodEn": "Quarter ended 2026-06-30",
+            "value": -49.258,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的季度",
+            "periodEn": "Quarter ended 2026-09-30",
+            "value": -79.677,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -879,24 +891,6 @@
         "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
         "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
         "points": [
-          {
-            "period": "2023-09-30",
-            "periodZh": "截至 2023-09-30 的年初至今",
-            "periodEn": "YTD through 2023-09-30",
-            "value": -56.65,
-            "sourceIds": [
-              "rklb-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2024-03-31",
-            "periodZh": "截至 2024-03-31 的季度",
-            "periodEn": "Quarter ended 2024-03-31",
-            "value": -2.588,
-            "sourceIds": [
-              "rklb-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的年初至今",
@@ -947,6 +941,24 @@
             "periodZh": "截至 2026-03-31 的季度",
             "periodEn": "Quarter ended 2026-03-31",
             "value": -50.332,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的年初至今",
+            "periodEn": "YTD through 2026-06-30",
+            "value": -134.407,
+            "sourceIds": [
+              "rklb-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的年初至今",
+            "periodEn": "YTD through 2026-09-30",
+            "value": -127.254,
             "sourceIds": [
               "rklb-sec-companyfacts"
             ]
@@ -1074,18 +1086,36 @@
   },
   "news": [
     {
+      "date": "2026-11-09",
+      "title": "Latest SEC filing: 10-Q",
+      "titleZh": "Latest SEC filing: 10-Q",
+      "titleEn": "Latest SEC filing: 10-Q",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 10-Q filed on 2026-11-09; report date 2026-09-30.",
+      "summaryZh": "SEC submissions show a 10-Q filed on 2026-11-09; report date 2026-09-30.",
+      "summaryEn": "SEC submissions show a 10-Q filed on 2026-11-09; report date 2026-09-30.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "rklb-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-06-29",
       "title": "Latest SEC filing: 8-K",
-      "titleZh": "最新 SEC 文件：8-K",
+      "titleZh": "Latest SEC filing: 8-K",
       "titleEn": "Latest SEC filing: 8-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 8-K filed on 2026-06-29; report date 2026-06-28.",
-      "summaryZh": "SEC submissions 显示公司于 2026-06-29 提交 8-K；报告期为 2026-06-28。",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-06-29; report date 2026-06-28.",
       "summaryEn": "SEC submissions show a 8-K filed on 2026-06-29; report date 2026-06-28.",
       "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
-      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "sourceIds": [
         "rklb-sec-submissions"
@@ -1094,17 +1124,17 @@
     {
       "title": "Rocket Lab 披露 2026 年一季度 10-Q",
       "titleZh": "Rocket Lab 披露 2026 年一季度 10-Q",
-      "titleEn": "Rocket Lab filed Q1 2026 Form 10-Q",
+      "titleEn": "Rocket Lab 披露 2026 年一季度 10-Q",
       "date": "2026-05-07",
       "category": "财务披露",
       "categoryZh": "财务披露",
-      "categoryEn": "Financial filing",
+      "categoryEn": "财务披露",
       "summary": "Q1 2026 收入为 2.00348 亿美元，净亏损为 4,502.2 万美元。",
       "summaryZh": "Q1 2026 收入为 2.00348 亿美元，净亏损为 4,502.2 万美元。",
-      "summaryEn": "Q1 2026 revenue was $200.348 million and net loss was $45.022 million.",
+      "summaryEn": "Q1 2026 收入为 2.00348 亿美元，净亏损为 4,502.2 万美元。",
       "impact": "为 SpaceX 上市后发射/空间系统公开可比对象提供最新财务基准。",
       "impactZh": "为 SpaceX 上市后发射/空间系统公开可比对象提供最新财务基准。",
-      "impactEn": "Provides a fresh financial benchmark for a public launch/space-systems comparable after the SpaceX listing.",
+      "impactEn": "为 SpaceX 上市后发射/空间系统公开可比对象提供最新财务基准。",
       "sourceIds": [
         "rklb-10q-2026q1",
         "rklb-companyfacts"
@@ -1113,17 +1143,17 @@
     {
       "title": "FY2025 收入继续增长但仍亏损",
       "titleZh": "FY2025 收入继续增长但仍亏损",
-      "titleEn": "FY2025 revenue grew while losses remained",
+      "titleEn": "FY2025 收入继续增长但仍亏损",
       "date": "2026-02-26",
       "category": "年度业绩",
       "categoryZh": "年度业绩",
-      "categoryEn": "Annual results",
+      "categoryEn": "年度业绩",
       "summary": "FY2025 收入为 6.01799 亿美元，净亏损为 1.98209 亿美元。",
       "summaryZh": "FY2025 收入为 6.01799 亿美元，净亏损为 1.98209 亿美元。",
-      "summaryEn": "FY2025 revenue was $601.799 million and net loss was $198.209 million.",
+      "summaryEn": "FY2025 收入为 6.01799 亿美元，净亏损为 1.98209 亿美元。",
       "impact": "增长与亏损并存，适合作为商业航天公司扩张期样本。",
       "impactZh": "增长与亏损并存，适合作为商业航天公司扩张期样本。",
-      "impactEn": "Growth and losses coexist, making it a useful expansion-stage public-space-company sample.",
+      "impactEn": "增长与亏损并存，适合作为商业航天公司扩张期样本。",
       "sourceIds": [
         "rklb-10k-2025",
         "rklb-companyfacts"
@@ -1131,6 +1161,62 @@
     }
   ],
   "filings": [
+    {
+      "form": "10-Q",
+      "filedAt": "2026-11-09",
+      "reportDate": "2026-09-30",
+      "title": "10-Q filed 2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-11-09",
+      "reportDate": "2026-11-09",
+      "title": "8-K filed 2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000073/rklb-20261109.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-10-14",
+      "reportDate": "2026-10-14",
+      "title": "8-K filed 2026-10-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000067/rklb-20261014.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-09-15",
+      "reportDate": "2026-09-15",
+      "title": "8-K filed 2026-09-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626001769/g085951_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-08-13",
+      "reportDate": "2026-08-13",
+      "title": "8-K filed 2026-08-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626001463/g085846_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-08-13",
+      "reportDate": "2026-08-13",
+      "title": "8-K filed 2026-08-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626001454/g085841_8k.htm"
+    },
+    {
+      "form": "10-Q",
+      "filedAt": "2026-08-10",
+      "reportDate": "2026-06-30",
+      "title": "10-Q filed 2026-08-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000062/rklb-20260630.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-08-10",
+      "reportDate": "2026-08-10",
+      "title": "8-K filed 2026-08-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000061/rklb-20260810.htm"
+    },
     {
       "form": "8-K",
       "filedAt": "2026-06-29",
@@ -1158,62 +1244,6 @@
       "reportDate": "2026-05-20",
       "title": "8-K filed 2026-05-20",
       "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000045/rklb-20260520.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-05-08",
-      "reportDate": "2026-05-08",
-      "title": "8-K filed 2026-05-08",
-      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626000799/g085715_8k.htm"
-    },
-    {
-      "form": "10-Q",
-      "filedAt": "2026-05-07",
-      "reportDate": "2026-03-31",
-      "title": "10-Q filed 2026-05-07",
-      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000028/rklb-20260331.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-05-07",
-      "reportDate": "2026-05-07",
-      "title": "8-K filed 2026-05-07",
-      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000027/rklb-20260507.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-04-14",
-      "reportDate": "2026-04-14",
-      "title": "8-K filed 2026-04-14",
-      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626000654/g085683_8k.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-03-30",
-      "reportDate": "2026-03-30",
-      "title": "8-K filed 2026-03-30",
-      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626000568/g085462_8k-rocket.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-03-17",
-      "reportDate": "2026-03-17",
-      "title": "8-K filed 2026-03-17",
-      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000162828026018789/rklb-20260317.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-03-12",
-      "reportDate": "2026-03-12",
-      "title": "8-K filed 2026-03-12",
-      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000016/rklb-20260312.htm"
-    },
-    {
-      "form": "10-K",
-      "filedAt": "2026-02-26",
-      "reportDate": "2025-12-31",
-      "title": "10-K filed 2026-02-26",
-      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000181999426000013/rklb-20251231.htm"
     }
   ],
   "sources": [
@@ -1262,11 +1292,11 @@
     {
       "id": "rklb-sec-companyfacts",
       "title": "Rocket Lab / 火箭实验室 SEC Companyfacts XBRL data",
-      "titleZh": "Rocket Lab / 火箭实验室 SEC Companyfacts XBRL 数据",
+      "titleZh": "Rocket Lab / 火箭实验室 SEC Companyfacts XBRL data",
       "titleEn": "Rocket Lab / 火箭实验室 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001819994.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1275,11 +1305,11 @@
     {
       "id": "rklb-sec-submissions",
       "title": "Rocket Lab / 火箭实验室 SEC submissions data",
-      "titleZh": "Rocket Lab / 火箭实验室 SEC submissions 数据",
+      "titleZh": "Rocket Lab / 火箭实验室 SEC submissions data",
       "titleEn": "Rocket Lab / 火箭实验室 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0001819994.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",

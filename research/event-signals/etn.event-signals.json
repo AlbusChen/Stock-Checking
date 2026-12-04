@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-29T09:59:05.120449Z",
+  "generatedAt": "2026-12-04T10:22:24.503560Z",
   "companyId": "etn",
   "ticker": "ETN",
   "query": "(ETN OR Eaton OR 伊顿 OR \"Eaton Corp plc\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
@@ -9,10 +9,64 @@
       "companyId": "etn",
       "ticker": "ETN",
       "companyName": "Eaton / 伊顿",
-      "date": "2026-07-24",
-      "title": "Eaton (ETN) Rises Into Earnings As Its AI Narrative Points To Undervalued Upside - simplywall.st",
-      "sourceName": "simplywall.st",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWRvdGswb09RQXBhSUlkOWhTa19wa19uVGwwaTFhdzl3eGxabzQwUDdBNHd5Y19YdE1rM1pjdC1Lcm5fVG8xVlM5by11SUxBSC1rWmF5YXBkX2RrNVBJMmZydk9zbV8wekNoUGUydFZ6aGRWSkJ5V2hVTzdLT1otVmVnUmU1aGZoQzY0dElrUWxKbHhQX2lBYVo3aFdXTzV5UWJOeWNoWEs4QkRLc2QwV0JhX3JyaXhTUWxSZ3JWWngzelnSAcgBQVVfeXFMTkJGWGk0TG5FcFhNTHRwYzNRb1d6R0RmdExscmJ3SlVvT29BbUljZm9Hb1BCQ2lJY29rZks1OEk4RHpmN3hMSl9XLVNCa1pkdXRrV3hNWHVZbTI2ZkNTdDBrSXBhRWpvR3BzMnBFWWRrM3MxRXVka3paZURaVTMybVRYbjFoaVc0UUtVRkZUa3ZudTEtemk5Q295blZoYjZXSVFER1FlUnE1TGFZelhlT0pTSG1DS1V6d2E2Sl9uTU1lYV9jMW5TS0I?oc=5",
+      "date": "2026-11-07",
+      "title": "Did Raised Guidance Just Shift Eaton (ETN) Investment Narrative? - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU3VEOUVfYU9HTmNSV2J2R2dPbHA5dFRDUVQtMnZCeHB2eE1kc0c3VGdjdkdFSDRDdy1NelpRV1dPYXpwbGJmcU1QaHNuRWl5RlJtT0kxMEppc0NtTjdmN2xaVzB0SEp5SWNGb2RPekJ1MkJsMG1pNjVkNXJZSnh4S0VtVlpBMTFmSTQyRGZiRFZpVGc4aW0tTktiOA?oc=5",
+      "category": "financing-capex",
+      "categoryZh": "融资/资本开支",
+      "categoryEn": "Financing / capex",
+      "score": 10,
+      "matchedAliases": [
+        "ETN",
+        "Eaton"
+      ],
+      "matchedTerms": [
+        "investment",
+        "raise"
+      ],
+      "summary": "Did Raised Guidance Just Shift Eaton (ETN) Investment Narrative? &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响扩产资金、摊薄、资产负债表和现金流压力；需要确认融资条款和资金用途。",
+      "impactEn": "This type of event may affect expansion funding, dilution, balance-sheet risk, and cash-flow pressure; verify financing terms and use of proceeds.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "etn",
+      "ticker": "ETN",
+      "companyName": "Eaton / 伊顿",
+      "date": "2026-11-05",
+      "title": "Eaton Corporation plc 2026 Q3 - Results - Earnings Call Presentation (NYSE:ETN) 2026-11-05 - Seeking Alpha",
+      "sourceName": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmtibEpoalQ4NjRRX2h1a2Q4YW1BMC1BSEppSXdvZERKN0pMak5UV0FBTnkyQXFuNTVES1podk1QZEtOR0hOTXpfUXVTYlNfQUw4QnJmZkVmV0NpTVd1NFQ2eWs3VVRhTHp3M2hsSDZnUnVqSHZoZFhlNDRiS0pQbERXeWZ3b1lOT3p1c1d0ckJIVGszMTRJRVJCQW5lVWRDV1Jfakg1am0?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "ETN",
+        "Eaton"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "results"
+      ],
+      "summary": "Eaton Corporation plc 2026 Q3 - Results - Earnings Call Presentation (NYSE:ETN) 2026-11-05 &nbsp;&nbsp; Seeking Alpha",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "etn",
+      "ticker": "ETN",
+      "companyName": "Eaton / 伊顿",
+      "date": "2026-12-03",
+      "title": "Eaton (ETN) Down 0.3% Since Last Earnings Report: Can It Rebound? - Nasdaq",
+      "sourceName": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR3UyLThNR2hveHFyUUxDdW9yNTBkZ2NQcFc5RUZpREpxNGZKUVRKcTJ1ZVNvVUdteFJEb05qeGY0bFM2N0Q2LXRiZFd2SWtKdFdTcFNSeExUNDlDLWpiSGg3aWRJc2p1dzkyem1DeDNSX0VhYmprem5tTXV0V2MtX2RfMDJZb0RULXo4NzZB?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
@@ -24,7 +78,7 @@
       "matchedTerms": [
         "earnings"
       ],
-      "summary": "Eaton (ETN) Rises Into Earnings As Its AI Narrative Points To Undervalued Upside &nbsp;&nbsp; simplywall.st",
+      "summary": "Eaton (ETN) Down 0.3% Since Last Earnings Report: Can It Rebound? &nbsp;&nbsp; Nasdaq",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -35,24 +89,24 @@
       "companyId": "etn",
       "ticker": "ETN",
       "companyName": "Eaton / 伊顿",
-      "date": "2026-07-24",
-      "title": "Eaton (ETN) Reports Next Week: Wall Street Expects Earnings Growth - Yahoo Finance",
+      "date": "2026-11-11",
+      "title": "Eaton (ETN) Stock May Look Reasonable Following Raised Full Year Guidance - Yahoo Finance",
       "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcUhqZEsxZDhYSDJHM2ZqV0p5cjhBVUJYLWx6ei04c3hEckdBZ21HRmNfWVZPQ18tNzlxb3VnV2RaUjBqcjFEeTA5N3MwZW9mRHQ2UWRpTW4tNFRQZVFnLVFpUWFDRU5DUUV3ZUNTbEhVU0UybVBhQ1dndzc5LTFRYlpGZUZZY1hNX0NkaTQ4VFZpUEN2MktF?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOXzBoYWhCNTBZdlhsTjR0b1VRWnJxbE5INWE3aUF0Qmt3eXM2UTlNQkotNjE1cXRTN2xpa1JUYzhKSGZOVzQ4dm5vbTQ5WHhhTkFLS2Rua3BjZ21mR2JCUVhzaURHX3liVkJGOGs3U2JwVVdzZ2FhYjAtNzlwREVtc2hYSWJXQ2x0RW1vTnRCU2Nla2c?oc=5",
+      "category": "financing-capex",
+      "categoryZh": "融资/资本开支",
+      "categoryEn": "Financing / capex",
       "score": 9,
       "matchedAliases": [
         "ETN",
         "Eaton"
       ],
       "matchedTerms": [
-        "earnings"
+        "raise"
       ],
-      "summary": "Eaton (ETN) Reports Next Week: Wall Street Expects Earnings Growth &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "summary": "Eaton (ETN) Stock May Look Reasonable Following Raised Full Year Guidance &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响扩产资金、摊薄、资产负债表和现金流压力；需要确认融资条款和资金用途。",
+      "impactEn": "This type of event may affect expansion funding, dilution, balance-sheet risk, and cash-flow pressure; verify financing terms and use of proceeds.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
@@ -61,100 +115,23 @@
       "companyId": "etn",
       "ticker": "ETN",
       "companyName": "Eaton / 伊顿",
-      "date": "2026-07-21",
-      "title": "Eaton (ETN) Opens European Aerospace Center To Build 3D Printing Capacity - simplywall.st",
-      "sourceName": "simplywall.st",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNFRiZUlSY2R1VWZsOHQ0WTdZS3RBMTlMaGJnQTk2UUtBeHRhOFZ4d2tfTHc4QWx1UTdheWNnb0VrV1RCejVKS3JoQVBYaklFdUFWTGpPSEV0aG5Rd0c3Nkk3SFJLeFNRUFZWZ3VFMDNrMTBfaS1BODdOS1gzQzI4b0Roa05PQjRlTWJWbzlNVGRiZ2NMWVdmQ0lnWENXTHBLS0NHZ3J6NVNYNnZzRWdGMi12WUVYa2lqX1U4RGI4dUxWNnhy0gHKAUFVX3lxTE1mU1FlNVZhNGxIVjB1a1BJTlhfSy1ZR3BtZ2p4dEdPYmtRSnNlcjItQ3R6NXFYbWZXT1A2c01laVpEdjFTMGlic01GdHFEWnJTak9jdTRXVXJvY3hFVEREQVB6NnJDaEJXWmhlNVJvT3ZncVJGRjNqX0Zvdm1YNFJOWjV1OFhnTlh6TkZGbUhUVlhVYVBLN1E2YkZVRGZCZF92QVpkUy1ieVotbHhORFh5Snlqd1VNcVdSSV9jNlNHTnl2LVlXYWtYZHc?oc=5",
-      "category": "capacity-supply",
-      "categoryZh": "产能/供给",
-      "categoryEn": "Capacity / supply",
-      "score": 9,
-      "matchedAliases": [
-        "ETN",
-        "Eaton"
-      ],
-      "matchedTerms": [
-        "capacity"
-      ],
-      "summary": "Eaton (ETN) Opens European Aerospace Center To Build 3D Printing Capacity &nbsp;&nbsp; simplywall.st",
-      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
-      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "etn",
-      "ticker": "ETN",
-      "companyName": "Eaton / 伊顿",
-      "date": "2026-07-21",
-      "title": "Eaton (ETN) Stock Looks Expensive On Cash Flow But Cheap On Earnings - Yahoo Finance",
+      "date": "2026-11-06",
+      "title": "Can Eaton Convert Its Record Backlog Into Stronger Earnings? - Yahoo Finance",
       "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaWdlYzR6ZmE4Z3RZNEpjb2tCUGxNNmY3U1dmRllHV2RIMkFmVWhBYkJMUzBjRlRMOUFoZm1MYk9MNVROTTdkNWdRNE4xVUNCTjZnTTQ2OVl4TjJvOTFBNTB2Q0xSWDBzN05SZWZLNm1yZ1V3OEpnbjNvaTJGOHlWTUozaGdvMldyVHJWdEtvUUM0LVp0cXNFR090QjE?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 9,
-      "matchedAliases": [
-        "ETN",
-        "Eaton"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Eaton (ETN) Stock Looks Expensive On Cash Flow But Cheap On Earnings &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "etn",
-      "ticker": "ETN",
-      "companyName": "Eaton / 伊顿",
-      "date": "2026-07-15",
-      "title": "Here's What to Expect From Eaton Corporation's Next Earnings Report - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUWtpWFdmaUVFdFA5Qm1KZnN1cWJUbW1tUHM3LVdwTUJuSE1YSXV6dG5aWG5JQ3JQd2tEWmlhNUhzanBfcHJsdFQ2RE1KNHZ5TUsyMGNHSGZoeTVGeGlQVGZPQUlucWZEc0Q0VmIyNklxUDVjaGFSZUVMb2R2SjU0enNOU2hEWnRjTjFMdFJKNUNobUlhYWMzVkVzOWZUa014azVr?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDdLU1pYRHl6aEZQY2k2eEdTTWswNEtiZGRFZ0pWQTdWZDNrazhRSXZJVzBOU0l2ZXl0QjhSOWY3eEw4TnozcEl0eDIxUDlqY2txazlidmJwZ05YV2RtejAyTGtvUjZKaUs4ZEJfaWJDV2ZFQ0s3cmw5TndmR0xrR0xSZDdCbFJDMHU1NFlGb0lkeUZTeWQ1SHJZdmdZa21URGpnZA?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
       "score": 6,
       "matchedAliases": [
         "Eaton"
       ],
       "matchedTerms": [
-        "earnings"
+        "backlog"
       ],
-      "summary": "Here's What to Expect From Eaton Corporation's Next Earnings Report &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "etn",
-      "ticker": "ETN",
-      "companyName": "Eaton / 伊顿",
-      "date": "2026-07-13",
-      "title": "Eaton to announce second quarter 2026 earnings on July 31, 2026 - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbzk1bmItaVZkakE0SVFMazBIVUlxcllSaFE3NFEtQ2duSW9jU2xDZlM3T291OGlveWRVUkhQb2lQSnA3UnB5UjEzRmoxOXhoMHJFcnVtLTUyRkxYSnBsV21FZDFyS3BKTkZ3WFdHQm5YbmxLSzMwQl84ajRQa0xiTFRMVVNDNm5lU1pGdFJvQTQ5TGZVdDk1WWdkTm5FbF9o?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 6,
-      "matchedAliases": [
-        "Eaton"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Eaton to announce second quarter 2026 earnings on July 31, 2026 &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "summary": "Can Eaton Convert Its Record Backlog Into Stronger Earnings? &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."

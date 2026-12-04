@@ -18,7 +18,7 @@
     "测试"
   ],
   "homepage": "https://amkor.com/",
-  "lastUpdated": "2026-07-29T10:08:17.670041Z",
+  "lastUpdated": "2026-12-04T10:19:18.456980Z",
   "summary": "Amkor 是外包半导体封装与测试厂商，AI 芯片供应链扩张会提升先进封装和测试产能的重要性。 / Amkor is an outsourced semiconductor assembly and test provider. AI chip supply-chain expansion increases the importance of advanced packaging and test capacity.",
   "summaryZh": "Amkor 是外包半导体封装与测试厂商，AI 芯片供应链扩张会提升先进封装和测试产能的重要性。",
   "summaryEn": "Amkor is an outsourced semiconductor assembly and test provider. AI chip supply-chain expansion increases the importance of advanced packaging and test capacity.",
@@ -55,7 +55,7 @@
     "segments": [
       {
         "name": "Total revenue",
-        "nameZh": "总收入",
+        "nameZh": "Total revenue",
         "nameEn": "Total revenue",
         "revenue": 6.708,
         "unit": "USD billions",
@@ -65,7 +65,7 @@
         "share": 100,
         "note": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "noteZh": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
-        "noteEn": "The batch draft uses only verifiable total revenue; segment revenue split requires later manual annual-report table review.",
+        "noteEn": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "sourceIds": [
           "amkr-sec-companyfacts"
         ]
@@ -114,7 +114,7 @@
       {
         "level": 0,
         "title": "Target company",
-        "titleZh": "目标公司",
+        "titleZh": "Target company",
         "titleEn": "Target company",
         "companies": [
           "Amkor Technology / 安靠科技"
@@ -126,7 +126,7 @@
             "nameEn": "AMKOR TECHNOLOGY, INC.",
             "relationship": "目标公司；本页围绕其 NVIDIA 相关供应链位置进行整理。",
             "relationshipZh": "目标公司；本页围绕其 NVIDIA 相关供应链位置进行整理。",
-            "relationshipEn": "Target company; this page maps its NVIDIA-related supply-chain position.",
+            "relationshipEn": "Amkor Technology / 安靠科技 is tracked in the Target company layer for 封装服务 / assembly services, 测试服务 / test services, 先进封装 / advanced packaging. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "封装服务 / assembly services",
               "测试服务 / test services",
@@ -183,13 +183,13 @@
           "铜、铝、钨、钴等金属材料"
         ],
         "materialsEn": [
-          "Silicon wafers",
-          "High-purity specialty gases and chemicals",
-          "Copper, aluminum, tungsten, cobalt and other metals"
+          "硅晶圆",
+          "高纯特种气体与化学品",
+          "铜、铝、钨、钴等金属材料"
         ],
         "notes": "目标公司本身；上市公司代码和行情链接已核对。",
         "notesZh": "目标公司本身；上市公司代码和行情链接已核对。",
-        "notesEn": "Target company itself; listed ticker and quote link reviewed.",
+        "notesEn": "目标公司本身；上市公司代码和行情链接已核对。",
         "confidence": "high",
         "sourceIds": [
           "amkr-homepage",
@@ -199,7 +199,7 @@
       {
         "level": 1,
         "title": "Key upstream inputs",
-        "titleZh": "关键上游投入",
+        "titleZh": "Key upstream inputs",
         "titleEn": "Key upstream inputs",
         "companies": [
           "Substrate and test-equipment suppliers / 基板与测试设备供应商"
@@ -211,7 +211,7 @@
             "nameEn": "Substrate and test-equipment suppliers",
             "relationship": "为先进封装与测试提供封装基板、探针卡、测试机和材料。",
             "relationshipZh": "为先进封装与测试提供封装基板、探针卡、测试机和材料。",
-            "relationshipEn": "Provide package substrates, probe cards, testers, and materials for advanced packaging and test.",
+            "relationshipEn": "Substrate and test-equipment suppliers / 基板与测试设备供应商 is tracked in the Key upstream inputs layer for 封装基板, 测试设备, 探针卡. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "封装基板",
               "测试设备",
@@ -223,15 +223,15 @@
               "探针卡"
             ],
             "productsServicesEn": [
-              "package substrates",
-              "test equipment",
-              "probe cards"
+              "封装基板",
+              "测试设备",
+              "探针卡"
             ],
             "listing": {
               "status": "unknown",
               "note": "需按具体供应商进一步映射。",
               "noteZh": "需按具体供应商进一步映射。",
-              "noteEn": "Requires further mapping by specific supplier."
+              "noteEn": "需按具体供应商进一步映射。"
             },
             "confidence": "medium",
             "sourceIds": [
@@ -266,13 +266,13 @@
           "铜、铝、钨、钴等金属材料"
         ],
         "materialsEn": [
-          "Silicon wafers",
-          "High-purity specialty gases and chemicals",
-          "Copper, aluminum, tungsten, cobalt and other metals"
+          "硅晶圆",
+          "高纯特种气体与化学品",
+          "铜、铝、钨、钴等金属材料"
         ],
         "notes": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
         "notesZh": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
-        "notesEn": "Lists the most important upstream inputs for NVIDIA-related business; exact purchase shares require further manual work.",
+        "notesEn": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
         "confidence": "medium",
         "sourceIds": [
           "amkr-homepage",
@@ -287,7 +287,7 @@
         "nameEn": "Silicon wafers",
         "usedIn": "用于晶圆制造、设备验证或封装测试。",
         "usedInZh": "用于晶圆制造、设备验证或封装测试。",
-        "usedInEn": "Used in wafer manufacturing, tool qualification, or packaging and test.",
+        "usedInEn": "Apple silicon, RF, memory, and sensor chips",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -299,22 +299,22 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "Advanced nodes are constrained by wafers, EUV equipment, and foundry capacity.",
         "confidence": "medium"
       },
       {
         "name": "高纯特种气体与化学品",
         "nameZh": "高纯特种气体与化学品",
-        "nameEn": "High-purity specialty gases and chemicals",
+        "nameEn": "高纯特种气体与化学品",
         "usedIn": "用于光刻、沉积、刻蚀、清洗和封装流程。",
         "usedInZh": "用于光刻、沉积、刻蚀、清洗和封装流程。",
-        "usedInEn": "Used in lithography, deposition, etch, clean, and packaging processes.",
+        "usedInEn": "用于光刻、沉积、刻蚀、清洗和封装流程。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -326,22 +326,22 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "铜、铝、钨、钴等金属材料",
         "nameZh": "铜、铝、钨、钴等金属材料",
-        "nameEn": "Copper, aluminum, tungsten, cobalt and other metals",
+        "nameEn": "铜、铝、钨、钴等金属材料",
         "usedIn": "用于互连、沉积、封装和设备部件。",
         "usedInZh": "用于互连、沉积、封装和设备部件。",
-        "usedInEn": "Used in interconnects, deposition, packaging, and tool components.",
+        "usedInEn": "用于互连、沉积、封装和设备部件。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -353,13 +353,13 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       }
     ],
@@ -474,58 +474,58 @@
     ]
   },
   "financials": {
-    "latestPeriod": "Q1 FY2026 / FY2025 baseline",
-    "latestPeriodZh": "Q1 FY2026 / FY2025 baseline；使用 SEC companyfacts 可核验候选",
-    "latestPeriodEn": "Q1 FY2026 / FY2025 baseline; SEC companyfacts-backed candidates",
+    "latestPeriod": "Q3 FY2026 / FY2025 baseline",
+    "latestPeriodZh": "Q3 FY2026 / FY2025 baseline",
+    "latestPeriodEn": "Q3 FY2026 / FY2025 baseline",
     "highlights": [
       {
-        "label": "Q1 FY2026 revenue",
-        "labelZh": "2026 财年第 1 财季 收入",
-        "labelEn": "Q1 FY2026 revenue",
-        "value": 1.6847,
+        "label": "Q3 FY2026 revenue",
+        "labelZh": "Q3 FY2026 revenue",
+        "labelEn": "Q3 FY2026 revenue",
+        "value": 1.9906,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Q1 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "amkr-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2026 net income / loss",
-        "labelZh": "2026 财年第 1 财季 净利润 / 净亏损",
-        "labelEn": "Q1 FY2026 net income / loss",
-        "value": 83.351,
+        "label": "Q3 FY2026 net income / loss",
+        "labelZh": "Q3 FY2026 net income / loss",
+        "labelEn": "Q3 FY2026 net income / loss",
+        "value": 190.613,
         "unit": "USD millions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Q1 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "amkr-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2026 total assets",
-        "labelZh": "2026 财年第 1 财季 总资产",
-        "labelEn": "Q1 FY2026 total assets",
-        "value": 8.2986,
+        "label": "Q3 FY2026 total assets",
+        "labelZh": "Q3 FY2026 total assets",
+        "labelEn": "Q3 FY2026 total assets",
+        "value": 10.0422,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Q1 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "amkr-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2026 operating cash flow",
-        "labelZh": "2026 财年第 1 财季 经营现金流",
-        "labelEn": "Q1 FY2026 operating cash flow",
-        "value": 145.087,
+        "label": "Q3 FY2026 YTD operating cash flow",
+        "labelZh": "Q3 FY2026 YTD operating cash flow",
+        "labelEn": "Q3 FY2026 YTD operating cash flow",
+        "value": 868.345,
         "unit": "USD millions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Q1 FY2026",
+        "period": "YTD through 2026-09-30",
+        "periodZh": "YTD through 2026-09-30",
+        "periodEn": "YTD through 2026-09-30",
         "sourceIds": [
           "amkr-sec-companyfacts"
         ]
@@ -534,7 +534,7 @@
     "revenueMix": [
       {
         "name": "Total revenue",
-        "nameZh": "总收入",
+        "nameZh": "Total revenue",
         "nameEn": "Total revenue",
         "revenue": 6.708,
         "unit": "USD billions",
@@ -544,7 +544,7 @@
         "share": 100,
         "note": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "noteZh": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
-        "noteEn": "The batch draft uses only verifiable total revenue; segment revenue split requires later manual annual-report table review.",
+        "noteEn": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "sourceIds": [
           "amkr-sec-companyfacts"
         ]
@@ -562,24 +562,6 @@
           "amkr-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2023-09-30",
-            "periodZh": "截至 2023-09-30 的季度",
-            "periodEn": "Quarter ended 2023-09-30",
-            "value": 1.8218,
-            "sourceIds": [
-              "amkr-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2024-03-31",
-            "periodZh": "截至 2024-03-31 的季度",
-            "periodEn": "Quarter ended 2024-03-31",
-            "value": 1.3655,
-            "sourceIds": [
-              "amkr-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的季度",
@@ -633,6 +615,24 @@
             "sourceIds": [
               "amkr-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的季度",
+            "periodEn": "Quarter ended 2026-06-30",
+            "value": 1.898,
+            "sourceIds": [
+              "amkr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的季度",
+            "periodEn": "Quarter ended 2026-09-30",
+            "value": 1.9906,
+            "sourceIds": [
+              "amkr-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -647,24 +647,6 @@
           "amkr-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2023-09-30",
-            "periodZh": "截至 2023-09-30 的季度",
-            "periodEn": "Quarter ended 2023-09-30",
-            "value": 132.614,
-            "sourceIds": [
-              "amkr-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2024-03-31",
-            "periodZh": "截至 2024-03-31 的季度",
-            "periodEn": "Quarter ended 2024-03-31",
-            "value": 58.897,
-            "sourceIds": [
-              "amkr-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的季度",
@@ -718,6 +700,24 @@
             "sourceIds": [
               "amkr-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的季度",
+            "periodEn": "Quarter ended 2026-06-30",
+            "value": 173.753,
+            "sourceIds": [
+              "amkr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的季度",
+            "periodEn": "Quarter ended 2026-09-30",
+            "value": 190.613,
+            "sourceIds": [
+              "amkr-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -735,24 +735,6 @@
         "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
         "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
         "points": [
-          {
-            "period": "2023-09-30",
-            "periodZh": "截至 2023-09-30 的年初至今",
-            "periodEn": "YTD through 2023-09-30",
-            "value": 696.187,
-            "sourceIds": [
-              "amkr-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2024-03-31",
-            "periodZh": "截至 2024-03-31 的季度",
-            "periodEn": "Quarter ended 2024-03-31",
-            "value": 162.312,
-            "sourceIds": [
-              "amkr-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的年初至今",
@@ -803,6 +785,24 @@
             "periodZh": "截至 2026-03-31 的季度",
             "periodEn": "Quarter ended 2026-03-31",
             "value": 145.087,
+            "sourceIds": [
+              "amkr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的年初至今",
+            "periodEn": "YTD through 2026-06-30",
+            "value": 381.573,
+            "sourceIds": [
+              "amkr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的年初至今",
+            "periodEn": "YTD through 2026-09-30",
+            "value": 868.345,
             "sourceIds": [
               "amkr-sec-companyfacts"
             ]
@@ -1006,18 +1006,36 @@
   },
   "news": [
     {
+      "date": "2026-10-27",
+      "title": "Latest SEC filing: 10-Q",
+      "titleZh": "Latest SEC filing: 10-Q",
+      "titleEn": "Latest SEC filing: 10-Q",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 10-Q filed on 2026-10-27; report date 2026-09-30.",
+      "summaryZh": "SEC submissions show a 10-Q filed on 2026-10-27; report date 2026-09-30.",
+      "summaryEn": "SEC submissions show a 10-Q filed on 2026-10-27; report date 2026-09-30.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "amkr-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-07-28",
       "title": "Latest SEC filing: 10-Q",
-      "titleZh": "最新 SEC 文件：10-Q",
+      "titleZh": "Latest SEC filing: 10-Q",
       "titleEn": "Latest SEC filing: 10-Q",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 10-Q filed on 2026-07-28; report date 2026-06-30.",
-      "summaryZh": "SEC submissions 显示公司于 2026-07-28 提交 10-Q；报告期为 2026-06-30。",
+      "summaryZh": "SEC submissions show a 10-Q filed on 2026-07-28; report date 2026-06-30.",
       "summaryEn": "SEC submissions show a 10-Q filed on 2026-07-28; report date 2026-06-30.",
       "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
-      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "sourceIds": [
         "amkr-sec-submissions"
@@ -1026,16 +1044,16 @@
     {
       "date": "2026-05-21",
       "title": "Recent SEC filing: 8-K",
-      "titleZh": "最新 SEC 文件：8-K",
+      "titleZh": "Recent SEC filing: 8-K",
       "titleEn": "Recent SEC filing: 8-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 8-K filed on 2026-05-21; report date 2026-05-21.",
-      "summaryZh": "SEC submissions 显示公司于 2026-05-21 提交 8-K；报告期为 2026-05-21。",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-05-21; report date 2026-05-21.",
       "summaryEn": "SEC submissions show a 8-K filed on 2026-05-21; report date 2026-05-21.",
       "impact": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
-      "impactZh": "作为本批次最新公开文件检查点；每日定时刷新仍未启用。",
+      "impactZh": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
       "impactEn": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
       "sourceIds": [
         "amkr-sec-submissions"
@@ -1043,6 +1061,20 @@
     }
   ],
   "filings": [
+    {
+      "form": "10-Q",
+      "filedAt": "2026-10-27",
+      "reportDate": "2026-09-30",
+      "title": "10-Q filed 2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000052/amkr-20260930.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-10-26",
+      "reportDate": "2026-10-26",
+      "title": "8-K filed 2026-10-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000049/amkr-20261026.htm"
+    },
     {
       "form": "10-Q",
       "filedAt": "2026-07-28",
@@ -1112,27 +1144,13 @@
       "reportDate": "2025-12-31",
       "title": "10-K filed 2026-02-20",
       "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000014/amkr-20251231.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-02-13",
-      "reportDate": "2026-02-12",
-      "title": "8-K filed 2026-02-13",
-      "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000011/amkr-20260212.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-02-09",
-      "reportDate": "2026-02-09",
-      "title": "8-K filed 2026-02-09",
-      "url": "https://www.sec.gov/Archives/edgar/data/1047127/000104712726000007/amkr-20260209.htm"
     }
   ],
   "sources": [
     {
       "id": "amkr-homepage",
       "title": "Amkor Technology / 安靠科技 company website",
-      "titleZh": "Amkor Technology / 安靠科技 公司官网",
+      "titleZh": "Amkor Technology / 安靠科技 company website",
       "titleEn": "Amkor Technology / 安靠科技 company website",
       "publisher": "Amkor Technology / 安靠科技",
       "url": "https://amkor.com/",
@@ -1145,11 +1163,11 @@
     {
       "id": "amkr-sec-submissions",
       "title": "Amkor Technology / 安靠科技 SEC submissions data",
-      "titleZh": "Amkor Technology / 安靠科技 SEC submissions 数据",
+      "titleZh": "Amkor Technology / 安靠科技 SEC submissions data",
       "titleEn": "Amkor Technology / 安靠科技 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0001047127.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1158,11 +1176,11 @@
     {
       "id": "amkr-sec-companyfacts",
       "title": "Amkor Technology / 安靠科技 SEC Companyfacts XBRL data",
-      "titleZh": "Amkor Technology / 安靠科技 SEC Companyfacts XBRL 数据",
+      "titleZh": "Amkor Technology / 安靠科技 SEC Companyfacts XBRL data",
       "titleEn": "Amkor Technology / 安靠科技 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001047127.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1171,7 +1189,7 @@
     {
       "id": "amkr-nasdaq-quote",
       "title": "AMKR Nasdaq quote page",
-      "titleZh": "AMKR Nasdaq 行情页面",
+      "titleZh": "AMKR Nasdaq quote page",
       "titleEn": "AMKR Nasdaq quote page",
       "publisher": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/stocks/amkr",
@@ -1184,7 +1202,7 @@
     {
       "id": "nvidia-10k-2026",
       "title": "NVIDIA FY2026 Form 10-K",
-      "titleZh": "NVIDIA 2026 财年 10-K 年报",
+      "titleZh": "NVIDIA FY2026 Form 10-K",
       "titleEn": "NVIDIA FY2026 Form 10-K",
       "publisher": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
@@ -1197,7 +1215,7 @@
     {
       "id": "nvidia-rtx-pro-systems-2025",
       "title": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
-      "titleZh": "NVIDIA RTX PRO Blackwell 服务器进入企业系统生态",
+      "titleZh": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
       "titleEn": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
       "publisher": "NVIDIA Investor Relations",
       "url": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-RTX-PRO-Servers-With-Blackwell-Coming-to-Worlds-Most-Popular-Enterprise-Systems/",

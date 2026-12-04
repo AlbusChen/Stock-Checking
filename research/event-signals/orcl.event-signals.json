@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-29T09:59:18.914480Z",
+  "generatedAt": "2026-12-04T10:22:28.932062Z",
   "companyId": "orcl",
   "ticker": "ORCL",
   "query": "(ORCL OR Oracle OR 甲骨文 OR \"ORACLE CORP\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
@@ -9,60 +9,61 @@
       "companyId": "orcl",
       "ticker": "ORCL",
       "companyName": "Oracle / 甲骨文",
-      "date": "2026-07-24",
-      "title": "Oracle Stock Reverses Lower Despite Pentagon Software Deal - Investor's Business Daily",
-      "sourceName": "Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUDFnVmFlbWVXR25oOTJCbFhfZ1UzSE0zdURWX205MUljRjFEcXM0Y3FjRkhMQ1JxMXY1RjY1UUtsMDF2LU1BV3RCNVpBM3NKNFloakgwNFkyWk5QWkowNV9Ra3E0RWRLeEFIMEw5aTdjdC1HRmttWkQtVXQ4N2NTNzB5WjA2UQ?oc=5",
-      "category": "contract-order",
-      "categoryZh": "订单/合同",
-      "categoryEn": "Orders / contracts",
-      "score": 7,
-      "matchedAliases": [
-        "Oracle"
-      ],
-      "matchedTerms": [
-        "deal"
-      ],
-      "summary": "Oracle Stock Reverses Lower Despite Pentagon Software Deal &nbsp;&nbsp; Investor's Business Daily",
-      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
-      "evidenceLevel": "medium",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "orcl",
-      "ticker": "ORCL",
-      "companyName": "Oracle / 甲骨文",
-      "date": "2026-07-23",
-      "title": "Oracle signs 10-year software contract with Pentagon worth up to $7 billion - CNBC",
-      "sourceName": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmZtUVB6T2IwYVozUEdSRzZlLXgzSldhejRZakxzSURYYjRXOUhvNTdRdm83d01VN2lKR3FBd1VUQXc3VDFFbFo4UmRpcDJZSWtPd2s2OVF3RVpGRjVCSHBadHRSWktpNlFsM3YwQkZJY3RtTG5wLURDc29Kb1JpdEttWjFybllnVHNPZWR1M19vOGxXaEJYejJVV0VlV2padDZBQnhXYVHSAa4BQVVfeXFMT2ZWSTZYMTdaX19DaWRHbGwySnJqZmdTZVdkYTBaeDU2c2xEWFpRV010RGhLN0ItZ3VmdGlWV1UzUTc1c2RPbEJfWEk2Y1l1eVhoclhodlg4Sl9tNnVJWDMzQ25vS0NBbEdrNkd4UUs3bTJuaWxlYXJ2a01CMHF6MFVydlBwZGZHR3RjejFOeU9iY3FkbFJkOW9BeTdDcFVib2R1c3BxZnZ4UXJhbWVR?oc=5",
-      "category": "contract-order",
-      "categoryZh": "订单/合同",
-      "categoryEn": "Orders / contracts",
-      "score": 7,
-      "matchedAliases": [
-        "Oracle"
-      ],
-      "matchedTerms": [
-        "contract"
-      ],
-      "summary": "Oracle signs 10-year software contract with Pentagon worth up to $7 billion &nbsp;&nbsp; CNBC",
-      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
-      "evidenceLevel": "medium",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "orcl",
-      "ticker": "ORCL",
-      "companyName": "Oracle / 甲骨文",
-      "date": "2026-07-26",
-      "title": "Oracle Won a $7 Billion Pentagon Contract on Thursday. Yet Shares Have Been Slammed. - Yahoo Finance",
+      "date": "2026-12-01",
+      "title": "Oracle Stock (ORCL) Looks Cheap Ahead of Earnings for a Very Expensive Reason - Yahoo Finance",
       "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVmRBNGM4Y0ZoajJZdEZQRTJjSHZfTXlzeVRKekpzLW82U3JTNTAwY1ExVlFNYi1oN2swT2lHSmY0MHd4VUZRNmNCM29yb0dHT2FEMDRIcG10Smg3RGRpYW8tMnJaWTZTQVh0N3JSeHpwMTZCWHJudlVHb3VydjlaYUFSZ0trdEJ5TVlkSXpKM3NGZWd4RXRBTXJR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdHhSQ29SOHNqWG5xV1Eyb2ZubjhCSUZBQ2x3VEc0eHNiaFV6YVBuM0FTZDVfemtfMUM2NDU1djgxbXl4aE5XSk03Z0t3X05LTnN6Vi1YVF9aOTI2cXM3M1cwM185OFhaWl85N3l2NGtZajdIZGwxcE1GZU1YNEFNdmtsT0pxdVlPRkJPWWVieTFTM2ZtcFczbEln?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "ORCL",
+        "Oracle"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Oracle Stock (ORCL) Looks Cheap Ahead of Earnings for a Very Expensive Reason &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "orcl",
+      "ticker": "ORCL",
+      "companyName": "Oracle / 甲骨文",
+      "date": "2026-11-06",
+      "title": "Microsoft Winding Down Oracle Deal to Rent AI Cloud Capacity - Bloomberg",
+      "sourceName": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeXFhaDRlRjBvZktGaFM2eExYdGpJakRNazYxc2Y2UWoyMDJzS1VFb2Z5ZTNkSVhMRHBTbUdtb25kZHJUdkpRVXRQU1hQVGtIbS1maVNoeGhSZ2pHOGF1aDY3R1AwSTU4TmlmSEdEc19RYlowVXAzc0NlSzdVZ2xBZXduc2FzT3ViQ0xDS3RYdklKMzFnVzRtUkZKQnVBWlBDTWtGcGZUU01ZSktQTG5aOE9lbXE?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 7,
+      "matchedAliases": [
+        "Oracle"
+      ],
+      "matchedTerms": [
+        "deal"
+      ],
+      "summary": "Microsoft Winding Down Oracle Deal to Rent AI Cloud Capacity &nbsp;&nbsp; Bloomberg",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "orcl",
+      "ticker": "ORCL",
+      "companyName": "Oracle / 甲骨文",
+      "date": "2026-12-02",
+      "title": "Oracle breakdown of VA EHRM contract increase released by House panel - FedScoop",
+      "sourceName": "FedScoop",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdHRyNzNoQzRTaGV5dHRHdEpOYTluRjFSMV9ad1l3NmoxdW5FMXVUZ2lLNTIyUXVYcWg2enZEMzc4aktIUGlwLVc0eGlWX0xZWXVFQ1NDMzJJMTVjc2x0S052TFhENDhfV21HWVVkWWl4Q3ctcnd1VUJfVWs1TjB4ODBFWVQxMmk2SUZXbllhYy0wbDVXMGc?oc=5",
       "category": "contract-order",
       "categoryZh": "订单/合同",
       "categoryEn": "Orders / contracts",
@@ -73,7 +74,7 @@
       "matchedTerms": [
         "contract"
       ],
-      "summary": "Oracle Won a $7 Billion Pentagon Contract on Thursday. Yet Shares Have Been Slammed. &nbsp;&nbsp; Yahoo Finance",
+      "summary": "Oracle breakdown of VA EHRM contract increase released by House panel &nbsp;&nbsp; FedScoop",
       "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
       "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
       "evidenceLevel": "weak",
@@ -84,10 +85,35 @@
       "companyId": "orcl",
       "ticker": "ORCL",
       "companyName": "Oracle / 甲骨文",
-      "date": "2026-07-24",
-      "title": "Oracle secures $7B contract to supply the Pentagon with vital software and services - SiliconANGLE",
-      "sourceName": "SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdlBaZ0dhVTgtOVFBOEZiUVZkdkd4dENVYWVHclJuYUpWX3dFeUtFQUhlLVd6aVZwaEFnUUx3elFRT3VPVE1rcGpwLXFnaXFzY2R3QWlOXzF3dHFwTllsUkNHLWc4RDN1NHhvS1dRU0tYNkJtS18tcl9KV2sza3N4OU0tcE1jXzFOVFhEVUVqdjFMLVEyY3E1TDlRSk5TMGlNcDMxWXdR?oc=5",
+      "date": "2026-12-01",
+      "title": "Is Oracle Stock a Buy Before Its December Earnings Report? - The Motley Fool",
+      "sourceName": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWnRFTmhyRTM3YVNuUlV2N0dWemdEME9QaF8tb1JDV0dBSUI4OUhJTzhnNDRoVHYwckc5c1BtTThaQVhnZkpmVXhkZWdmXzVtaUtWdU5ORDh6Y0tnZ2Q4cE9JYk9fbEZuSzFuWnpzSk1tUW5PTjZVeldpTmROQmRRM0U3SXVGRG5zalozQ3J1elcyT2w5cEQ2QnhyUjZ5SXI0c0E?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "Oracle"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Is Oracle Stock a Buy Before Its December Earnings Report? &nbsp;&nbsp; The Motley Fool",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "orcl",
+      "ticker": "ORCL",
+      "companyName": "Oracle / 甲骨文",
+      "date": "2026-11-24",
+      "title": "Oracle CEO Faces Bipartisan Scrutiny Over $27 Billion VA Contract - Legis1",
+      "sourceName": "Legis1",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rT0VRMkc2d2psd3Nzbm1QNk02TFVZQVJuRDRsT3preDlzU3p3Z3dpWFlwWDNXUHIwd2FQUzZLT1hVTnFHdU15OERaQ0dIa3Ftc05odUhxYUdfbTc1eXN3MGt2TkIta2ttYnVDdnlwdlRwTEU?oc=5",
       "category": "contract-order",
       "categoryZh": "订单/合同",
       "categoryEn": "Orders / contracts",
@@ -98,7 +124,7 @@
       "matchedTerms": [
         "contract"
       ],
-      "summary": "Oracle secures $7B contract to supply the Pentagon with vital software and services &nbsp;&nbsp; SiliconANGLE",
+      "summary": "Oracle CEO Faces Bipartisan Scrutiny Over $27 Billion VA Contract &nbsp;&nbsp; Legis1",
       "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
       "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
       "evidenceLevel": "weak",
@@ -109,60 +135,10 @@
       "companyId": "orcl",
       "ticker": "ORCL",
       "companyName": "Oracle / 甲骨文",
-      "date": "2026-07-23",
-      "title": "DOW Awards a Nearly $7 Billion Oracle Agreement to Accelerate the Arsenal of Freedom - U.S. Department of War (.gov)",
-      "sourceName": "U.S. Department of War (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRkZtZ3pOdnpmc2FYQ2dnUmR1YXl2QlN6ZEo4eEZDNUZRaGRnQUNjdDg1c1pMb21rX3NMNVRaejU2ZWRCMmdJT251V0Fhb3F1THQzdGp2SWxWbUJZQkVUMUxZeUVudi0wTi1mMHY3d2JOWVdvanFseXVhUjRGNFZNYm53VzdSMldTR05Bb2RyREsxanFkcWFkYzd2U0M1SlhvNzlpSThwb1ZpUFo3ZVotV3duQjBUVmFwdHJCUDVNbnc5V3JZUEVFVmJDdDJjYTRPNFlBcg?oc=5",
-      "category": "contract-order",
-      "categoryZh": "订单/合同",
-      "categoryEn": "Orders / contracts",
-      "score": 6,
-      "matchedAliases": [
-        "Oracle"
-      ],
-      "matchedTerms": [
-        "agreement"
-      ],
-      "summary": "DOW Awards a Nearly $7 Billion Oracle Agreement to Accelerate the Arsenal of Freedom &nbsp;&nbsp; U.S. Department of War (.gov)",
-      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "orcl",
-      "ticker": "ORCL",
-      "companyName": "Oracle / 甲骨文",
-      "date": "2026-07-23",
-      "title": "Pentagon awards Oracle $7B agreement for consolidated software tools, licenses - DefenseScoop",
-      "sourceName": "DefenseScoop",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWUc4bDljNGJ2aDY4YmZWN2xZOS1YMEVhbzhxT1I0SHYtUWx5NFNmTENldlhhVE5zcGFsM3dLckd4dS1RMW91bWx6cnVIS0wxN041SU1TbzRUX243LUtJTEM1NlhLN29OdXpReWRZSmZNeXlQMl9IRU9WV055WW9BUXk4UmtYVTRBOEQxX3dtMTI?oc=5",
-      "category": "contract-order",
-      "categoryZh": "订单/合同",
-      "categoryEn": "Orders / contracts",
-      "score": 6,
-      "matchedAliases": [
-        "Oracle"
-      ],
-      "matchedTerms": [
-        "agreement"
-      ],
-      "summary": "Pentagon awards Oracle $7B agreement for consolidated software tools, licenses &nbsp;&nbsp; DefenseScoop",
-      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "orcl",
-      "ticker": "ORCL",
-      "companyName": "Oracle / 甲骨文",
-      "date": "2026-07-23",
-      "title": "Department of War taps Oracle for software deal worth nearly $7B - Fox Business",
-      "sourceName": "Fox Business",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMWVBUjhYcGtkeVRQYTlJVnk0WlI5bWVReWdYQjRxZmxNMnFUd256SUNORV96Ukczd016WkhKUEFTTEhFcWllQy1wUGpjcEJhaUR1QTV3V2U5UVBDb01mY3VDaUpTWEtHOGlYM0xkdk81cVNtblNRYmRQcVdVMG9vOHZPOWI1TWZnRE82UjhEVHZ6T0RWaVVvQdIBngFBVV95cUxOMnpuMjA4UmFyNmpwWUVjNDBjT0lpUXpDZHdDMXZ1RDlDTEVpSV9hRWVvR2VQVU1lUUxHcUFqY0diWU1oVU1zM2FIWGYyTEo4VXRFMmxybTJnUlVrUzhrVjJoQ0Z5X0xBTkxfQmMyTUY2TE1xc09TYjJLOVF4ajRLTnNuUnlTZGNnY2JvMDFYWjNNQjJrM2dubXhOdER3dw?oc=5",
+      "date": "2026-11-22",
+      "title": "Oracle Says OpenAI Deal Is Funded After $20B Raise - shattered.io",
+      "sourceName": "shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcENkeElZREdDT0FDZnlMNG41bjFMTl9UV19MZTVzRmo3Z0tYUGxhdnNLdU5WVjNqdmwyU09FQUdqRFgxM19NZC12ODRFc1VrOGV0emlFa3dPeDdPcHFUcEMwYXdMWXZicTVoQTFhRnFLdDhiYkE2TURPdHBqM3NLN0xacFdYNUF6WHNlZGNn?oc=5",
       "category": "contract-order",
       "categoryZh": "订单/合同",
       "categoryEn": "Orders / contracts",
@@ -173,7 +149,7 @@
       "matchedTerms": [
         "deal"
       ],
-      "summary": "Department of War taps Oracle for software deal worth nearly $7B &nbsp;&nbsp; Fox Business",
+      "summary": "Oracle Says OpenAI Deal Is Funded After $20B Raise &nbsp;&nbsp; shattered.io",
       "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
       "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
       "evidenceLevel": "weak",
@@ -184,10 +160,10 @@
       "companyId": "orcl",
       "ticker": "ORCL",
       "companyName": "Oracle / 甲骨文",
-      "date": "2026-07-22",
-      "title": "Oracle expands Cloud@Customer with new database service for mid-sized workloads - cio.com",
-      "sourceName": "cio.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMVdxdkpsUkI0X0hKNVg4dHJVby1ibDRZN1NqVVNzeXBkMEJxM0E5UDBvUC1NWnl6eW92ZWhfRU0zVHZwOUxkYjFRQ0NwZ01CWEZwTU1oNTV4QVZreC1lRzJCUDR3cWpiemN3MG5HY3pGTE1NWHF2Sld3dFp6aVlOUXpOazlvZmFYRVhKSDVnaDdCdlByWDMyaTJXckEtWTNGdnJibUhHVTl3Rklac19XRVlzYmo2MjR3VVJn?oc=5",
+      "date": "2026-11-19",
+      "title": "Oracle $17 Billion VA Contract Bump Negotiated Quickly (Correct) - Bloomberg Government News",
+      "sourceName": "Bloomberg Government News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU3Y1UWI5R3ZPTVFGTXg4LTZkY1B4X2lra2c1eHQtQmM5em41dW8zNmRoUDV6cWpBc1hJeVdIS0E3bDFqQnNTQ0J4NHF4ckQ3elo4ZF9wdUp6c2YteGhSS0F3MXlscHhWMk5MVmtBUnRlb3R5WS03Q3dvaGFyRVhncEpyOTNTMWQyOWlNcE1KV1l0NHpGLXYzMUFYc0YyaXNnN2IwVnBTNkNKcmFSSWRHbA?oc=5",
       "category": "contract-order",
       "categoryZh": "订单/合同",
       "categoryEn": "Orders / contracts",
@@ -196,9 +172,34 @@
         "Oracle"
       ],
       "matchedTerms": [
-        "customer"
+        "contract"
       ],
-      "summary": "Oracle expands Cloud@Customer with new database service for mid-sized workloads &nbsp;&nbsp; cio.com",
+      "summary": "Oracle $17 Billion VA Contract Bump Negotiated Quickly (Correct) &nbsp;&nbsp; Bloomberg Government News",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "orcl",
+      "ticker": "ORCL",
+      "companyName": "Oracle / 甲骨文",
+      "date": "2026-11-19",
+      "title": "VA raised Oracle’s contract cap to $27B. Auditors still can’t verify the cost of the rollout. - Military Times",
+      "sourceName": "Military Times",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNM3c0RndObGhXdkR2dGxsVl8xcXZndGhad3U3RkFRNkNyREhIaGdTd0NJYnhsSDZwNU1FNEhVdzZmaGR1NmZUVXI5QWNLX0xzZE5sM0Z2emlPeV9IRTNCQ3h2Q3ZTRGtGSkVWOE5ST2c0ZDZqWmw3Q1o0M2RwNElLMTV6ajlud19KY0xLeHJkX2NFRU1fZDEwWTd6Q0pISjhmR3U2YlMtQ1JqSTBXWXhMSXhaMWx1TkZLX1FzYnFmVXVDWGRkakF0cGZfa3IxNEhqSGJTbDJUMlBYT0VWeHlNX28waExkb3ZI?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 6,
+      "matchedAliases": [
+        "Oracle"
+      ],
+      "matchedTerms": [
+        "contract"
+      ],
+      "summary": "VA raised Oracle’s contract cap to $27B. Auditors still can’t verify the cost of the rollout. &nbsp;&nbsp; Military Times",
       "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
       "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
       "evidenceLevel": "weak",

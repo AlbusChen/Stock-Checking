@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-29T09:58:56.862018Z",
+  "generatedAt": "2026-12-04T10:22:21.957230Z",
   "companyId": "amkr",
   "ticker": "AMKR",
   "query": "(AMKR OR \"Amkor Technology\" OR 安靠科技 OR \"AMKOR TECHNOLOGY, INC.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
@@ -9,202 +9,24 @@
       "companyId": "amkr",
       "ticker": "AMKR",
       "companyName": "Amkor Technology / 安靠科技",
-      "date": "2026-07-23",
-      "title": "Amkor Technology Inc (AMKR) Earnings Forecast: Future EPS & Revenue Growth Estimates - TradingKey",
-      "sourceName": "TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Sck9oVk5STFp0UUlVVXBJX2NBWGJCRkNWRWdVQkoySGhiQUR3VkJRQm1vNlNkdUI3RjY3bnQ1RkJ1VVFJX3VhTkJJT0JhM1J1elJaajY5dnZPbDNKMnA3ZFhaamJXQQ?oc=5",
+      "date": "2026-11-25",
+      "title": "Amkor Technology (AMKR) Down 20.4% Since Last Earnings Report: Can It Rebound? - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc016bFkxMnRvZHpfMUoxRnFzNWNGVkNqZlZEc3JIWElvcXlCbFRhZzVualdodzYxdHdvRUhIaEp3Q1U3R1FHQkh6TzVLZTlZU0FBek5ld19abmNRZ1FCZWlYbW16cjBYOHFwSWw0MTVXTEVxUDhjMkloLVo0Q3BtRzBZT3drd0JpYmRHaWk4bVBHZXlhR0U3VVNB?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
-      "score": 10,
+      "score": 9,
       "matchedAliases": [
         "AMKR",
         "Amkor Technology"
       ],
       "matchedTerms": [
-        "earnings",
-        "forecast",
-        "revenue"
-      ],
-      "summary": "Amkor Technology Inc (AMKR) Earnings Forecast: Future EPS & Revenue Growth Estimates &nbsp;&nbsp; TradingKey",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "amkr",
-      "ticker": "AMKR",
-      "companyName": "Amkor Technology / 安靠科技",
-      "date": "2026-07-28",
-      "title": "Amkor Just Crushed Earnings. Here’s Why Wall Street Still Punished AMKR Stock. - Barchart.com",
-      "sourceName": "Barchart.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYVZ3WTBKcUdoVEt1Tl9QbEx5el9RMjhjQzNVbHM0TUtIcTdXbVpPU1BrRlJDeHBIcWxzUHlHS3Foa0RheWxSNEFKWnEyZzRGZkxJT2g4aHBlaEpla2ZKQWRYSjI2SzBqTENBSXlPaGY1OE5HclFWZDlNSnVWTW4tSGRNOFYwNU5IeTRaamhMNmFOWFRYVGMxN21QSlQ1SGlUV2pCVFU0bHVMMk1xSjNCbktEeXVuY2pSbjBZ?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 8,
-      "matchedAliases": [
-        "AMKR"
-      ],
-      "matchedTerms": [
         "earnings"
       ],
-      "summary": "Amkor Just Crushed Earnings. Here’s Why Wall Street Still Punished AMKR Stock. &nbsp;&nbsp; Barchart.com",
+      "summary": "Amkor Technology (AMKR) Down 20.4% Since Last Earnings Report: Can It Rebound? &nbsp;&nbsp; Yahoo Finance",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "amkr",
-      "ticker": "AMKR",
-      "companyName": "Amkor Technology / 安靠科技",
-      "date": "2026-07-28",
-      "title": "AMKR Q2 FY2026 earnings call - finance.biggo.com",
-      "sourceName": "finance.biggo.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE55clhtS3JMV2xxUVZoWEJPenp6TVludUJGQ0FmRElsdnFtNThvUGtHX3FZdW9mQTNUQl9FZll6bDBtYThWSU5LZHFmaU96MS14dWU4TG44WnY3UTAzNldFTmUySnpDT3JZVlREUFJTUl92cGljcWVTTg?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 8,
-      "matchedAliases": [
-        "AMKR"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "AMKR Q2 FY2026 earnings call &nbsp;&nbsp; finance.biggo.com",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "amkr",
-      "ticker": "AMKR",
-      "companyName": "Amkor Technology / 安靠科技",
-      "date": "2026-07-26",
-      "title": "What To Expect From Amkor’s (AMKR) Q2 Earnings - The Globe and Mail",
-      "sourceName": "The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTmt2R1hodzBNVXpHdUFUZ2VnZzdETld0U2hvQl8yNHNCS2JUemIwQUxrbUx1cGtGVW80QUNsLWpRXzdwSENJY3ZTOTVaT2ZxT19XQnhPTVNGWDMxMkdhV3JLSXQ2S3B2dWpFeS16VWtzeG1LcDh5SERFUlFNRFliZmozdDk3U0dFTThmWXFjT29UdlJNWTZxRk5zdkR5WWhaWXZ6WUQ0aW1POGVhalU4d09uUDUxR3RQcGJoUi1pVmtjTmtaY3Q4?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 8,
-      "matchedAliases": [
-        "AMKR"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "What To Expect From Amkor’s (AMKR) Q2 Earnings &nbsp;&nbsp; The Globe and Mail",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "amkr",
-      "ticker": "AMKR",
-      "companyName": "Amkor Technology / 安靠科技",
-      "date": "2026-07-28",
-      "title": "Amkor Technology Scores an Earnings Beat and the Stock Plummets 25% - Barron's",
-      "sourceName": "Barron's",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEZwLUpWMjl0ZVYzdEdFSC1HQWx1aE5VUGlsS1BQWTZZQ2NYd3ZLS3pfWFl2a2xIOVFiVjdnSWdzcjZ6VGJZZXRsc1hlWHNtYnRPY050dGhiWXUzRkRLTHpWdTFISVhuWXY5RnZsVVpDRk03bDJ6YXIzREpQMDJEcXA5aWdXZw?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 7,
-      "matchedAliases": [
-        "Amkor Technology"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Amkor Technology Scores an Earnings Beat and the Stock Plummets 25% &nbsp;&nbsp; Barron's",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "medium",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "amkr",
-      "ticker": "AMKR",
-      "companyName": "Amkor Technology / 安靠科技",
-      "date": "2026-07-28",
-      "title": "Amkor Technology Q2 Earnings Beat Estimates, Revenues Rise Y/Y - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUW5LZFVDRmw4UHJpOTdRSUQxZjRjZGdVUmU3YnppZHJuM1NCR2tETUs1VDQ1aFV5ZUY0NGw5Q2E5bWs3NGl0SjRiRVNjUkJxcHNZV05nS3BkQ25QLXJuRlFqS0xUTUZmTnA2bFBxS3FOeGxDYlU3Mi00bGhoYTE2NUJ3SGsxMlNjVzZuNUhmRmc0QU4zTWZFZlA2ako0aGM?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 7,
-      "matchedAliases": [
-        "Amkor Technology"
-      ],
-      "matchedTerms": [
-        "earnings",
-        "revenue"
-      ],
-      "summary": "Amkor Technology Q2 Earnings Beat Estimates, Revenues Rise Y/Y &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "amkr",
-      "ticker": "AMKR",
-      "companyName": "Amkor Technology / 安靠科技",
-      "date": "2026-07-27",
-      "title": "Amkor Technology Reports Financial Results for the Second Quarter 2026 - Business Wire",
-      "sourceName": "Business Wire",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQlhhQjVIUEZEOF9oVFp6bXRtS0t4WlliX1ZRVkNmNEdET0lpNmZ2RzQwbDlLNklSSjM3SjlnelNBZzZ5Y0oyMjhJZExRQXZPRmZRNzJvaHgtNzZhalBLSnJkcGlGaFR5bTU2UVktWXFJUXRWVnVoTGdVWkdwTUJ0aU5nUXhkV3N4MVFfVHBZbzBKUEhLZXJrUDM4TVI4MWxlWUJTWWU4SEloOWRzTVhtS3M2a0g0dXBHU3RaeFF3VlI4ZHhIQkE?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 6,
-      "matchedAliases": [
-        "Amkor Technology"
-      ],
-      "matchedTerms": [
-        "results"
-      ],
-      "summary": "Amkor Technology Reports Financial Results for the Second Quarter 2026 &nbsp;&nbsp; Business Wire",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "amkr",
-      "ticker": "AMKR",
-      "companyName": "Amkor Technology / 安靠科技",
-      "date": "2026-07-27",
-      "title": "Amkor Technology earnings on deck as AI partnerships fuel optimism - Investing.com",
-      "sourceName": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdDVucElBMXpJaE5fWGlRd21zN3JQQzB6U1RqWEFsZEY0VkduR3U5OGFEQy1XUVNJNHhCa1Y1WTg4QnhQbjhsY205cmlIY2xHTEVyZ1RsdGpwTTQ5N2dOYURUSWl6YVFVX1pLSk5CZnNiYnBRdE96Y2FINHM5NUxfTGcwM2xrei12d2RONE1BRkZnNzdvX0tvdnBrRnVKeWNjcGxNbFpKWWd2SWpFaGFtWTJMSEw4LW1Xb1lz?oc=5",
-      "category": "contract-order",
-      "categoryZh": "订单/合同",
-      "categoryEn": "Orders / contracts",
-      "score": 6,
-      "matchedAliases": [
-        "Amkor Technology"
-      ],
-      "matchedTerms": [
-        "partnership"
-      ],
-      "summary": "Amkor Technology earnings on deck as AI partnerships fuel optimism &nbsp;&nbsp; Investing.com",
-      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."

@@ -18,7 +18,7 @@
     "AI 数据中心网络"
   ],
   "homepage": "https://www.arista.com/",
-  "lastUpdated": "2026-07-29T10:08:19.464192Z",
+  "lastUpdated": "2026-12-04T10:19:19.919964Z",
   "summary": "Arista Networks 提供云和 AI 数据中心以太网交换平台，处于 GPU 集群从单机算力走向大规模网络互连的关键环节。 / Arista Networks provides cloud and AI data-center Ethernet switching platforms, sitting in the key interconnect layer as GPU clusters scale from single-node compute to large fabrics.",
   "summaryZh": "Arista Networks 提供云和 AI 数据中心以太网交换平台，处于 GPU 集群从单机算力走向大规模网络互连的关键环节。",
   "summaryEn": "Arista Networks provides cloud and AI data-center Ethernet switching platforms, sitting in the key interconnect layer as GPU clusters scale from single-node compute to large fabrics.",
@@ -56,7 +56,7 @@
     "segments": [
       {
         "name": "Total revenue",
-        "nameZh": "总收入",
+        "nameZh": "Total revenue",
         "nameEn": "Total revenue",
         "revenue": 9.006,
         "unit": "USD billions",
@@ -66,7 +66,7 @@
         "share": 100,
         "note": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "noteZh": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
-        "noteEn": "The batch draft uses only verifiable total revenue; segment revenue split requires later manual annual-report table review.",
+        "noteEn": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "sourceIds": [
           "anet-sec-companyfacts"
         ]
@@ -211,7 +211,7 @@
       {
         "level": 0,
         "title": "Target company",
-        "titleZh": "目标公司",
+        "titleZh": "Target company",
         "titleEn": "Target company",
         "companies": [
           "Arista Networks / Arista 网络"
@@ -223,7 +223,7 @@
             "nameEn": "Arista Networks, Inc.",
             "relationship": "目标公司；本页围绕其 NVIDIA 相关供应链位置进行整理。",
             "relationshipZh": "目标公司；本页围绕其 NVIDIA 相关供应链位置进行整理。",
-            "relationshipEn": "Target company; this page maps its NVIDIA-related supply-chain position.",
+            "relationshipEn": "Arista Networks / Arista 网络 is tracked in the Target company layer for 云网络交换平台 / cloud switching platforms, 路由与软件 / routing and software, 服务与支持 / service and support. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "云网络交换平台 / cloud switching platforms",
               "路由与软件 / routing and software",
@@ -280,13 +280,13 @@
           "高端 PCB、连接器和电源材料"
         ],
         "materialsEn": [
-          "High-speed switching silicon and SerDes IP",
-          "Optical components, lasers, and fiber materials",
-          "High-end PCBs, connectors, and power materials"
+          "高速交换芯片和 SerDes IP",
+          "光器件、激光器和光纤材料",
+          "高端 PCB、连接器和电源材料"
         ],
         "notes": "目标公司本身；上市公司代码和行情链接已核对。",
         "notesZh": "目标公司本身；上市公司代码和行情链接已核对。",
-        "notesEn": "Target company itself; listed ticker and quote link reviewed.",
+        "notesEn": "目标公司本身；上市公司代码和行情链接已核对。",
         "confidence": "high",
         "sourceIds": [
           "anet-homepage",
@@ -296,7 +296,7 @@
       {
         "level": 1,
         "title": "Key upstream inputs",
-        "titleZh": "关键上游投入",
+        "titleZh": "Key upstream inputs",
         "titleEn": "Key upstream inputs",
         "companies": [
           "NVIDIA and accelerator platforms / NVIDIA 与加速计算平台",
@@ -309,7 +309,7 @@
             "nameEn": "NVIDIA and accelerator platforms",
             "relationship": "GPU 集群扩张带来高速网络、光互连、交换芯片和云网络需求。",
             "relationshipZh": "GPU 集群扩张带来高速网络、光互连、交换芯片和云网络需求。",
-            "relationshipEn": "GPU cluster expansion drives demand for high-speed networking, optical interconnects, switching silicon, and cloud networking.",
+            "relationshipEn": "NVIDIA and accelerator platforms / NVIDIA 与加速计算平台 is tracked in the Key upstream inputs layer for GPU 集群互连, 以太网交换, 光互连. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "GPU 集群互连",
               "以太网交换",
@@ -321,9 +321,9 @@
               "光互连"
             ],
             "productsServicesEn": [
-              "GPU cluster interconnect",
-              "Ethernet switching",
-              "optical interconnect"
+              "GPU 集群互连",
+              "以太网交换",
+              "光互连"
             ],
             "listing": {
               "status": "listed",
@@ -356,7 +356,7 @@
             "nameEn": "Cloud and data-center customers",
             "relationship": "大规模训练和推理集群需要高速网络、光模块和数据中心互连。",
             "relationshipZh": "大规模训练和推理集群需要高速网络、光模块和数据中心互连。",
-            "relationshipEn": "Large training and inference clusters require high-speed networking, optical modules, and data-center interconnects.",
+            "relationshipEn": "Cloud and data-center customers / 云与数据中心客户 is tracked in the Key upstream inputs layer for 云网络, 数据中心互连, AI 集群网络. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "云网络",
               "数据中心互连",
@@ -368,15 +368,15 @@
               "AI 集群网络"
             ],
             "productsServicesEn": [
-              "cloud networking",
-              "data-center interconnect",
-              "AI cluster networking"
+              "云网络",
+              "数据中心互连",
+              "AI 集群网络"
             ],
             "listing": {
               "status": "unknown",
               "note": "客户群体分散，需继续拆解具体客户。",
               "noteZh": "客户群体分散，需继续拆解具体客户。",
-              "noteEn": "Customer base is broad and requires further customer-level review."
+              "noteEn": "客户群体分散，需继续拆解具体客户。"
             },
             "confidence": "medium",
             "sourceIds": [
@@ -411,13 +411,13 @@
           "高端 PCB、连接器和电源材料"
         ],
         "materialsEn": [
-          "High-speed switching silicon and SerDes IP",
-          "Optical components, lasers, and fiber materials",
-          "High-end PCBs, connectors, and power materials"
+          "高速交换芯片和 SerDes IP",
+          "光器件、激光器和光纤材料",
+          "高端 PCB、连接器和电源材料"
         ],
         "notes": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
         "notesZh": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
-        "notesEn": "Lists the most important upstream inputs for NVIDIA-related business; exact purchase shares require further manual work.",
+        "notesEn": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
         "confidence": "medium",
         "sourceIds": [
           "anet-homepage",
@@ -429,10 +429,10 @@
       {
         "name": "高速交换芯片和 SerDes IP",
         "nameZh": "高速交换芯片和 SerDes IP",
-        "nameEn": "High-speed switching silicon and SerDes IP",
+        "nameEn": "高速交换芯片和 SerDes IP",
         "usedIn": "用于 AI 数据中心交换、路由和高速互连。",
         "usedInZh": "用于 AI 数据中心交换、路由和高速互连。",
-        "usedInEn": "Used in AI data-center switching, routing, and high-speed interconnects.",
+        "usedInEn": "用于 AI 数据中心交换、路由和高速互连。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -444,22 +444,22 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "光器件、激光器和光纤材料",
         "nameZh": "光器件、激光器和光纤材料",
-        "nameEn": "Optical components, lasers, and fiber materials",
+        "nameEn": "光器件、激光器和光纤材料",
         "usedIn": "用于光模块、数据中心光互连和长距离通信。",
         "usedInZh": "用于光模块、数据中心光互连和长距离通信。",
-        "usedInEn": "Used in optical modules, data-center optical interconnects, and long-haul communications.",
+        "usedInEn": "用于光模块、数据中心光互连和长距离通信。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -471,22 +471,22 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "高端 PCB、连接器和电源材料",
         "nameZh": "高端 PCB、连接器和电源材料",
-        "nameEn": "High-end PCBs, connectors, and power materials",
+        "nameEn": "高端 PCB、连接器和电源材料",
         "usedIn": "用于交换机、光模块、服务器和机柜互连。",
         "usedInZh": "用于交换机、光模块、服务器和机柜互连。",
-        "usedInEn": "Used in switches, optical modules, servers, and rack interconnects.",
+        "usedInEn": "用于交换机、光模块、服务器和机柜互连。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -498,13 +498,13 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       }
     ],
@@ -582,58 +582,58 @@
     }
   },
   "financials": {
-    "latestPeriod": "Q1 FY2026 / FY2025 baseline",
-    "latestPeriodZh": "Q1 FY2026 / FY2025 baseline；使用 SEC companyfacts 可核验候选",
-    "latestPeriodEn": "Q1 FY2026 / FY2025 baseline; SEC companyfacts-backed candidates",
+    "latestPeriod": "Q3 FY2026 / FY2025 baseline",
+    "latestPeriodZh": "Q3 FY2026 / FY2025 baseline",
+    "latestPeriodEn": "Q3 FY2026 / FY2025 baseline",
     "highlights": [
       {
-        "label": "Q1 FY2026 revenue",
-        "labelZh": "2026 财年第 1 财季 收入",
-        "labelEn": "Q1 FY2026 revenue",
-        "value": 2.709,
+        "label": "Q3 FY2026 revenue",
+        "labelZh": "Q3 FY2026 revenue",
+        "labelEn": "Q3 FY2026 revenue",
+        "value": 3.6576,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Q1 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "anet-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2026 net income / loss",
-        "labelZh": "2026 财年第 1 财季 净利润 / 净亏损",
-        "labelEn": "Q1 FY2026 net income / loss",
-        "value": 1.0229,
+        "label": "Q3 FY2026 net income / loss",
+        "labelZh": "Q3 FY2026 net income / loss",
+        "labelEn": "Q3 FY2026 net income / loss",
+        "value": 1.5604,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Q1 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "anet-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2026 total assets",
-        "labelZh": "2026 财年第 1 财季 总资产",
-        "labelEn": "Q1 FY2026 total assets",
-        "value": 21.6565,
+        "label": "Q3 FY2026 total assets",
+        "labelZh": "Q3 FY2026 total assets",
+        "labelEn": "Q3 FY2026 total assets",
+        "value": 25.2641,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Q1 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "anet-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2026 operating cash flow",
-        "labelZh": "2026 财年第 1 财季 经营现金流",
-        "labelEn": "Q1 FY2026 operating cash flow",
-        "value": 1.6935,
+        "label": "Q3 FY2026 YTD operating cash flow",
+        "labelZh": "Q3 FY2026 YTD operating cash flow",
+        "labelEn": "Q3 FY2026 YTD operating cash flow",
+        "value": 3.9774,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Q1 FY2026",
+        "period": "YTD through 2026-09-30",
+        "periodZh": "YTD through 2026-09-30",
+        "periodEn": "YTD through 2026-09-30",
         "sourceIds": [
           "anet-sec-companyfacts"
         ]
@@ -642,7 +642,7 @@
     "revenueMix": [
       {
         "name": "Total revenue",
-        "nameZh": "总收入",
+        "nameZh": "Total revenue",
         "nameEn": "Total revenue",
         "revenue": 9.006,
         "unit": "USD billions",
@@ -652,7 +652,7 @@
         "share": 100,
         "note": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "noteZh": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
-        "noteEn": "The batch draft uses only verifiable total revenue; segment revenue split requires later manual annual-report table review.",
+        "noteEn": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "sourceIds": [
           "anet-sec-companyfacts"
         ]
@@ -670,24 +670,6 @@
           "anet-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2023-09-30",
-            "periodZh": "截至 2023-09-30 的季度",
-            "periodEn": "Quarter ended 2023-09-30",
-            "value": 1.5095,
-            "sourceIds": [
-              "anet-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2024-03-31",
-            "periodZh": "截至 2024-03-31 的季度",
-            "periodEn": "Quarter ended 2024-03-31",
-            "value": 1.5714,
-            "sourceIds": [
-              "anet-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的季度",
@@ -741,6 +723,24 @@
             "sourceIds": [
               "anet-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的季度",
+            "periodEn": "Quarter ended 2026-06-30",
+            "value": 3.0357,
+            "sourceIds": [
+              "anet-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的季度",
+            "periodEn": "Quarter ended 2026-09-30",
+            "value": 3.6576,
+            "sourceIds": [
+              "anet-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -755,24 +755,6 @@
           "anet-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2023-09-30",
-            "periodZh": "截至 2023-09-30 的季度",
-            "periodEn": "Quarter ended 2023-09-30",
-            "value": 545.327,
-            "sourceIds": [
-              "anet-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2024-03-31",
-            "periodZh": "截至 2024-03-31 的季度",
-            "periodEn": "Quarter ended 2024-03-31",
-            "value": 637.7,
-            "sourceIds": [
-              "anet-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的季度",
@@ -826,6 +808,24 @@
             "sourceIds": [
               "anet-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的季度",
+            "periodEn": "Quarter ended 2026-06-30",
+            "value": 1.2129,
+            "sourceIds": [
+              "anet-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的季度",
+            "periodEn": "Quarter ended 2026-09-30",
+            "value": 1.5604,
+            "sourceIds": [
+              "anet-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -843,24 +843,6 @@
         "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
         "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
         "points": [
-          {
-            "period": "2023-09-30",
-            "periodZh": "截至 2023-09-30 的年初至今",
-            "periodEn": "YTD through 2023-09-30",
-            "value": 1.5075,
-            "sourceIds": [
-              "anet-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2024-03-31",
-            "periodZh": "截至 2024-03-31 的季度",
-            "periodEn": "Quarter ended 2024-03-31",
-            "value": 513.8,
-            "sourceIds": [
-              "anet-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的年初至今",
@@ -911,6 +893,24 @@
             "periodZh": "截至 2026-03-31 的季度",
             "periodEn": "Quarter ended 2026-03-31",
             "value": 1.6935,
+            "sourceIds": [
+              "anet-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的年初至今",
+            "periodEn": "YTD through 2026-06-30",
+            "value": 2.7765,
+            "sourceIds": [
+              "anet-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的年初至今",
+            "periodEn": "YTD through 2026-09-30",
+            "value": 3.9774,
             "sourceIds": [
               "anet-sec-companyfacts"
             ]
@@ -1114,18 +1114,36 @@
   },
   "news": [
     {
+      "date": "2026-11-04",
+      "title": "Latest SEC filing: 10-Q",
+      "titleZh": "Latest SEC filing: 10-Q",
+      "titleEn": "Latest SEC filing: 10-Q",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 10-Q filed on 2026-11-04; report date 2026-09-30.",
+      "summaryZh": "SEC submissions show a 10-Q filed on 2026-11-04; report date 2026-09-30.",
+      "summaryEn": "SEC submissions show a 10-Q filed on 2026-11-04; report date 2026-09-30.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "anet-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-06-02",
       "title": "Latest SEC filing: 8-K",
-      "titleZh": "最新 SEC 文件：8-K",
+      "titleZh": "Latest SEC filing: 8-K",
       "titleEn": "Latest SEC filing: 8-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 8-K filed on 2026-06-02; report date 2026-05-29.",
-      "summaryZh": "SEC submissions 显示公司于 2026-06-02 提交 8-K；报告期为 2026-05-29。",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-06-02; report date 2026-05-29.",
       "summaryEn": "SEC submissions show a 8-K filed on 2026-06-02; report date 2026-05-29.",
       "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
-      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "sourceIds": [
         "anet-sec-submissions"
@@ -1134,16 +1152,16 @@
     {
       "date": "2026-06-02",
       "title": "Recent SEC filing: 8-K",
-      "titleZh": "最新 SEC 文件：8-K",
+      "titleZh": "Recent SEC filing: 8-K",
       "titleEn": "Recent SEC filing: 8-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 8-K filed on 2026-06-02; report date 2026-05-29.",
-      "summaryZh": "SEC submissions 显示公司于 2026-06-02 提交 8-K；报告期为 2026-05-29。",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-06-02; report date 2026-05-29.",
       "summaryEn": "SEC submissions show a 8-K filed on 2026-06-02; report date 2026-05-29.",
       "impact": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
-      "impactZh": "作为本批次最新公开文件检查点；每日定时刷新仍未启用。",
+      "impactZh": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
       "impactEn": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
       "sourceIds": [
         "anet-sec-submissions"
@@ -1151,6 +1169,34 @@
     }
   ],
   "filings": [
+    {
+      "form": "10-Q",
+      "filedAt": "2026-11-04",
+      "reportDate": "2026-09-30",
+      "title": "10-Q filed 2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/anet-20260930.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-11-03",
+      "reportDate": "2026-11-03",
+      "title": "8-K filed 2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/anet-20261103.htm"
+    },
+    {
+      "form": "10-Q",
+      "filedAt": "2026-08-05",
+      "reportDate": "2026-06-30",
+      "title": "10-Q filed 2026-08-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000175/anet-20260630.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-08-04",
+      "reportDate": "2026-08-04",
+      "title": "8-K filed 2026-08-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000174/anet-20260804.htm"
+    },
     {
       "form": "8-K",
       "filedAt": "2026-06-02",
@@ -1206,41 +1252,13 @@
       "reportDate": "2025-09-05",
       "title": "8-K filed 2025-09-08",
       "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000258/anet-20250905.htm"
-    },
-    {
-      "form": "10-Q",
-      "filedAt": "2025-08-06",
-      "reportDate": "2025-06-30",
-      "title": "10-Q filed 2025-08-06",
-      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000216/anet-20250630.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-08-05",
-      "reportDate": "2025-08-05",
-      "title": "8-K filed 2025-08-05",
-      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000214/anet-20250805.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-06-16",
-      "reportDate": "2025-06-13",
-      "title": "8-K filed 2025-06-16",
-      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000170/anet-20250613.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-06-03",
-      "reportDate": "2025-05-30",
-      "title": "8-K filed 2025-06-03",
-      "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653225000148/anet-20250530.htm"
     }
   ],
   "sources": [
     {
       "id": "anet-homepage",
       "title": "Arista Networks / Arista 网络 company website",
-      "titleZh": "Arista Networks / Arista 网络 公司官网",
+      "titleZh": "Arista Networks / Arista 网络 company website",
       "titleEn": "Arista Networks / Arista 网络 company website",
       "publisher": "Arista Networks / Arista 网络",
       "url": "https://www.arista.com/",
@@ -1253,11 +1271,11 @@
     {
       "id": "anet-sec-submissions",
       "title": "Arista Networks / Arista 网络 SEC submissions data",
-      "titleZh": "Arista Networks / Arista 网络 SEC submissions 数据",
+      "titleZh": "Arista Networks / Arista 网络 SEC submissions data",
       "titleEn": "Arista Networks / Arista 网络 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0001596532.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1266,11 +1284,11 @@
     {
       "id": "anet-sec-companyfacts",
       "title": "Arista Networks / Arista 网络 SEC Companyfacts XBRL data",
-      "titleZh": "Arista Networks / Arista 网络 SEC Companyfacts XBRL 数据",
+      "titleZh": "Arista Networks / Arista 网络 SEC Companyfacts XBRL data",
       "titleEn": "Arista Networks / Arista 网络 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001596532.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1279,7 +1297,7 @@
     {
       "id": "anet-nasdaq-quote",
       "title": "ANET Nasdaq quote page",
-      "titleZh": "ANET Nasdaq 行情页面",
+      "titleZh": "ANET Nasdaq quote page",
       "titleEn": "ANET Nasdaq quote page",
       "publisher": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/stocks/anet",
@@ -1292,7 +1310,7 @@
     {
       "id": "nvidia-10k-2026",
       "title": "NVIDIA FY2026 Form 10-K",
-      "titleZh": "NVIDIA 2026 财年 10-K 年报",
+      "titleZh": "NVIDIA FY2026 Form 10-K",
       "titleEn": "NVIDIA FY2026 Form 10-K",
       "publisher": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
@@ -1305,7 +1323,7 @@
     {
       "id": "nvidia-rtx-pro-systems-2025",
       "title": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
-      "titleZh": "NVIDIA RTX PRO Blackwell 服务器进入企业系统生态",
+      "titleZh": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
       "titleEn": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
       "publisher": "NVIDIA Investor Relations",
       "url": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-RTX-PRO-Servers-With-Blackwell-Coming-to-Worlds-Most-Popular-Enterprise-Systems/",

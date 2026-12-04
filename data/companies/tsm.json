@@ -18,7 +18,7 @@
     "先进封装"
   ],
   "homepage": "https://www.tsmc.com/english",
-  "lastUpdated": "2026-07-29T10:11:46.703198Z",
+  "lastUpdated": "2026-12-04T10:19:49.195163Z",
   "summary": "台积电是全球领先的纯晶圆代工厂，处于 NVIDIA AI GPU/加速器制造链的核心上游，关键变量包括先进制程、CoWoS/先进封装产能和高端客户资本开支。 / TSMC is a leading pure-play foundry and a core upstream manufacturing node for NVIDIA AI GPUs and accelerators, with advanced nodes, CoWoS packaging capacity, and high-end customer capex as key variables.",
   "summaryZh": "台积电是全球领先的纯晶圆代工厂，处于 NVIDIA AI GPU/加速器制造链的核心上游，关键变量包括先进制程、CoWoS/先进封装产能和高端客户资本开支。",
   "summaryEn": "TSMC is a leading pure-play foundry and a core upstream manufacturing node for NVIDIA AI GPUs and accelerators, with advanced nodes, CoWoS packaging capacity, and high-end customer capex as key variables.",
@@ -56,17 +56,17 @@
     "segments": [
       {
         "name": "Total revenue",
-        "nameZh": "总收入",
+        "nameZh": "Total revenue",
         "nameEn": "Total revenue",
         "revenue": 2894.308,
         "unit": "TWD billions",
         "period": "FY2024",
-        "periodZh": "2024 财年",
+        "periodZh": "FY2024",
         "periodEn": "FY2024",
         "share": 100,
         "note": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "noteZh": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
-        "noteEn": "The batch draft uses only verifiable total revenue; segment revenue split requires later manual annual-report table review.",
+        "noteEn": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "sourceIds": [
           "tsm-sec-companyfacts"
         ]
@@ -115,7 +115,7 @@
       {
         "level": 0,
         "title": "Target company",
-        "titleZh": "目标公司",
+        "titleZh": "Target company",
         "titleEn": "Target company",
         "companies": [
           "TSMC / 台积电"
@@ -127,7 +127,7 @@
             "nameEn": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
             "relationship": "目标公司；本页围绕其 NVIDIA 相关供应链位置进行整理。",
             "relationshipZh": "目标公司；本页围绕其 NVIDIA 相关供应链位置进行整理。",
-            "relationshipEn": "Target company; this page maps its NVIDIA-related supply-chain position.",
+            "relationshipEn": "TSMC / 台积电 is tracked in the Target company layer for 晶圆代工 / wafer foundry, 先进封装 / advanced packaging, 工程与光罩服务 / engineering and mask services. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "晶圆代工 / wafer foundry",
               "先进封装 / advanced packaging",
@@ -184,13 +184,13 @@
           "铜、铝、钨、钴等金属材料"
         ],
         "materialsEn": [
-          "Silicon wafers",
-          "High-purity specialty gases and chemicals",
-          "Copper, aluminum, tungsten, cobalt and other metals"
+          "硅晶圆",
+          "高纯特种气体与化学品",
+          "铜、铝、钨、钴等金属材料"
         ],
         "notes": "目标公司本身；上市公司代码和行情链接已核对。",
         "notesZh": "目标公司本身；上市公司代码和行情链接已核对。",
-        "notesEn": "Target company itself; listed ticker and quote link reviewed.",
+        "notesEn": "目标公司本身；上市公司代码和行情链接已核对。",
         "confidence": "high",
         "sourceIds": [
           "tsm-homepage",
@@ -200,7 +200,7 @@
       {
         "level": 1,
         "title": "Key upstream inputs",
-        "titleZh": "关键上游投入",
+        "titleZh": "Key upstream inputs",
         "titleEn": "Key upstream inputs",
         "companies": [
           "ASML Holding / 阿斯麦",
@@ -213,7 +213,7 @@
             "nameEn": "ASML Holding N.V.",
             "relationship": "向先进晶圆厂供应 EUV/DUV 光刻设备，是先进制程产能的关键上游。",
             "relationshipZh": "向先进晶圆厂供应 EUV/DUV 光刻设备，是先进制程产能的关键上游。",
-            "relationshipEn": "Supplies EUV/DUV lithography tools to advanced fabs and is a critical upstream node for leading-node capacity.",
+            "relationshipEn": "ASML Holding / 阿斯麦 is tracked in the Key upstream inputs layer for EUV 光刻机, DUV 光刻机, 光刻服务. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "EUV 光刻机",
               "DUV 光刻机",
@@ -225,9 +225,9 @@
               "光刻服务"
             ],
             "productsServicesEn": [
-              "EUV lithography systems",
-              "DUV lithography systems",
-              "lithography services"
+              "EUV 光刻机",
+              "DUV 光刻机",
+              "光刻服务"
             ],
             "listing": {
               "status": "listed",
@@ -259,7 +259,7 @@
             "nameEn": "Applied Materials, Inc.",
             "relationship": "向晶圆厂供应沉积、刻蚀和材料工程设备。",
             "relationshipZh": "向晶圆厂供应沉积、刻蚀和材料工程设备。",
-            "relationshipEn": "Supplies deposition, etch, and materials-engineering tools to fabs.",
+            "relationshipEn": "Applied Materials / 应用材料 is tracked in the Key upstream inputs layer for 沉积设备, 刻蚀设备, 服务. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "沉积设备",
               "刻蚀设备",
@@ -271,9 +271,9 @@
               "服务"
             ],
             "productsServicesEn": [
-              "deposition tools",
-              "etch tools",
-              "services"
+              "沉积设备",
+              "刻蚀设备",
+              "服务"
             ],
             "listing": {
               "status": "listed",
@@ -315,13 +315,13 @@
           "铜、铝、钨、钴等金属材料"
         ],
         "materialsEn": [
-          "Silicon wafers",
-          "High-purity specialty gases and chemicals",
-          "Copper, aluminum, tungsten, cobalt and other metals"
+          "硅晶圆",
+          "高纯特种气体与化学品",
+          "铜、铝、钨、钴等金属材料"
         ],
         "notes": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
         "notesZh": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
-        "notesEn": "Lists the most important upstream inputs for NVIDIA-related business; exact purchase shares require further manual work.",
+        "notesEn": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
         "confidence": "medium",
         "sourceIds": [
           "tsm-homepage",
@@ -336,7 +336,7 @@
         "nameEn": "Silicon wafers",
         "usedIn": "用于晶圆制造、设备验证或封装测试。",
         "usedInZh": "用于晶圆制造、设备验证或封装测试。",
-        "usedInEn": "Used in wafer manufacturing, tool qualification, or packaging and test.",
+        "usedInEn": "Apple silicon, RF, memory, and sensor chips",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -348,22 +348,22 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "Advanced nodes are constrained by wafers, EUV equipment, and foundry capacity.",
         "confidence": "medium"
       },
       {
         "name": "高纯特种气体与化学品",
         "nameZh": "高纯特种气体与化学品",
-        "nameEn": "High-purity specialty gases and chemicals",
+        "nameEn": "高纯特种气体与化学品",
         "usedIn": "用于光刻、沉积、刻蚀、清洗和封装流程。",
         "usedInZh": "用于光刻、沉积、刻蚀、清洗和封装流程。",
-        "usedInEn": "Used in lithography, deposition, etch, clean, and packaging processes.",
+        "usedInEn": "用于光刻、沉积、刻蚀、清洗和封装流程。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -375,22 +375,22 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "铜、铝、钨、钴等金属材料",
         "nameZh": "铜、铝、钨、钴等金属材料",
-        "nameEn": "Copper, aluminum, tungsten, cobalt and other metals",
+        "nameEn": "铜、铝、钨、钴等金属材料",
         "usedIn": "用于互连、沉积、封装和设备部件。",
         "usedInZh": "用于互连、沉积、封装和设备部件。",
-        "usedInEn": "Used in interconnects, deposition, packaging, and tool components.",
+        "usedInEn": "用于互连、沉积、封装和设备部件。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -402,13 +402,13 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       }
     ],
@@ -523,17 +523,17 @@
   },
   "financials": {
     "latestPeriod": "FY2024 baseline",
-    "latestPeriodZh": "FY2024 baseline；使用 SEC companyfacts 可核验候选",
-    "latestPeriodEn": "FY2024 baseline; SEC companyfacts-backed candidates",
+    "latestPeriodZh": "FY2024 baseline",
+    "latestPeriodEn": "FY2024 baseline",
     "highlights": [
       {
         "label": "FY2024 revenue",
-        "labelZh": "2024 财年 收入",
+        "labelZh": "FY2024 revenue",
         "labelEn": "FY2024 revenue",
         "value": 2.8943,
         "unit": "TWD trillions",
         "period": "FY2024",
-        "periodZh": "2024 财年",
+        "periodZh": "FY2024",
         "periodEn": "FY2024",
         "sourceIds": [
           "tsm-sec-companyfacts"
@@ -541,12 +541,12 @@
       },
       {
         "label": "FY2024 net income / loss",
-        "labelZh": "2024 财年 净利润 / 净亏损",
+        "labelZh": "FY2024 net income / loss",
         "labelEn": "FY2024 net income / loss",
         "value": 1.1584,
         "unit": "TWD trillions",
         "period": "FY2024",
-        "periodZh": "2024 财年",
+        "periodZh": "FY2024",
         "periodEn": "FY2024",
         "sourceIds": [
           "tsm-sec-companyfacts"
@@ -554,12 +554,12 @@
       },
       {
         "label": "FY2024 total assets",
-        "labelZh": "2024 财年 总资产",
+        "labelZh": "FY2024 total assets",
         "labelEn": "FY2024 total assets",
         "value": 6.6918,
         "unit": "TWD trillions",
         "period": "FY2024",
-        "periodZh": "2024 财年",
+        "periodZh": "FY2024",
         "periodEn": "FY2024",
         "sourceIds": [
           "tsm-sec-companyfacts"
@@ -567,12 +567,12 @@
       },
       {
         "label": "FY2024 operating cash flow",
-        "labelZh": "2024 财年 经营现金流",
+        "labelZh": "FY2024 operating cash flow",
         "labelEn": "FY2024 operating cash flow",
         "value": 1.8262,
         "unit": "TWD trillions",
         "period": "FY2024",
-        "periodZh": "2024 财年",
+        "periodZh": "FY2024",
         "periodEn": "FY2024",
         "sourceIds": [
           "tsm-sec-companyfacts"
@@ -582,17 +582,17 @@
     "revenueMix": [
       {
         "name": "Total revenue",
-        "nameZh": "总收入",
+        "nameZh": "Total revenue",
         "nameEn": "Total revenue",
         "revenue": 2894.308,
         "unit": "TWD billions",
         "period": "FY2024",
-        "periodZh": "2024 财年",
+        "periodZh": "FY2024",
         "periodEn": "FY2024",
         "share": 100,
         "note": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "noteZh": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
-        "noteEn": "The batch draft uses only verifiable total revenue; segment revenue split requires later manual annual-report table review.",
+        "noteEn": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "sourceIds": [
           "tsm-sec-companyfacts"
         ]
@@ -771,18 +771,36 @@
   },
   "news": [
     {
+      "date": "2026-11-25",
+      "title": "Latest SEC filing: 6-K",
+      "titleZh": "Latest SEC filing: 6-K",
+      "titleEn": "Latest SEC filing: 6-K",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 6-K filed on 2026-11-25; report date 2026-11-25.",
+      "summaryZh": "SEC submissions show a 6-K filed on 2026-11-25; report date 2026-11-25.",
+      "summaryEn": "SEC submissions show a 6-K filed on 2026-11-25; report date 2026-11-25.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "tsm-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-07-24",
       "title": "Latest SEC filing: 6-K",
-      "titleZh": "最新 SEC 文件：6-K",
+      "titleZh": "Latest SEC filing: 6-K",
       "titleEn": "Latest SEC filing: 6-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 6-K filed on 2026-07-24; report date 2026-06-30.",
-      "summaryZh": "SEC submissions 显示公司于 2026-07-24 提交 6-K；报告期为 2026-06-30。",
+      "summaryZh": "SEC submissions show a 6-K filed on 2026-07-24; report date 2026-06-30.",
       "summaryEn": "SEC submissions show a 6-K filed on 2026-07-24; report date 2026-06-30.",
       "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
-      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "sourceIds": [
         "tsm-sec-submissions"
@@ -791,17 +809,17 @@
     {
       "date": "2026-07-16",
       "title": "TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. - Barron's",
-      "titleZh": "外部事件线索：TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. - Barron's",
+      "titleZh": "TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. - Barron's",
       "titleEn": "TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. - Barron's",
       "category": "Customer / competition",
-      "categoryZh": "客户/竞争格局",
+      "categoryZh": "Customer / competition",
       "categoryEn": "Customer / competition",
       "summary": "TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. &nbsp;&nbsp; Barron's",
-      "summaryZh": "自动发现的外部事件线索：TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. - Barron's。匹配词：threat。需要用原始报道、公司公告或监管文件复核。",
+      "summaryZh": "TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. &nbsp;&nbsp; Barron's",
       "summaryEn": "TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. &nbsp;&nbsp; Barron's",
       "impact": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
       "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
+      "impactEn": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
       "sourceIds": [
         "event-tsm-22e56911b6"
       ]
@@ -809,17 +827,17 @@
     {
       "date": "2026-07-14",
       "title": "TSMC seen riding AI boom to fifth straight quarter of record profit - Reuters",
-      "titleZh": "外部事件线索：TSMC seen riding AI boom to fifth straight quarter of record profit - Reuters",
+      "titleZh": "TSMC seen riding AI boom to fifth straight quarter of record profit - Reuters",
       "titleEn": "TSMC seen riding AI boom to fifth straight quarter of record profit - Reuters",
       "category": "Earnings / guidance",
-      "categoryZh": "业绩/指引",
+      "categoryZh": "Earnings / guidance",
       "categoryEn": "Earnings / guidance",
       "summary": "TSMC seen riding AI boom to fifth straight quarter of record profit &nbsp;&nbsp; Reuters",
-      "summaryZh": "自动发现的外部事件线索：TSMC seen riding AI boom to fifth straight quarter of record profit - Reuters。匹配词：profit。需要用原始报道、公司公告或监管文件复核。",
+      "summaryZh": "TSMC seen riding AI boom to fifth straight quarter of record profit &nbsp;&nbsp; Reuters",
       "summaryEn": "TSMC seen riding AI boom to fifth straight quarter of record profit &nbsp;&nbsp; Reuters",
       "impact": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "impactEn": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "sourceIds": [
         "event-tsm-315d4a7c6b"
       ]
@@ -827,17 +845,17 @@
     {
       "date": "2026-07-13",
       "title": "TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue - CNBC",
-      "titleZh": "外部事件线索：TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue - CNBC",
+      "titleZh": "TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue - CNBC",
       "titleEn": "TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue - CNBC",
       "category": "Orders / contracts",
-      "categoryZh": "订单/合同",
+      "categoryZh": "Orders / contracts",
       "categoryEn": "Orders / contracts",
       "summary": "TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue &nbsp;&nbsp; CNBC",
-      "summaryZh": "自动发现的外部事件线索：TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue - CNBC。匹配词：contract。需要用原始报道、公司公告或监管文件复核。",
+      "summaryZh": "TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue &nbsp;&nbsp; CNBC",
       "summaryEn": "TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue &nbsp;&nbsp; CNBC",
       "impact": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
       "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "impactEn": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
       "sourceIds": [
         "event-tsm-5af996705c"
       ]
@@ -845,16 +863,16 @@
     {
       "date": "2026-06-10",
       "title": "Recent SEC filing: 6-K",
-      "titleZh": "最新 SEC 文件：6-K",
+      "titleZh": "Recent SEC filing: 6-K",
       "titleEn": "Recent SEC filing: 6-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 6-K filed on 2026-06-10; report date 2026-05-31.",
-      "summaryZh": "SEC submissions 显示公司于 2026-06-10 提交 6-K；报告期为 2026-05-31。",
+      "summaryZh": "SEC submissions show a 6-K filed on 2026-06-10; report date 2026-05-31.",
       "summaryEn": "SEC submissions show a 6-K filed on 2026-06-10; report date 2026-05-31.",
       "impact": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
-      "impactZh": "作为本批次最新公开文件检查点；每日定时刷新仍未启用。",
+      "impactZh": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
       "impactEn": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
       "sourceIds": [
         "tsm-sec-submissions"
@@ -864,94 +882,94 @@
   "filings": [
     {
       "form": "6-K",
-      "filedAt": "2026-07-24",
-      "reportDate": "2026-06-30",
-      "title": "6-K filed 2026-07-24",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000459/tsm-monthend6kx20260724.htm"
+      "filedAt": "2026-11-25",
+      "reportDate": "2026-11-25",
+      "title": "6-K filed 2026-11-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/tsm-dividendadjustmentx202.htm"
     },
     {
       "form": "6-K",
-      "filedAt": "2026-07-16",
-      "reportDate": "2026-06-30",
-      "title": "6-K filed 2026-07-16",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000451/tsm-20260716x6k.htm"
+      "filedAt": "2026-11-25",
+      "reportDate": "2026-10-31",
+      "title": "6-K filed 2026-11-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000805/tsm-monthend6kx20261125.htm"
     },
     {
       "form": "6-K",
-      "filedAt": "2026-07-13",
-      "reportDate": "2026-06-30",
-      "title": "6-K filed 2026-07-13",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000447/tsm-revenue20260713.htm"
+      "filedAt": "2026-11-13",
+      "reportDate": "2026-09-30",
+      "title": "6-K filed 2026-11-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/tsm-fsx20261113x6k.htm"
     },
     {
       "form": "6-K",
-      "filedAt": "2026-07-02",
-      "reportDate": "2026-07-02",
-      "title": "6-K filed 2026-07-02",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000381/a20260702changeofaztreasur.htm"
+      "filedAt": "2026-11-12",
+      "reportDate": "2026-11-12",
+      "title": "6-K filed 2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000800/a20261112statementregardin.htm"
     },
     {
       "form": "6-K",
-      "filedAt": "2026-06-25",
-      "reportDate": "2026-05-31",
-      "title": "6-K filed 2026-06-25",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000377/tsm-monthend6kx20260625.htm"
+      "filedAt": "2026-11-10",
+      "reportDate": "2026-11-10",
+      "title": "6-K filed 2026-11-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm"
     },
     {
       "form": "6-K",
-      "filedAt": "2026-06-10",
-      "reportDate": "2026-05-31",
-      "title": "6-K filed 2026-06-10",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000367/tsm-revenue20260610.htm"
+      "filedAt": "2026-11-10",
+      "reportDate": "2026-10-31",
+      "title": "6-K filed 2026-11-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000796/tsm-revenue20261110.htm"
     },
     {
       "form": "6-K",
-      "filedAt": "2026-06-04",
-      "reportDate": "2026-06-04",
-      "title": "6-K filed 2026-06-04",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000302/tsm-agmx20260604x6k.htm"
+      "filedAt": "2026-10-22",
+      "reportDate": "2026-09-30",
+      "title": "6-K filed 2026-10-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000728/tsm-monthend6kx20261022.htm"
     },
     {
       "form": "6-K",
-      "filedAt": "2026-05-27",
-      "reportDate": "2026-05-27",
-      "title": "6-K filed 2026-05-27",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000294/tsm-dividendadjustmentx202.htm"
+      "filedAt": "2026-10-15",
+      "reportDate": "2026-09-30",
+      "title": "6-K filed 2026-10-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/tsm-20261015x6k.htm"
     },
     {
       "form": "6-K",
-      "filedAt": "2026-05-26",
-      "reportDate": "2026-04-30",
-      "title": "6-K filed 2026-05-26",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000292/tsm-monthend6kx20260526.htm"
+      "filedAt": "2026-10-08",
+      "reportDate": "2026-09-30",
+      "title": "6-K filed 2026-10-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000680/tsm-revenue20261008.htm"
     },
     {
       "form": "6-K",
-      "filedAt": "2026-05-15",
-      "reportDate": "2026-05-15",
-      "title": "6-K filed 2026-05-15",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000280/tsmctosell81ofvanguardinte.htm"
+      "filedAt": "2026-09-24",
+      "reportDate": "2026-08-31",
+      "title": "6-K filed 2026-09-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000660/tsm-monthend6kx20260924.htm"
     },
     {
       "form": "6-K",
-      "filedAt": "2026-05-15",
-      "reportDate": "2026-03-31",
-      "title": "6-K filed 2026-05-15",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000278/tsm-fsx20260515x6k.htm"
+      "filedAt": "2026-09-10",
+      "reportDate": "2026-08-31",
+      "title": "6-K filed 2026-09-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000658/tsm-revenue20260910.htm"
     },
     {
       "form": "6-K",
-      "filedAt": "2026-05-12",
-      "reportDate": "2026-05-12",
-      "title": "6-K filed 2026-05-12",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000275/a20260512boardofdirectorsr.htm"
+      "filedAt": "2026-09-01",
+      "reportDate": "2026-09-01",
+      "title": "6-K filed 2026-09-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000552/tsm-dividendadjustmentx202.htm"
     }
   ],
   "sources": [
     {
       "id": "event-tsm-5af996705c",
       "title": "TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue - CNBC",
-      "titleZh": "外部事件线索：TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue - CNBC",
+      "titleZh": "TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue - CNBC",
       "titleEn": "TSMC, the world's largest contract chipmaker, reports 68% surge in June revenue - CNBC",
       "publisher": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYkpaR2xMRU44OFdXYWtKVkxDbGpiTmlMVFNQelU2RXBwVXlDVWpEdmlva3lidXJ4MmEzUXNQUzNHV2dtNjJjb1BoRHVKeUFSd1Y3dWY3ZDY4RjRqcjA2VkVqWmpneE1yam5DQklBTUE1M29FRDlLOS0zOE9KLThHQUJ6Tm11dk9HUU1sOVdBN3FsLXPSAZgBQVVfeXFMTXNpeUxkaGhJbkhLZG81S1Bpcmxzc3lMQU1Vb0RUeVFUUk9RY1JfMno2VmVNSUVZZTFUWEhtVzhaTlhQaWM3TU9FT0hEMnVXZUY2TGdZLTZRMGh2VUV1R3VaYmxod1VkOWtuQlFkazMyMTJONHVaRFY2Mmw0WV9teFRfTldWY0hVclhjR2hhV0VZSGZEWTE2S1k?oc=5",
@@ -965,7 +983,7 @@
     {
       "id": "event-tsm-315d4a7c6b",
       "title": "TSMC seen riding AI boom to fifth straight quarter of record profit - Reuters",
-      "titleZh": "外部事件线索：TSMC seen riding AI boom to fifth straight quarter of record profit - Reuters",
+      "titleZh": "TSMC seen riding AI boom to fifth straight quarter of record profit - Reuters",
       "titleEn": "TSMC seen riding AI boom to fifth straight quarter of record profit - Reuters",
       "publisher": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXNNZTY0OFNsNFNDUVliQ081ZU9neVBvcHVpSS1FQ21uNFlKZ3lKTTN0R1VnQlRITnRlOU5TemY5bERQUExjcFBwVU5yejVyQWJ0ZjU0aW1UdDdiWXdlRjhsUFNpUy1BcC1BRXhtTnRkWXZ1a19xYXU0MDRoUTdFdWtJUHNIcDI2QUVDaW8zQlByaTRmejV1c1c1eFRqMFBZZGRqc05KVDFaRENCME9FTHFQdnRTc0U?oc=5",
@@ -979,7 +997,7 @@
     {
       "id": "event-tsm-22e56911b6",
       "title": "TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. - Barron's",
-      "titleZh": "外部事件线索：TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. - Barron's",
+      "titleZh": "TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. - Barron's",
       "titleEn": "TSMC Stock Falls After Earnings. Taiwan Semi Ramps Up U.S. Investment Amid Intel Threat. - Barron's",
       "publisher": "Barron's",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GTmt4d2xkaWZta21vTENaWXp2akozT0s1VFU0NlNiTm0zajg4VUhkSlJIX19VMEJHa2ZPVS1pbVBHNGg0VzRnUUotaGNvSlRpcFJFNHMxT3pvdjFqbEVaRTlpbnIzSmI2Zjl3RVE5V2ZxT3ZtTUE?oc=5",
@@ -993,7 +1011,7 @@
     {
       "id": "tsm-homepage",
       "title": "TSMC / 台积电 company website",
-      "titleZh": "TSMC / 台积电 公司官网",
+      "titleZh": "TSMC / 台积电 company website",
       "titleEn": "TSMC / 台积电 company website",
       "publisher": "TSMC / 台积电",
       "url": "https://www.tsmc.com/english",
@@ -1006,11 +1024,11 @@
     {
       "id": "tsm-sec-submissions",
       "title": "TSMC / 台积电 SEC submissions data",
-      "titleZh": "TSMC / 台积电 SEC submissions 数据",
+      "titleZh": "TSMC / 台积电 SEC submissions data",
       "titleEn": "TSMC / 台积电 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0001046179.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1019,11 +1037,11 @@
     {
       "id": "tsm-sec-companyfacts",
       "title": "TSMC / 台积电 SEC Companyfacts XBRL data",
-      "titleZh": "TSMC / 台积电 SEC Companyfacts XBRL 数据",
+      "titleZh": "TSMC / 台积电 SEC Companyfacts XBRL data",
       "titleEn": "TSMC / 台积电 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001046179.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1032,7 +1050,7 @@
     {
       "id": "tsm-nasdaq-quote",
       "title": "TSM Nasdaq quote page",
-      "titleZh": "TSM Nasdaq 行情页面",
+      "titleZh": "TSM Nasdaq quote page",
       "titleEn": "TSM Nasdaq quote page",
       "publisher": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/stocks/tsm",
@@ -1045,7 +1063,7 @@
     {
       "id": "nvidia-10k-2026",
       "title": "NVIDIA FY2026 Form 10-K",
-      "titleZh": "NVIDIA 2026 财年 10-K 年报",
+      "titleZh": "NVIDIA FY2026 Form 10-K",
       "titleEn": "NVIDIA FY2026 Form 10-K",
       "publisher": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
@@ -1058,7 +1076,7 @@
     {
       "id": "nvidia-rtx-pro-systems-2025",
       "title": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
-      "titleZh": "NVIDIA RTX PRO Blackwell 服务器进入企业系统生态",
+      "titleZh": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
       "titleEn": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
       "publisher": "NVIDIA Investor Relations",
       "url": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-RTX-PRO-Servers-With-Blackwell-Coming-to-Worlds-Most-Popular-Enterprise-Systems/",

@@ -16,7 +16,7 @@
     "卫星通信"
   ],
   "homepage": "https://ast-science.com/",
-  "lastUpdated": "2026-07-29T10:08:21.299553Z",
+  "lastUpdated": "2026-12-04T10:19:21.510954Z",
   "summary": "AST SpaceMobile 正在建设面向普通手机的空间蜂窝宽带网络，是 Starlink 直连手机与卫星宽带主题下的重要上市可比公司；其仍处于高投入与商业化推进阶段。",
   "summaryZh": "AST SpaceMobile 正在建设面向普通手机的空间蜂窝宽带网络，是 Starlink 直连手机与卫星宽带主题下的重要上市可比公司；其仍处于高投入与商业化推进阶段。",
   "summaryEn": "AST SpaceMobile is building a space-based cellular broadband network for standard mobile phones, making it a public comparable for Starlink direct-to-device and satellite-broadband themes; it remains in a heavy-investment commercialization phase.",
@@ -39,24 +39,32 @@
       {
         "name": "SpaceMobile 星座网络",
         "nameZh": "SpaceMobile 星座网络",
-        "nameEn": "SpaceMobile network",
+        "nameEn": "SpaceMobile 星座网络",
         "description": "建设卫星星座、地面网关与网络能力，目标是让普通手机直接连接卫星。",
         "descriptionZh": "建设卫星星座、地面网关与网络能力，目标是让普通手机直接连接卫星。",
         "descriptionEn": "Builds satellites, gateways, and network capability intended to connect standard mobile phones directly to satellites.",
         "sourceIds": [
           "asts-10k-2025"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": "",
+        "noteZh": "",
+        "noteEn": ""
       },
       {
         "name": "移动运营商合作",
         "nameZh": "移动运营商合作",
-        "nameEn": "MNO partnerships",
+        "nameEn": "移动运营商合作",
         "description": "与移动网络运营商合作推进覆盖、频谱和商业化。",
         "descriptionZh": "与移动网络运营商合作推进覆盖、频谱和商业化。",
         "descriptionEn": "Works with mobile network operators on coverage, spectrum, and commercialization.",
         "sourceIds": [
           "asts-10k-2025"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": "",
+        "noteZh": "",
+        "noteEn": ""
       }
     ],
     "description": "公司聚焦通过卫星与移动网络运营商合作，为普通手机提供空间蜂窝宽带覆盖。",
@@ -109,7 +117,7 @@
       {
         "id": "tier-0",
         "title": "Target company",
-        "titleZh": "目标公司",
+        "titleZh": "Target company",
         "titleEn": "Target company",
         "entities": [
           {
@@ -118,7 +126,7 @@
             "nameEn": "AST SpaceMobile, Inc.",
             "relationship": "目标公司；公司聚焦通过卫星与移动网络运营商合作，为普通手机提供空间蜂窝宽带覆盖。",
             "relationshipZh": "目标公司；公司聚焦通过卫星与移动网络运营商合作，为普通手机提供空间蜂窝宽带覆盖。",
-            "relationshipEn": "Target company; The company focuses on space-based cellular broadband coverage for standard phones through satellites and mobile-network-operator partnerships.",
+            "relationshipEn": "AST SpaceMobile / AST 太空移动 is tracked in the Target company layer for SpaceMobile 星座网络, 移动运营商合作. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "SpaceMobile 星座网络",
               "移动运营商合作"
@@ -128,8 +136,8 @@
               "移动运营商合作"
             ],
             "productsServicesEn": [
-              "SpaceMobile network",
-              "MNO partnerships"
+              "SpaceMobile 星座网络",
+              "移动运营商合作"
             ],
             "sourceIds": [
               "asts-10k-2025"
@@ -174,13 +182,13 @@
           "铝钛结构材料"
         ],
         "materialsEn": [
-          "Gallium arsenide and RF materials",
-          "Solar-cell materials",
-          "Aluminum and titanium structures"
+          "砷化镓等射频材料",
+          "太阳能电池材料",
+          "铝钛结构材料"
         ],
         "notes": "目标公司本身。",
         "notesZh": "目标公司本身。",
-        "notesEn": "Target company itself.",
+        "notesEn": "目标公司本身。",
         "confidence": "high",
         "sourceIds": [
           "asts-10k-2025"
@@ -189,7 +197,7 @@
       {
         "id": "tier-1",
         "title": "Critical upstream inputs",
-        "titleZh": "关键上游投入",
+        "titleZh": "Critical upstream inputs",
         "titleEn": "Critical upstream inputs",
         "entities": [
           {
@@ -198,7 +206,7 @@
             "nameEn": "Satellite, launch, and ground-network supply chain",
             "relationship": "支撑卫星平台、入轨服务、地面站/网关、网络运营和服务可用性；具体企业需合同披露后逐项确认。",
             "relationshipZh": "支撑卫星平台、入轨服务、地面站/网关、网络运营和服务可用性；具体企业需合同披露后逐项确认。",
-            "relationshipEn": "Supports satellite platforms, access to orbit, ground stations/gateways, network operations, and service availability; specific companies should be confirmed contract by contract when disclosed.",
+            "relationshipEn": "卫星、发射与地面网络供应链 is tracked in the Critical upstream inputs layer for 卫星平台, 发射服务, 地面站与网关. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "卫星平台",
               "发射服务",
@@ -210,9 +218,9 @@
               "地面站与网关"
             ],
             "productsServicesEn": [
-              "satellite platforms",
-              "launch services",
-              "ground stations and gateways"
+              "卫星平台",
+              "发射服务",
+              "地面站与网关"
             ],
             "sourceIds": [
               "asts-10k-2025"
@@ -239,7 +247,7 @@
             "nameEn": "Terminal, antenna, RF, and communications-module supply chain",
             "relationship": "终端设备、天线、调制解调器、射频部件和通信芯片模组是连接服务落地的关键投入。",
             "relationshipZh": "终端设备、天线、调制解调器、射频部件和通信芯片模组是连接服务落地的关键投入。",
-            "relationshipEn": "Terminals, antennas, modems, RF components, and communications chip modules are key inputs for connectivity services.",
+            "relationshipEn": "终端、天线、射频与通信模组供应链 is tracked in the Critical upstream inputs layer for 用户终端, 天线/RF 部件, 通信模组. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "用户终端",
               "天线/RF 部件",
@@ -251,9 +259,9 @@
               "通信模组"
             ],
             "productsServicesEn": [
-              "user terminals",
-              "antenna/RF components",
-              "communications modules"
+              "用户终端",
+              "天线/RF 部件",
+              "通信模组"
             ],
             "sourceIds": [
               "asts-10k-2025"
@@ -295,13 +303,13 @@
           "铝钛结构材料"
         ],
         "materialsEn": [
-          "Gallium arsenide and RF materials",
-          "Solar-cell materials",
-          "Aluminum and titanium structures"
+          "砷化镓等射频材料",
+          "太阳能电池材料",
+          "铝钛结构材料"
         ],
         "notes": "供应商以类别呈现；具名上市公司需在合同或年报明确披露后再升级。",
         "notesZh": "供应商以类别呈现；具名上市公司需在合同或年报明确披露后再升级。",
-        "notesEn": "Suppliers are shown by category; named listed companies should be upgraded only after contract or annual-report disclosure.",
+        "notesEn": "供应商以类别呈现；具名上市公司需在合同或年报明确披露后再升级。",
         "confidence": "medium",
         "sourceIds": [
           "asts-10k-2025"
@@ -312,10 +320,10 @@
       {
         "name": "砷化镓等射频材料",
         "nameZh": "砷化镓等射频材料",
-        "nameEn": "Gallium arsenide and RF materials",
+        "nameEn": "砷化镓等射频材料",
         "usedIn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "usedInZh": "用于卫星平台、天线、射频链路、终端或电源系统。",
-        "usedInEn": "Used in satellite platforms, antennas, RF links, terminals, or power systems.",
+        "usedInEn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯材料/特种化学品加工"
@@ -325,21 +333,21 @@
           "高纯材料/特种化学品加工"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity materials and specialty-chemical processing"
+          "矿产开采与冶炼",
+          "高纯材料/特种化学品加工"
         ],
         "risk": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "riskZh": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
-        "riskEn": "Availability can be affected by price, qualification cycles, geopolitical supply, and space-grade reliability requirements.",
+        "riskEn": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "太阳能电池材料",
         "nameZh": "太阳能电池材料",
-        "nameEn": "Solar-cell materials",
+        "nameEn": "太阳能电池材料",
         "usedIn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "usedInZh": "用于卫星平台、天线、射频链路、终端或电源系统。",
-        "usedInEn": "Used in satellite platforms, antennas, RF links, terminals, or power systems.",
+        "usedInEn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯材料/特种化学品加工"
@@ -349,21 +357,21 @@
           "高纯材料/特种化学品加工"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity materials and specialty-chemical processing"
+          "矿产开采与冶炼",
+          "高纯材料/特种化学品加工"
         ],
         "risk": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "riskZh": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
-        "riskEn": "Availability can be affected by price, qualification cycles, geopolitical supply, and space-grade reliability requirements.",
+        "riskEn": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "铝钛结构材料",
         "nameZh": "铝钛结构材料",
-        "nameEn": "Aluminum and titanium structures",
+        "nameEn": "铝钛结构材料",
         "usedIn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "usedInZh": "用于卫星平台、天线、射频链路、终端或电源系统。",
-        "usedInEn": "Used in satellite platforms, antennas, RF links, terminals, or power systems.",
+        "usedInEn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯材料/特种化学品加工"
@@ -373,21 +381,21 @@
           "高纯材料/特种化学品加工"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity materials and specialty-chemical processing"
+          "矿产开采与冶炼",
+          "高纯材料/特种化学品加工"
         ],
         "risk": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "riskZh": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
-        "riskEn": "Availability can be affected by price, qualification cycles, geopolitical supply, and space-grade reliability requirements.",
+        "riskEn": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "碳纤维复合材料",
         "nameZh": "碳纤维复合材料",
-        "nameEn": "Carbon fiber composites",
+        "nameEn": "碳纤维复合材料",
         "usedIn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "usedInZh": "用于卫星平台、天线、射频链路、终端或电源系统。",
-        "usedInEn": "Used in satellite platforms, antennas, RF links, terminals, or power systems.",
+        "usedInEn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯材料/特种化学品加工"
@@ -397,12 +405,12 @@
           "高纯材料/特种化学品加工"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity materials and specialty-chemical processing"
+          "矿产开采与冶炼",
+          "高纯材料/特种化学品加工"
         ],
         "risk": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "riskZh": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
-        "riskEn": "Availability can be affected by price, qualification cycles, geopolitical supply, and space-grade reliability requirements.",
+        "riskEn": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "confidence": "medium"
       }
     ],
@@ -612,57 +620,57 @@
   },
   "financials": {
     "latestPeriod": "Q1 FY2023 / FY2024 baseline",
-    "latestPeriodZh": "Q1 FY2023 / FY2024 baseline；使用 SEC companyfacts 可核验候选",
-    "latestPeriodEn": "Q1 FY2023 / FY2024 baseline; SEC companyfacts-backed candidates",
+    "latestPeriodZh": "Q1 FY2023 / FY2024 baseline",
+    "latestPeriodEn": "Q1 FY2023 / FY2024 baseline",
     "highlights": [
       {
         "label": "Q1 FY2023 revenue",
-        "labelZh": "2023 财年第 1 财季 收入",
+        "labelZh": "Q1 FY2023 revenue",
         "labelEn": "Q1 FY2023 revenue",
         "value": 2.394,
         "unit": "USD millions",
         "period": "Quarter ended 2023-03-31",
-        "periodZh": "截至 2023-03-31 的季度",
-        "periodEn": "Q1 FY2023",
+        "periodZh": "Quarter ended 2023-03-31",
+        "periodEn": "Quarter ended 2023-03-31",
         "sourceIds": [
           "asts-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2026 net income / loss",
-        "labelZh": "2026 财年第 1 财季 净利润 / 净亏损",
-        "labelEn": "Q1 FY2026 net income / loss",
-        "value": -191.012,
+        "label": "Q3 FY2026 net income / loss",
+        "labelZh": "Q3 FY2026 net income / loss",
+        "labelEn": "Q3 FY2026 net income / loss",
+        "value": -132.38,
         "unit": "USD millions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Q1 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "asts-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2026 total assets",
-        "labelZh": "2026 财年第 1 财季 总资产",
-        "labelEn": "Q1 FY2026 total assets",
-        "value": 6.0511,
+        "label": "Q3 FY2026 total assets",
+        "labelZh": "Q3 FY2026 total assets",
+        "labelEn": "Q3 FY2026 total assets",
+        "value": 6.7702,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Q1 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "asts-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2026 operating cash flow",
-        "labelZh": "2026 财年第 1 财季 经营现金流",
-        "labelEn": "Q1 FY2026 operating cash flow",
-        "value": -48.058,
+        "label": "Q3 FY2026 YTD operating cash flow",
+        "labelZh": "Q3 FY2026 YTD operating cash flow",
+        "labelEn": "Q3 FY2026 YTD operating cash flow",
+        "value": -314.477,
         "unit": "USD millions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Q1 FY2026",
+        "period": "YTD through 2026-09-30",
+        "periodZh": "YTD through 2026-09-30",
+        "periodEn": "YTD through 2026-09-30",
         "sourceIds": [
           "asts-sec-companyfacts"
         ]
@@ -672,24 +680,28 @@
       {
         "name": "SpaceMobile 网络",
         "nameZh": "SpaceMobile 网络",
-        "nameEn": "SpaceMobile network",
+        "nameEn": "SpaceMobile 网络",
         "note": "公司仍处于网络建设与商业化推进阶段；本次流程未采用 SEC facts 中不完整/过时的收入序列。",
         "noteZh": "公司仍处于网络建设与商业化推进阶段；本次流程未采用 SEC facts 中不完整/过时的收入序列。",
-        "noteEn": "The company remains in network buildout and commercialization; this batch intentionally excludes incomplete/outdated revenue sequences from SEC facts.",
+        "noteEn": "公司仍处于网络建设与商业化推进阶段；本次流程未采用 SEC facts 中不完整/过时的收入序列。",
         "sourceIds": [
           "asts-10k-2025"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": ""
       },
       {
         "name": "运营商合作",
         "nameZh": "运营商合作",
-        "nameEn": "MNO partnerships",
+        "nameEn": "运营商合作",
         "note": "未来收入质量将取决于运营商合作落地、覆盖能力和终端用户需求。",
         "noteZh": "未来收入质量将取决于运营商合作落地、覆盖能力和终端用户需求。",
-        "noteEn": "Future revenue quality will depend on MNO partnership execution, coverage capability, and end-user demand.",
+        "noteEn": "未来收入质量将取决于运营商合作落地、覆盖能力和终端用户需求。",
         "sourceIds": [
           "asts-10k-2025"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": ""
       }
     ],
     "trends": [
@@ -790,24 +802,6 @@
         ],
         "points": [
           {
-            "period": "2023-09-30",
-            "periodZh": "截至 2023-09-30 的季度",
-            "periodEn": "Quarter ended 2023-09-30",
-            "value": -20.909,
-            "sourceIds": [
-              "asts-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2024-03-31",
-            "periodZh": "截至 2024-03-31 的季度",
-            "periodEn": "Quarter ended 2024-03-31",
-            "value": -19.73,
-            "sourceIds": [
-              "asts-sec-companyfacts"
-            ]
-          },
-          {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的季度",
             "periodEn": "Quarter ended 2024-06-30",
@@ -860,6 +854,24 @@
             "sourceIds": [
               "asts-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的季度",
+            "periodEn": "Quarter ended 2026-06-30",
+            "value": -230.909,
+            "sourceIds": [
+              "asts-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的季度",
+            "periodEn": "Quarter ended 2026-09-30",
+            "value": -132.38,
+            "sourceIds": [
+              "asts-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -877,24 +889,6 @@
         "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
         "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
         "points": [
-          {
-            "period": "2023-09-30",
-            "periodZh": "截至 2023-09-30 的年初至今",
-            "periodEn": "YTD through 2023-09-30",
-            "value": -124.041,
-            "sourceIds": [
-              "asts-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2024-03-31",
-            "periodZh": "截至 2024-03-31 的季度",
-            "periodEn": "Quarter ended 2024-03-31",
-            "value": -48.122,
-            "sourceIds": [
-              "asts-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的年初至今",
@@ -945,6 +939,24 @@
             "periodZh": "截至 2026-03-31 的季度",
             "periodEn": "Quarter ended 2026-03-31",
             "value": -48.058,
+            "sourceIds": [
+              "asts-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的年初至今",
+            "periodEn": "YTD through 2026-06-30",
+            "value": -145.212,
+            "sourceIds": [
+              "asts-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的年初至今",
+            "periodEn": "YTD through 2026-09-30",
+            "value": -314.477,
             "sourceIds": [
               "asts-sec-companyfacts"
             ]
@@ -1063,18 +1075,36 @@
   },
   "news": [
     {
+      "date": "2026-11-18",
+      "title": "Latest SEC filing: 8-K",
+      "titleZh": "Latest SEC filing: 8-K",
+      "titleEn": "Latest SEC filing: 8-K",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 8-K filed on 2026-11-18; report date 2026-11-18.",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-11-18; report date 2026-11-18.",
+      "summaryEn": "SEC submissions show a 8-K filed on 2026-11-18; report date 2026-11-18.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "asts-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-07-20",
       "title": "Latest SEC filing: 8-K",
-      "titleZh": "最新 SEC 文件：8-K",
+      "titleZh": "Latest SEC filing: 8-K",
       "titleEn": "Latest SEC filing: 8-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 8-K filed on 2026-07-20; report date 2026-07-15.",
-      "summaryZh": "SEC submissions 显示公司于 2026-07-20 提交 8-K；报告期为 2026-07-15。",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-07-20; report date 2026-07-15.",
       "summaryEn": "SEC submissions show a 8-K filed on 2026-07-20; report date 2026-07-15.",
       "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
-      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "sourceIds": [
         "asts-sec-submissions"
@@ -1083,17 +1113,17 @@
     {
       "title": "ASTS 披露 2026 年一季度 10-Q",
       "titleZh": "ASTS 披露 2026 年一季度 10-Q",
-      "titleEn": "ASTS filed Q1 2026 Form 10-Q",
+      "titleEn": "ASTS 披露 2026 年一季度 10-Q",
       "date": "2026-05-11",
       "category": "财务披露",
       "categoryZh": "财务披露",
-      "categoryEn": "Financial filing",
+      "categoryEn": "财务披露",
       "summary": "Q1 2026 净亏损为 1.91012 亿美元，总资产为 60.51141 亿美元。",
       "summaryZh": "Q1 2026 净亏损为 1.91012 亿美元，总资产为 60.51141 亿美元。",
-      "summaryEn": "Q1 2026 net loss was $191.012 million and total assets were $6.051141 billion.",
+      "summaryEn": "Q1 2026 净亏损为 1.91012 亿美元，总资产为 60.51141 亿美元。",
       "impact": "为 Starlink 直连手机主题提供上市公司商业化投入强度参照。",
       "impactZh": "为 Starlink 直连手机主题提供上市公司商业化投入强度参照。",
-      "impactEn": "Provides a public-company benchmark for investment intensity in the Starlink direct-to-device theme.",
+      "impactEn": "为 Starlink 直连手机主题提供上市公司商业化投入强度参照。",
       "sourceIds": [
         "asts-10q-2026q1",
         "asts-companyfacts"
@@ -1102,17 +1132,17 @@
     {
       "title": "FY2025 净亏损扩大",
       "titleZh": "FY2025 净亏损扩大",
-      "titleEn": "FY2025 net loss widened",
+      "titleEn": "FY2025 净亏损扩大",
       "date": "2026-03-02",
       "category": "年度业绩",
       "categoryZh": "年度业绩",
-      "categoryEn": "Annual results",
+      "categoryEn": "年度业绩",
       "summary": "FY2025 净亏损为 3.4194 亿美元，FY2025 年末总资产为 50.14387 亿美元。",
       "summaryZh": "FY2025 净亏损为 3.4194 亿美元，FY2025 年末总资产为 50.14387 亿美元。",
-      "summaryEn": "FY2025 net loss was $341.94 million and year-end total assets were $5.014387 billion.",
+      "summaryEn": "FY2025 净亏损为 3.4194 亿美元，FY2025 年末总资产为 50.14387 亿美元。",
       "impact": "显示项目仍处于资本密集型建设阶段，估值分析应强调融资与执行风险。",
       "impactZh": "显示项目仍处于资本密集型建设阶段，估值分析应强调融资与执行风险。",
-      "impactEn": "Shows the project remains in a capital-intensive buildout phase; valuation analysis should emphasize funding and execution risk.",
+      "impactEn": "显示项目仍处于资本密集型建设阶段，估值分析应强调融资与执行风险。",
       "sourceIds": [
         "asts-10k-2025",
         "asts-companyfacts"
@@ -1120,6 +1150,76 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filedAt": "2026-11-18",
+      "reportDate": "2026-11-18",
+      "title": "8-K filed 2026-11-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226053080/form8-k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-11-17",
+      "reportDate": "2026-11-17",
+      "title": "8-K filed 2026-11-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226052865/form8-k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-11-10",
+      "reportDate": "2026-11-09",
+      "title": "8-K filed 2026-11-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226050865/form8-k.htm"
+    },
+    {
+      "form": "10-Q",
+      "filedAt": "2026-11-09",
+      "reportDate": "2026-09-30",
+      "title": "10-Q filed 2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453759/asts-20260930.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-11-09",
+      "reportDate": "2026-11-09",
+      "title": "8-K filed 2026-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526453758/asts-20261109.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-11-06",
+      "reportDate": "2026-11-05",
+      "title": "8-K filed 2026-11-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226050513/form8-k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-10-20",
+      "reportDate": "2026-10-14",
+      "title": "8-K filed 2026-10-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226047766/form8-k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-09-28",
+      "reportDate": "2026-09-25",
+      "title": "8-K filed 2026-09-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226044647/form8-k.htm"
+    },
+    {
+      "form": "10-Q",
+      "filedAt": "2026-08-10",
+      "reportDate": "2026-06-30",
+      "title": "10-Q filed 2026-08-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526342550/asts-20260630.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-08-10",
+      "reportDate": "2026-08-10",
+      "title": "8-K filed 2026-08-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526342540/asts-20260810.htm"
+    },
     {
       "form": "8-K",
       "filedAt": "2026-07-20",
@@ -1133,76 +1233,6 @@
       "reportDate": "2026-07-15",
       "title": "8-K filed 2026-07-15",
       "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226033365/form8-k.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-06-15",
-      "reportDate": "2026-06-12",
-      "title": "8-K filed 2026-06-15",
-      "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226028544/form8-k.htm"
-    },
-    {
-      "form": "10-Q",
-      "filedAt": "2026-05-11",
-      "reportDate": "2026-03-31",
-      "title": "10-Q filed 2026-05-11",
-      "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526216950/asts-20260331.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-05-11",
-      "reportDate": "2026-05-11",
-      "title": "8-K filed 2026-05-11",
-      "url": "https://www.sec.gov/Archives/edgar/data/1780312/000119312526216946/asts-20260511.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-04-20",
-      "reportDate": "2026-04-19",
-      "title": "8-K filed 2026-04-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226018012/form8-k.htm"
-    },
-    {
-      "form": "10-K",
-      "filedAt": "2026-03-02",
-      "reportDate": "2025-12-31",
-      "title": "10-K filed 2026-03-02",
-      "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000006/asts-20251231.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-03-02",
-      "reportDate": "2026-03-02",
-      "title": "8-K filed 2026-03-02",
-      "url": "https://www.sec.gov/Archives/edgar/data/1780312/000178031226000005/asts-20260302.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-02-23",
-      "reportDate": "2026-02-20",
-      "title": "8-K filed 2026-02-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226007772/form8-k.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-02-20",
-      "reportDate": "2026-02-20",
-      "title": "8-K filed 2026-02-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226007626/form8-k.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-02-17",
-      "reportDate": "2026-02-12",
-      "title": "8-K filed 2026-02-17",
-      "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226007126/form8-k.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-02-11",
-      "reportDate": "2026-02-11",
-      "title": "8-K filed 2026-02-11",
-      "url": "https://www.sec.gov/Archives/edgar/data/1780312/000149315226006223/form8-k.htm"
     }
   ],
   "sources": [
@@ -1251,11 +1281,11 @@
     {
       "id": "asts-sec-companyfacts",
       "title": "AST SpaceMobile / AST 太空移动 SEC Companyfacts XBRL data",
-      "titleZh": "AST SpaceMobile / AST 太空移动 SEC Companyfacts XBRL 数据",
+      "titleZh": "AST SpaceMobile / AST 太空移动 SEC Companyfacts XBRL data",
       "titleEn": "AST SpaceMobile / AST 太空移动 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001780312.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1264,11 +1294,11 @@
     {
       "id": "asts-sec-submissions",
       "title": "AST SpaceMobile / AST 太空移动 SEC submissions data",
-      "titleZh": "AST SpaceMobile / AST 太空移动 SEC submissions 数据",
+      "titleZh": "AST SpaceMobile / AST 太空移动 SEC submissions data",
       "titleEn": "AST SpaceMobile / AST 太空移动 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0001780312.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",

@@ -17,7 +17,7 @@
     "Automotive and embedded memory"
   ],
   "homepage": "https://www.micron.com/",
-  "lastUpdated": "2026-07-29T10:08:35.605300Z",
+  "lastUpdated": "2026-12-04T10:19:38.140818Z",
   "summary": "美光是美国存储器与存储解决方案龙头，核心变量是 AI 数据中心带来的 HBM、DDR5/LPDDR 与 SSD 需求、存储价格周期、产能/资本开支和先进封装能力。",
   "aliases": [
     "Micron",
@@ -43,17 +43,17 @@
     "segments": [
       {
         "name": "Cloud Memory Business Unit",
-        "nameZh": "云内存业务单元",
+        "nameZh": "Cloud Memory Business Unit",
         "nameEn": "Cloud Memory Business Unit",
         "revenue": 13.769,
         "unit": "USD billions",
         "period": "Q3 FY2026",
-        "periodZh": "2026 财年第三财季",
+        "periodZh": "Q3 FY2026",
         "periodEn": "Q3 FY2026",
         "share": 33.21,
         "note": "主要面向 hyperscale 云数据中心，涵盖 HBM、DDR5/DDR4、LPDDR5 和 GDDR6 等内存产品。",
         "noteZh": "主要面向 hyperscale 云数据中心，涵盖 HBM、DDR5/DDR4、LPDDR5 和 GDDR6 等内存产品。",
-        "noteEn": "Focused on hyperscale cloud data centers, including HBM, DDR5/DDR4, LPDDR5, and GDDR6 memory products.",
+        "noteEn": "主要面向 hyperscale 云数据中心，涵盖 HBM、DDR5/DDR4、LPDDR5 和 GDDR6 等内存产品。",
         "sourceIds": [
           "mu-q3-fy2026-results",
           "mu-10q-q3-fy2026"
@@ -61,17 +61,17 @@
       },
       {
         "name": "Core Data Center Business Unit",
-        "nameZh": "核心数据中心业务单元",
+        "nameZh": "Core Data Center Business Unit",
         "nameEn": "Core Data Center Business Unit",
         "revenue": 11.524,
         "unit": "USD billions",
         "period": "Q3 FY2026",
-        "periodZh": "2026 财年第三财季",
+        "periodZh": "Q3 FY2026",
         "periodEn": "Q3 FY2026",
         "share": 27.8,
         "note": "面向中型云、企业和 OEM 数据中心客户，覆盖服务器 DRAM、数据中心 SSD 和 NAND 组件。",
         "noteZh": "面向中型云、企业和 OEM 数据中心客户，覆盖服务器 DRAM、数据中心 SSD 和 NAND 组件。",
-        "noteEn": "Focused on mid-tier cloud, enterprise, and OEM data center customers, including server DRAM, data center SSDs, and NAND components.",
+        "noteEn": "面向中型云、企业和 OEM 数据中心客户，覆盖服务器 DRAM、数据中心 SSD 和 NAND 组件。",
         "sourceIds": [
           "mu-q3-fy2026-results",
           "mu-10q-q3-fy2026"
@@ -79,17 +79,17 @@
       },
       {
         "name": "Mobile and Client Business Unit",
-        "nameZh": "移动与客户端业务单元",
+        "nameZh": "Mobile and Client Business Unit",
         "nameEn": "Mobile and Client Business Unit",
         "revenue": 11.521,
         "unit": "USD billions",
         "period": "Q3 FY2026",
-        "periodZh": "2026 财年第三财季",
+        "periodZh": "Q3 FY2026",
         "periodEn": "Q3 FY2026",
         "share": 27.79,
         "note": "覆盖智能手机、PC、客户端 SSD、LPDDR、UFS 和托管 NAND 等产品。",
         "noteZh": "覆盖智能手机、PC、客户端 SSD、LPDDR、UFS 和托管 NAND 等产品。",
-        "noteEn": "Covers smartphones, PCs, client SSDs, LPDDR, UFS, and managed NAND products.",
+        "noteEn": "覆盖智能手机、PC、客户端 SSD、LPDDR、UFS 和托管 NAND 等产品。",
         "sourceIds": [
           "mu-q3-fy2026-results",
           "mu-10q-q3-fy2026"
@@ -97,17 +97,17 @@
       },
       {
         "name": "Automotive and Embedded Business Unit",
-        "nameZh": "汽车与嵌入式业务单元",
+        "nameZh": "Automotive and Embedded Business Unit",
         "nameEn": "Automotive and Embedded Business Unit",
         "revenue": 4.634,
         "unit": "USD billions",
         "period": "Q3 FY2026",
-        "periodZh": "2026 财年第三财季",
+        "periodZh": "Q3 FY2026",
         "periodEn": "Q3 FY2026",
         "share": 11.18,
         "note": "面向汽车、工业和消费嵌入式场景的长生命周期内存与存储。",
         "noteZh": "面向汽车、工业和消费嵌入式场景的长生命周期内存与存储。",
-        "noteEn": "Long-life memory and storage products for automotive, industrial, and embedded consumer applications.",
+        "noteEn": "面向汽车、工业和消费嵌入式场景的长生命周期内存与存储。",
         "sourceIds": [
           "mu-q3-fy2026-results",
           "mu-10q-q3-fy2026"
@@ -169,7 +169,7 @@
         "level": 0,
         "title": "目标企业：存储器设计与制造",
         "titleZh": "目标企业：存储器设计与制造",
-        "titleEn": "Target company: memory design and manufacturing",
+        "titleEn": "目标企业：存储器设计与制造",
         "companies": [
           "Micron Technology"
         ],
@@ -180,16 +180,16 @@
             "nameEn": "Micron Technology",
             "relationship": "目标企业本体；负责 DRAM、NAND、HBM、SSD、模块和托管 NAND 等产品的研发、制造、封装协同、销售和客户认证。",
             "relationshipZh": "目标企业本体；负责 DRAM、NAND、HBM、SSD、模块和托管 NAND 等产品的研发、制造、封装协同、销售和客户认证。",
-            "relationshipEn": "Target company; responsible for R&D, manufacturing, packaging coordination, sales, and customer qualification for DRAM, NAND, HBM, SSDs, modules, and managed NAND.",
+            "relationshipEn": "Micron Technology is tracked in the 目标企业：存储器设计与制造 layer for DRAM and HBM, NAND and SSDs, Managed NAND and modules. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "DRAM and HBM",
               "NAND and SSDs",
               "Managed NAND and modules"
             ],
             "productsServicesZh": [
-              "DRAM 与 HBM",
-              "NAND 与 SSD",
-              "托管 NAND 与模块"
+              "DRAM and HBM",
+              "NAND and SSDs",
+              "Managed NAND and modules"
             ],
             "productsServicesEn": [
               "DRAM and HBM",
@@ -237,9 +237,9 @@
         ],
         "materialsZh": [
           "DRAM 晶圆",
-          "NAND 晶圆",
-          "HBM 堆叠",
-          "SSD 平台"
+          "NAND wafers",
+          "HBM stacks",
+          "SSD platforms"
         ],
         "materialsEn": [
           "DRAM wafers",
@@ -249,7 +249,7 @@
         ],
         "notes": "Micron 是美国上市存储制造商，制造足迹覆盖美国、日本、台湾、新加坡等地。",
         "notesZh": "Micron 是美国上市存储制造商，制造足迹覆盖美国、日本、台湾、新加坡等地。",
-        "notesEn": "Micron is a U.S.-listed memory manufacturer with manufacturing footprints across the United States, Japan, Taiwan, Singapore, and other regions.",
+        "notesEn": "Micron 是美国上市存储制造商，制造足迹覆盖美国、日本、台湾、新加坡等地。",
         "confidence": "high",
         "sourceIds": [
           "mu-10k-2025"
@@ -259,7 +259,7 @@
         "level": 1,
         "title": "晶圆厂设备与制程工具",
         "titleZh": "晶圆厂设备与制程工具",
-        "titleEn": "Fab equipment and process tools",
+        "titleEn": "晶圆厂设备与制程工具",
         "companies": [
           "ASML",
           "Applied Materials",
@@ -274,7 +274,7 @@
             "nameEn": "ASML",
             "relationship": "光刻设备供应链关键公司；Micron 的先进 DRAM/HBM 和 NAND 制造需要光刻步骤，EUV/DUV 设备影响先进节点扩产与良率。具体采购比例未逐项公开。",
             "relationshipZh": "光刻设备供应链关键公司；Micron 的先进 DRAM/HBM 和 NAND 制造需要光刻步骤，EUV/DUV 设备影响先进节点扩产与良率。具体采购比例未逐项公开。",
-            "relationshipEn": "Key lithography equipment company; Micron's advanced DRAM/HBM and NAND manufacturing requires lithography steps, and EUV/DUV tool availability affects node scaling and yields. Micron does not disclose exact purchase mix by supplier.",
+            "relationshipEn": "ASML is tracked in the 晶圆厂设备与制程工具 layer for EUV lithography systems, DUV lithography systems, Computational lithography. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "EUV lithography systems",
               "DUV lithography systems",
@@ -283,7 +283,7 @@
             "productsServicesZh": [
               "EUV 光刻系统",
               "DUV 光刻系统",
-              "计算光刻"
+              "Computational lithography"
             ],
             "productsServicesEn": [
               "EUV lithography systems",
@@ -321,7 +321,7 @@
             "nameEn": "Applied Materials",
             "relationship": "与 Micron 在下一代 DRAM、HBM 和 NAND 材料/制程上开展公开合作；同时是存储晶圆制造中的沉积、材料工程和先进封装设备供应链核心公司。",
             "relationshipZh": "与 Micron 在下一代 DRAM、HBM 和 NAND 材料/制程上开展公开合作；同时是存储晶圆制造中的沉积、材料工程和先进封装设备供应链核心公司。",
-            "relationshipEn": "Applied Materials has a disclosed collaboration with Micron on next-generation DRAM, HBM, and NAND, and is a core supplier category for deposition, materials engineering, and advanced packaging process equipment used in memory manufacturing.",
+            "relationshipEn": "Applied Materials is tracked in the 晶圆厂设备与制程工具 layer for Deposition tools, Materials engineering, Advanced packaging process technology. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "Deposition tools",
               "Materials engineering",
@@ -330,7 +330,7 @@
             "productsServicesZh": [
               "沉积设备",
               "材料工程",
-              "先进封装制程技术"
+              "Advanced packaging process technology"
             ],
             "productsServicesEn": [
               "Deposition tools",
@@ -368,7 +368,7 @@
             "nameEn": "Lam Research",
             "relationship": "刻蚀、沉积和清洗工具供应链核心公司；Lam 公开说明其 DRAM/HBM 与 NAND 制程技术用于推进先进存储制造。Micron 未披露逐项采购金额。",
             "relationshipZh": "刻蚀、沉积和清洗工具供应链核心公司；Lam 公开说明其 DRAM/HBM 与 NAND 制程技术用于推进先进存储制造。Micron 未披露逐项采购金额。",
-            "relationshipEn": "Core etch, deposition, and clean tool supplier category; Lam publicly describes DRAM/HBM and NAND process technologies used for advanced memory manufacturing. Micron does not disclose supplier-by-supplier spending.",
+            "relationshipEn": "Lam Research is tracked in the 晶圆厂设备与制程工具 layer for Etch tools, Deposition tools, Wafer cleaning equipment. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "Etch tools",
               "Deposition tools",
@@ -415,14 +415,14 @@
             "nameEn": "Tokyo Electron",
             "relationship": "前道制程设备供应链公司，覆盖涂胶显影、沉积、刻蚀等环节；对 Micron 的关系属于存储晶圆制造设备生态，具体采购比例未公开。",
             "relationshipZh": "前道制程设备供应链公司，覆盖涂胶显影、沉积、刻蚀等环节；对 Micron 的关系属于存储晶圆制造设备生态，具体采购比例未公开。",
-            "relationshipEn": "Front-end process equipment supplier category covering coater/developer, deposition, and etch tools; tracked as part of the memory wafer manufacturing equipment ecosystem rather than a disclosed supplier-spend line item.",
+            "relationshipEn": "Tokyo Electron is tracked in the 晶圆厂设备与制程工具 layer for Coater/developer tools, Deposition equipment, Etch systems. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "Coater/developer tools",
               "Deposition equipment",
               "Etch systems"
             ],
             "productsServicesZh": [
-              "涂胶显影设备",
+              "涂布/显影设备",
               "沉积设备",
               "刻蚀系统"
             ],
@@ -461,7 +461,7 @@
             "nameEn": "KLA",
             "relationship": "过程控制、检测和量测设备供应链公司；对 DRAM/HBM 与 NAND 良率爬坡、缺陷控制和先进节点量产有关键间接作用。",
             "relationshipZh": "过程控制、检测和量测设备供应链公司；对 DRAM/HBM 与 NAND 良率爬坡、缺陷控制和先进节点量产有关键间接作用。",
-            "relationshipEn": "Process-control, inspection, and metrology supplier category; important for yield ramp, defect control, and advanced-node production in DRAM/HBM and NAND manufacturing.",
+            "relationshipEn": "KLA is tracked in the 晶圆厂设备与制程工具 layer for Inspection tools, Metrology systems, Process control. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "Inspection tools",
               "Metrology systems",
@@ -517,7 +517,7 @@
           "Process control"
         ],
         "materialsZh": [
-          "光刻",
+          "Lithography",
           "刻蚀",
           "沉积",
           "量测",
@@ -532,7 +532,7 @@
         ],
         "notes": "Micron 10-K 披露其部分原材料和生产设备只有有限供应商甚至单一供应商；设备层用于跟踪产能和良率瓶颈。",
         "notesZh": "Micron 10-K 披露其部分原材料和生产设备只有有限供应商甚至单一供应商；设备层用于跟踪产能和良率瓶颈。",
-        "notesEn": "Micron's 10-K notes that some raw materials and production equipment have limited or single-source suppliers; this layer tracks capacity and yield bottlenecks.",
+        "notesEn": "Micron 10-K 披露其部分原材料和生产设备只有有限供应商甚至单一供应商；设备层用于跟踪产能和良率瓶颈。",
         "confidence": "medium",
         "sourceIds": [
           "mu-10k-2025",
@@ -543,7 +543,7 @@
         "level": 2,
         "title": "硅片、化学品、气体与耗材",
         "titleZh": "硅片、化学品、气体与耗材",
-        "titleEn": "Wafers, chemicals, gases, and consumables",
+        "titleEn": "硅片、化学品、气体与耗材",
         "companies": [
           "Shin-Etsu",
           "SUMCO",
@@ -558,16 +558,16 @@
             "nameEn": "Shin-Etsu",
             "relationship": "半导体硅片与材料供应链核心公司；从多晶硅/单晶硅到低缺陷硅片，属于 Micron 晶圆制造上游原材料层。",
             "relationshipZh": "半导体硅片与材料供应链核心公司；从多晶硅/单晶硅到低缺陷硅片，属于 Micron 晶圆制造上游原材料层。",
-            "relationshipEn": "Core semiconductor silicon wafer and materials supplier category; from polysilicon and single-crystal silicon to low-defect wafers, it sits upstream of Micron's wafer fabrication flow.",
+            "relationshipEn": "Shin-Etsu is tracked in the 硅片、化学品、气体与耗材 layer for Silicon wafers, Semiconductor materials, Photoresist-related materials. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "Silicon wafers",
               "Semiconductor materials",
               "Photoresist-related materials"
             ],
             "productsServicesZh": [
-              "硅片",
+              "硅晶圆",
               "半导体材料",
-              "光刻胶相关材料"
+              "Photoresist-related materials"
             ],
             "productsServicesEn": [
               "Silicon wafers",
@@ -605,16 +605,16 @@
             "nameEn": "SUMCO",
             "relationship": "300mm 等半导体硅片供应链公司；对应 Micron DRAM、NAND 和 HBM 晶圆制造中的基底材料。",
             "relationshipZh": "300mm 等半导体硅片供应链公司；对应 Micron DRAM、NAND 和 HBM 晶圆制造中的基底材料。",
-            "relationshipEn": "Semiconductor silicon wafer supplier category, including 300mm wafers; maps to the substrate material used in Micron's DRAM, NAND, and HBM wafer manufacturing.",
+            "relationshipEn": "SUMCO is tracked in the 硅片、化学品、气体与耗材 layer for 300mm silicon wafers, Prime wafers, Epitaxial wafers. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "300mm silicon wafers",
               "Prime wafers",
               "Epitaxial wafers"
             ],
             "productsServicesZh": [
-              "300mm 硅片",
-              "Prime 硅片",
-              "外延硅片"
+              "300mm 硅晶圆",
+              "抛光晶圆",
+              "外延晶圆"
             ],
             "productsServicesEn": [
               "300mm silicon wafers",
@@ -652,16 +652,16 @@
             "nameEn": "Entegris",
             "relationship": "半导体材料、过滤、CMP 和流体管理耗材供应链公司；对 Micron 存储晶圆制程中的污染控制、CMP 和材料搬运有间接关键作用。",
             "relationshipZh": "半导体材料、过滤、CMP 和流体管理耗材供应链公司；对 Micron 存储晶圆制程中的污染控制、CMP 和材料搬运有间接关键作用。",
-            "relationshipEn": "Materials, filtration, CMP, and fluid-management supplier category; important for contamination control, CMP, and materials handling in Micron's memory wafer processes.",
+            "relationshipEn": "Entegris is tracked in the 硅片、化学品、气体与耗材 layer for CMP consumables, Liquid filtration, Materials handling. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "CMP consumables",
               "Liquid filtration",
               "Materials handling"
             ],
             "productsServicesZh": [
-              "CMP 耗材",
-              "液体过滤",
-              "材料搬运"
+              "CMP 消耗材料",
+              "Liquid filtration",
+              "材料处理"
             ],
             "productsServicesEn": [
               "CMP consumables",
@@ -699,14 +699,14 @@
             "nameEn": "Linde",
             "relationship": "电子特气和大宗气体供应链公司；氮气、氩气、氢气、氧气、氦气和特种气体用于沉积、刻蚀、清洗和惰性环境等半导体制程。",
             "relationshipZh": "电子特气和大宗气体供应链公司；氮气、氩气、氢气、氧气、氦气和特种气体用于沉积、刻蚀、清洗和惰性环境等半导体制程。",
-            "relationshipEn": "Electronics specialty and bulk gas supplier category; nitrogen, argon, hydrogen, oxygen, helium, and specialty gases support deposition, etch, clean, and inert-atmosphere semiconductor processes.",
+            "relationshipEn": "Linde is tracked in the 硅片、化学品、气体与耗材 layer for Electronic gases, Specialty gases, On-site gas systems. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "Electronic gases",
               "Specialty gases",
               "On-site gas systems"
             ],
             "productsServicesZh": [
-              "电子气体",
+              "电子特气",
               "特种气体",
               "现场供气系统"
             ],
@@ -746,14 +746,14 @@
             "nameEn": "Air Liquide",
             "relationship": "电子材料和高纯气体供应链公司；对存储晶圆厂的刻蚀、沉积、清洗和现场供气体系有间接关键作用。",
             "relationshipZh": "电子材料和高纯气体供应链公司；对存储晶圆厂的刻蚀、沉积、清洗和现场供气体系有间接关键作用。",
-            "relationshipEn": "Electronics materials and high-purity gas supplier category; indirectly important for etch, deposition, cleaning, and on-site gas systems in memory fabs.",
+            "relationshipEn": "Air Liquide is tracked in the 硅片、化学品、气体与耗材 layer for Electronic gases, Specialty materials, On-site gas supply. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "Electronic gases",
               "Specialty materials",
               "On-site gas supply"
             ],
             "productsServicesZh": [
-              "电子气体",
+              "电子特气",
               "特种材料",
               "现场供气"
             ],
@@ -801,11 +801,11 @@
           "Wet chemicals"
         ],
         "materialsZh": [
-          "硅片",
+          "硅晶圆",
           "光刻胶",
-          "CMP 耗材",
-          "电子气体",
-          "湿化学品"
+          "CMP 消耗材料",
+          "电子特气",
+          "湿电子化学品"
         ],
         "materialsEn": [
           "Silicon wafers",
@@ -816,7 +816,7 @@
         ],
         "notes": "这一层多数是 Micron 供应商的供应商或关键类别供应商；公开披露通常不会逐项列出采购金额。",
         "notesZh": "这一层多数是 Micron 供应商的供应商或关键类别供应商；公开披露通常不会逐项列出采购金额。",
-        "notesEn": "Many entities in this layer are suppliers to Micron's suppliers or critical category suppliers; public disclosures usually do not provide supplier-by-supplier purchase amounts.",
+        "notesEn": "这一层多数是 Micron 供应商的供应商或关键类别供应商；公开披露通常不会逐项列出采购金额。",
         "confidence": "medium",
         "sourceIds": [
           "mu-10k-2025",
@@ -829,7 +829,7 @@
         "level": 3,
         "title": "封装、测试与系统集成生态",
         "titleZh": "封装、测试与系统集成生态",
-        "titleEn": "Assembly, test, and system-integration ecosystem",
+        "titleEn": "封装、测试与系统集成生态",
         "companies": [
           "ASE Technology",
           "Amkor"
@@ -841,14 +841,14 @@
             "nameEn": "ASE Technology",
             "relationship": "全球封装与测试生态参与者；Micron 拥有内部封装/测试能力，但 HBM、DRAM/NAND 模块和 SSD 系统也需要先进封装、测试和板级协同生态支持。",
             "relationshipZh": "全球封装与测试生态参与者；Micron 拥有内部封装/测试能力，但 HBM、DRAM/NAND 模块和 SSD 系统也需要先进封装、测试和板级协同生态支持。",
-            "relationshipEn": "Global assembly and test ecosystem participant; Micron has internal assembly/test capability, while HBM, DRAM/NAND modules, and SSD platforms still depend on broader advanced packaging, test, and board-level ecosystem support.",
+            "relationshipEn": "ASE Technology is tracked in the 封装、测试与系统集成生态 layer for Semiconductor assembly, Test services, Advanced packaging. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "Semiconductor assembly",
               "Test services",
               "Advanced packaging"
             ],
             "productsServicesZh": [
-              "半导体封装",
+              "Semiconductor assembly",
               "测试服务",
               "先进封装"
             ],
@@ -887,16 +887,16 @@
             "nameEn": "Amkor",
             "relationship": "外包封装与测试生态公司；对高端存储器、控制器、SSD 和系统级产品的封装/测试产能弹性有间接作用。",
             "relationshipZh": "外包封装与测试生态公司；对高端存储器、控制器、SSD 和系统级产品的封装/测试产能弹性有间接作用。",
-            "relationshipEn": "Outsourced assembly and test ecosystem company; indirectly relevant to packaging/test capacity flexibility for high-end memory, controllers, SSDs, and system-level products.",
+            "relationshipEn": "Amkor is tracked in the 封装、测试与系统集成生态 layer for Outsourced assembly, Test services, Advanced packages. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "Outsourced assembly",
               "Test services",
               "Advanced packages"
             ],
             "productsServicesZh": [
-              "外包封装",
+              "Outsourced assembly",
               "测试服务",
-              "先进封装"
+              "先进封装件"
             ],
             "productsServicesEn": [
               "Outsourced assembly",
@@ -941,10 +941,10 @@
           "Test capacity"
         ],
         "materialsZh": [
-          "HBM 堆叠",
-          "模块基板",
-          "SSD 板级产品",
-          "测试产能"
+          "HBM stacks",
+          "Module substrates",
+          "SSD boards",
+          "Test capacity"
         ],
         "materialsEn": [
           "HBM stacks",
@@ -954,7 +954,7 @@
         ],
         "notes": "Micron 的先进存储产品既依赖内部制造/封测，也依赖外部先进封装、基板、测试和系统生态。",
         "notesZh": "Micron 的先进存储产品既依赖内部制造/封测，也依赖外部先进封装、基板、测试和系统生态。",
-        "notesEn": "Micron's advanced memory products depend on both internal manufacturing/test and the external advanced packaging, substrate, test, and system ecosystem.",
+        "notesEn": "Micron 的先进存储产品既依赖内部制造/封测，也依赖外部先进封装、基板、测试和系统生态。",
         "confidence": "medium",
         "sourceIds": [
           "mu-10k-2025",
@@ -965,10 +965,10 @@
     "rawMaterials": [
       {
         "name": "Semiconductor-grade silicon",
-        "nameZh": "半导体级硅",
+        "nameZh": "Semiconductor-grade silicon",
         "nameEn": "Semiconductor-grade silicon",
         "usedIn": "DRAM/NAND wafer substrates",
-        "usedInZh": "DRAM/NAND 晶圆基底",
+        "usedInZh": "DRAM/NAND wafer substrates",
         "usedInEn": "DRAM/NAND wafer substrates",
         "upstream": [
           "Quartz",
@@ -978,9 +978,9 @@
         ],
         "upstreamZh": [
           "石英",
-          "冶金级硅",
+          "Metallurgical silicon",
           "多晶硅",
-          "单晶硅锭"
+          "Single-crystal ingots"
         ],
         "upstreamEn": [
           "Quartz",
@@ -989,17 +989,17 @@
           "Single-crystal ingots"
         ],
         "risk": "High purity, defect control and 300mm capacity are critical; supply is concentrated among a small number of global wafer makers.",
-        "riskZh": "高纯度、低缺陷和 300mm 产能关键，全球硅片供应集中度较高。",
-        "riskEn": "High purity, defect control, and 300mm capacity are critical; global wafer supply is relatively concentrated.",
+        "riskZh": "High purity, defect control and 300mm capacity are critical; supply is concentrated among a small number of global wafer makers.",
+        "riskEn": "High purity, defect control and 300mm capacity are critical; supply is concentrated among a small number of global wafer makers.",
         "confidence": "medium"
       },
       {
         "name": "Electronic gases",
-        "nameZh": "电子气体",
+        "nameZh": "电子特气",
         "nameEn": "Electronic gases",
         "usedIn": "Deposition, etch, chamber clean and inert environments",
-        "usedInZh": "沉积、刻蚀、腔体清洗和惰性环境",
-        "usedInEn": "Deposition, etch, chamber clean, and inert environments",
+        "usedInZh": "Deposition, etch, chamber clean and inert environments",
+        "usedInEn": "Deposition, etch, chamber clean and inert environments",
         "upstream": [
           "Nitrogen",
           "Argon",
@@ -1008,11 +1008,11 @@
           "Specialty fluorine gases"
         ],
         "upstreamZh": [
-          "氮气",
-          "氩气",
-          "氢气",
-          "氦气",
-          "含氟特种气体"
+          "Nitrogen",
+          "Argon",
+          "Hydrogen",
+          "Helium",
+          "Specialty fluorine gases"
         ],
         "upstreamEn": [
           "Nitrogen",
@@ -1022,17 +1022,17 @@
           "Specialty fluorine gases"
         ],
         "risk": "Purity, logistics and on-site supply reliability affect fab uptime; some rare gases can be exposed to geopolitical and energy-market shocks.",
-        "riskZh": "纯度、物流和现场供气可靠性影响晶圆厂稼动率，部分稀有气体受地缘和能源市场冲击。",
-        "riskEn": "Purity, logistics, and on-site supply reliability affect fab uptime; some rare gases can be exposed to geopolitical and energy-market shocks.",
+        "riskZh": "Purity, logistics and on-site supply reliability affect fab uptime; some rare gases can be exposed to geopolitical and energy-market shocks.",
+        "riskEn": "Purity, logistics and on-site supply reliability affect fab uptime; some rare gases can be exposed to geopolitical and energy-market shocks.",
         "confidence": "medium"
       },
       {
         "name": "Photoresists and wet chemicals",
-        "nameZh": "光刻胶与湿化学品",
+        "nameZh": "Photoresists and wet chemicals",
         "nameEn": "Photoresists and wet chemicals",
         "usedIn": "Lithography, cleaning, etch and planarization process flows",
-        "usedInZh": "光刻、清洗、刻蚀和平坦化流程",
-        "usedInEn": "Lithography, cleaning, etch, and planarization process flows",
+        "usedInZh": "Lithography, cleaning, etch and planarization process flows",
+        "usedInEn": "Lithography, cleaning, etch and planarization process flows",
         "upstream": [
           "Specialty polymers",
           "Solvents",
@@ -1042,8 +1042,8 @@
         "upstreamZh": [
           "特种聚合物",
           "溶剂",
-          "酸碱化学品",
-          "超纯水"
+          "Acids and bases",
+          "High-purity water"
         ],
         "upstreamEn": [
           "Specialty polymers",
@@ -1052,17 +1052,17 @@
           "High-purity water"
         ],
         "risk": "Advanced-node qualification can take time; a shortage or contamination event can disrupt yield.",
-        "riskZh": "先进节点验证周期长，短缺或污染事件可能直接扰动良率。",
-        "riskEn": "Advanced-node qualification can take time; shortages or contamination events can disrupt yield.",
+        "riskZh": "Advanced-node qualification can take time; a shortage or contamination event can disrupt yield.",
+        "riskEn": "Advanced-node qualification can take time; a shortage or contamination event can disrupt yield.",
         "confidence": "medium"
       },
       {
         "name": "Advanced packaging materials",
-        "nameZh": "先进封装材料",
+        "nameZh": "Advanced packaging materials",
         "nameEn": "Advanced packaging materials",
         "usedIn": "HBM stacks, TSV, interposers, substrates and SSD/module assembly",
-        "usedInZh": "HBM 堆叠、TSV、中介层、基板和 SSD/模块组装",
-        "usedInEn": "HBM stacks, TSV, interposers, substrates, and SSD/module assembly",
+        "usedInZh": "HBM stacks, TSV, interposers, substrates and SSD/module assembly",
+        "usedInEn": "HBM stacks, TSV, interposers, substrates and SSD/module assembly",
         "upstream": [
           "Copper",
           "Solder materials",
@@ -1071,9 +1071,9 @@
         ],
         "upstreamZh": [
           "铜",
-          "焊料",
+          "Solder materials",
           "有机基板",
-          "底部填充胶与粘接材料"
+          "Underfill and adhesives"
         ],
         "upstreamEn": [
           "Copper",
@@ -1082,8 +1082,8 @@
           "Underfill and adhesives"
         ],
         "risk": "HBM ramp links memory wafers with advanced stacking, TSV, substrate and test capacity; bottlenecks can shift between wafer starts and packaging.",
-        "riskZh": "HBM 放量同时依赖存储晶圆、先进堆叠、TSV、基板和测试产能，瓶颈会在晶圆与封装之间切换。",
-        "riskEn": "HBM ramps link memory wafers with advanced stacking, TSV, substrate, and test capacity; bottlenecks can move between wafer starts and packaging.",
+        "riskZh": "HBM ramp links memory wafers with advanced stacking, TSV, substrate and test capacity; bottlenecks can shift between wafer starts and packaging.",
+        "riskEn": "HBM ramp links memory wafers with advanced stacking, TSV, substrate and test capacity; bottlenecks can shift between wafer starts and packaging.",
         "confidence": "medium"
       }
     ],
@@ -1439,57 +1439,57 @@
     ]
   },
   "financials": {
-    "latestPeriod": "Q3 FY2026 / FY2025 baseline",
-    "latestPeriodZh": "Q3 FY2026 / FY2025 baseline；使用 SEC companyfacts 可核验候选",
-    "latestPeriodEn": "Q3 FY2026 / FY2025 baseline; SEC companyfacts-backed candidates",
+    "latestPeriod": "Q3 FY2026 / FY2026 baseline",
+    "latestPeriodZh": "Q3 FY2026 / FY2026 baseline",
+    "latestPeriodEn": "Q3 FY2026 / FY2026 baseline",
     "highlights": [
       {
         "label": "Q3 FY2026 revenue",
-        "labelZh": "2026 财年第 3 财季 收入",
+        "labelZh": "Q3 FY2026 revenue",
         "labelEn": "Q3 FY2026 revenue",
         "value": 41.456,
         "unit": "USD billions",
         "period": "Quarter ended 2026-05-28",
-        "periodZh": "截至 2026-05-28 的季度",
-        "periodEn": "Q3 FY2026",
+        "periodZh": "Quarter ended 2026-05-28",
+        "periodEn": "Quarter ended 2026-05-28",
         "sourceIds": [
           "mu-sec-companyfacts"
         ]
       },
       {
         "label": "Q3 FY2026 net income / loss",
-        "labelZh": "2026 财年第 3 财季 净利润 / 净亏损",
+        "labelZh": "Q3 FY2026 net income / loss",
         "labelEn": "Q3 FY2026 net income / loss",
         "value": 28.243,
         "unit": "USD billions",
         "period": "Quarter ended 2026-05-28",
-        "periodZh": "截至 2026-05-28 的季度",
-        "periodEn": "Q3 FY2026",
+        "periodZh": "Quarter ended 2026-05-28",
+        "periodEn": "Quarter ended 2026-05-28",
         "sourceIds": [
           "mu-sec-companyfacts"
         ]
       },
       {
-        "label": "Q3 FY2026 total assets",
-        "labelZh": "2026 财年第 3 财季 总资产",
-        "labelEn": "Q3 FY2026 total assets",
-        "value": 134.112,
+        "label": "FY2026 total assets",
+        "labelZh": "FY2026 total assets",
+        "labelEn": "FY2026 total assets",
+        "value": 195.888,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-05-28",
-        "periodZh": "截至 2026-05-28 的季度",
-        "periodEn": "Q3 FY2026",
+        "period": "FY2026",
+        "periodZh": "2026 财年",
+        "periodEn": "FY2026",
         "sourceIds": [
           "mu-sec-companyfacts"
         ]
       },
       {
         "label": "Q3 FY2026 YTD operating cash flow",
-        "labelZh": "2026 财年第 3 财季 年初至今经营现金流",
+        "labelZh": "Q3 FY2026 YTD operating cash flow",
         "labelEn": "Q3 FY2026 YTD operating cash flow",
         "value": 45.702,
         "unit": "USD billions",
         "period": "YTD through 2026-05-28",
-        "periodZh": "截至 2026-05-28 的年初至今",
+        "periodZh": "YTD through 2026-05-28",
         "periodEn": "YTD through 2026-05-28",
         "sourceIds": [
           "mu-sec-companyfacts"
@@ -1499,12 +1499,12 @@
     "revenueMix": [
       {
         "name": "Cloud Memory Business Unit",
-        "nameZh": "云内存业务部",
+        "nameZh": "Cloud Memory Business Unit",
         "nameEn": "Cloud Memory Business Unit",
         "revenue": 13.769,
         "unit": "USD billions",
         "period": "Q3 FY2026",
-        "periodZh": "2026 财年第三财季",
+        "periodZh": "Q3 FY2026",
         "periodEn": "Q3 FY2026",
         "share": 33.21,
         "note": "HBM/DRAM and cloud memory demand; Q3 FY2026 revenue from earnings release.",
@@ -1516,12 +1516,12 @@
       },
       {
         "name": "Core Data Center Business Unit",
-        "nameZh": "核心数据中心业务部",
+        "nameZh": "Core Data Center Business Unit",
         "nameEn": "Core Data Center Business Unit",
         "revenue": 11.524,
         "unit": "USD billions",
         "period": "Q3 FY2026",
-        "periodZh": "2026 财年第三财季",
+        "periodZh": "Q3 FY2026",
         "periodEn": "Q3 FY2026",
         "share": 27.8,
         "note": "Data-center SSD and memory products; Q3 FY2026 revenue from earnings release.",
@@ -1533,12 +1533,12 @@
       },
       {
         "name": "Mobile and Client Business Unit",
-        "nameZh": "移动与客户端业务部",
+        "nameZh": "Mobile and Client Business Unit",
         "nameEn": "Mobile and Client Business Unit",
         "revenue": 11.521,
         "unit": "USD billions",
         "period": "Q3 FY2026",
-        "periodZh": "2026 财年第三财季",
+        "periodZh": "Q3 FY2026",
         "periodEn": "Q3 FY2026",
         "share": 27.79,
         "note": "Mobile and client DRAM/NAND products; Q3 FY2026 revenue from earnings release.",
@@ -1550,12 +1550,12 @@
       },
       {
         "name": "Automotive and Embedded Business Unit",
-        "nameZh": "汽车与嵌入式业务部",
+        "nameZh": "Automotive and Embedded Business Unit",
         "nameEn": "Automotive and Embedded Business Unit",
         "revenue": 4.634,
         "unit": "USD billions",
         "period": "Q3 FY2026",
-        "periodZh": "2026 财年第三财季",
+        "periodZh": "Q3 FY2026",
         "periodEn": "Q3 FY2026",
         "share": 11.18,
         "note": "Automotive and embedded memory/storage products; Q3 FY2026 revenue from earnings release.",
@@ -1837,15 +1837,6 @@
         ],
         "points": [
           {
-            "period": "2021-09-02",
-            "periodZh": "截至 2021-09-02 的财年",
-            "periodEn": "Fiscal year ended 2021-09-02",
-            "value": 27.705,
-            "sourceIds": [
-              "mu-sec-companyfacts"
-            ]
-          },
-          {
             "period": "2022-09-01",
             "periodZh": "截至 2022-09-01 的财年",
             "periodEn": "Fiscal year ended 2022-09-01",
@@ -1880,6 +1871,15 @@
             "sourceIds": [
               "mu-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-09-03",
+            "periodZh": "截至 2026-09-03 的财年",
+            "periodEn": "Fiscal year ended 2026-09-03",
+            "value": 133.188,
+            "sourceIds": [
+              "mu-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -1894,15 +1894,6 @@
           "mu-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2021-09-02",
-            "periodZh": "截至 2021-09-02 的财年",
-            "periodEn": "Fiscal year ended 2021-09-02",
-            "value": 5.861,
-            "sourceIds": [
-              "mu-sec-companyfacts"
-            ]
-          },
           {
             "period": "2022-09-01",
             "periodZh": "截至 2022-09-01 的财年",
@@ -1935,6 +1926,15 @@
             "periodZh": "截至 2025-08-28 的财年",
             "periodEn": "Fiscal year ended 2025-08-28",
             "value": 8.539,
+            "sourceIds": [
+              "mu-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-03",
+            "periodZh": "截至 2026-09-03 的财年",
+            "periodEn": "Fiscal year ended 2026-09-03",
+            "value": 84.969,
             "sourceIds": [
               "mu-sec-companyfacts"
             ]
@@ -2223,18 +2223,36 @@
   },
   "news": [
     {
+      "date": "2026-11-05",
+      "title": "Latest SEC filing: 8-K",
+      "titleZh": "Latest SEC filing: 8-K",
+      "titleEn": "Latest SEC filing: 8-K",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 8-K filed on 2026-11-05; report date 2026-11-02.",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-11-05; report date 2026-11-02.",
+      "summaryEn": "SEC submissions show a 8-K filed on 2026-11-05; report date 2026-11-02.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "mu-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-06-25",
       "title": "Latest SEC filing: 10-Q",
-      "titleZh": "最新 SEC 文件：10-Q",
+      "titleZh": "Latest SEC filing: 10-Q",
       "titleEn": "Latest SEC filing: 10-Q",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 10-Q filed on 2026-06-25; report date 2026-05-28.",
-      "summaryZh": "SEC submissions 显示公司于 2026-06-25 提交 10-Q；报告期为 2026-05-28。",
+      "summaryZh": "SEC submissions show a 10-Q filed on 2026-06-25; report date 2026-05-28.",
       "summaryEn": "SEC submissions show a 10-Q filed on 2026-06-25; report date 2026-05-28.",
       "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
-      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "sourceIds": [
         "mu-sec-submissions"
@@ -2244,16 +2262,16 @@
       "date": "2026-06-24",
       "title": "Micron 发布 2026 财年第三财季创纪录业绩",
       "titleZh": "Micron 发布 2026 财年第三财季创纪录业绩",
-      "titleEn": "Micron reports record third-quarter FY2026 results",
+      "titleEn": "Micron 发布 2026 财年第三财季创纪录业绩",
       "category": "Earnings",
       "categoryZh": "业绩",
       "categoryEn": "Earnings",
       "summary": "季度收入 414.56 亿美元，GAAP 毛利率 84.6%，GAAP 摊薄 EPS 24.67 美元；公司称 Q4 展望更强，并给出收入 500 亿美元上下 10 亿美元的指引。",
       "summaryZh": "季度收入 414.56 亿美元，GAAP 毛利率 84.6%，GAAP 摊薄 EPS 24.67 美元；公司称 Q4 展望更强，并给出收入 500 亿美元上下 10 亿美元的指引。",
-      "summaryEn": "Revenue was $41.456B, GAAP gross margin was 84.6%, and GAAP diluted EPS was $24.67; Micron also guided Q4 FY2026 revenue to $50.0B plus or minus $1.0B.",
+      "summaryEn": "季度收入 414.56 亿美元，GAAP 毛利率 84.6%，GAAP 摊薄 EPS 24.67 美元；公司称 Q4 展望更强，并给出收入 500 亿美元上下 10 亿美元的指引。",
       "impact": "AI 时代内存紧供给和战略客户协议继续推升收入与利润弹性；后续重点跟踪 HBM、数据中心 SSD、资本开支和客户协议兑现。",
       "impactZh": "AI 时代内存紧供给和战略客户协议继续推升收入与利润弹性；后续重点跟踪 HBM、数据中心 SSD、资本开支和客户协议兑现。",
-      "impactEn": "Tight AI-era memory supply and strategic customer agreements continue to lift revenue and profit leverage; HBM, data-center SSDs, capex, and customer-agreement execution remain key follow-up items.",
+      "impactEn": "AI 时代内存紧供给和战略客户协议继续推升收入与利润弹性；后续重点跟踪 HBM、数据中心 SSD、资本开支和客户协议兑现。",
       "sourceIds": [
         "mu-q3-fy2026-results"
       ]
@@ -2262,16 +2280,16 @@
       "date": "2026-03-18",
       "title": "Micron 发布 2026 财年第二财季创纪录业绩",
       "titleZh": "Micron 发布 2026 财年第二财季创纪录业绩",
-      "titleEn": "Micron reports record second-quarter FY2026 results",
+      "titleEn": "Micron 发布 2026 财年第二财季创纪录业绩",
       "category": "Earnings",
       "categoryZh": "业绩",
       "categoryEn": "Earnings",
       "summary": "季度收入 238.60 亿美元，GAAP 毛利率 74.4%，GAAP 摊薄 EPS 12.07 美元，并给出 Q3 FY2026 收入 335 亿美元上下 7.5 亿美元的指引。",
       "summaryZh": "季度收入 238.60 亿美元，GAAP 毛利率 74.4%，GAAP 摊薄 EPS 12.07 美元，并给出 Q3 FY2026 收入 335 亿美元上下 7.5 亿美元的指引。",
-      "summaryEn": "Revenue was $23.86 billion, GAAP gross margin was 74.4%, GAAP diluted EPS was $12.07, and Q3 FY2026 revenue guidance was $33.5 billion plus or minus $750 million.",
+      "summaryEn": "季度收入 238.60 亿美元，GAAP 毛利率 74.4%，GAAP 摊薄 EPS 12.07 美元，并给出 Q3 FY2026 收入 335 亿美元上下 7.5 亿美元的指引。",
       "impact": "AI 时代内存价值、紧供给和价格上行成为核心业绩驱动；后续要跟踪 HBM、先进 DRAM/NAND 和资本开支执行。",
       "impactZh": "AI 时代内存价值、紧供给和价格上行成为核心业绩驱动；后续要跟踪 HBM、先进 DRAM/NAND 和资本开支执行。",
-      "impactEn": "The results show memory value, tight supply, and pricing as key drivers in the AI era; HBM, advanced DRAM/NAND, and capex execution remain core follow-up items.",
+      "impactEn": "AI 时代内存价值、紧供给和价格上行成为核心业绩驱动；后续要跟踪 HBM、先进 DRAM/NAND 和资本开支执行。",
       "sourceIds": [
         "mu-q2-fy2026-results"
       ]
@@ -2280,16 +2298,16 @@
       "date": "2026-03-16",
       "title": "Micron HBM4 面向 NVIDIA Vera Rubin 平台进入高量产",
       "titleZh": "Micron HBM4 面向 NVIDIA Vera Rubin 平台进入高量产",
-      "titleEn": "Micron HBM4 for NVIDIA Vera Rubin enters high-volume production",
+      "titleEn": "Micron HBM4 面向 NVIDIA Vera Rubin 平台进入高量产",
       "category": "Product / Ecosystem",
       "categoryZh": "产品 / 生态",
       "categoryEn": "Product / Ecosystem",
       "summary": "Micron 披露 HBM4 36GB 12H 已在 2026 年第一季度出货并面向 NVIDIA Vera Rubin 设计，同时 PCIe Gen6 SSD 和 SOCAMM2 也服务于 NVIDIA 新一代平台生态。",
       "summaryZh": "Micron 披露 HBM4 36GB 12H 已在 2026 年第一季度出货并面向 NVIDIA Vera Rubin 设计，同时 PCIe Gen6 SSD 和 SOCAMM2 也服务于 NVIDIA 新一代平台生态。",
-      "summaryEn": "Micron said HBM4 36GB 12-high began volume shipment in Q1 calendar 2026 and is designed for NVIDIA Vera Rubin, alongside PCIe Gen6 SSD and SOCAMM2 products for NVIDIA's next-generation platform ecosystem.",
+      "summaryEn": "Micron 披露 HBM4 36GB 12H 已在 2026 年第一季度出货并面向 NVIDIA Vera Rubin 设计，同时 PCIe Gen6 SSD 和 SOCAMM2 也服务于 NVIDIA 新一代平台生态。",
       "impact": "这强化了 Micron 在 AI 加速器内存供应链中的下游连接，HBM 认证和产能可能继续影响收入结构。",
       "impactZh": "这强化了 Micron 在 AI 加速器内存供应链中的下游连接，HBM 认证和产能可能继续影响收入结构。",
-      "impactEn": "This strengthens Micron's downstream connection to AI accelerator platforms; HBM qualification and capacity may continue to shape revenue mix.",
+      "impactEn": "这强化了 Micron 在 AI 加速器内存供应链中的下游连接，HBM 认证和产能可能继续影响收入结构。",
       "sourceIds": [
         "mu-hbm4-vera-rubin-2026"
       ]
@@ -2298,16 +2316,16 @@
       "date": "2025-12-03",
       "title": "Micron 宣布退出 Crucial 消费者业务",
       "titleZh": "Micron 宣布退出 Crucial 消费者业务",
-      "titleEn": "Micron announces exit from the Crucial consumer business",
+      "titleEn": "Micron 宣布退出 Crucial 消费者业务",
       "category": "Strategy",
-      "categoryZh": "战略",
+      "categoryZh": "Strategy",
       "categoryEn": "Strategy",
       "summary": "公司计划在 2026 财年第二财季末前继续向消费者渠道出货 Crucial 产品，之后将供给和资源转向更大的战略客户及高增长领域。",
       "summaryZh": "公司计划在 2026 财年第二财季末前继续向消费者渠道出货 Crucial 产品，之后将供给和资源转向更大的战略客户及高增长领域。",
-      "summaryEn": "Micron planned to continue Crucial consumer-channel shipments through the end of fiscal Q2 2026, then redirect supply and resources toward larger strategic customers and faster-growing segments.",
+      "summaryEn": "公司计划在 2026 财年第二财季末前继续向消费者渠道出货 Crucial 产品，之后将供给和资源转向更大的战略客户及高增长领域。",
       "impact": "这说明管理层愿意牺牲部分消费者渠道曝光，把有限 DRAM/NAND 供给转向 AI 数据中心和企业客户。",
       "impactZh": "这说明管理层愿意牺牲部分消费者渠道曝光，把有限 DRAM/NAND 供给转向 AI 数据中心和企业客户。",
-      "impactEn": "The move shows management's willingness to reduce consumer-channel exposure and redirect constrained DRAM/NAND supply toward AI data center and enterprise customers.",
+      "impactEn": "这说明管理层愿意牺牲部分消费者渠道曝光，把有限 DRAM/NAND 供给转向 AI 数据中心和企业客户。",
       "sourceIds": [
         "mu-crucial-exit-2025"
       ]
@@ -2315,23 +2333,51 @@
     {
       "date": "2025-09-23",
       "title": "Micron FY2025 年收入达到 373.78 亿美元",
-      "titleZh": "Micron 2025 财年收入达到 373.78 亿美元",
-      "titleEn": "Micron FY2025 revenue reaches $37.378 billion",
+      "titleZh": "Micron FY2025 年收入达到 373.78 亿美元",
+      "titleEn": "Micron FY2025 年收入达到 373.78 亿美元",
       "category": "Earnings",
       "categoryZh": "业绩",
       "categoryEn": "Earnings",
       "summary": "FY2025 收入同比增长 49%，GAAP 净利润 85.39 亿美元，公司称数据中心业务达到历史高位。",
       "summaryZh": "FY2025 收入同比增长 49%，GAAP 净利润 85.39 亿美元，公司称数据中心业务达到历史高位。",
-      "summaryEn": "FY2025 revenue increased 49% year over year to $37.378 billion and GAAP net income was $8.539 billion; the company said its data center business reached all-time highs.",
+      "summaryEn": "FY2025 收入同比增长 49%，GAAP 净利润 85.39 亿美元，公司称数据中心业务达到历史高位。",
       "impact": "FY2025 是从存储周期底部恢复并向 AI 数据中心加速倾斜的基准年。",
       "impactZh": "FY2025 是从存储周期底部恢复并向 AI 数据中心加速倾斜的基准年。",
-      "impactEn": "FY2025 is the baseline year for recovery from the memory downcycle and accelerated mix shift toward AI data centers.",
+      "impactEn": "FY2025 是从存储周期底部恢复并向 AI 数据中心加速倾斜的基准年。",
       "sourceIds": [
         "mu-fy2025-results"
       ]
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filedAt": "2026-11-05",
+      "reportDate": "2026-11-02",
+      "title": "8-K filed 2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926123389/tm2629062d1_8k.htm"
+    },
+    {
+      "form": "10-K",
+      "filedAt": "2026-10-09",
+      "reportDate": "2026-09-03",
+      "title": "10-K filed 2026-10-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-09-30",
+      "reportDate": "2026-09-30",
+      "title": "8-K filed 2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/mu-20260930.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-08-26",
+      "reportDate": "2026-08-24",
+      "title": "8-K filed 2026-08-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926101067/tm2624017d1_8k.htm"
+    },
     {
       "form": "10-Q",
       "filedAt": "2026-06-25",
@@ -2387,41 +2433,13 @@
       "reportDate": "2026-01-15",
       "title": "8-K filed 2026-01-21",
       "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465926005366/tm263707d1_8k.htm"
-    },
-    {
-      "form": "10-Q",
-      "filedAt": "2025-12-18",
-      "reportDate": "2025-11-27",
-      "title": "10-Q filed 2025-12-18",
-      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000046/mu-20251127.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-12-17",
-      "reportDate": "2025-12-17",
-      "title": "8-K filed 2025-12-17",
-      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000044/mu-20251217.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-10-21",
-      "reportDate": "2025-10-15",
-      "title": "8-K filed 2025-10-21",
-      "url": "https://www.sec.gov/Archives/edgar/data/723125/000110465925101237/tm2529116d1_8k.htm"
-    },
-    {
-      "form": "10-K",
-      "filedAt": "2025-10-03",
-      "reportDate": "2025-08-28",
-      "title": "10-K filed 2025-10-03",
-      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/mu-20250828.htm"
     }
   ],
   "sources": [
     {
       "id": "mu-q3-fy2026-results",
       "title": "Micron Technology, Inc. Reports Results for the Third Quarter of Fiscal 2026",
-      "titleZh": "Micron 发布 2026 财年第三财季业绩",
+      "titleZh": "Micron Technology, Inc. Reports Results for the Third Quarter of Fiscal 2026",
       "titleEn": "Micron Technology, Inc. Reports Results for the Third Quarter of Fiscal 2026",
       "publisher": "Micron Investor Relations / SEC Exhibit 99.1",
       "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000013/a2026q3ex991-pressrelease.htm",
@@ -2435,7 +2453,7 @@
     {
       "id": "mu-10q-q3-fy2026",
       "title": "Micron Form 10-Q for quarter ended May 28, 2026",
-      "titleZh": "Micron 截至 2026 年 5 月 28 日季度 10-Q",
+      "titleZh": "Micron Form 10-Q for quarter ended May 28, 2026",
       "titleEn": "Micron Form 10-Q for quarter ended May 28, 2026",
       "publisher": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm",
@@ -2477,7 +2495,7 @@
     {
       "id": "mu-10k-2025",
       "title": "Micron FY2025 Form 10-K",
-      "titleZh": "Micron 2025 财年 Form 10-K",
+      "titleZh": "Micron FY2025 Form 10-K",
       "titleEn": "Micron FY2025 Form 10-K",
       "publisher": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312525000028/mu-20250828.htm",
@@ -2491,11 +2509,11 @@
     {
       "id": "mu-sec-companyfacts",
       "title": "Micron Technology, Inc. SEC Companyfacts XBRL data",
-      "titleZh": "Micron Technology, Inc. SEC Companyfacts XBRL 数据",
+      "titleZh": "Micron Technology, Inc. SEC Companyfacts XBRL data",
       "titleEn": "Micron Technology, Inc. SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -2518,7 +2536,7 @@
     {
       "id": "mu-hbm4-vera-rubin-2026",
       "title": "Micron in High-Volume Production of HBM4 Designed for NVIDIA Vera Rubin, PCIe Gen6 SSD and SOCAMM2",
-      "titleZh": "Micron HBM4 面向 NVIDIA Vera Rubin 进入高量产",
+      "titleZh": "Micron in High-Volume Production of HBM4 Designed for NVIDIA Vera Rubin, PCIe Gen6 SSD and SOCAMM2",
       "titleEn": "Micron in High-Volume Production of HBM4 Designed for NVIDIA Vera Rubin, PCIe Gen6 SSD and SOCAMM2",
       "publisher": "Micron Investor Relations",
       "url": "https://investors.micron.com/news-releases/news-release-details/micron-high-volume-production-hbm4-designed-nvidia-vera-rubin",
@@ -2532,7 +2550,7 @@
     {
       "id": "mu-crucial-exit-2025",
       "title": "Micron Announces Exit from Crucial Consumer Business",
-      "titleZh": "Micron 宣布退出 Crucial 消费者业务",
+      "titleZh": "Micron Announces Exit from Crucial Consumer Business",
       "titleEn": "Micron Announces Exit from Crucial Consumer Business",
       "publisher": "Micron Investor Relations",
       "url": "https://investors.micron.com/news-releases/news-release-details/micron-announces-exit-crucial-consumer-business",
@@ -2560,7 +2578,7 @@
     {
       "id": "asml-about",
       "title": "About ASML: Supplying the semiconductor industry",
-      "titleZh": "ASML 公司介绍：半导体行业设备供应",
+      "titleZh": "About ASML: Supplying the semiconductor industry",
       "titleEn": "About ASML: Supplying the semiconductor industry",
       "publisher": "ASML",
       "url": "https://www.asml.com/en/company/about-asml",
@@ -2573,7 +2591,7 @@
     {
       "id": "lam-dram-solutions",
       "title": "DRAM: Lam Research Solutions",
-      "titleZh": "Lam Research DRAM 解决方案",
+      "titleZh": "DRAM: Lam Research Solutions",
       "titleEn": "DRAM: Lam Research Solutions",
       "publisher": "Lam Research",
       "url": "https://www.lamresearch.com/products/our-solutions/dram/",
@@ -2586,7 +2604,7 @@
     {
       "id": "kla-process-control",
       "title": "KLA: Process Control and Yield Management",
-      "titleZh": "KLA：过程控制与良率管理",
+      "titleZh": "KLA: Process Control and Yield Management",
       "titleEn": "KLA: Process Control and Yield Management",
       "publisher": "KLA",
       "url": "https://www.kla.com/",
@@ -2599,7 +2617,7 @@
     {
       "id": "shinetsu-silicon-wafers",
       "title": "Silicon Wafers: Shin-Etsu Chemical",
-      "titleZh": "信越化学：硅片业务",
+      "titleZh": "Silicon Wafers: Shin-Etsu Chemical",
       "titleEn": "Silicon Wafers: Shin-Etsu Chemical",
       "publisher": "Shin-Etsu Chemical",
       "url": "https://www.shinetsu.co.jp/en/products/semiconductor-silicon-business/silicon-wafers/",
@@ -2612,7 +2630,7 @@
     {
       "id": "sumco-wafer-lineup",
       "title": "SUMCO Product Lineup",
-      "titleZh": "SUMCO 硅片产品线",
+      "titleZh": "SUMCO Product Lineup",
       "titleEn": "SUMCO Product Lineup",
       "publisher": "SUMCO",
       "url": "https://www.sumcosi.com/english/products/lineup.html",
@@ -2625,7 +2643,7 @@
     {
       "id": "entegris-cmp",
       "title": "Chemical Mechanical Planarization: Entegris",
-      "titleZh": "Entegris CMP 解决方案",
+      "titleZh": "Chemical Mechanical Planarization: Entegris",
       "titleEn": "Chemical Mechanical Planarization: Entegris",
       "publisher": "Entegris",
       "url": "https://www.entegris.com/en/home/our-science/by-industry/microelectronics/semiconductor/cmp.html",
@@ -2638,7 +2656,7 @@
     {
       "id": "linde-electronics-gases",
       "title": "Linde Electronics Specialty Gases",
-      "titleZh": "林德电子特种气体",
+      "titleZh": "Linde Electronics Specialty Gases",
       "titleEn": "Linde Electronics Specialty Gases",
       "publisher": "Linde",
       "url": "https://www.linde-gas.com/industries/electronics/semiconductor",
@@ -2651,11 +2669,11 @@
     {
       "id": "mu-sec-submissions",
       "title": "Micron Technology, Inc. SEC submissions data",
-      "titleZh": "Micron Technology, Inc. SEC submissions 数据",
+      "titleZh": "Micron Technology, Inc. SEC submissions data",
       "titleEn": "Micron Technology, Inc. SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0000723125.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",

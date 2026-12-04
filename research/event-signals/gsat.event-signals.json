@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-29T09:59:07.674514Z",
+  "generatedAt": "2026-12-04T10:22:25.271105Z",
   "companyId": "gsat",
   "ticker": "GSAT",
   "query": "(GSAT OR Globalstar OR 全球星 OR \"Globalstar, Inc.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
@@ -9,24 +9,49 @@
       "companyId": "gsat",
       "ticker": "GSAT",
       "companyName": "Globalstar / 全球星",
-      "date": "2026-07-23",
-      "title": "Globalstar Inc (GSAT) Earnings Forecast: Future EPS & Revenue Growth Estimates - TradingKey",
-      "sourceName": "TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1scW9KcWlSMXpyN0JBcXB0V0JVeDBPNndXTFcyeWlraEJfQ0RvbjRURTBfeVA2QTZ4MXoyTEo0RmZMTjh6MGpIN2tDSnpZM3RLeUc5OTF3eFMxUjZ3LS1HQTdRMkZiZw?oc=5",
+      "date": "2026-11-05",
+      "title": "Globalstar (GSAT) Reports Q3 Loss, Lags Revenue Estimates - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYmZLRFlJMGRnNGZFeW9UQ3pyajZvaVlNRlhSX0FVYUZhR1RUZkJSUTVsLW9od2FPelFBVTFfZUNoSVk3WlQ5cnd1eXFkTFl4NXJDbXc3OHVVY1dzWU5uN3pUR01XNVdyeURtNmxHWFlnZzdTSDFGMG9hT1pHOHlXUWU3Mzk1czlRVW16NkNlLW5KYlVzSXVvMjd5QlI?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
-      "score": 10,
+      "score": 9,
       "matchedAliases": [
         "GSAT",
         "Globalstar"
       ],
       "matchedTerms": [
-        "earnings",
-        "forecast",
         "revenue"
       ],
-      "summary": "Globalstar Inc (GSAT) Earnings Forecast: Future EPS & Revenue Growth Estimates &nbsp;&nbsp; TradingKey",
+      "summary": "Globalstar (GSAT) Reports Q3 Loss, Lags Revenue Estimates &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "gsat",
+      "ticker": "GSAT",
+      "companyName": "Globalstar / 全球星",
+      "date": "2026-11-05",
+      "title": "Globalstar, Inc. reports results for the quarter ended September 30 - Earnings Summary - TradingView",
+      "sourceName": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPc0o5bThobm5kRlc2d0UxUjhRVGZKX0V4aUppeGZvUnRRY2RoYmItdHRjemI3ZEtjNlZqNUxDaGdZUWR6NGx0X3NDU3ZrVjJGMm92OHM4cTFpMjdzRDRkY01QVU8wWlRERDB4Rnc0Z2dJN2JKblA1aFF6QW53VVlxb3JQclVNWmwxTUdpUnp3VkJ6bDN5Y0liUjZEZzdZQjNCYW53bFlfeFRjazB0TW5mM0l3WnNjaUN3eWp4dm1pTjVtUkhXMXU4SURKdGFweV9TZTFRcXlJYzdqT1NSZFdyT1U5NXdnY28?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 8,
+      "matchedAliases": [
+        "Globalstar",
+        "Globalstar, Inc."
+      ],
+      "matchedTerms": [
+        "earnings",
+        "results"
+      ],
+      "summary": "Globalstar, Inc. reports results for the quarter ended September 30 - Earnings Summary &nbsp;&nbsp; TradingView",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",

@@ -18,7 +18,7 @@
     "制程控制"
   ],
   "homepage": "https://www.appliedmaterials.com/",
-  "lastUpdated": "2026-07-29T10:08:16.444927Z",
+  "lastUpdated": "2026-12-04T10:19:17.691481Z",
   "summary": "应用材料提供晶圆制造设备和服务，是先进逻辑、存储和封装产线的重要设备供应商，间接受益于 NVIDIA AI 芯片供应链扩产。 / Applied Materials provides wafer-fabrication equipment and services for advanced logic, memory, and packaging lines, giving it indirect exposure to NVIDIA AI chip supply-chain expansion.",
   "summaryZh": "应用材料提供晶圆制造设备和服务，是先进逻辑、存储和封装产线的重要设备供应商，间接受益于 NVIDIA AI 芯片供应链扩产。",
   "summaryEn": "Applied Materials provides wafer-fabrication equipment and services for advanced logic, memory, and packaging lines, giving it indirect exposure to NVIDIA AI chip supply-chain expansion.",
@@ -54,7 +54,7 @@
     "segments": [
       {
         "name": "Total revenue",
-        "nameZh": "总收入",
+        "nameZh": "Total revenue",
         "nameEn": "Total revenue",
         "revenue": 28.368,
         "unit": "USD billions",
@@ -64,7 +64,7 @@
         "share": 100,
         "note": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "noteZh": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
-        "noteEn": "The batch draft uses only verifiable total revenue; segment revenue split requires later manual annual-report table review.",
+        "noteEn": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "sourceIds": [
           "amat-sec-companyfacts"
         ]
@@ -113,7 +113,7 @@
       {
         "level": 0,
         "title": "Target company",
-        "titleZh": "目标公司",
+        "titleZh": "Target company",
         "titleEn": "Target company",
         "companies": [
           "Applied Materials / 应用材料"
@@ -125,7 +125,7 @@
             "nameEn": "APPLIED MATERIALS INC /DE",
             "relationship": "目标公司；本页围绕其 NVIDIA 相关供应链位置进行整理。",
             "relationshipZh": "目标公司；本页围绕其 NVIDIA 相关供应链位置进行整理。",
-            "relationshipEn": "Target company; this page maps its NVIDIA-related supply-chain position.",
+            "relationshipEn": "Applied Materials / 应用材料 is tracked in the Target company layer for 半导体系统 / semiconductor systems, 应用全球服务 / applied global services, 显示及相关市场 / display and adjacent markets. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "半导体系统 / semiconductor systems",
               "应用全球服务 / applied global services",
@@ -182,13 +182,13 @@
           "铜、铝、钨、钴等金属材料"
         ],
         "materialsEn": [
-          "Silicon wafers",
-          "High-purity specialty gases and chemicals",
-          "Copper, aluminum, tungsten, cobalt and other metals"
+          "硅晶圆",
+          "高纯特种气体与化学品",
+          "铜、铝、钨、钴等金属材料"
         ],
         "notes": "目标公司本身；上市公司代码和行情链接已核对。",
         "notesZh": "目标公司本身；上市公司代码和行情链接已核对。",
-        "notesEn": "Target company itself; listed ticker and quote link reviewed.",
+        "notesEn": "目标公司本身；上市公司代码和行情链接已核对。",
         "confidence": "high",
         "sourceIds": [
           "amat-homepage",
@@ -198,7 +198,7 @@
       {
         "level": 1,
         "title": "Key upstream inputs",
-        "titleZh": "关键上游投入",
+        "titleZh": "Key upstream inputs",
         "titleEn": "Key upstream inputs",
         "companies": [
           "Precision components and specialty materials / 精密部件与特种材料"
@@ -210,7 +210,7 @@
             "nameEn": "Precision component and specialty material suppliers",
             "relationship": "向半导体设备公司供应光学、真空、机电、气体和高纯材料。",
             "relationshipZh": "向半导体设备公司供应光学、真空、机电、气体和高纯材料。",
-            "relationshipEn": "Supply optics, vacuum, mechatronics, gases, and high-purity materials to semiconductor equipment makers.",
+            "relationshipEn": "Precision components and specialty materials / 精密部件与特种材料 is tracked in the Key upstream inputs layer for 精密部件, 真空系统, 特种材料. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "精密部件",
               "真空系统",
@@ -222,15 +222,15 @@
               "特种材料"
             ],
             "productsServicesEn": [
-              "precision components",
-              "vacuum systems",
-              "specialty materials"
+              "精密部件",
+              "真空系统",
+              "特种材料"
             ],
             "listing": {
               "status": "unknown",
               "note": "多为私营或多层供应商，需进一步逐项追踪。",
               "noteZh": "多为私营或多层供应商，需进一步逐项追踪。",
-              "noteEn": "Often private or multi-tier suppliers; further supplier-by-supplier tracing is required."
+              "noteEn": "多为私营或多层供应商，需进一步逐项追踪。"
             },
             "confidence": "medium",
             "sourceIds": [
@@ -265,13 +265,13 @@
           "铜、铝、钨、钴等金属材料"
         ],
         "materialsEn": [
-          "Silicon wafers",
-          "High-purity specialty gases and chemicals",
-          "Copper, aluminum, tungsten, cobalt and other metals"
+          "硅晶圆",
+          "高纯特种气体与化学品",
+          "铜、铝、钨、钴等金属材料"
         ],
         "notes": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
         "notesZh": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
-        "notesEn": "Lists the most important upstream inputs for NVIDIA-related business; exact purchase shares require further manual work.",
+        "notesEn": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
         "confidence": "medium",
         "sourceIds": [
           "amat-homepage",
@@ -286,7 +286,7 @@
         "nameEn": "Silicon wafers",
         "usedIn": "用于晶圆制造、设备验证或封装测试。",
         "usedInZh": "用于晶圆制造、设备验证或封装测试。",
-        "usedInEn": "Used in wafer manufacturing, tool qualification, or packaging and test.",
+        "usedInEn": "Apple silicon, RF, memory, and sensor chips",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -298,22 +298,22 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "Advanced nodes are constrained by wafers, EUV equipment, and foundry capacity.",
         "confidence": "medium"
       },
       {
         "name": "高纯特种气体与化学品",
         "nameZh": "高纯特种气体与化学品",
-        "nameEn": "High-purity specialty gases and chemicals",
+        "nameEn": "高纯特种气体与化学品",
         "usedIn": "用于光刻、沉积、刻蚀、清洗和封装流程。",
         "usedInZh": "用于光刻、沉积、刻蚀、清洗和封装流程。",
-        "usedInEn": "Used in lithography, deposition, etch, clean, and packaging processes.",
+        "usedInEn": "用于光刻、沉积、刻蚀、清洗和封装流程。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -325,22 +325,22 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "铜、铝、钨、钴等金属材料",
         "nameZh": "铜、铝、钨、钴等金属材料",
-        "nameEn": "Copper, aluminum, tungsten, cobalt and other metals",
+        "nameEn": "铜、铝、钨、钴等金属材料",
         "usedIn": "用于互连、沉积、封装和设备部件。",
         "usedInZh": "用于互连、沉积、封装和设备部件。",
-        "usedInEn": "Used in interconnects, deposition, packaging, and tool components.",
+        "usedInEn": "用于互连、沉积、封装和设备部件。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -352,13 +352,13 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       }
     ],
@@ -518,58 +518,58 @@
     ]
   },
   "financials": {
-    "latestPeriod": "Q2 FY2026 / FY2025 baseline",
-    "latestPeriodZh": "Q2 FY2026 / FY2025 baseline；使用 SEC companyfacts 可核验候选",
-    "latestPeriodEn": "Q2 FY2026 / FY2025 baseline; SEC companyfacts-backed candidates",
+    "latestPeriod": "Q3 FY2026 / FY2025 baseline",
+    "latestPeriodZh": "Q3 FY2026 / FY2025 baseline",
+    "latestPeriodEn": "Q3 FY2026 / FY2025 baseline",
     "highlights": [
       {
-        "label": "Q2 FY2026 revenue",
-        "labelZh": "2026 财年第 2 财季 收入",
-        "labelEn": "Q2 FY2026 revenue",
-        "value": 7.91,
+        "label": "Q3 FY2026 revenue",
+        "labelZh": "Q3 FY2026 revenue",
+        "labelEn": "Q3 FY2026 revenue",
+        "value": 9.115,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-04-26",
-        "periodZh": "截至 2026-04-26 的季度",
-        "periodEn": "Q2 FY2026",
+        "period": "Quarter ended 2026-07-26",
+        "periodZh": "Quarter ended 2026-07-26",
+        "periodEn": "Quarter ended 2026-07-26",
         "sourceIds": [
           "amat-sec-companyfacts"
         ]
       },
       {
-        "label": "Q2 FY2026 net income / loss",
-        "labelZh": "2026 财年第 2 财季 净利润 / 净亏损",
-        "labelEn": "Q2 FY2026 net income / loss",
-        "value": 2.806,
+        "label": "Q3 FY2026 net income / loss",
+        "labelZh": "Q3 FY2026 net income / loss",
+        "labelEn": "Q3 FY2026 net income / loss",
+        "value": 2.538,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-04-26",
-        "periodZh": "截至 2026-04-26 的季度",
-        "periodEn": "Q2 FY2026",
+        "period": "Quarter ended 2026-07-26",
+        "periodZh": "Quarter ended 2026-07-26",
+        "periodEn": "Quarter ended 2026-07-26",
         "sourceIds": [
           "amat-sec-companyfacts"
         ]
       },
       {
-        "label": "Q2 FY2026 total assets",
-        "labelZh": "2026 财年第 2 财季 总资产",
-        "labelEn": "Q2 FY2026 total assets",
-        "value": 40.286,
+        "label": "Q3 FY2026 total assets",
+        "labelZh": "Q3 FY2026 total assets",
+        "labelEn": "Q3 FY2026 total assets",
+        "value": 43.522,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-04-26",
-        "periodZh": "截至 2026-04-26 的季度",
-        "periodEn": "Q2 FY2026",
+        "period": "Quarter ended 2026-07-26",
+        "periodZh": "Quarter ended 2026-07-26",
+        "periodEn": "Quarter ended 2026-07-26",
         "sourceIds": [
           "amat-sec-companyfacts"
         ]
       },
       {
-        "label": "Q2 FY2026 YTD operating cash flow",
-        "labelZh": "2026 财年第 2 财季 年初至今经营现金流",
-        "labelEn": "Q2 FY2026 YTD operating cash flow",
-        "value": 2.531,
+        "label": "Q3 FY2026 YTD operating cash flow",
+        "labelZh": "Q3 FY2026 YTD operating cash flow",
+        "labelEn": "Q3 FY2026 YTD operating cash flow",
+        "value": 5.568,
         "unit": "USD billions",
-        "period": "YTD through 2026-04-26",
-        "periodZh": "截至 2026-04-26 的年初至今",
-        "periodEn": "YTD through 2026-04-26",
+        "period": "YTD through 2026-07-26",
+        "periodZh": "YTD through 2026-07-26",
+        "periodEn": "YTD through 2026-07-26",
         "sourceIds": [
           "amat-sec-companyfacts"
         ]
@@ -578,7 +578,7 @@
     "revenueMix": [
       {
         "name": "Total revenue",
-        "nameZh": "总收入",
+        "nameZh": "Total revenue",
         "nameEn": "Total revenue",
         "revenue": 28.368,
         "unit": "USD billions",
@@ -588,7 +588,7 @@
         "share": 100,
         "note": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "noteZh": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
-        "noteEn": "The batch draft uses only verifiable total revenue; segment revenue split requires later manual annual-report table review.",
+        "noteEn": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "sourceIds": [
           "amat-sec-companyfacts"
         ]
@@ -606,15 +606,6 @@
           "amat-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2024-01-28",
-            "periodZh": "截至 2024-01-28 的季度",
-            "periodEn": "Quarter ended 2024-01-28",
-            "value": 6.707,
-            "sourceIds": [
-              "amat-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-04-28",
             "periodZh": "截至 2024-04-28 的季度",
@@ -677,6 +668,15 @@
             "sourceIds": [
               "amat-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-07-26",
+            "periodZh": "截至 2026-07-26 的季度",
+            "periodEn": "Quarter ended 2026-07-26",
+            "value": 9.115,
+            "sourceIds": [
+              "amat-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -691,15 +691,6 @@
           "amat-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2024-01-28",
-            "periodZh": "截至 2024-01-28 的季度",
-            "periodEn": "Quarter ended 2024-01-28",
-            "value": 2.019,
-            "sourceIds": [
-              "amat-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-04-28",
             "periodZh": "截至 2024-04-28 的季度",
@@ -762,6 +753,15 @@
             "sourceIds": [
               "amat-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-07-26",
+            "periodZh": "截至 2026-07-26 的季度",
+            "periodEn": "Quarter ended 2026-07-26",
+            "value": 2.538,
+            "sourceIds": [
+              "amat-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -779,15 +779,6 @@
         "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
         "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
         "points": [
-          {
-            "period": "2024-01-28",
-            "periodZh": "截至 2024-01-28 的季度",
-            "periodEn": "Quarter ended 2024-01-28",
-            "value": 2.325,
-            "sourceIds": [
-              "amat-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-04-28",
             "periodZh": "截至 2024-04-28 的年初至今",
@@ -847,6 +838,15 @@
             "periodZh": "截至 2026-04-26 的年初至今",
             "periodEn": "YTD through 2026-04-26",
             "value": 2.531,
+            "sourceIds": [
+              "amat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-07-26",
+            "periodZh": "截至 2026-07-26 的年初至今",
+            "periodEn": "YTD through 2026-07-26",
+            "value": 5.568,
             "sourceIds": [
               "amat-sec-companyfacts"
             ]
@@ -1050,18 +1050,36 @@
   },
   "news": [
     {
+      "date": "2026-11-12",
+      "title": "Latest SEC filing: 8-K",
+      "titleZh": "Latest SEC filing: 8-K",
+      "titleEn": "Latest SEC filing: 8-K",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 8-K filed on 2026-11-12; report date 2026-11-12.",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-11-12; report date 2026-11-12.",
+      "summaryEn": "SEC submissions show a 8-K filed on 2026-11-12; report date 2026-11-12.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "amat-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-05-21",
       "title": "Latest SEC filing: 10-Q",
-      "titleZh": "最新 SEC 文件：10-Q",
+      "titleZh": "Latest SEC filing: 10-Q",
       "titleEn": "Latest SEC filing: 10-Q",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 10-Q filed on 2026-05-21; report date 2026-04-26.",
-      "summaryZh": "SEC submissions 显示公司于 2026-05-21 提交 10-Q；报告期为 2026-04-26。",
+      "summaryZh": "SEC submissions show a 10-Q filed on 2026-05-21; report date 2026-04-26.",
       "summaryEn": "SEC submissions show a 10-Q filed on 2026-05-21; report date 2026-04-26.",
       "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
-      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "sourceIds": [
         "amat-sec-submissions"
@@ -1070,16 +1088,16 @@
     {
       "date": "2026-05-21",
       "title": "Recent SEC filing: 10-Q",
-      "titleZh": "最新 SEC 文件：10-Q",
+      "titleZh": "Recent SEC filing: 10-Q",
       "titleEn": "Recent SEC filing: 10-Q",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 10-Q filed on 2026-05-21; report date 2026-04-26.",
-      "summaryZh": "SEC submissions 显示公司于 2026-05-21 提交 10-Q；报告期为 2026-04-26。",
+      "summaryZh": "SEC submissions show a 10-Q filed on 2026-05-21; report date 2026-04-26.",
       "summaryEn": "SEC submissions show a 10-Q filed on 2026-05-21; report date 2026-04-26.",
       "impact": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
-      "impactZh": "作为本批次最新公开文件检查点；每日定时刷新仍未启用。",
+      "impactZh": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
       "impactEn": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
       "sourceIds": [
         "amat-sec-submissions"
@@ -1087,6 +1105,41 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filedAt": "2026-11-12",
+      "reportDate": "2026-11-12",
+      "title": "8-K filed 2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/amat-20261112.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-10-26",
+      "reportDate": "2026-10-26",
+      "title": "8-K filed 2026-10-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026067303/amat-20261026.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-08-27",
+      "reportDate": "2026-08-27",
+      "title": "8-K filed 2026-08-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026059257/amat-20260827.htm"
+    },
+    {
+      "form": "10-Q",
+      "filedAt": "2026-08-20",
+      "reportDate": "2026-07-26",
+      "title": "10-Q filed 2026-08-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-08-13",
+      "reportDate": "2026-08-13",
+      "title": "8-K filed 2026-08-13",
+      "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026056699/amat-20260813.htm"
+    },
     {
       "form": "10-Q",
       "filedAt": "2026-05-21",
@@ -1135,48 +1188,13 @@
       "reportDate": "2025-10-26",
       "title": "10-K filed 2025-12-12",
       "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-11-13",
-      "reportDate": "2025-11-13",
-      "title": "8-K filed 2025-11-13",
-      "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025051998/amat-20251113.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-10-23",
-      "reportDate": "2025-10-23",
-      "title": "8-K filed 2025-10-23",
-      "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025046107/amat-20251023.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-10-02",
-      "reportDate": "2025-09-29",
-      "title": "8-K filed 2025-10-02",
-      "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025043753/amat-20250929.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-09-26",
-      "reportDate": "2025-09-25",
-      "title": "8-K filed 2025-09-26",
-      "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025042933/amat-20250925.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-09-19",
-      "reportDate": "2025-09-15",
-      "title": "8-K filed 2025-09-19",
-      "url": "https://www.sec.gov/Archives/edgar/data/6951/000119312525209109/d82455d8k.htm"
     }
   ],
   "sources": [
     {
       "id": "amat-homepage",
       "title": "Applied Materials / 应用材料 company website",
-      "titleZh": "Applied Materials / 应用材料 公司官网",
+      "titleZh": "Applied Materials / 应用材料 company website",
       "titleEn": "Applied Materials / 应用材料 company website",
       "publisher": "Applied Materials / 应用材料",
       "url": "https://www.appliedmaterials.com/",
@@ -1189,11 +1207,11 @@
     {
       "id": "amat-sec-submissions",
       "title": "Applied Materials / 应用材料 SEC submissions data",
-      "titleZh": "Applied Materials / 应用材料 SEC submissions 数据",
+      "titleZh": "Applied Materials / 应用材料 SEC submissions data",
       "titleEn": "Applied Materials / 应用材料 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0000006951.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1202,11 +1220,11 @@
     {
       "id": "amat-sec-companyfacts",
       "title": "Applied Materials / 应用材料 SEC Companyfacts XBRL data",
-      "titleZh": "Applied Materials / 应用材料 SEC Companyfacts XBRL 数据",
+      "titleZh": "Applied Materials / 应用材料 SEC Companyfacts XBRL data",
       "titleEn": "Applied Materials / 应用材料 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000006951.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1215,7 +1233,7 @@
     {
       "id": "amat-nasdaq-quote",
       "title": "AMAT Nasdaq quote page",
-      "titleZh": "AMAT Nasdaq 行情页面",
+      "titleZh": "AMAT Nasdaq quote page",
       "titleEn": "AMAT Nasdaq quote page",
       "publisher": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/stocks/amat",
@@ -1228,7 +1246,7 @@
     {
       "id": "nvidia-10k-2026",
       "title": "NVIDIA FY2026 Form 10-K",
-      "titleZh": "NVIDIA 2026 财年 10-K 年报",
+      "titleZh": "NVIDIA FY2026 Form 10-K",
       "titleEn": "NVIDIA FY2026 Form 10-K",
       "publisher": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
@@ -1241,7 +1259,7 @@
     {
       "id": "nvidia-rtx-pro-systems-2025",
       "title": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
-      "titleZh": "NVIDIA RTX PRO Blackwell 服务器进入企业系统生态",
+      "titleZh": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
       "titleEn": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
       "publisher": "NVIDIA Investor Relations",
       "url": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-RTX-PRO-Servers-With-Blackwell-Coming-to-Worlds-Most-Popular-Enterprise-Systems/",

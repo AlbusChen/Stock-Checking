@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-29T09:59:14.831295Z",
+  "generatedAt": "2026-12-04T10:22:27.623161Z",
   "companyId": "msft",
   "ticker": "MSFT",
   "query": "(MSFT OR Microsoft OR 微软 OR \"MICROSOFT CORP\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
@@ -9,23 +9,22 @@
       "companyId": "msft",
       "ticker": "MSFT",
       "companyName": "Microsoft / 微软",
-      "date": "2026-07-28",
-      "title": "Earnings To Watch: Microsoft (MSFT) Reports Q2 Results Tomorrow - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYmk1cThfY1BVZXB6ekYxRjdWelVjTHVNR3JMVnZhVjVaOW9Da05iRVZyT203TTRWZDk2WFdmcGFYZFM2YTJOem4wWUV3Z21DdXFMWmdBUU96TTdYYzNtbVFfbUR1UUNJdFAtbVBRQm94dlpjUDJqeng1c0hHR0tqeUtYa2VXVFJjRzNDQkJwZGJkNWFGQWFQSW9MWmdRT19XUy10Mw?oc=5",
+      "date": "2026-12-03",
+      "title": "Snowflake Admits It: “AI Margins Are Lower.” The Microsoft Contract Is Great News, But It Can’t Save Snowflake From a Less-Profitable Future - TIKR.com",
+      "sourceName": "TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPRHBMaGRTT09aUGlndkk5UUhIUUhIZVpHajFIMmF6cVBrVmxaaVFLY2hXOWZwNHhlRFhDbV9EYnM2OW9CRWtkc0FVRUtNc2o1YXJLWDhhSERTNEtwVlZTRkVYeWhBREhzQ3d1bklNRXdsSHJjZV8tN2dFUDY5NDJ6ODdNQUlrUkVIVi00NVdQN2tpeDBjdGloY21CV3NkUFdGSm9rOHFYZGtlWU9wb0VZaURoZWRrUDlMSUlDbU5FNkdEbFV5b1Jwdi1iYVZIcHNNNHdwWGdncmhsZ2UyZXFvXzBJbW55SHJ1bXRnTUJmbFYyOGdjR29UM2k5OGQycEhtWjRlc0Y2NF9JMTJkcFo2ZmNhQVMtaGk2dUpsLUN4ekZNUHN0bEg0YQ?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
-      "score": 10,
+      "score": 7,
       "matchedAliases": [
-        "MSFT",
         "Microsoft"
       ],
       "matchedTerms": [
-        "earnings",
-        "results"
+        "margin",
+        "profit"
       ],
-      "summary": "Earnings To Watch: Microsoft (MSFT) Reports Q2 Results Tomorrow &nbsp;&nbsp; Yahoo Finance",
+      "summary": "Snowflake Admits It: “AI Margins Are Lower.” The Microsoft Contract Is Great News, But It Can’t Save Snowflake From a Less-Profitable Future &nbsp;&nbsp; TIKR.com",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -36,63 +35,10 @@
       "companyId": "msft",
       "ticker": "MSFT",
       "companyName": "Microsoft / 微软",
-      "date": "2026-07-28",
-      "title": "Microsoft earnings setup: Options market prices in roughly a 6% post-results move (MSFT:NASDAQ) - Seeking Alpha",
-      "sourceName": "Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObHhlSTZZMFZXbmNudVRmcEI0NDlhejg1bUN4WkU0czhHMkRsdUNTRHlkUjRCVGxwWTZhaVZreVhDaGlYNFpFM1ZoOE9FLWRCcUc5OVZWYl9ZcmhpbDVfcDBSTHM2dGlfdE5FOU5CYVNvdDdvMjd2SjJGR2w4T0hNZ1U3SHRpSjI0dGxuSlAtRGhjLWZIbkU1eFpEcDdVQkVUT3R6d1FqNlkzYjVXV3hKVWRlS2Q0Zw?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 10,
-      "matchedAliases": [
-        "MSFT",
-        "Microsoft"
-      ],
-      "matchedTerms": [
-        "earnings",
-        "results"
-      ],
-      "summary": "Microsoft earnings setup: Options market prices in roughly a 6% post-results move (MSFT:NASDAQ) &nbsp;&nbsp; Seeking Alpha",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "msft",
-      "ticker": "MSFT",
-      "companyName": "Microsoft / 微软",
-      "date": "2026-07-28",
-      "title": "Ahead of Microsoft Earnings, Here's What Barchart Data Says Comes Next for MSFT Stock - Barchart.com",
-      "sourceName": "Barchart.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcTZRMjBaR000RHRTWWs4ek45RkpRZWNTQ2FianBTMXhTRVZIVWtPN2RwX0poRjV1RktZUmlGQ0pYRFU4UVB3MTg5NHBiQmVEazVZTHVyYkVITk4tdFFJaC1NVFFMUXdxUHhCWnNfTVZEa3drbWpiRjg4VVYxcG5HbDE2eGJKWlNVT0NqTFVmaGJKeGxpbnVQY3RCR3RKWjl0a1F5anVmSHB2RDhKRFpVRmtrSGl5WG5pWUpoa2RISjNNSGw0YkI4?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 9,
-      "matchedAliases": [
-        "MSFT",
-        "Microsoft"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Ahead of Microsoft Earnings, Here's What Barchart Data Says Comes Next for MSFT Stock &nbsp;&nbsp; Barchart.com",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "msft",
-      "ticker": "MSFT",
-      "companyName": "Microsoft / 微软",
-      "date": "2026-07-29",
-      "title": "Microsoft Earnings: 3 AI Questions Ahead of Wednesday Report - Barron's",
+      "date": "2026-12-03",
+      "title": "Snowflake Stock Surges After Revenue Beat and Fresh Microsoft Bet - Barron's",
       "sourceName": "Barron's",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1OQkNPWXg1dnA5bVFyMVk1UklPdXprQ1ZuY2Q4b2FScEV3d1FJSkhoUi1YVkotek9KTExRdV9La19tRXZHN2twbE9UNGdZWUZFR19TQWhEcHZzRnpsOE84MVlIcTk5WEF3dTl5Vmx0OHFvNGV5aGxodnhPZmI?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKekpjQmZrTkJIa2lfVjBZd2l2VFFnSktxT2lGUGRfRVM4MXNiYzlYdUhfc3g4ME5WaTBncmE3a0x4bFFaNV9wQ0tjNGZtZVV6d0ZlMTMwNlJYYmo0Z3R5cnlfLWRwVDlGdl9Ccm9jaVl0Zm93OVlFZnlVSnI?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
@@ -101,9 +47,9 @@
         "Microsoft"
       ],
       "matchedTerms": [
-        "earnings"
+        "revenue"
       ],
-      "summary": "Microsoft Earnings: 3 AI Questions Ahead of Wednesday Report &nbsp;&nbsp; Barron's",
+      "summary": "Snowflake Stock Surges After Revenue Beat and Fresh Microsoft Bet &nbsp;&nbsp; Barron's",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "medium",
@@ -114,72 +60,21 @@
       "companyId": "msft",
       "ticker": "MSFT",
       "companyName": "Microsoft / 微软",
-      "date": "2026-07-29",
-      "title": "What investors should expect from critical Q2 earnings for Meta, Microsoft, and Amazon - Business Insider",
-      "sourceName": "Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQektqVWYwX3RscWh1RlRzVW44UDhZTUFSS3hwcFFpbWhxYXhGYW9HWFUtZVF4Z0pDbUNmbzFPUmlXaGxTSmwtbWIweWl4RzR6VFY3VVlHZ3ZEb3YwMnR2aEpzQ25BRWMtUlJ0RGJKTmxMYVNtdFpuV1pfTU5oaWJ2QWp1NU9vRzZpbGpJdC1MZlp5VzVpM3p1SHJvQmVjc1VqU2lNdU5IaUJpcWhJZlpSalV0aUM?oc=5",
+      "date": "2026-12-03",
+      "title": "Inside Track - 5 tips for building AI agent workflows: Guidance from an IT pro at Microsoft - Microsoft",
+      "sourceName": "Microsoft",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNemVveEo4NjNfcHVFaGJ5ZFFRc3h6WG9sdlExd1Q3c09OOU12elpJeFFNR1RyNVRPRkh6ZG11djZCMWxxMzZCdENDRGV1Q1QwTjVPY3FJQWl4MkxrMkZkd25MYy1yYWZUU1FnTWdQR1duTHRuRVZqRjFRc0h0WDlUUHg1MUdLSnVNQktSb0k0YlVWNU1NOHdJUGNxYWR2Vi1lTEtVVFNKckJuTVAxdTRZb1J3azhGQ2dHekxF?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
-      "score": 7,
+      "score": 6,
       "matchedAliases": [
         "Microsoft"
       ],
       "matchedTerms": [
-        "earnings"
+        "guidance"
       ],
-      "summary": "What investors should expect from critical Q2 earnings for Meta, Microsoft, and Amazon &nbsp;&nbsp; Business Insider",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "medium",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "msft",
-      "ticker": "MSFT",
-      "companyName": "Microsoft / 微软",
-      "date": "2026-07-28",
-      "title": "Microsoft Stock Runs Into Resistance With Earnings Next; Is Microsoft A Sell Now? - Investor's Business Daily",
-      "sourceName": "Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKTC1wUGxuWV90UG41WjMyX0dmMkx6OW05RUVqeVZkYkZWUm11RXQ4TlluOEFQaFVxRG9fU0syenVXZlFrdVZIOUQ4UEVfQ0R2SGt2a2N6QmxOSll4SGhQVXJ3REZLczQ?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 7,
-      "matchedAliases": [
-        "Microsoft"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Microsoft Stock Runs Into Resistance With Earnings Next; Is Microsoft A Sell Now? &nbsp;&nbsp; Investor's Business Daily",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "medium",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "msft",
-      "ticker": "MSFT",
-      "companyName": "Microsoft / 微软",
-      "date": "2026-07-27",
-      "title": "Microsoft earnings preview: AI spending, cloud margins, and why the stock keeps falling - GeekWire",
-      "sourceName": "GeekWire",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNHdkU2RGSFBCTnJoZEt4LWtCTkZmYkFmcGQ0UUE2SlIyMVItdk10b21VYTJYZWFKNlA5SEM3RmttbFg5LVZubXo2blFMb0xzVnZzcldKM01nRVp0c1VOQ0lQeV9VQ2RQel9fU3RFbUlwdF94RjNJSk1ZdzNCZ0F3X3FxZjdFdXUwZGUzekZBUHlPaTEyeW9XOFd5RWRIVEo4LWJ3WmxVXzkxcGEw?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 7,
-      "matchedAliases": [
-        "Microsoft"
-      ],
-      "matchedTerms": [
-        "earnings",
-        "margin"
-      ],
-      "summary": "Microsoft earnings preview: AI spending, cloud margins, and why the stock keeps falling &nbsp;&nbsp; GeekWire",
+      "summary": "Inside Track - 5 tips for building AI agent workflows: Guidance from an IT pro at Microsoft &nbsp;&nbsp; Microsoft",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -190,24 +85,24 @@
       "companyId": "msft",
       "ticker": "MSFT",
       "companyName": "Microsoft / 微软",
-      "date": "2026-07-27",
-      "title": "Here’s How Much Microsoft Stock Is Expected to Move After Earnings Wednesday - Investopedia",
-      "sourceName": "Investopedia",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTG5fYWhMZUotbEtwdlNVWEtUOXhDTFhtM1FMRUtVXzNUeGU2UXBnanVGaVdrOVVnT0pqN2hxNnRER1d0UGxBM1Y1WV83dHdpVUVkSGdnRUtmbllRQV9RcGg0a0xxTHpJWnRhVFgzc0c4QU5qYWx6aFRBSXdRUTRYdll6Rk12aVd6SEpLV2l4dXRFZ2ZKOFVtaFkzQ2lyTTgzTnVmaVdHb2RhR0Nzb01NazBNZWw1N2tRMGgyRA?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 7,
+      "date": "2026-12-03",
+      "title": "Qualtrics appoints Microsoft, Amazon veteran chief customer officer - CX Dive",
+      "sourceName": "CX Dive",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNE1sU19TQjF4cUt3U05qUkprRU1ZQ3BRUS03dWQyME9Nb3dzblQ2S1BfT1lqd3RUODZhQW9ybmJQNlVrZFZZd0JJWTRPZFdVdVZXWnp6ZHRzZnB0MGpWTVhNdWk2UHJmV0VzS0lHRnY1eEt4bjc5clhWc09xV0M3cHV1VlFZeWxsQ1JubzJBVkhLMlRqeFJhSE9fdGVJcGgybnVMTDRVSER1ZE1zeVQtM2thbGVhcXJDSjM5RzBjcUZIek5E?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 6,
       "matchedAliases": [
         "Microsoft"
       ],
       "matchedTerms": [
-        "earnings"
+        "customer"
       ],
-      "summary": "Here’s How Much Microsoft Stock Is Expected to Move After Earnings Wednesday &nbsp;&nbsp; Investopedia",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "medium",
+      "summary": "Qualtrics appoints Microsoft, Amazon veteran chief customer officer &nbsp;&nbsp; CX Dive",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
     },
@@ -215,10 +110,35 @@
       "companyId": "msft",
       "ticker": "MSFT",
       "companyName": "Microsoft / 微软",
-      "date": "2026-07-29",
-      "title": "Microsoft Earnings ‘Don’t Matter,’ Says Gene Munster Because 'Battle With the Bots' Just Beginning, Analy - Benzinga",
+      "date": "2026-12-02",
+      "title": "Qualtrics Appoints Former Microsoft and Amazon CX Leader as Chief Customer Officer - CX Today",
+      "sourceName": "CX Today",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcXpqeko4QjQ1bC0yUWNVdy1xMVVYZC05S2FfWUQzZTg3em8tbXZiSTY4d2JFLW0yYl9WWHNiTjZSTWJGWmxfb3ZYbDkyenJWX21MUjNPOTJGbmNsTTJ3Tjd2UGE1S2owVTB5M2hXbDR5Q1VVY3JMNkxfQjFLSHFwcTZKcXowNHZLWWM3b3FZa2ZNdWQtNmpRQi1MOUFXY3ZiZG55WGFVVGNvMU16dUwyeg?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 6,
+      "matchedAliases": [
+        "Microsoft"
+      ],
+      "matchedTerms": [
+        "customer"
+      ],
+      "summary": "Qualtrics Appoints Former Microsoft and Amazon CX Leader as Chief Customer Officer &nbsp;&nbsp; CX Today",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "msft",
+      "ticker": "MSFT",
+      "companyName": "Microsoft / 微软",
+      "date": "2026-12-02",
+      "title": "Snowflake Stock Soars on Q3 Earnings, New CFO, Microsoft Collaboration - Benzinga",
       "sourceName": "Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVnU2ZjU2VG0zcHlRak9zRE12RE1Ob2huaHhrNVg5bWlubHpwcUJpZE52U0xMMjhTSmcxcUZiR3N1anptODMxdjhCcklSLVY1ZVdqQ0NValdja29zdHhyWWdxSzFHMzJaNmdNRDJfV2pUQ3JuTzFSWFR0NlNseWI4UXMtbldLbWdINDJCM29wV3lHc3FUdWZZMFlsbXJyT2NuRFRHREIwdUdZc25DcHdsZ24tRVdCYTBl?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOGlzZExYdjNfbEkwTkNKU0xTY0o4bzdQM1hqYnhSaEFIMWVGWURhLWQyNnBlY093OEZlaFo1VUcwRGptaDJUZmZabU01TVNiU3gxd3VxU1dUMlhsdmZpSEV6Zkdrb1hZNHh4b1lybm1oUGtVMmNLTE1DVl9yTjhteEhqZkdVUWFNZUxjUDRfd2hOMWpBNVVCTWpnZjdRYmEwQkRqOEVtNE9XX2lrbDJJcG1yZTI0YjllWFdhMFJQUHVkRWM?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
@@ -229,7 +149,7 @@
       "matchedTerms": [
         "earnings"
       ],
-      "summary": "Microsoft Earnings ‘Don’t Matter,’ Says Gene Munster Because 'Battle With the Bots' Just Beginning, Analy &nbsp;&nbsp; Benzinga",
+      "summary": "Snowflake Stock Soars on Q3 Earnings, New CFO, Microsoft Collaboration &nbsp;&nbsp; Benzinga",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",

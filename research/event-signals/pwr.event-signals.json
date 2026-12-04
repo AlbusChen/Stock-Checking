@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-29T09:59:20.504569Z",
+  "generatedAt": "2026-12-04T10:22:29.444462Z",
   "companyId": "pwr",
   "ticker": "PWR",
   "query": "(PWR OR \"Quanta Services\" OR \"QUANTA SERVICES, INC.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
@@ -9,24 +9,24 @@
       "companyId": "pwr",
       "ticker": "PWR",
       "companyName": "Quanta Services / Quanta Services",
-      "date": "2026-07-28",
-      "title": "Is Quanta Services (PWR) Fully Valued Ahead Of Its June 2026 Earnings? - Yahoo Finance",
+      "date": "2026-11-10",
+      "title": "Did Raised Guidance Just Shift Quanta Services (PWR) Stock Narrative? - Yahoo Finance",
       "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbkU4QVJvWnAtUFc3Ui0wckVSSVRKNVZIU2F6eXpxSHlDSF94Vjh5LVAtVUM3elZHNnluQWlzMGlpMXZnNFBEdkFwbzBNd2VoVXc5Si1PMGRKVmRFdVRXUWJjRlRpa2RMZVVUUGQ1TDF2TXJjZmwwNmtZNWxqVWMzdzN6QjRXaUNCOWZaX3BXeF9za1A0ZFV5RjFNQ3BVdw?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMFJFODdQZnRyZmlVdGw3TFdVRWNoQTAwc3NIeXpXZlFJWTh4bXYxV3haeXd5dEtXeTlicU1INV9ZcXk4TFRuaXBYeHRnR1VfNmhBS25UQUdUUG85ejU0OVFXOWFXS0ktbEQ1WVctbzlMVXlvQ1cxbUJhVndTTDBGSENhYkh3TVBhNmFxYURHTUdjN0RiWFVyOXhqZw?oc=5",
+      "category": "financing-capex",
+      "categoryZh": "融资/资本开支",
+      "categoryEn": "Financing / capex",
       "score": 9,
       "matchedAliases": [
         "PWR",
         "Quanta Services"
       ],
       "matchedTerms": [
-        "earnings"
+        "raise"
       ],
-      "summary": "Is Quanta Services (PWR) Fully Valued Ahead Of Its June 2026 Earnings? &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "summary": "Did Raised Guidance Just Shift Quanta Services (PWR) Stock Narrative? &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响扩产资金、摊薄、资产负债表和现金流压力；需要确认融资条款和资金用途。",
+      "impactEn": "This type of event may affect expansion funding, dilution, balance-sheet risk, and cash-flow pressure; verify financing terms and use of proceeds.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
@@ -35,125 +35,24 @@
       "companyId": "pwr",
       "ticker": "PWR",
       "companyName": "Quanta Services / Quanta Services",
-      "date": "2026-07-26",
-      "title": "Quanta Services (PWR) Stock May Be Priced For Cash Flow But Rich On Earnings - simplywall.st",
-      "sourceName": "simplywall.st",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR0ZpQmY2RHdIT05BQWxVQ09ZRkpMbk1LbHVGbVpXRG0tNlZ3V09LclFFTFhQNGx1WHdPdEE5NzFBRXd2ZGZRZnpiRHd4UzM4RXhKUnZJZVVsZjZkY0ZYX1RGSXFKMlJZaFdrYkJxeEVQcHdiUjg0R2w4UVVfeDdYX2dQNFZRZ3pfZ21wVGRnZmhhcjlJenAtc1gwemJ6Q1VVSjNHVkQybTRrZmVBRGt3bzhzN0FDOGdJODc3UFB6VHRqOG5VVUpxUnVnQWZBSElEZmfSAdcBQVVfeXFMT1otcktPaVFzUU96YzJxV1hlU3JUa3ZoTE81WXZEeEpfWHBHZmp4dmZmb01lb3duLW15eFFhTEpRTmp5SmNKUUNZcmFHY0g3dU45WVVha2dJS3NPRkhDYmNMcFFFS2E1Q19maExtVXd4MWIwb05xb3g4TkxLZU9iTVd2UG1LWk1BNExaY19pRl9TMXRfRlE0WXNaVVBad2U0Z3lSRDJ2bXY3UmJ6TlNPTWF4R1JNZkRoNGVMTG82cXFKeGNQemlUSFJxenptYmpHc3RzY0dvb0k?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
+      "date": "2026-11-05",
+      "title": "Quanta Services (PWR) Raised Guidance, Is The Pullback A Valuation Gap? - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZVFSdmlPWGdPdlp5aVZueFpJR1MyejUxSFdZdGVRTXkwY3FTQy1wUUl6SWJiaUxCVURkUVkyNGhQajd0LXg1ZnowT01DelV3cGg3UjdaaVFWdTBvb0JwMzZjU3RLaHNSNnBmTEhMV2Z2clA2ejBwM2NjM3I4dmJQbWZNdlNfTmxXNWNwRllXU1Z1SHFMcEtRZWYwazlVRmpQVWc?oc=5",
+      "category": "financing-capex",
+      "categoryZh": "融资/资本开支",
+      "categoryEn": "Financing / capex",
       "score": 9,
       "matchedAliases": [
         "PWR",
         "Quanta Services"
       ],
       "matchedTerms": [
-        "earnings"
+        "raise"
       ],
-      "summary": "Quanta Services (PWR) Stock May Be Priced For Cash Flow But Rich On Earnings &nbsp;&nbsp; simplywall.st",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "pwr",
-      "ticker": "PWR",
-      "companyName": "Quanta Services / Quanta Services",
-      "date": "2026-07-25",
-      "title": "Earnings Preview: PWR to Report Financial Results Pre-market on July 30 - 富途牛牛",
-      "sourceName": "富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWlRwVlk2bnI0bzBGYkFxSjNLRUpSbDVJNkd3UjJDcEtmRXFZVmhfcXI5NFIyUF9NczF3Ykx4ZWVFNktfcWRvS0NQeHUxV3NGT3dnb1BxUVJiNW16TzJBVWpjaDhvcC1iRWROWEZMUUMyY3g5cEdsTnYwN3QtS3lia3YtWFVMcWlzUEl0NWFJQm03TDZLcnFsWVViOThjdG9paTRDSDNB?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 9,
-      "matchedAliases": [
-        "PWR"
-      ],
-      "matchedTerms": [
-        "earnings",
-        "results"
-      ],
-      "summary": "Earnings Preview: PWR to Report Financial Results Pre-market on July 30 &nbsp;&nbsp; 富途牛牛",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "pwr",
-      "ticker": "PWR",
-      "companyName": "Quanta Services / Quanta Services",
-      "date": "2026-07-29",
-      "title": "What To Expect From Quanta’s (PWR) Q2 Earnings - The Globe and Mail",
-      "sourceName": "The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZUlDTUd3eS1ZNE9kOWNMRVJSYThocGwzNTVRcTRCRV95MVAyUmVtNms2eUx6SHp1V2pIQ3NSbTlsdTByRjd1U3QwZ2htRU95T01KZHRfU3g2ZmxnMU1FbW5fMVkwcXkyT3ZDWFZ4Y0gtQ0xVS2JicFV3ck1ub1NkWU5EX2lwNmhkUV9lVzR3LVd1S2tHdVNSYlR5QTZER0VFVFZEVXdiaEluOEdFT1ZrRW9Oc1VXZ291WU1CQVo0QW9LTFNyNHc?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 8,
-      "matchedAliases": [
-        "PWR"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "What To Expect From Quanta’s (PWR) Q2 Earnings &nbsp;&nbsp; The Globe and Mail",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "pwr",
-      "ticker": "PWR",
-      "companyName": "Quanta Services / Quanta Services",
-      "date": "2026-07-15",
-      "title": "Quanta Services Stock Is Surging. The Backlog Says It’s Not Done. - TIKR.com",
-      "sourceName": "TIKR.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSDFTenZlSzRYLUNlSlVic2s3VWVXMFUtT05ZT2pQbHFNTE9RUXVITlZsLXJvYTloRG5SSXlOU0RPWUN4ZVdMc1JBY2QxUnpSdEQ3NGtyRnlmQk0xVXJNTnRHcnZEbXRoa3c0Ny1XUTZDVWRYczJfdllUMUhsRjYyVjBHbC1GZ2o4X19XazRMUzA0dw?oc=5",
-      "category": "contract-order",
-      "categoryZh": "订单/合同",
-      "categoryEn": "Orders / contracts",
-      "score": 6,
-      "matchedAliases": [
-        "Quanta Services"
-      ],
-      "matchedTerms": [
-        "backlog"
-      ],
-      "summary": "Quanta Services Stock Is Surging. The Backlog Says It’s Not Done. &nbsp;&nbsp; TIKR.com",
-      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "pwr",
-      "ticker": "PWR",
-      "companyName": "Quanta Services / Quanta Services",
-      "date": "2026-07-10",
-      "title": "Quanta Services Announces Second Quarter 2026 Earnings Release & Webcast Schedule - Nasdaq",
-      "sourceName": "Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLURuT0lFcEJqRU9xSmdWbVUtZzVRSTdkUElvcklFU0lDN3A1X0R1Z1AxSWpQb1NObUx5STQwWGVqU1h1NVBaRGVnQkRKRVJ1bXJLXzRzczd2SWsyc096Nk1IWGZJWU1JZXpZY29TcmRXX2g1Y2p6S05lZXExTEJ2clBQd0tVYjRES3Y3VEZ0MHFpeFJHZ0Q3TlFfUkM2cFoyc3JUZWN1by1RX2xnUjM1SkxiYmF6cEhjT3RVYjlR?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 6,
-      "matchedAliases": [
-        "Quanta Services"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Quanta Services Announces Second Quarter 2026 Earnings Release & Webcast Schedule &nbsp;&nbsp; Nasdaq",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "summary": "Quanta Services (PWR) Raised Guidance, Is The Pullback A Valuation Gap? &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响扩产资金、摊薄、资产负债表和现金流压力；需要确认融资条款和资金用途。",
+      "impactEn": "This type of event may affect expansion funding, dilution, balance-sheet risk, and cash-flow pressure; verify financing terms and use of proceeds.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."

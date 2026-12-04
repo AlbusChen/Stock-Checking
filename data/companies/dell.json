@@ -20,7 +20,7 @@
     "AI 基础设施"
   ],
   "homepage": "https://www.dell.com/",
-  "lastUpdated": "2026-07-29T10:08:24.149029Z",
+  "lastUpdated": "2026-12-04T10:22:24.248913Z",
   "summary": "戴尔科技销售服务器、存储、PC 和服务，其 AI 服务器产品组合与 NVIDIA GPU/网络平台绑定度较高，是 NVIDIA 企业 AI 落地的重要 OEM 之一。 / Dell sells servers, storage, PCs, and services. Its AI server portfolio is closely tied to NVIDIA GPU and networking platforms, making Dell an important enterprise AI OEM.",
   "summaryZh": "戴尔科技销售服务器、存储、PC 和服务，其 AI 服务器产品组合与 NVIDIA GPU/网络平台绑定度较高，是 NVIDIA 企业 AI 落地的重要 OEM 之一。",
   "summaryEn": "Dell sells servers, storage, PCs, and services. Its AI server portfolio is closely tied to NVIDIA GPU and networking platforms, making Dell an important enterprise AI OEM.",
@@ -57,7 +57,7 @@
     "segments": [
       {
         "name": "Total revenue",
-        "nameZh": "总收入",
+        "nameZh": "Total revenue",
         "nameEn": "Total revenue",
         "revenue": 113.538,
         "unit": "USD billions",
@@ -67,7 +67,7 @@
         "share": 100,
         "note": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "noteZh": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
-        "noteEn": "The batch draft uses only verifiable total revenue; segment revenue split requires later manual annual-report table review.",
+        "noteEn": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "sourceIds": [
           "dell-sec-companyfacts"
         ]
@@ -116,7 +116,7 @@
       {
         "level": 0,
         "title": "Target company",
-        "titleZh": "目标公司",
+        "titleZh": "Target company",
         "titleEn": "Target company",
         "companies": [
           "Dell Technologies / 戴尔科技"
@@ -128,7 +128,7 @@
             "nameEn": "Dell Technologies Inc.",
             "relationship": "目标公司；本页围绕其 NVIDIA 相关供应链位置进行整理。",
             "relationshipZh": "目标公司；本页围绕其 NVIDIA 相关供应链位置进行整理。",
-            "relationshipEn": "Target company; this page maps its NVIDIA-related supply-chain position.",
+            "relationshipEn": "Dell Technologies / 戴尔科技 is tracked in the Target company layer for 基础设施解决方案 / infrastructure solutions, 客户端解决方案 / client solutions, 服务与软件 / services and software. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "基础设施解决方案 / infrastructure solutions",
               "客户端解决方案 / client solutions",
@@ -185,13 +185,13 @@
           "光模块和网络设备材料"
         ],
         "materialsEn": [
-          "GPUs, HBM, and high-end PCBs/substrates",
-          "Power, copper, and thermal materials",
-          "Optical-module and networking materials"
+          "GPU、HBM 与高端 PCB/基板",
+          "电力、铜和散热材料",
+          "光模块和网络设备材料"
         ],
         "notes": "目标公司本身；上市公司代码和行情链接已核对。",
         "notesZh": "目标公司本身；上市公司代码和行情链接已核对。",
-        "notesEn": "Target company itself; listed ticker and quote link reviewed.",
+        "notesEn": "目标公司本身；上市公司代码和行情链接已核对。",
         "confidence": "high",
         "sourceIds": [
           "dell-homepage",
@@ -201,7 +201,7 @@
       {
         "level": 1,
         "title": "Key upstream inputs",
-        "titleZh": "关键上游投入",
+        "titleZh": "Key upstream inputs",
         "titleEn": "Key upstream inputs",
         "companies": [
           "NVIDIA Corporation / 英伟达",
@@ -214,7 +214,7 @@
             "nameEn": "NVIDIA Corporation",
             "relationship": "供应 GPU、网络和软件平台，是该公司 AI 服务器或 GPU 云服务的重要上游。",
             "relationshipZh": "供应 GPU、网络和软件平台，是该公司 AI 服务器或 GPU 云服务的重要上游。",
-            "relationshipEn": "Supplies GPUs, networking, and software platforms that are important upstream inputs for the company's AI servers or GPU cloud services.",
+            "relationshipEn": "NVIDIA Corporation / 英伟达 is tracked in the Key upstream inputs layer for GPU 加速器, 网络与系统平台, AI 软件栈. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "GPU 加速器",
               "网络与系统平台",
@@ -226,9 +226,9 @@
               "AI 软件栈"
             ],
             "productsServicesEn": [
-              "GPU accelerators",
-              "networking and system platforms",
-              "AI software stack"
+              "GPU 加速器",
+              "网络与系统平台",
+              "AI 软件栈"
             ],
             "listing": {
               "status": "listed",
@@ -261,7 +261,7 @@
             "nameEn": "Data-center power and cooling suppliers",
             "relationship": "为 AI 集群提供电力设备、液冷、机柜和热管理系统。",
             "relationshipZh": "为 AI 集群提供电力设备、液冷、机柜和热管理系统。",
-            "relationshipEn": "Provide power equipment, liquid cooling, racks, and thermal-management systems for AI clusters.",
+            "relationshipEn": "Data-center power and cooling suppliers / 数据中心电力与散热供应商 is tracked in the Key upstream inputs layer for 电力设备, 液冷系统, 机柜与配电. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "电力设备",
               "液冷系统",
@@ -273,15 +273,15 @@
               "机柜与配电"
             ],
             "productsServicesEn": [
-              "power equipment",
-              "liquid cooling",
-              "racks and power distribution"
+              "电力设备",
+              "液冷系统",
+              "机柜与配电"
             ],
             "listing": {
               "status": "unknown",
               "note": "多为项目供应商，上市状态需逐项确认。",
               "noteZh": "多为项目供应商，上市状态需逐项确认。",
-              "noteEn": "Project suppliers vary and listing status requires case-by-case review."
+              "noteEn": "多为项目供应商，上市状态需逐项确认。"
             },
             "confidence": "medium",
             "sourceIds": [
@@ -316,13 +316,13 @@
           "光模块和网络设备材料"
         ],
         "materialsEn": [
-          "GPUs, HBM, and high-end PCBs/substrates",
-          "Power, copper, and thermal materials",
-          "Optical-module and networking materials"
+          "GPU、HBM 与高端 PCB/基板",
+          "电力、铜和散热材料",
+          "光模块和网络设备材料"
         ],
         "notes": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
         "notesZh": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
-        "notesEn": "Lists the most important upstream inputs for NVIDIA-related business; exact purchase shares require further manual work.",
+        "notesEn": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
         "confidence": "medium",
         "sourceIds": [
           "dell-homepage",
@@ -334,10 +334,10 @@
       {
         "name": "GPU、HBM 与高端 PCB/基板",
         "nameZh": "GPU、HBM 与高端 PCB/基板",
-        "nameEn": "GPUs, HBM, and high-end PCBs/substrates",
+        "nameEn": "GPU、HBM 与高端 PCB/基板",
         "usedIn": "用于 AI 服务器、GPU 云实例和高速互连。",
         "usedInZh": "用于 AI 服务器、GPU 云实例和高速互连。",
-        "usedInEn": "Used in AI servers, GPU cloud instances, and high-speed interconnects.",
+        "usedInEn": "用于 AI 服务器、GPU 云实例和高速互连。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -349,22 +349,22 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "电力、铜和散热材料",
         "nameZh": "电力、铜和散热材料",
-        "nameEn": "Power, copper, and thermal materials",
+        "nameEn": "电力、铜和散热材料",
         "usedIn": "用于数据中心供电、配电、线缆、液冷和热管理。",
         "usedInZh": "用于数据中心供电、配电、线缆、液冷和热管理。",
-        "usedInEn": "Used in data-center power, distribution, cabling, liquid cooling, and thermal management.",
+        "usedInEn": "用于数据中心供电、配电、线缆、液冷和热管理。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -376,22 +376,22 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "光模块和网络设备材料",
         "nameZh": "光模块和网络设备材料",
-        "nameEn": "Optical-module and networking materials",
+        "nameEn": "光模块和网络设备材料",
         "usedIn": "用于 GPU 集群互连、数据中心交换和跨机柜通信。",
         "usedInZh": "用于 GPU 集群互连、数据中心交换和跨机柜通信。",
-        "usedInEn": "Used in GPU-cluster interconnects, data-center switching, and rack-to-rack communication.",
+        "usedInEn": "用于 GPU 集群互连、数据中心交换和跨机柜通信。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -403,13 +403,13 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       }
     ],
@@ -525,58 +525,58 @@
     ]
   },
   "financials": {
-    "latestPeriod": "Q1 FY2027 / FY2026 baseline",
-    "latestPeriodZh": "Q1 FY2027 / FY2026 baseline；使用 SEC companyfacts 可核验候选",
-    "latestPeriodEn": "Q1 FY2027 / FY2026 baseline; SEC companyfacts-backed candidates",
+    "latestPeriod": "Q2 FY2027 / FY2026 baseline",
+    "latestPeriodZh": "Q2 FY2027 / FY2026 baseline",
+    "latestPeriodEn": "Q2 FY2027 / FY2026 baseline",
     "highlights": [
       {
-        "label": "Q1 FY2027 revenue",
-        "labelZh": "2027 财年第 1 财季 收入",
-        "labelEn": "Q1 FY2027 revenue",
-        "value": 43.842,
+        "label": "Q2 FY2027 revenue",
+        "labelZh": "Q2 FY2027 revenue",
+        "labelEn": "Q2 FY2027 revenue",
+        "value": 46.971,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-05-01",
-        "periodZh": "截至 2026-05-01 的季度",
-        "periodEn": "Q1 FY2027",
+        "period": "Quarter ended 2026-07-31",
+        "periodZh": "Quarter ended 2026-07-31",
+        "periodEn": "Quarter ended 2026-07-31",
         "sourceIds": [
           "dell-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2027 net income / loss",
-        "labelZh": "2027 财年第 1 财季 净利润 / 净亏损",
-        "labelEn": "Q1 FY2027 net income / loss",
-        "value": 3.438,
+        "label": "Q2 FY2027 net income / loss",
+        "labelZh": "Q2 FY2027 net income / loss",
+        "labelEn": "Q2 FY2027 net income / loss",
+        "value": 4.133,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-05-01",
-        "periodZh": "截至 2026-05-01 的季度",
-        "periodEn": "Q1 FY2027",
+        "period": "Quarter ended 2026-07-31",
+        "periodZh": "Quarter ended 2026-07-31",
+        "periodEn": "Quarter ended 2026-07-31",
         "sourceIds": [
           "dell-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2027 total assets",
-        "labelZh": "2027 财年第 1 财季 总资产",
-        "labelEn": "Q1 FY2027 total assets",
-        "value": 114.913,
+        "label": "Q2 FY2027 total assets",
+        "labelZh": "Q2 FY2027 total assets",
+        "labelEn": "Q2 FY2027 total assets",
+        "value": 127.393,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-05-01",
-        "periodZh": "截至 2026-05-01 的季度",
-        "periodEn": "Q1 FY2027",
+        "period": "Quarter ended 2026-07-31",
+        "periodZh": "Quarter ended 2026-07-31",
+        "periodEn": "Quarter ended 2026-07-31",
         "sourceIds": [
           "dell-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2027 operating cash flow",
-        "labelZh": "2027 财年第 1 财季 经营现金流",
-        "labelEn": "Q1 FY2027 operating cash flow",
-        "value": 4.081,
+        "label": "Q2 FY2027 YTD operating cash flow",
+        "labelZh": "Q2 FY2027 YTD operating cash flow",
+        "labelEn": "Q2 FY2027 YTD operating cash flow",
+        "value": 6.306,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-05-01",
-        "periodZh": "截至 2026-05-01 的季度",
-        "periodEn": "Q1 FY2027",
+        "period": "YTD through 2026-07-31",
+        "periodZh": "YTD through 2026-07-31",
+        "periodEn": "YTD through 2026-07-31",
         "sourceIds": [
           "dell-sec-companyfacts"
         ]
@@ -585,7 +585,7 @@
     "revenueMix": [
       {
         "name": "Total revenue",
-        "nameZh": "总收入",
+        "nameZh": "Total revenue",
         "nameEn": "Total revenue",
         "revenue": 113.538,
         "unit": "USD billions",
@@ -595,7 +595,7 @@
         "share": 100,
         "note": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "noteZh": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
-        "noteEn": "The batch draft uses only verifiable total revenue; segment revenue split requires later manual annual-report table review.",
+        "noteEn": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "sourceIds": [
           "dell-sec-companyfacts"
         ]
@@ -613,15 +613,6 @@
           "dell-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2023-11-03",
-            "periodZh": "截至 2023-11-03 的季度",
-            "periodEn": "Quarter ended 2023-11-03",
-            "value": 22.251,
-            "sourceIds": [
-              "dell-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-05-03",
             "periodZh": "截至 2024-05-03 的季度",
@@ -684,6 +675,15 @@
             "sourceIds": [
               "dell-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-07-31",
+            "periodZh": "截至 2026-07-31 的季度",
+            "periodEn": "Quarter ended 2026-07-31",
+            "value": 46.971,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -698,15 +698,6 @@
           "dell-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2023-11-03",
-            "periodZh": "截至 2023-11-03 的季度",
-            "periodEn": "Quarter ended 2023-11-03",
-            "value": 1.006,
-            "sourceIds": [
-              "dell-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-05-03",
             "periodZh": "截至 2024-05-03 的季度",
@@ -769,6 +760,15 @@
             "sourceIds": [
               "dell-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-07-31",
+            "periodZh": "截至 2026-07-31 的季度",
+            "periodEn": "Quarter ended 2026-07-31",
+            "value": 4.133,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -786,15 +786,6 @@
         "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
         "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
         "points": [
-          {
-            "period": "2023-11-03",
-            "periodZh": "截至 2023-11-03 的年初至今",
-            "periodEn": "YTD through 2023-11-03",
-            "value": 7.143,
-            "sourceIds": [
-              "dell-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-05-03",
             "periodZh": "截至 2024-05-03 的季度",
@@ -854,6 +845,15 @@
             "periodZh": "截至 2026-05-01 的季度",
             "periodEn": "Quarter ended 2026-05-01",
             "value": 4.081,
+            "sourceIds": [
+              "dell-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-07-31",
+            "periodZh": "截至 2026-07-31 的年初至今",
+            "periodEn": "YTD through 2026-07-31",
+            "value": 6.306,
             "sourceIds": [
               "dell-sec-companyfacts"
             ]
@@ -1082,18 +1082,90 @@
   },
   "news": [
     {
+      "date": "2026-11-25",
+      "title": "Dell Delivered Strong Earnings but at the Wrong Time for the Stock - Barron's",
+      "titleZh": "Dell Delivered Strong Earnings but at the Wrong Time for the Stock - Barron's",
+      "titleEn": "Dell Delivered Strong Earnings but at the Wrong Time for the Stock - Barron's",
+      "category": "Earnings / guidance",
+      "categoryZh": "Earnings / guidance",
+      "categoryEn": "Earnings / guidance",
+      "summary": "Dell Delivered Strong Earnings but at the Wrong Time for the Stock &nbsp;&nbsp; Barron's",
+      "summaryZh": "Dell Delivered Strong Earnings but at the Wrong Time for the Stock &nbsp;&nbsp; Barron's",
+      "summaryEn": "Dell Delivered Strong Earnings but at the Wrong Time for the Stock &nbsp;&nbsp; Barron's",
+      "impact": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "sourceIds": [
+        "event-dell-9db3453aaa"
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Dell lifts annual forecasts after record quarter on surging AI server demand - Reuters",
+      "titleZh": "Dell lifts annual forecasts after record quarter on surging AI server demand - Reuters",
+      "titleEn": "Dell lifts annual forecasts after record quarter on surging AI server demand - Reuters",
+      "category": "Earnings / guidance",
+      "categoryZh": "Earnings / guidance",
+      "categoryEn": "Earnings / guidance",
+      "summary": "Dell lifts annual forecasts after record quarter on surging AI server demand &nbsp;&nbsp; Reuters",
+      "summaryZh": "Dell lifts annual forecasts after record quarter on surging AI server demand &nbsp;&nbsp; Reuters",
+      "summaryEn": "Dell lifts annual forecasts after record quarter on surging AI server demand &nbsp;&nbsp; Reuters",
+      "impact": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "sourceIds": [
+        "event-dell-68a29e4522"
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Dell earnings beat on AI strength, company authorizes $25 billion buyback - CNBC",
+      "titleZh": "Dell earnings beat on AI strength, company authorizes $25 billion buyback - CNBC",
+      "titleEn": "Dell earnings beat on AI strength, company authorizes $25 billion buyback - CNBC",
+      "category": "Earnings / guidance",
+      "categoryZh": "Earnings / guidance",
+      "categoryEn": "Earnings / guidance",
+      "summary": "Dell earnings beat on AI strength, company authorizes $25 billion buyback &nbsp;&nbsp; CNBC",
+      "summaryZh": "Dell earnings beat on AI strength, company authorizes $25 billion buyback &nbsp;&nbsp; CNBC",
+      "summaryEn": "Dell earnings beat on AI strength, company authorizes $25 billion buyback &nbsp;&nbsp; CNBC",
+      "impact": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "sourceIds": [
+        "event-dell-62f4c7b0fb"
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Latest SEC filing: 8-K",
+      "titleZh": "Latest SEC filing: 8-K",
+      "titleEn": "Latest SEC filing: 8-K",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 8-K filed on 2026-11-24; report date 2026-11-24.",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-11-24; report date 2026-11-24.",
+      "summaryEn": "SEC submissions show a 8-K filed on 2026-11-24; report date 2026-11-24.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "dell-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-07-06",
       "title": "Latest SEC filing: 8-K",
-      "titleZh": "最新 SEC 文件：8-K",
+      "titleZh": "Latest SEC filing: 8-K",
       "titleEn": "Latest SEC filing: 8-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 8-K filed on 2026-07-06; report date 2026-07-02.",
-      "summaryZh": "SEC submissions 显示公司于 2026-07-06 提交 8-K；报告期为 2026-07-02。",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-07-06; report date 2026-07-02.",
       "summaryEn": "SEC submissions show a 8-K filed on 2026-07-06; report date 2026-07-02.",
       "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
-      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "sourceIds": [
         "dell-sec-submissions"
@@ -1102,16 +1174,16 @@
     {
       "date": "2026-06-12",
       "title": "Recent SEC filing: 8-K",
-      "titleZh": "最新 SEC 文件：8-K",
+      "titleZh": "Recent SEC filing: 8-K",
       "titleEn": "Recent SEC filing: 8-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 8-K filed on 2026-06-12; report date 2026-06-11.",
-      "summaryZh": "SEC submissions 显示公司于 2026-06-12 提交 8-K；报告期为 2026-06-11。",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-06-12; report date 2026-06-11.",
       "summaryEn": "SEC submissions show a 8-K filed on 2026-06-12; report date 2026-06-11.",
       "impact": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
-      "impactZh": "作为本批次最新公开文件检查点；每日定时刷新仍未启用。",
+      "impactZh": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
       "impactEn": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
       "sourceIds": [
         "dell-sec-submissions"
@@ -1119,6 +1191,48 @@
     }
   ],
   "filings": [
+    {
+      "form": "8-K",
+      "filedAt": "2026-11-24",
+      "reportDate": "2026-11-24",
+      "title": "8-K filed 2026-11-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/dell-20261124.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-10-21",
+      "reportDate": "2026-10-19",
+      "title": "8-K filed 2026-10-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526427920/d163575d8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-09-15",
+      "reportDate": "2026-09-15",
+      "title": "8-K filed 2026-09-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526391976/d172674d8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-09-10",
+      "reportDate": "2026-09-09",
+      "title": "8-K filed 2026-09-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526387958/d150030d8k.htm"
+    },
+    {
+      "form": "10-Q",
+      "filedAt": "2026-09-08",
+      "reportDate": "2026-07-31",
+      "title": "10-Q filed 2026-09-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000046/dell-20260731.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-09-01",
+      "reportDate": "2026-09-01",
+      "title": "8-K filed 2026-09-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000039/dell-20260901.htm"
+    },
     {
       "form": "8-K",
       "filedAt": "2026-07-06",
@@ -1160,55 +1274,55 @@
       "reportDate": "2026-06-10",
       "title": "8-K filed 2026-06-10",
       "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526265877/d98058d8k.htm"
-    },
-    {
-      "form": "10-Q",
-      "filedAt": "2026-06-09",
-      "reportDate": "2026-05-01",
-      "title": "10-Q filed 2026-06-09",
-      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000030/dell-20260501.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-05-28",
-      "reportDate": "2026-05-28",
-      "title": "8-K filed 2026-05-28",
-      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000021/dell-20260528.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-04-20",
-      "reportDate": "2026-04-15",
-      "title": "8-K filed 2026-04-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000013/dell-20260415.htm"
-    },
-    {
-      "form": "10-K",
-      "filedAt": "2026-03-16",
-      "reportDate": "2026-01-30",
-      "title": "10-K filed 2026-03-16",
-      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-02-26",
-      "reportDate": "2026-02-26",
-      "title": "8-K filed 2026-02-26",
-      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000003/dell-20260226.htm"
-    },
-    {
-      "form": "10-Q",
-      "filedAt": "2025-12-09",
-      "reportDate": "2025-10-31",
-      "title": "10-Q filed 2025-12-09",
-      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000127/dell-20251031.htm"
     }
   ],
   "sources": [
     {
+      "id": "event-dell-68a29e4522",
+      "title": "Dell lifts annual forecasts after record quarter on surging AI server demand - Reuters",
+      "titleZh": "Dell lifts annual forecasts after record quarter on surging AI server demand - Reuters",
+      "titleEn": "Dell lifts annual forecasts after record quarter on surging AI server demand - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZG1EVmJTYUpyMnJPVzlHNE9xZFZpYmZHdkZBOTgtSllCbnRLQnNuUWtLNktuYXJqZms4Tl85T2I2dU41UmEzTWpPY0Z6TU5uaVJJZWZxLXhVcWxSa0h6cUh5bkpSdk9VdDN5QlIzb3hSLUhRV0FaM2FrVzlkUDJoN2FaeUxKOEhlN2RsZ1VoUUUwNHdTcWp6cV9BNE90ejFEVWRTcWtnbW9XV1A0VEhnSDRhMWVhbkFia1E?oc=5",
+      "publishedAt": "2026-11-24",
+      "accessedAt": "2026-12-04",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium"
+    },
+    {
+      "id": "event-dell-62f4c7b0fb",
+      "title": "Dell earnings beat on AI strength, company authorizes $25 billion buyback - CNBC",
+      "titleZh": "Dell earnings beat on AI strength, company authorizes $25 billion buyback - CNBC",
+      "titleEn": "Dell earnings beat on AI strength, company authorizes $25 billion buyback - CNBC",
+      "publisher": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zMHE5bDhwdEJfa19fcjIxendtcFRoNDQ4OUJRcjlYdVVjN3R4cEZKSVRFTk16VDBPQW1NZXZGRk1yb0FOTm8zSEJUVDQyNU94RUFWaGVuRVZiRWNDajZGOWtPVnYyR1Z0QXl6M3RFcmFUOFnSAXhBVV95cUxOQjBwdGtodEVkTHJEcnZEMzVmRjVPM056UXpSeWtQZnRMQzUyb0p2VWFjeWNEVTZiVW94R1NUZ21zQjVvbVdZRGJ0c0ZrQW5uU2lmcHhpU2wwWEUzTTNpSjUxMU0xc1VmZDNNNU9MSDNJcFNxallNWXM?oc=5",
+      "publishedAt": "2026-11-24",
+      "accessedAt": "2026-12-04",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium"
+    },
+    {
+      "id": "event-dell-9db3453aaa",
+      "title": "Dell Delivered Strong Earnings but at the Wrong Time for the Stock - Barron's",
+      "titleZh": "Dell Delivered Strong Earnings but at the Wrong Time for the Stock - Barron's",
+      "titleEn": "Dell Delivered Strong Earnings but at the Wrong Time for the Stock - Barron's",
+      "publisher": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55MEZwd3dvejJKRkJhZjk0SkJuUDBNTTJudWNnMHdmVWE5Qk1MUUVpZ3pmQi10WG80M3NqRWZEN1kzWWlTUWVZNU95MWRjVVRacHNQcWp1SFFNLWl6MEp2YkFqMFpza1hpM1NiUU5hS2hWWXZNZmc?oc=5",
+      "publishedAt": "2026-11-25",
+      "accessedAt": "2026-12-04",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium"
+    },
+    {
       "id": "dell-homepage",
       "title": "Dell Technologies / 戴尔科技 company website",
-      "titleZh": "Dell Technologies / 戴尔科技 公司官网",
+      "titleZh": "Dell Technologies / 戴尔科技 company website",
       "titleEn": "Dell Technologies / 戴尔科技 company website",
       "publisher": "Dell Technologies / 戴尔科技",
       "url": "https://www.dell.com/",
@@ -1221,11 +1335,11 @@
     {
       "id": "dell-sec-submissions",
       "title": "Dell Technologies / 戴尔科技 SEC submissions data",
-      "titleZh": "Dell Technologies / 戴尔科技 SEC submissions 数据",
+      "titleZh": "Dell Technologies / 戴尔科技 SEC submissions data",
       "titleEn": "Dell Technologies / 戴尔科技 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0001571996.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1234,11 +1348,11 @@
     {
       "id": "dell-sec-companyfacts",
       "title": "Dell Technologies / 戴尔科技 SEC Companyfacts XBRL data",
-      "titleZh": "Dell Technologies / 戴尔科技 SEC Companyfacts XBRL 数据",
+      "titleZh": "Dell Technologies / 戴尔科技 SEC Companyfacts XBRL data",
       "titleEn": "Dell Technologies / 戴尔科技 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001571996.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1247,7 +1361,7 @@
     {
       "id": "dell-nasdaq-quote",
       "title": "DELL Nasdaq quote page",
-      "titleZh": "DELL Nasdaq 行情页面",
+      "titleZh": "DELL Nasdaq quote page",
       "titleEn": "DELL Nasdaq quote page",
       "publisher": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/stocks/dell",
@@ -1260,7 +1374,7 @@
     {
       "id": "nvidia-10k-2026",
       "title": "NVIDIA FY2026 Form 10-K",
-      "titleZh": "NVIDIA 2026 财年 10-K 年报",
+      "titleZh": "NVIDIA FY2026 Form 10-K",
       "titleEn": "NVIDIA FY2026 Form 10-K",
       "publisher": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
@@ -1273,7 +1387,7 @@
     {
       "id": "nvidia-rtx-pro-systems-2025",
       "title": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
-      "titleZh": "NVIDIA RTX PRO Blackwell 服务器进入企业系统生态",
+      "titleZh": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
       "titleEn": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
       "publisher": "NVIDIA Investor Relations",
       "url": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-RTX-PRO-Servers-With-Blackwell-Coming-to-Worlds-Most-Popular-Enterprise-Systems/",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-29T09:59:18.138559Z",
+  "generatedAt": "2026-12-04T10:22:28.654264Z",
   "companyId": "nvt",
   "ticker": "NVT",
   "query": "(NVT OR \"nVent Electric\" OR \"nVent Electric plc\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
@@ -9,131 +9,23 @@
       "companyId": "nvt",
       "ticker": "NVT",
       "companyName": "nVent Electric / nVent Electric",
-      "date": "2026-07-27",
-      "title": "nVent Electric PLC (NVT) Earnings Forecast: Future EPS & Revenue Growth Estimates - TradingKey",
-      "sourceName": "TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZVkJyY2MzNUtrNFBWN2RhS2phZEtCNWhNT1ZrS2RPWkVQU2RYU0tOX09pWTFaOFEzQXRobTljbGFid0JvM09UVjZZSzJmZ3BuaDVvYV9XYzhaQ2p5WXFRQVo0aDI?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 10,
-      "matchedAliases": [
-        "NVT",
-        "nVent Electric",
-        "nVent Electric plc"
-      ],
-      "matchedTerms": [
-        "earnings",
-        "forecast",
-        "revenue"
-      ],
-      "summary": "nVent Electric PLC (NVT) Earnings Forecast: Future EPS & Revenue Growth Estimates &nbsp;&nbsp; TradingKey",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "nvt",
-      "ticker": "NVT",
-      "companyName": "nVent Electric / nVent Electric",
-      "date": "2026-07-25",
-      "title": "Nvent Electric (NVT) Q3 2022 Earnings Report - Results, Call & Slides - TipRanks",
-      "sourceName": "TipRanks",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TakNkaXFWZlNjOWlUcEtYb2U5WlRsdmZ5bjd3Z1lMNzJtZDFsNmlGU01RS3doeEt6X3QyU2I0NW53clg2VEh0Z3VSVFVwTzN6eTY3N095RGJUUXpnMExtV0RsVUwwM193NU9n?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 10,
-      "matchedAliases": [
-        "NVT",
-        "nVent Electric"
-      ],
-      "matchedTerms": [
-        "earnings",
-        "results"
-      ],
-      "summary": "Nvent Electric (NVT) Q3 2022 Earnings Report - Results, Call & Slides &nbsp;&nbsp; TipRanks",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "nvt",
-      "ticker": "NVT",
-      "companyName": "nVent Electric / nVent Electric",
-      "date": "2026-07-28",
-      "title": "Earnings Preview: NVT to Report Financial Results Pre-market on July 31 - Moomoo",
-      "sourceName": "Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdjA4MzRSQTlncGtfMXBEQUVCWDhKVnBEWF9kY0otYTJGS1FxcG9ycGR6MVBCVmRXT1MtWEFxNUhkeUpoRm41V2RHUC1tTGNjZVBGZGtZRjdydkZXNERGcGVTb0tWdEdHaDIxdlBvcTdoMnFOekc0V1FRM001eUduUmVTN1d4dWVZYjJwVlRNWGlVZVZGZWJyVzJsek5mc3RubmpCZkhtVQ?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 9,
-      "matchedAliases": [
-        "NVT"
-      ],
-      "matchedTerms": [
-        "earnings",
-        "results"
-      ],
-      "summary": "Earnings Preview: NVT to Report Financial Results Pre-market on July 31 &nbsp;&nbsp; Moomoo",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "nvt",
-      "ticker": "NVT",
-      "companyName": "nVent Electric / nVent Electric",
-      "date": "2026-07-23",
-      "title": "nVent Electric (NVT) Stock Looks Above Fair Value With Cash Flow And Earnings Both Rich - simplywall.st",
-      "sourceName": "simplywall.st",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMmpXcGJYR09LcE5RZnNCRXhZR1kxdV9iV25xZ3FfX2dZUkg3eXViUEl1ZjZoOG85X0R0SlM5cGd6UUFFZUlPQzVrSllZcG5YODRZRjdNVTZwVm1BNjJBVUhZT0hrbG9lRU0tTkNNQlJRZ3BBc3dEWm1KYjV1WjFyaFNaSFBjWmdPekd5UzJxbUNCenVPTUFMUnNDbDZOV3IzTFU5MkpocFVTTTNlMVpiUkFBWTBLVS1GRkFxRDBsSTA5alZQWGQzNGs4VG9VYWgz0gHWAUFVX3lxTE56cE5GckFwSEVBMUVTc1Uzd1poU2xqRG5wdHplLUE2RHpGU1NLSGlaeEF0aVFjME85NEsyYmFDcXpGRmo4VEV0dDJERk9OeGdzQTZCODlMYVV4cEhaRm0waVNnTVY3SjlDZXJQOGdEbXhlTXowdks2djFxSE1ZUHlWcERFMzlkRktqbUJ4NTJQVmQ3LXl0bFVPWVlqX1BYVnFtUFRtUGowRE50ZWN0cFVDS0s5WnBmTXVLbTBxWEZKWGNrM3Rnak5jZXFLaWt6N25KUDNSV2c?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 9,
-      "matchedAliases": [
-        "NVT",
-        "nVent Electric"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "nVent Electric (NVT) Stock Looks Above Fair Value With Cash Flow And Earnings Both Rich &nbsp;&nbsp; simplywall.st",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "nvt",
-      "ticker": "NVT",
-      "companyName": "nVent Electric / nVent Electric",
-      "date": "2026-07-28",
-      "title": "NVT Likely to Beat Q2 Earnings Estimates: Buy, Sell or Hold the Stock? - TradingView",
+      "date": "2026-12-01",
+      "title": "NVT: Capacity, Maverick Power and innovation position growth across electrification markets - TradingView",
       "sourceName": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLUhIZGlWb2ZFR2RpWG92NVJnS2FHV0JQQ0NTY055bUQxOGRMQTkzZmdmbXpta3dRbk1oVHpzZGthNGtaZFhvbjlmQTFxTHZvZXdsY0h6bEgxVFdXaVNxTW1qbWJLQUhubDZmOWt2VDVLcmtwMnVxWXlkbjBIdUN4MnpWWmVvNWUwM25hcUMtTTF4bjBIcS02WWJGMXVkcHpPMVdINloyZjZ3Y0UyODFOQ0gwMVBaX1VyeDJZTEdhNzc?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNQ2hScmFXSDU0Z3N1TEJxRVJIeTZIY2lsWkF6RW14WXdMdm9UM3ZwUDJNblBmN3pNWTRqek9oSzNNNkdoZDJrZE45WGR3Y1hpSWduclVGVE5vdTE0a1NPRTRBN2tDQmtRTG5uUTRlVURNaUdJck5OeVZDWVRwMU5XazF6QzRNUmNfeGJuR3hMX0h2a2FNV1FoLTlMemltdmZCNUNLU0ZwUDMxUExuUUZpbTZjMUE2VFhxSzR5bEhHTUJTNDZkVnRkNy1PeHBpVlVTSTJjcGktcm9MdUtNXzZhQUZFVWM3dE10Y215WHVibzNBRUNRTTA5NHdUNTBTNUh3SmhQLWZaaw?oc=5",
+      "category": "capacity-supply",
+      "categoryZh": "产能/供给",
+      "categoryEn": "Capacity / supply",
       "score": 8,
       "matchedAliases": [
         "NVT"
       ],
       "matchedTerms": [
-        "earnings"
+        "capacity"
       ],
-      "summary": "NVT Likely to Beat Q2 Earnings Estimates: Buy, Sell or Hold the Stock? &nbsp;&nbsp; TradingView",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "summary": "NVT: Capacity, Maverick Power and innovation position growth across electrification markets &nbsp;&nbsp; TradingView",
+      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
+      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
@@ -142,48 +34,23 @@
       "companyId": "nvt",
       "ticker": "NVT",
       "companyName": "nVent Electric / nVent Electric",
-      "date": "2026-07-27",
-      "title": "nVent Electric slips as investors appear to lock in gains ahead of earnings - Quiver Quantitative",
-      "sourceName": "Quiver Quantitative",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOamRjX1o5SmxjWjVaUFdrZHBMVGVLMFA4ajZucV9JdWpQbk9nS2tQVWx3bTVjVnRkN1l6MjdoVHR6ZnRDeDFKNzlaRTRZYzV5TEFNRVRBdHNSNHk4UWtBVHJKZFdBLWVYallIcVJHdkhnU3FFcUtaUnFjU1VhUklFbzZtaUs1UTZJZmVWbEVYaFQwS1l1bGIxcV91M0h1a3dyZENFdVo1c2ZRMVpj?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 6,
+      "date": "2026-12-01",
+      "title": "NVT: Capacity, Maverick Power and innovation extend a strong infrastructure-led growth outlook - TradingView",
+      "sourceName": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPanhQV1BadnBMR3RPSVhqeVdqYk9ic3ZpV0V2NzUtYWFsNEZqNUkzU295dVZfbjVYb3lCTlJWZFdYQUdmcHJZNkQ1YkhRSHhNaWdxT1NRcWRwM1dsQXU5aElpNzRyM2ZsVFVhcmdwZTFxdGY3MGNNMFNDQnRudkJ6VFZUMFNPcWVmLVd6VTZFMGxiMGEyeFBTNWVSNzI4YkVEWVpjX01sOUZSa1YxSDBJdm1MWUxCNlFHaVJueXdvcWVWc1pFUGdYdVVXc3JsMmtaeGFWYW1Ja2dzTlB2YTgwU3d2bHB3d1RGbkQ2MWJKWkJUcEZWbVI1NGwzeGQ1cnNjbnJCRlZ1Sk5RZ0E?oc=5",
+      "category": "capacity-supply",
+      "categoryZh": "产能/供给",
+      "categoryEn": "Capacity / supply",
+      "score": 8,
       "matchedAliases": [
-        "nVent Electric"
+        "NVT"
       ],
       "matchedTerms": [
-        "earnings"
+        "capacity"
       ],
-      "summary": "nVent Electric slips as investors appear to lock in gains ahead of earnings &nbsp;&nbsp; Quiver Quantitative",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "nvt",
-      "ticker": "NVT",
-      "companyName": "nVent Electric / nVent Electric",
-      "date": "2026-07-27",
-      "title": "Can nVent Electric's $2.6B Backlog Drive Future Revenue Growth? - The Globe and Mail",
-      "sourceName": "The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSDRUb2tlZldXX2JpWTVMQzI1enlVNlhQWkdYMnJuYUJkekstcWY1Q2pHVUhYTEdLLUhzNWJqa2VVOFlPTVpnTWMwcDJnaWZ0Wm41NHhXVU4xaGVFNHVHQklheG15bURMYU45VllnaEt5VEpVa0FZcVd4dTh2UGNZcmxiVzAxQXlWbFNTcmFGb0hJMW9nQlg2b3RjeDhrRjllUnBZVTRBUWEwUENRMzRwckFvVVU1NXpCcnF2d2k2d2FpWXYyMUd6Ti15X0tZTEptZHZVYkRWOXdQNGc?oc=5",
-      "category": "contract-order",
-      "categoryZh": "订单/合同",
-      "categoryEn": "Orders / contracts",
-      "score": 6,
-      "matchedAliases": [
-        "nVent Electric"
-      ],
-      "matchedTerms": [
-        "backlog"
-      ],
-      "summary": "Can nVent Electric's $2.6B Backlog Drive Future Revenue Growth? &nbsp;&nbsp; The Globe and Mail",
-      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "summary": "NVT: Capacity, Maverick Power and innovation extend a strong infrastructure-led growth outlook &nbsp;&nbsp; TradingView",
+      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
+      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."

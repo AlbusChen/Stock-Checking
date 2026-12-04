@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-29T09:59:09.981091Z",
+  "generatedAt": "2026-12-04T10:22:26.034921Z",
   "companyId": "irdm",
   "ticker": "IRDM",
   "query": "(IRDM OR \"Iridium Communications\" OR 铱星通信 OR \"Iridium Communications Inc.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
@@ -9,10 +9,10 @@
       "companyId": "irdm",
       "ticker": "IRDM",
       "companyName": "Iridium Communications / 铱星通信",
-      "date": "2026-07-28",
-      "title": "Iridium Communications (IRDM) Could Be 38% Below Fair Value On Earnings And PNT Launch - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeVo0M3NOSEVFM0ZzQWc5QmV0NmJpdmZBWm5hYXdrUTBkVkxLZU0xS1dHYlpxSThZd0d0ZHdzZzBwY09NQXNscHNoOXlxMzZIX2Q5aWZRNF9XSkhBWXQ2WUVjSXMwZHROcnh2dDB1VFczWGdsNC00Q3VtcnY0ZHBISS1KbEtMZ1JoWW9mR3hGUHV5MXh6TjUwSXBwZTloX1ZpVS1r?oc=5",
+      "date": "2026-11-26",
+      "title": "Iridium Communications (NasdaqGS:IRDM) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "sourceName": "Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdExxUWZfWXFfXzFKRjVOekhzXzNaLThVVTd2VHBQbTdHbWpvQTVyRkZSTlRDbGYxV3BjcGh6S01vZ2ZLVHNsR25nSXJoN2I0bXRpNzN4R0JOZWl6YUZ1QzlrU3pWYjVmaHI0aWxPOXVHblRvTXRCTWl1MkhKSloyREJvUmdLLUxT?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
@@ -20,12 +20,38 @@
       "matchedAliases": [
         "IRDM",
         "Iridium Communications",
+        "Iridium"
+      ],
+      "matchedTerms": [
+        "forecast"
+      ],
+      "summary": "Iridium Communications (NasdaqGS:IRDM) Stock Forecast & Analyst Predictions &nbsp;&nbsp; Simply Wall St",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "irdm",
+      "ticker": "IRDM",
+      "companyName": "Iridium Communications / 铱星通信",
+      "date": "2026-11-19",
+      "title": "Why Is Iridium (IRDM) Up 0.3% Since Last Earnings Report? - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObmI0NGp2d25vaVlPMnRqeWg3MFh4bFZYOWJJZEJiRWxXU3RDWXdPRnJQdnhDV2JmN3NSVmNVX0dZTDc0bGRrTUh2WmtPRTBoMkdJYmRVRHNvVkpkWXhJUkQ3WXNMSE9tSFcxb045UjhBbEF1LWNiRE5hMS1ycEFWYmYtUkNCdGNYOXhGSHJn?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "IRDM",
         "Iridium"
       ],
       "matchedTerms": [
         "earnings"
       ],
-      "summary": "Iridium Communications (IRDM) Could Be 38% Below Fair Value On Earnings And PNT Launch &nbsp;&nbsp; Yahoo Finance",
+      "summary": "Why Is Iridium (IRDM) Up 0.3% Since Last Earnings Report? &nbsp;&nbsp; Yahoo Finance",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -36,108 +62,24 @@
       "companyId": "irdm",
       "ticker": "IRDM",
       "companyName": "Iridium Communications / 铱星通信",
-      "date": "2026-07-23",
-      "title": "Iridium Communications Inc (IRDM) Earnings Forecast: Future EPS & Revenue Growth Estimates - TradingKey",
-      "sourceName": "TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVSmpEREdSclRkVU1ISE91Z0RhT3ZlMklGUjNoSGVRMGMxUzZXWHF4QVc0UVk0bUNQb1FyZWxtZ0taSExndTl2ZFN4YUhXUmlyYlNOZHZINmxPVUU1ekZDZUZwTmFhZw?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 10,
+      "date": "2026-11-10",
+      "title": "How Strong Earnings Growth At Iridium Communications Stock Has Changed Its Investment Story - Simply Wall St",
+      "sourceName": "Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNktWLTY5ZElIVHpPTVVrbHdHdkFiWmdLa0dZcnBqcHNjd0QtRll2YTNrTnpFSnVWMzVVejhTNm44blczcGpCMFpsb0xnbUl5VUVULUtlVWtyWkw2U1h2NVF0VEExak0xd00xTFhaVmRRaktnTHpRcHpGZFJFUTlIVGJLRGY5YkkxREtYSlF3YjFhZUNaVEhfMXAzVE56UmNlaWZIRy1PTEppNmZkZ25sVmhTTUxrR0t0VVgyMUdxU2RHUUd5ZVc1OG1SNWJTdTNwUGdhTFI0NNIB3AFBVV95cUxOMHVoNjZqQkxERTItT1BWb3hKd3RJVjBhYXdWYXRIVjZ2TFpuQkR1bVR1QmJ0NlZuTGJwdFBYZTdwSDRCekx5ZXU1d0J6eW5HNVpmQlBBd0JSWm1UR3VsTG1xck1iR1ptWC1heFFJeWdjal9fVUZSdTViV0dBMFRwbTJUekIyaVlRWk1za0xOM042R1ZXQnFSOURmajFSLTZ3MkZSSFBtUzFjRG9tZ0NheXFwVjF1TG1GZVNOellVczk1b1ZKeENpS1FNeTlieTlYdldJaGY0TEQtZXdG?oc=5",
+      "category": "financing-capex",
+      "categoryZh": "融资/资本开支",
+      "categoryEn": "Financing / capex",
+      "score": 7,
       "matchedAliases": [
-        "IRDM",
         "Iridium Communications",
         "Iridium"
       ],
       "matchedTerms": [
-        "earnings",
-        "forecast",
-        "revenue"
+        "investment"
       ],
-      "summary": "Iridium Communications Inc (IRDM) Earnings Forecast: Future EPS & Revenue Growth Estimates &nbsp;&nbsp; TradingKey",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "irdm",
-      "ticker": "IRDM",
-      "companyName": "Iridium Communications / 铱星通信",
-      "date": "2026-07-22",
-      "title": "Iridium Communications (NASDAQ: IRDM) Q2 2026 results, Rocket Lab merger and Aireon buy - Stock Titan",
-      "sourceName": "Stock Titan",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVzFMZnNwSEdwOVpDd0dpRHlXdWY5b0xzdG5JVXZtdERQMTh4MEgtSWMxTDRUME5hMlZfMDItN1VqM1pnZXdNd1NtQlJVQ0VPTE93Tk9oRklXdm1OM2xpSF8xLVlwRVRiU3J1cmpwdjh3MVFMcVZ0MEFEWWxyVWFuZjRzQ2RmMG9zVmNKR29PeVJuTkZEMzNOQnZOSWN4RlF1ZGZyM2tSN2I1NjV0YTJRc3FjVTROVXl5dEdV?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 10,
-      "matchedAliases": [
-        "IRDM",
-        "Iridium Communications",
-        "Iridium"
-      ],
-      "matchedTerms": [
-        "results"
-      ],
-      "summary": "Iridium Communications (NASDAQ: IRDM) Q2 2026 results, Rocket Lab merger and Aireon buy &nbsp;&nbsp; Stock Titan",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "irdm",
-      "ticker": "IRDM",
-      "companyName": "Iridium Communications / 铱星通信",
-      "date": "2026-07-22",
-      "title": "Iridium Communications (IRDM) Q2 Earnings Lag Estimates - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaXhjRFdEcnFSN1EzdWFHUVhUenRHUm9DRS1uRUpQZjNPWE9VMlVuamctX1RvRTRyMEhKci00Nldpb0sxZ1ZsSmdLMldZUzFqMDg3eHYwNVRRZGNMd05RcWQtczZHMTF4X3cxVXlNRVo5M3ZGWmp2UldIa0ZmSW9ULWxGcG56NTA3N0M0VXFKeExoSVpSbXN2bENvNnN3N2dKaUQyVlIwNA?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 10,
-      "matchedAliases": [
-        "IRDM",
-        "Iridium Communications",
-        "Iridium"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Iridium Communications (IRDM) Q2 Earnings Lag Estimates &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "irdm",
-      "ticker": "IRDM",
-      "companyName": "Iridium Communications / 铱星通信",
-      "date": "2026-07-15",
-      "title": "Iridium Communications (IRDM) Earnings Expected to Grow: What to Know Ahead of Next Week's Release - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYjVmTEF2UUVHSzY5dFRreTRxc2xZRWxPT0lPbTBfMV9vM0tGY1g4cXRBVk5OdXdPZmdzWUJCcG9vOWhhekF6Slk1X2tJUlpTSUphcUFtTWxMZlFDWFVNZ2lNYUNQdVlucC13SzFLRnV1Xzc5SUYtekdUUXRWOXBNNXI0Y1UzZEE2dHcwcnZNWlg0VFJFbXdzMk45VzlwYW5CSFRCWW1MMVBWTkF2eTlR?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 10,
-      "matchedAliases": [
-        "IRDM",
-        "Iridium Communications",
-        "Iridium"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Iridium Communications (IRDM) Earnings Expected to Grow: What to Know Ahead of Next Week's Release &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "summary": "How Strong Earnings Growth At Iridium Communications Stock Has Changed Its Investment Story &nbsp;&nbsp; Simply Wall St",
+      "impactZh": "这类事件可能影响扩产资金、摊薄、资产负债表和现金流压力；需要确认融资条款和资金用途。",
+      "impactEn": "This type of event may affect expansion funding, dilution, balance-sheet risk, and cash-flow pressure; verify financing terms and use of proceeds.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."

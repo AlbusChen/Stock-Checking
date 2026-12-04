@@ -18,7 +18,7 @@
     "暖通空调"
   ],
   "homepage": "https://www.modine.com/",
-  "lastUpdated": "2026-07-29T10:08:33.407262Z",
+  "lastUpdated": "2026-12-04T10:19:35.168594Z",
   "summary": "Modine 是热管理和数据中心散热相关公司，AI 机柜功率密度上升使冷却能力成为关键配套。 / Modine is a thermal-management and data-center cooling company, and rising AI rack power density makes cooling capacity a key support layer.",
   "summaryZh": "Modine 是热管理和数据中心散热相关公司，AI 机柜功率密度上升使冷却能力成为关键配套。",
   "summaryEn": "Modine is a thermal-management and data-center cooling company, and rising AI rack power density makes cooling capacity a key support layer.",
@@ -55,7 +55,7 @@
     "segments": [
       {
         "name": "Total revenue",
-        "nameZh": "总收入",
+        "nameZh": "Total revenue",
         "nameEn": "Total revenue",
         "revenue": 3.181,
         "unit": "USD billions",
@@ -65,7 +65,7 @@
         "share": 100,
         "note": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "noteZh": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
-        "noteEn": "The batch draft uses only verifiable total revenue; segment revenue split requires later manual annual-report table review.",
+        "noteEn": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "sourceIds": [
           "mod-sec-companyfacts"
         ]
@@ -210,7 +210,7 @@
       {
         "level": 0,
         "title": "Target company",
-        "titleZh": "目标公司",
+        "titleZh": "Target company",
         "titleEn": "Target company",
         "companies": [
           "Modine / 摩丁制造"
@@ -222,7 +222,7 @@
             "nameEn": "MODINE MANUFACTURING CO",
             "relationship": "目标公司；本页围绕其 NVIDIA 相关供应链位置进行整理。",
             "relationshipZh": "目标公司；本页围绕其 NVIDIA 相关供应链位置进行整理。",
-            "relationshipEn": "Target company; this page maps its NVIDIA-related supply-chain position.",
+            "relationshipEn": "Modine / 摩丁制造 is tracked in the Target company layer for 数据中心冷却 / data-center cooling, 热管理系统 / thermal-management systems, 暖通与服务 / HVAC and services. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "数据中心冷却 / data-center cooling",
               "热管理系统 / thermal-management systems",
@@ -279,13 +279,13 @@
           "冷却剂、压缩机和热交换部件"
         ],
         "materialsEn": [
-          "Copper, aluminum, and electrical steel",
-          "Power devices, switchgear, and controls",
-          "Coolants, compressors, and heat-exchange components"
+          "铜、铝和电工钢",
+          "功率器件、开关和控制部件",
+          "冷却剂、压缩机和热交换部件"
         ],
         "notes": "目标公司本身；上市公司代码和行情链接已核对。",
         "notesZh": "目标公司本身；上市公司代码和行情链接已核对。",
-        "notesEn": "Target company itself; listed ticker and quote link reviewed.",
+        "notesEn": "目标公司本身；上市公司代码和行情链接已核对。",
         "confidence": "high",
         "sourceIds": [
           "mod-homepage",
@@ -295,7 +295,7 @@
       {
         "level": 1,
         "title": "Key upstream inputs",
-        "titleZh": "关键上游投入",
+        "titleZh": "Key upstream inputs",
         "titleEn": "Key upstream inputs",
         "companies": [
           "Data-center developers and hyperscalers / 数据中心开发商与云厂商",
@@ -308,7 +308,7 @@
             "nameEn": "Data-center developers and hyperscalers",
             "relationship": "AI 数据中心扩张直接拉动供电、配电、施工、机柜和散热需求。",
             "relationshipZh": "AI 数据中心扩张直接拉动供电、配电、施工、机柜和散热需求。",
-            "relationshipEn": "AI data-center expansion directly drives demand for power, distribution, construction, racks, and cooling.",
+            "relationshipEn": "Data-center developers and hyperscalers / 数据中心开发商与云厂商 is tracked in the Key upstream inputs layer for 数据中心项目, 电力接入, 机柜与散热. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "数据中心项目",
               "电力接入",
@@ -320,15 +320,15 @@
               "机柜与散热"
             ],
             "productsServicesEn": [
-              "data-center projects",
-              "power interconnection",
-              "racks and cooling"
+              "数据中心项目",
+              "电力接入",
+              "机柜与散热"
             ],
             "listing": {
               "status": "unknown",
               "note": "客户和项目需按公告/合同继续拆解。",
               "noteZh": "客户和项目需按公告/合同继续拆解。",
-              "noteEn": "Customers and projects require further review through releases/contracts."
+              "noteEn": "客户和项目需按公告/合同继续拆解。"
             },
             "confidence": "medium",
             "sourceIds": [
@@ -353,7 +353,7 @@
             "nameEn": "Electrical and thermal supply chain",
             "relationship": "上游依赖铜、变压器、功率器件、冷却部件、压缩机和高可靠工程交付。",
             "relationshipZh": "上游依赖铜、变压器、功率器件、冷却部件、压缩机和高可靠工程交付。",
-            "relationshipEn": "Upstream inputs include copper, transformers, power components, cooling parts, compressors, and high-reliability project delivery.",
+            "relationshipEn": "Electrical and thermal supply chain / 电力与热管理供应链 is tracked in the Key upstream inputs layer for 铜与电气部件, 变压器与配电, 冷却系统部件. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "铜与电气部件",
               "变压器与配电",
@@ -365,15 +365,15 @@
               "冷却系统部件"
             ],
             "productsServicesEn": [
-              "copper and electrical parts",
-              "transformers and distribution",
-              "cooling-system components"
+              "铜与电气部件",
+              "变压器与配电",
+              "冷却系统部件"
             ],
             "listing": {
               "status": "unknown",
               "note": "多为多层供应商，需逐项映射。",
               "noteZh": "多为多层供应商，需逐项映射。",
-              "noteEn": "Often multi-tier suppliers requiring supplier-by-supplier mapping."
+              "noteEn": "多为多层供应商，需逐项映射。"
             },
             "confidence": "medium",
             "sourceIds": [
@@ -408,13 +408,13 @@
           "冷却剂、压缩机和热交换部件"
         ],
         "materialsEn": [
-          "Copper, aluminum, and electrical steel",
-          "Power devices, switchgear, and controls",
-          "Coolants, compressors, and heat-exchange components"
+          "铜、铝和电工钢",
+          "功率器件、开关和控制部件",
+          "冷却剂、压缩机和热交换部件"
         ],
         "notes": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
         "notesZh": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
-        "notesEn": "Lists the most important upstream inputs for NVIDIA-related business; exact purchase shares require further manual work.",
+        "notesEn": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
         "confidence": "medium",
         "sourceIds": [
           "mod-homepage",
@@ -426,10 +426,10 @@
       {
         "name": "铜、铝和电工钢",
         "nameZh": "铜、铝和电工钢",
-        "nameEn": "Copper, aluminum, and electrical steel",
+        "nameEn": "铜、铝和电工钢",
         "usedIn": "用于配电设备、线缆、变压器、电机和机柜。",
         "usedInZh": "用于配电设备、线缆、变压器、电机和机柜。",
-        "usedInEn": "Used in power distribution equipment, cables, transformers, motors, and enclosures.",
+        "usedInEn": "用于配电设备、线缆、变压器、电机和机柜。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -441,22 +441,22 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "功率器件、开关和控制部件",
         "nameZh": "功率器件、开关和控制部件",
-        "nameEn": "Power devices, switchgear, and controls",
+        "nameEn": "功率器件、开关和控制部件",
         "usedIn": "用于 UPS、配电、开关柜和数据中心电力可靠性系统。",
         "usedInZh": "用于 UPS、配电、开关柜和数据中心电力可靠性系统。",
-        "usedInEn": "Used in UPS, distribution, switchgear, and data-center power reliability systems.",
+        "usedInEn": "用于 UPS、配电、开关柜和数据中心电力可靠性系统。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -468,22 +468,22 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "冷却剂、压缩机和热交换部件",
         "nameZh": "冷却剂、压缩机和热交换部件",
-        "nameEn": "Coolants, compressors, and heat-exchange components",
+        "nameEn": "冷却剂、压缩机和热交换部件",
         "usedIn": "用于风冷、液冷、冷冻水和热管理系统。",
         "usedInZh": "用于风冷、液冷、冷冻水和热管理系统。",
-        "usedInEn": "Used in air cooling, liquid cooling, chilled water, and thermal-management systems.",
+        "usedInEn": "用于风冷、液冷、冷冻水和热管理系统。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -495,13 +495,13 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       }
     ],
@@ -579,58 +579,58 @@
     }
   },
   "financials": {
-    "latestPeriod": "Q3 FY2026 / FY2026 baseline",
-    "latestPeriodZh": "Q3 FY2026 / FY2026 baseline；使用 SEC companyfacts 可核验候选",
-    "latestPeriodEn": "Q3 FY2026 / FY2026 baseline; SEC companyfacts-backed candidates",
+    "latestPeriod": "Q2 FY2027 / FY2026 baseline",
+    "latestPeriodZh": "Q2 FY2027 / FY2026 baseline",
+    "latestPeriodEn": "Q2 FY2027 / FY2026 baseline",
     "highlights": [
       {
-        "label": "Q3 FY2026 revenue",
-        "labelZh": "2026 财年第 3 财季 收入",
-        "labelEn": "Q3 FY2026 revenue",
-        "value": 805.0,
+        "label": "Q2 FY2027 revenue",
+        "labelZh": "Q2 FY2027 revenue",
+        "labelEn": "Q2 FY2027 revenue",
+        "value": 994.4,
         "unit": "USD millions",
-        "period": "Quarter ended 2025-12-31",
-        "periodZh": "截至 2025-12-31 的季度",
-        "periodEn": "Q3 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "mod-sec-companyfacts"
         ]
       },
       {
-        "label": "Q3 FY2026 net income / loss",
-        "labelZh": "2026 财年第 3 财季 净利润 / 净亏损",
-        "labelEn": "Q3 FY2026 net income / loss",
-        "value": -47.4,
+        "label": "Q2 FY2027 net income / loss",
+        "labelZh": "Q2 FY2027 net income / loss",
+        "labelEn": "Q2 FY2027 net income / loss",
+        "value": 30.0,
         "unit": "USD millions",
-        "period": "Quarter ended 2025-12-31",
-        "periodZh": "截至 2025-12-31 的季度",
-        "periodEn": "Q3 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "mod-sec-companyfacts"
         ]
       },
       {
-        "label": "FY2026 total assets",
-        "labelZh": "2026 财年 总资产",
-        "labelEn": "FY2026 total assets",
-        "value": 2.6746,
+        "label": "Q2 FY2027 total assets",
+        "labelZh": "Q2 FY2027 total assets",
+        "labelEn": "Q2 FY2027 total assets",
+        "value": 3.1057,
         "unit": "USD billions",
-        "period": "FY2026",
-        "periodZh": "2026 财年",
-        "periodEn": "FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "mod-sec-companyfacts"
         ]
       },
       {
-        "label": "Q3 FY2026 YTD operating cash flow",
-        "labelZh": "2026 财年第 3 财季 年初至今经营现金流",
-        "labelEn": "Q3 FY2026 YTD operating cash flow",
-        "value": 53.8,
+        "label": "Q2 FY2027 YTD operating cash flow",
+        "labelZh": "Q2 FY2027 YTD operating cash flow",
+        "labelEn": "Q2 FY2027 YTD operating cash flow",
+        "value": -57.1,
         "unit": "USD millions",
-        "period": "YTD through 2025-12-31",
-        "periodZh": "截至 2025-12-31 的年初至今",
-        "periodEn": "YTD through 2025-12-31",
+        "period": "YTD through 2026-09-30",
+        "periodZh": "YTD through 2026-09-30",
+        "periodEn": "YTD through 2026-09-30",
         "sourceIds": [
           "mod-sec-companyfacts"
         ]
@@ -639,7 +639,7 @@
     "revenueMix": [
       {
         "name": "Total revenue",
-        "nameZh": "总收入",
+        "nameZh": "Total revenue",
         "nameEn": "Total revenue",
         "revenue": 3.181,
         "unit": "USD billions",
@@ -649,7 +649,7 @@
         "share": 100,
         "note": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "noteZh": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
-        "noteEn": "The batch draft uses only verifiable total revenue; segment revenue split requires later manual annual-report table review.",
+        "noteEn": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "sourceIds": [
           "mod-sec-companyfacts"
         ]
@@ -667,24 +667,6 @@
           "mod-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2023-09-30",
-            "periodZh": "截至 2023-09-30 的季度",
-            "periodEn": "Quarter ended 2023-09-30",
-            "value": 620.5,
-            "sourceIds": [
-              "mod-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2023-12-31",
-            "periodZh": "截至 2023-12-31 的季度",
-            "periodEn": "Quarter ended 2023-12-31",
-            "value": 561.4,
-            "sourceIds": [
-              "mod-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的季度",
@@ -738,6 +720,24 @@
             "sourceIds": [
               "mod-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的季度",
+            "periodEn": "Quarter ended 2026-06-30",
+            "value": 874.1,
+            "sourceIds": [
+              "mod-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的季度",
+            "periodEn": "Quarter ended 2026-09-30",
+            "value": 994.4,
+            "sourceIds": [
+              "mod-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -752,24 +752,6 @@
           "mod-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2023-09-30",
-            "periodZh": "截至 2023-09-30 的季度",
-            "periodEn": "Quarter ended 2023-09-30",
-            "value": 46.5,
-            "sourceIds": [
-              "mod-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2023-12-31",
-            "periodZh": "截至 2023-12-31 的季度",
-            "periodEn": "Quarter ended 2023-12-31",
-            "value": 44.4,
-            "sourceIds": [
-              "mod-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的季度",
@@ -823,6 +805,24 @@
             "sourceIds": [
               "mod-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的季度",
+            "periodEn": "Quarter ended 2026-06-30",
+            "value": 73.9,
+            "sourceIds": [
+              "mod-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的季度",
+            "periodEn": "Quarter ended 2026-09-30",
+            "value": 30.0,
+            "sourceIds": [
+              "mod-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -840,24 +840,6 @@
         "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
         "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
         "points": [
-          {
-            "period": "2023-09-30",
-            "periodZh": "截至 2023-09-30 的年初至今",
-            "periodEn": "YTD through 2023-09-30",
-            "value": 110.8,
-            "sourceIds": [
-              "mod-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2023-12-31",
-            "periodZh": "截至 2023-12-31 的年初至今",
-            "periodEn": "YTD through 2023-12-31",
-            "value": 175.0,
-            "sourceIds": [
-              "mod-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的季度",
@@ -908,6 +890,24 @@
             "periodZh": "截至 2025-12-31 的年初至今",
             "periodEn": "YTD through 2025-12-31",
             "value": 53.8,
+            "sourceIds": [
+              "mod-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的季度",
+            "periodEn": "Quarter ended 2026-06-30",
+            "value": 41.4,
+            "sourceIds": [
+              "mod-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的年初至今",
+            "periodEn": "YTD through 2026-09-30",
+            "value": -57.1,
             "sourceIds": [
               "mod-sec-companyfacts"
             ]
@@ -1136,18 +1136,36 @@
   },
   "news": [
     {
+      "date": "2026-11-18",
+      "title": "Latest SEC filing: 8-K",
+      "titleZh": "Latest SEC filing: 8-K",
+      "titleEn": "Latest SEC filing: 8-K",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 8-K filed on 2026-11-18; report date 2026-11-13.",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-11-18; report date 2026-11-13.",
+      "summaryEn": "SEC submissions show a 8-K filed on 2026-11-18; report date 2026-11-13.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "mod-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-07-24",
       "title": "Latest SEC filing: 8-K",
-      "titleZh": "最新 SEC 文件：8-K",
+      "titleZh": "Latest SEC filing: 8-K",
       "titleEn": "Latest SEC filing: 8-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 8-K filed on 2026-07-24; report date 2026-07-24.",
-      "summaryZh": "SEC submissions 显示公司于 2026-07-24 提交 8-K；报告期为 2026-07-24。",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-07-24; report date 2026-07-24.",
       "summaryEn": "SEC submissions show a 8-K filed on 2026-07-24; report date 2026-07-24.",
       "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
-      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "sourceIds": [
         "mod-sec-submissions"
@@ -1156,16 +1174,16 @@
     {
       "date": "2026-05-27",
       "title": "Recent SEC filing: 10-K",
-      "titleZh": "最新 SEC 文件：10-K",
+      "titleZh": "Recent SEC filing: 10-K",
       "titleEn": "Recent SEC filing: 10-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 10-K filed on 2026-05-27; report date 2026-03-31.",
-      "summaryZh": "SEC submissions 显示公司于 2026-05-27 提交 10-K；报告期为 2026-03-31。",
+      "summaryZh": "SEC submissions show a 10-K filed on 2026-05-27; report date 2026-03-31.",
       "summaryEn": "SEC submissions show a 10-K filed on 2026-05-27; report date 2026-03-31.",
       "impact": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
-      "impactZh": "作为本批次最新公开文件检查点；每日定时刷新仍未启用。",
+      "impactZh": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
       "impactEn": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
       "sourceIds": [
         "mod-sec-submissions"
@@ -1175,94 +1193,94 @@
   "filings": [
     {
       "form": "8-K",
+      "filedAt": "2026-11-18",
+      "reportDate": "2026-11-13",
+      "title": "8-K filed 2026-11-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926129392/mod-20261113x8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-11-16",
+      "reportDate": "2026-11-13",
+      "title": "8-K filed 2026-11-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926128553/tm2629849d1_8k.htm"
+    },
+    {
+      "form": "10-Q",
+      "filedAt": "2026-11-04",
+      "reportDate": "2026-09-30",
+      "title": "10-Q filed 2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926122523/mod-20260930x10q.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-11-03",
+      "reportDate": "2026-11-03",
+      "title": "8-K filed 2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926122032/mod-20261103x8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-10-27",
+      "reportDate": "2026-10-21",
+      "title": "8-K filed 2026-10-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926119218/mod-20261021x8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-10-01",
+      "reportDate": "2026-10-01",
+      "title": "8-K filed 2026-10-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926112870/tm2626618d1_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-09-17",
+      "reportDate": "2026-09-17",
+      "title": "8-K filed 2026-09-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926108614/tm2625565d1_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-09-10",
+      "reportDate": "2026-09-10",
+      "title": "8-K filed 2026-09-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926106727/tm2625001d1_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-08-21",
+      "reportDate": "2026-08-20",
+      "title": "8-K filed 2026-08-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926099432/mod-20260820x8k.htm"
+    },
+    {
+      "form": "10-Q",
+      "filedAt": "2026-07-30",
+      "reportDate": "2026-06-30",
+      "title": "10-Q filed 2026-07-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926088569/mod-20260630x10q.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-07-29",
+      "reportDate": "2026-07-29",
+      "title": "8-K filed 2026-07-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926088230/mod-20260729x8k.htm"
+    },
+    {
+      "form": "8-K",
       "filedAt": "2026-07-24",
       "reportDate": "2026-07-24",
       "title": "8-K filed 2026-07-24",
       "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926086644/mod-20260724x8k.htm"
-    },
-    {
-      "form": "10-K",
-      "filedAt": "2026-05-27",
-      "reportDate": "2026-03-31",
-      "title": "10-K filed 2026-05-27",
-      "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926066795/mod-20260331x10k.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-05-26",
-      "reportDate": "2026-05-26",
-      "title": "8-K filed 2026-05-26",
-      "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926066291/mod-20260526x8k.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-05-05",
-      "reportDate": "2026-04-30",
-      "title": "8-K filed 2026-05-05",
-      "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926055654/mod-20260430x8k.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-02-17",
-      "reportDate": "2026-02-17",
-      "title": "8-K filed 2026-02-17",
-      "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926015568/tm266551d1_8k.htm"
-    },
-    {
-      "form": "10-Q",
-      "filedAt": "2026-02-05",
-      "reportDate": "2025-12-31",
-      "title": "10-Q filed 2026-02-05",
-      "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926010790/mod-20251231x10q.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-02-04",
-      "reportDate": "2026-02-04",
-      "title": "8-K filed 2026-02-04",
-      "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926010338/mod-20260204x8k.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-01-29",
-      "reportDate": "2026-01-29",
-      "title": "8-K filed 2026-01-29",
-      "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465926008087/mod-20260129x8k.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-12-29",
-      "reportDate": "2025-12-23",
-      "title": "8-K filed 2025-12-29",
-      "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465925124872/mod-20251223x8k.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-12-09",
-      "reportDate": "2025-12-04",
-      "title": "8-K filed 2025-12-09",
-      "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465925119558/mod-20251204x8k.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-11-14",
-      "reportDate": "2025-11-10",
-      "title": "8-K filed 2025-11-14",
-      "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465925112128/mod-20251110x8k.htm"
-    },
-    {
-      "form": "10-Q",
-      "filedAt": "2025-10-29",
-      "reportDate": "2025-09-30",
-      "title": "10-Q filed 2025-10-29",
-      "url": "https://www.sec.gov/Archives/edgar/data/67347/000110465925103646/mod-20250930x10q.htm"
     }
   ],
   "sources": [
     {
       "id": "mod-homepage",
       "title": "Modine / 摩丁制造 company website",
-      "titleZh": "Modine / 摩丁制造 公司官网",
+      "titleZh": "Modine / 摩丁制造 company website",
       "titleEn": "Modine / 摩丁制造 company website",
       "publisher": "Modine / 摩丁制造",
       "url": "https://www.modine.com/",
@@ -1275,11 +1293,11 @@
     {
       "id": "mod-sec-submissions",
       "title": "Modine / 摩丁制造 SEC submissions data",
-      "titleZh": "Modine / 摩丁制造 SEC submissions 数据",
+      "titleZh": "Modine / 摩丁制造 SEC submissions data",
       "titleEn": "Modine / 摩丁制造 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0000067347.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1288,11 +1306,11 @@
     {
       "id": "mod-sec-companyfacts",
       "title": "Modine / 摩丁制造 SEC Companyfacts XBRL data",
-      "titleZh": "Modine / 摩丁制造 SEC Companyfacts XBRL 数据",
+      "titleZh": "Modine / 摩丁制造 SEC Companyfacts XBRL data",
       "titleEn": "Modine / 摩丁制造 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000067347.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1301,7 +1319,7 @@
     {
       "id": "mod-nasdaq-quote",
       "title": "MOD Nasdaq quote page",
-      "titleZh": "MOD Nasdaq 行情页面",
+      "titleZh": "MOD Nasdaq quote page",
       "titleEn": "MOD Nasdaq quote page",
       "publisher": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/stocks/mod",
@@ -1314,7 +1332,7 @@
     {
       "id": "nvidia-10k-2026",
       "title": "NVIDIA FY2026 Form 10-K",
-      "titleZh": "NVIDIA 2026 财年 10-K 年报",
+      "titleZh": "NVIDIA FY2026 Form 10-K",
       "titleEn": "NVIDIA FY2026 Form 10-K",
       "publisher": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
@@ -1327,7 +1345,7 @@
     {
       "id": "nvidia-rtx-pro-systems-2025",
       "title": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
-      "titleZh": "NVIDIA RTX PRO Blackwell 服务器进入企业系统生态",
+      "titleZh": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
       "titleEn": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
       "publisher": "NVIDIA Investor Relations",
       "url": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-RTX-PRO-Servers-With-Blackwell-Coming-to-Worlds-Most-Popular-Enterprise-Systems/",

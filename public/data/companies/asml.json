@@ -18,7 +18,7 @@
     "DUV"
   ],
   "homepage": "https://www.asml.com/en",
-  "lastUpdated": "2026-07-29T10:10:08.418426Z",
+  "lastUpdated": "2026-12-04T10:19:20.793634Z",
   "summary": "ASML 是先进光刻设备的关键供应商，虽通常不直接向 NVIDIA 销售芯片，但其 EUV/DUV 设备是台积电、三星等制造 NVIDIA AI 芯片所需先进制程的基础。 / ASML is a critical lithography supplier. It usually does not sell chips to NVIDIA directly, but its EUV/DUV systems enable the advanced nodes used by foundries that manufacture NVIDIA AI chips.",
   "summaryZh": "ASML 是先进光刻设备的关键供应商，虽通常不直接向 NVIDIA 销售芯片，但其 EUV/DUV 设备是台积电、三星等制造 NVIDIA AI 芯片所需先进制程的基础。",
   "summaryEn": "ASML is a critical lithography supplier. It usually does not sell chips to NVIDIA directly, but its EUV/DUV systems enable the advanced nodes used by foundries that manufacture NVIDIA AI chips.",
@@ -55,7 +55,7 @@
     "segments": [
       {
         "name": "Total revenue",
-        "nameZh": "总收入",
+        "nameZh": "Total revenue",
         "nameEn": "Total revenue",
         "revenue": 32.667,
         "unit": "EUR billions",
@@ -65,7 +65,7 @@
         "share": 100,
         "note": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "noteZh": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
-        "noteEn": "The batch draft uses only verifiable total revenue; segment revenue split requires later manual annual-report table review.",
+        "noteEn": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "sourceIds": [
           "asml-sec-companyfacts"
         ]
@@ -114,7 +114,7 @@
       {
         "level": 0,
         "title": "Target company",
-        "titleZh": "目标公司",
+        "titleZh": "Target company",
         "titleEn": "Target company",
         "companies": [
           "ASML Holding / 阿斯麦"
@@ -126,7 +126,7 @@
             "nameEn": "ASML HOLDING NV",
             "relationship": "目标公司；本页围绕其 NVIDIA 相关供应链位置进行整理。",
             "relationshipZh": "目标公司；本页围绕其 NVIDIA 相关供应链位置进行整理。",
-            "relationshipEn": "Target company; this page maps its NVIDIA-related supply-chain position.",
+            "relationshipEn": "ASML Holding / 阿斯麦 is tracked in the Target company layer for EUV 系统 / EUV systems, DUV 系统 / DUV systems, 服务和升级 / service and upgrades. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "EUV 系统 / EUV systems",
               "DUV 系统 / DUV systems",
@@ -183,13 +183,13 @@
           "铜、铝、钨、钴等金属材料"
         ],
         "materialsEn": [
-          "Silicon wafers",
-          "High-purity specialty gases and chemicals",
-          "Copper, aluminum, tungsten, cobalt and other metals"
+          "硅晶圆",
+          "高纯特种气体与化学品",
+          "铜、铝、钨、钴等金属材料"
         ],
         "notes": "目标公司本身；上市公司代码和行情链接已核对。",
         "notesZh": "目标公司本身；上市公司代码和行情链接已核对。",
-        "notesEn": "Target company itself; listed ticker and quote link reviewed.",
+        "notesEn": "目标公司本身；上市公司代码和行情链接已核对。",
         "confidence": "high",
         "sourceIds": [
           "asml-homepage",
@@ -199,7 +199,7 @@
       {
         "level": 1,
         "title": "Key upstream inputs",
-        "titleZh": "关键上游投入",
+        "titleZh": "Key upstream inputs",
         "titleEn": "Key upstream inputs",
         "companies": [
           "Precision components and specialty materials / 精密部件与特种材料"
@@ -211,7 +211,7 @@
             "nameEn": "Precision component and specialty material suppliers",
             "relationship": "向半导体设备公司供应光学、真空、机电、气体和高纯材料。",
             "relationshipZh": "向半导体设备公司供应光学、真空、机电、气体和高纯材料。",
-            "relationshipEn": "Supply optics, vacuum, mechatronics, gases, and high-purity materials to semiconductor equipment makers.",
+            "relationshipEn": "Precision components and specialty materials / 精密部件与特种材料 is tracked in the Key upstream inputs layer for 精密部件, 真空系统, 特种材料. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "精密部件",
               "真空系统",
@@ -223,15 +223,15 @@
               "特种材料"
             ],
             "productsServicesEn": [
-              "precision components",
-              "vacuum systems",
-              "specialty materials"
+              "精密部件",
+              "真空系统",
+              "特种材料"
             ],
             "listing": {
               "status": "unknown",
               "note": "多为私营或多层供应商，需进一步逐项追踪。",
               "noteZh": "多为私营或多层供应商，需进一步逐项追踪。",
-              "noteEn": "Often private or multi-tier suppliers; further supplier-by-supplier tracing is required."
+              "noteEn": "多为私营或多层供应商，需进一步逐项追踪。"
             },
             "confidence": "medium",
             "sourceIds": [
@@ -266,13 +266,13 @@
           "铜、铝、钨、钴等金属材料"
         ],
         "materialsEn": [
-          "Silicon wafers",
-          "High-purity specialty gases and chemicals",
-          "Copper, aluminum, tungsten, cobalt and other metals"
+          "硅晶圆",
+          "高纯特种气体与化学品",
+          "铜、铝、钨、钴等金属材料"
         ],
         "notes": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
         "notesZh": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
-        "notesEn": "Lists the most important upstream inputs for NVIDIA-related business; exact purchase shares require further manual work.",
+        "notesEn": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
         "confidence": "medium",
         "sourceIds": [
           "asml-homepage",
@@ -287,7 +287,7 @@
         "nameEn": "Silicon wafers",
         "usedIn": "用于晶圆制造、设备验证或封装测试。",
         "usedInZh": "用于晶圆制造、设备验证或封装测试。",
-        "usedInEn": "Used in wafer manufacturing, tool qualification, or packaging and test.",
+        "usedInEn": "Apple silicon, RF, memory, and sensor chips",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -299,22 +299,22 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "Advanced nodes are constrained by wafers, EUV equipment, and foundry capacity.",
         "confidence": "medium"
       },
       {
         "name": "高纯特种气体与化学品",
         "nameZh": "高纯特种气体与化学品",
-        "nameEn": "High-purity specialty gases and chemicals",
+        "nameEn": "高纯特种气体与化学品",
         "usedIn": "用于光刻、沉积、刻蚀、清洗和封装流程。",
         "usedInZh": "用于光刻、沉积、刻蚀、清洗和封装流程。",
-        "usedInEn": "Used in lithography, deposition, etch, clean, and packaging processes.",
+        "usedInEn": "用于光刻、沉积、刻蚀、清洗和封装流程。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -326,22 +326,22 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "铜、铝、钨、钴等金属材料",
         "nameZh": "铜、铝、钨、钴等金属材料",
-        "nameEn": "Copper, aluminum, tungsten, cobalt and other metals",
+        "nameEn": "铜、铝、钨、钴等金属材料",
         "usedIn": "用于互连、沉积、封装和设备部件。",
         "usedInZh": "用于互连、沉积、封装和设备部件。",
-        "usedInEn": "Used in interconnects, deposition, packaging, and tool components.",
+        "usedInEn": "用于互连、沉积、封装和设备部件。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -353,13 +353,13 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       }
     ],
@@ -520,12 +520,12 @@
   },
   "financials": {
     "latestPeriod": "FY2025 baseline",
-    "latestPeriodZh": "FY2025 baseline；使用 SEC companyfacts 可核验候选",
-    "latestPeriodEn": "FY2025 baseline; SEC companyfacts-backed candidates",
+    "latestPeriodZh": "FY2025 baseline",
+    "latestPeriodEn": "FY2025 baseline",
     "highlights": [
       {
         "label": "FY2025 revenue",
-        "labelZh": "2025 财年 收入",
+        "labelZh": "2025 财年收入",
         "labelEn": "FY2025 revenue",
         "value": 32.6673,
         "unit": "EUR billions",
@@ -538,7 +538,7 @@
       },
       {
         "label": "FY2025 net income / loss",
-        "labelZh": "2025 财年 净利润 / 净亏损",
+        "labelZh": "FY2025 net income / loss",
         "labelEn": "FY2025 net income / loss",
         "value": 9.6094,
         "unit": "EUR billions",
@@ -551,7 +551,7 @@
       },
       {
         "label": "FY2025 total assets",
-        "labelZh": "2025 财年 总资产",
+        "labelZh": "FY2025 total assets",
         "labelEn": "FY2025 total assets",
         "value": 50.5666,
         "unit": "EUR billions",
@@ -564,7 +564,7 @@
       },
       {
         "label": "FY2025 operating cash flow",
-        "labelZh": "2025 财年 经营现金流",
+        "labelZh": "FY2025 operating cash flow",
         "labelEn": "FY2025 operating cash flow",
         "value": 12.6585,
         "unit": "EUR billions",
@@ -579,7 +579,7 @@
     "revenueMix": [
       {
         "name": "Total revenue",
-        "nameZh": "总收入",
+        "nameZh": "Total revenue",
         "nameEn": "Total revenue",
         "revenue": 32.667,
         "unit": "EUR billions",
@@ -589,7 +589,7 @@
         "share": 100,
         "note": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "noteZh": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
-        "noteEn": "The batch draft uses only verifiable total revenue; segment revenue split requires later manual annual-report table review.",
+        "noteEn": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "sourceIds": [
           "asml-sec-companyfacts"
         ]
@@ -793,18 +793,36 @@
   },
   "news": [
     {
+      "date": "2026-10-14",
+      "title": "Latest SEC filing: 6-K",
+      "titleZh": "Latest SEC filing: 6-K",
+      "titleEn": "Latest SEC filing: 6-K",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 6-K filed on 2026-10-14; report date 2026-09-27.",
+      "summaryZh": "SEC submissions show a 6-K filed on 2026-10-14; report date 2026-09-27.",
+      "summaryEn": "SEC submissions show a 6-K filed on 2026-10-14; report date 2026-09-27.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "asml-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-07-15",
       "title": "Latest SEC filing: 6-K",
-      "titleZh": "最新 SEC 文件：6-K",
+      "titleZh": "Latest SEC filing: 6-K",
       "titleEn": "Latest SEC filing: 6-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 6-K filed on 2026-07-15; report date 2026-06-28.",
-      "summaryZh": "SEC submissions 显示公司于 2026-07-15 提交 6-K；报告期为 2026-06-28。",
+      "summaryZh": "SEC submissions show a 6-K filed on 2026-07-15; report date 2026-06-28.",
       "summaryEn": "SEC submissions show a 6-K filed on 2026-07-15; report date 2026-06-28.",
       "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
-      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "sourceIds": [
         "asml-sec-submissions"
@@ -813,16 +831,16 @@
     {
       "date": "2026-04-23",
       "title": "Recent SEC filing: 6-K",
-      "titleZh": "最新 SEC 文件：6-K",
+      "titleZh": "Recent SEC filing: 6-K",
       "titleEn": "Recent SEC filing: 6-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 6-K filed on 2026-04-23; report date 2026-04-23.",
-      "summaryZh": "SEC submissions 显示公司于 2026-04-23 提交 6-K；报告期为 2026-04-23。",
+      "summaryZh": "SEC submissions show a 6-K filed on 2026-04-23; report date 2026-04-23.",
       "summaryEn": "SEC submissions show a 6-K filed on 2026-04-23; report date 2026-04-23.",
       "impact": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
-      "impactZh": "作为本批次最新公开文件检查点；每日定时刷新仍未启用。",
+      "impactZh": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
       "impactEn": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
       "sourceIds": [
         "asml-sec-submissions"
@@ -830,6 +848,13 @@
     }
   ],
   "filings": [
+    {
+      "form": "6-K",
+      "filedAt": "2026-10-14",
+      "reportDate": "2026-09-27",
+      "title": "6-K filed 2026-10-14",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm"
+    },
     {
       "form": "6-K",
       "filedAt": "2026-07-15",
@@ -906,20 +931,13 @@
       "reportDate": "2024-12-31",
       "title": "6-K filed 2025-03-05",
       "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000011/form6-kannualreportbasedon.htm"
-    },
-    {
-      "form": "20-F",
-      "filedAt": "2025-03-05",
-      "reportDate": "2024-12-31",
-      "title": "20-F filed 2025-03-05",
-      "url": "https://www.sec.gov/Archives/edgar/data/937966/000093796625000009/asml-20241231.htm"
     }
   ],
   "sources": [
     {
       "id": "asml-homepage",
       "title": "ASML Holding / 阿斯麦 company website",
-      "titleZh": "ASML Holding / 阿斯麦 公司官网",
+      "titleZh": "ASML Holding / 阿斯麦 company website",
       "titleEn": "ASML Holding / 阿斯麦 company website",
       "publisher": "ASML Holding / 阿斯麦",
       "url": "https://www.asml.com/en",
@@ -932,11 +950,11 @@
     {
       "id": "asml-sec-submissions",
       "title": "ASML Holding / 阿斯麦 SEC submissions data",
-      "titleZh": "ASML Holding / 阿斯麦 SEC submissions 数据",
+      "titleZh": "ASML Holding / 阿斯麦 SEC submissions data",
       "titleEn": "ASML Holding / 阿斯麦 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0000937966.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -945,11 +963,11 @@
     {
       "id": "asml-sec-companyfacts",
       "title": "ASML Holding / 阿斯麦 SEC Companyfacts XBRL data",
-      "titleZh": "ASML Holding / 阿斯麦 SEC Companyfacts XBRL 数据",
+      "titleZh": "ASML Holding / 阿斯麦 SEC Companyfacts XBRL data",
       "titleEn": "ASML Holding / 阿斯麦 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000937966.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -958,7 +976,7 @@
     {
       "id": "asml-nasdaq-quote",
       "title": "ASML Nasdaq quote page",
-      "titleZh": "ASML Nasdaq 行情页面",
+      "titleZh": "ASML Nasdaq quote page",
       "titleEn": "ASML Nasdaq quote page",
       "publisher": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/stocks/asml",
@@ -971,7 +989,7 @@
     {
       "id": "nvidia-10k-2026",
       "title": "NVIDIA FY2026 Form 10-K",
-      "titleZh": "NVIDIA 2026 财年 10-K 年报",
+      "titleZh": "NVIDIA FY2026 Form 10-K",
       "titleEn": "NVIDIA FY2026 Form 10-K",
       "publisher": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
@@ -984,7 +1002,7 @@
     {
       "id": "nvidia-rtx-pro-systems-2025",
       "title": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
-      "titleZh": "NVIDIA RTX PRO Blackwell 服务器进入企业系统生态",
+      "titleZh": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
       "titleEn": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
       "publisher": "NVIDIA Investor Relations",
       "url": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-RTX-PRO-Servers-With-Blackwell-Coming-to-Worlds-Most-Popular-Enterprise-Systems/",

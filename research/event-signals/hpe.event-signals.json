@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-29T09:59:08.538164Z",
+  "generatedAt": "2026-12-04T10:22:25.520462Z",
   "companyId": "hpe",
   "ticker": "HPE",
   "query": "(HPE OR \"Hewlett Packard Enterprise\" OR 慧与 OR \"Hewlett Packard Enterprise Co\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
@@ -9,152 +9,22 @@
       "companyId": "hpe",
       "ticker": "HPE",
       "companyName": "Hewlett Packard Enterprise / 慧与",
-      "date": "2026-07-27",
-      "title": "Hewlett Packard Enterprise (HPE) Q4 2022 Earnings Report - Results, Call & Slides - TipRanks",
-      "sourceName": "TipRanks",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YUW1SdXVGSk1JSDVZZ2lWSktNOVN6UWNQY1Z1dTFMZENoU21OUHpqZUlaUTFsUlQ2bnl4NV9mU3ZBMWJ4VnJoTVVyUkJxcHo1RDgyWGZLNTJadVQ4OWhrSVpzQ3FnVlptUGpnODBldw?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 10,
-      "matchedAliases": [
-        "HPE",
-        "Hewlett Packard Enterprise"
-      ],
-      "matchedTerms": [
-        "earnings",
-        "results"
-      ],
-      "summary": "Hewlett Packard Enterprise (HPE) Q4 2022 Earnings Report - Results, Call & Slides &nbsp;&nbsp; TipRanks",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "hpe",
-      "ticker": "HPE",
-      "companyName": "Hewlett Packard Enterprise / 慧与",
-      "date": "2026-07-27",
-      "title": "Hewlett Packard Enterprise (HPE) Q1 2023 Earnings Report - Results, Call & Slides - TipRanks",
-      "sourceName": "TipRanks",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiRkNfNEozeXkwMWx2TUQ0VWNWV01VTDMyaUZMSHdVOEpfWnowcTUyWGd6VXJlTEpXMzFxMUZWTDFoaTNMZFRJTnlSOXBSVV80UnNESWJqUWpjeTNiQXVEdlR2Z0R5MnRRT1dtTzhwcw?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 10,
-      "matchedAliases": [
-        "HPE",
-        "Hewlett Packard Enterprise"
-      ],
-      "matchedTerms": [
-        "earnings",
-        "results"
-      ],
-      "summary": "Hewlett Packard Enterprise (HPE) Q1 2023 Earnings Report - Results, Call & Slides &nbsp;&nbsp; TipRanks",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "hpe",
-      "ticker": "HPE",
-      "companyName": "Hewlett Packard Enterprise / 慧与",
-      "date": "2026-07-15",
-      "title": "Q1 Earnings Outperformers: Hewlett Packard Enterprise (NYSE:HPE) And The Rest Of The Hardware & Infrastructure Stocks - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYzhEdHlSdUlWYWl2eWMtT2lieHZYRWJtUzE1UlZrV0lwZmNQaG40WEs1ck1VaEZWLTd1RWh5OEJHUGttYVdhNm5qTDdKMm1VMVAyYkhyOGFtRWhDMk9uTUR0ekNwc1BCMjlWc2s2b1lIM0t1QUhtcWtaSnVUakRreW1UdWxSelhoWWh5cE9ZdjIxVGR6dWJ5WEV2NkltYkpvS2JHUGo5NHVZQQ?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 9,
-      "matchedAliases": [
-        "HPE",
-        "Hewlett Packard Enterprise"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Q1 Earnings Outperformers: Hewlett Packard Enterprise (NYSE:HPE) And The Rest Of The Hardware & Infrastructure Stocks &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "hpe",
-      "ticker": "HPE",
-      "companyName": "Hewlett Packard Enterprise / 慧与",
-      "date": "2026-07-01",
-      "title": "Why Is Hewlett Packard Enterprise (HPE) Down 19.7% Since Last Earnings Report? - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNTkzVkw3THg3M1FNd1pLX21UbHdEd2pnTVN3TE9COHNYcmxwa2NOWkJrNUxvRkVFbGpEN0UzdXVkX0ZPRnc4NEdoZnkyTHlkb3JETjVUSWN3QzZYaXN6cXh6UjVXMGdGdnJzMlJFcklVWFl0NHZyckVaaXd2UmdhTkQ0NzJtc3NqSmlFdWFFbk1mRkQ2d1lmbWp5MWgtWE1v?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 9,
-      "matchedAliases": [
-        "HPE",
-        "Hewlett Packard Enterprise"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Why Is Hewlett Packard Enterprise (HPE) Down 19.7% Since Last Earnings Report? &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "hpe",
-      "ticker": "HPE",
-      "companyName": "Hewlett Packard Enterprise / 慧与",
-      "date": "2026-07-28",
-      "title": "HPE Stock Soars After-Hours As AI Demand Spurs Expectation-Beating Sales Forecast - Stocktwits",
-      "sourceName": "Stocktwits",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZ0hGcXNNOVRiMS1MajV6SGttVDB3dVQzUWRKaUczcHZoTTBzTkxvdHJoSWV1VW1MUlR3QjR0TVczTGdwTDlxWWExUXBQQ08tYTVNelZmUWh3ZXhOV3l6Z1U0Wm5uOThXclBoM3c3UkJSNEpwSld0UWo4dE4tZmxxQzQ3MVBGdHpIbk5aTjJ1cEpzb1laRkhrZXNoZUJBajhFblhnN2tsUTFQMFZNV1Y3VklSTlBDeDZpYnJQZVV0cVAyem9fek1yWHk5MUpGM2k3Z0J5dm4wS3pqa3F2U2c?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 8,
-      "matchedAliases": [
-        "HPE"
-      ],
-      "matchedTerms": [
-        "forecast"
-      ],
-      "summary": "HPE Stock Soars After-Hours As AI Demand Spurs Expectation-Beating Sales Forecast &nbsp;&nbsp; Stocktwits",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "hpe",
-      "ticker": "HPE",
-      "companyName": "Hewlett Packard Enterprise / 慧与",
-      "date": "2026-07-21",
-      "title": "HPE (HPE) Expands GTT Partnership For Managed Cloud Networking And Security - simplywall.st",
-      "sourceName": "simplywall.st",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNlptUHkzM2Vvd1FJZkZxQmc0Z242c0dDQXZraWNOcG51dTBaZFROaWcxQmFlTDBmUHU5Q3ZqSlJlcnRSbnhacTI2SF9JLXJUNF91SjZWclRKY3ViWV9GbXRWZGtPYVFoTU1sdmt4N1hkZVBwdmNQT3dyYTNzNzZNNk5WNXVPZGJMSVhfRmJqdVJkN0lQbmZLaS1udE9BWFRKRjVzNldpRkVudm1VZVhHWjJQTkZVeEtqcFFDaDB4dmZSTDBUaXY3dTBEZDAzZFhRSE5vbNIB2gFBVV95cUxPV1JOTENrUTBiVG1seGJ0TlhTUXA0VHV6UURLXzFJY0kwSEJNNTdmTEgyRGdNVmtYX0kzQ19VMjVPMkd3dDFFZVBqb09vTlk3cVFzUngxc1dsQmg0TUlKWjRsWmVpWlg1Sk12Q014dk5wYlJZSFdWOW8yeWM3LWRGVGR1ZWFtemdoaTBVWHR5bzRwc1JaMGtrRjNiM3drWUxMM3kwQWpCbHF2NjlQMnhPM1ItM0hkMzk3TFVCQ1lyRHdUQnk1TXJHaEVvVTFLalk4OHdNZWl4eC11QQ?oc=5",
+      "date": "2026-12-04",
+      "title": "Hewlett Packard Enterprise (HPE) Unveiled Sovereign Cloud Tools For Regulated Customers - Simply Wall St",
+      "sourceName": "Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUHo5QzZYcVgwN3FxSDIzaE56Tmg2aGJyOXc5aFoyR1VQQkR2a0twcjBwOHJpQi1LVVJaYnVJQl9SX0R0M0VLamtMbHlaMDBUTUxkMDN1UTRJdUctT1g5ZkpHRlNWdXZLakx4NG1vQlhLQUE4SWtpUWJqQm9odXpyVXEzRVJRT1pGOGxZMlk4c0VoWDN3TVhCcXdBMFNFVWgtRVczX0RwRmlmTGpJa2hEbHoxZ1ZQNU13cXpVWDE2TUFUVkhiRzJpczNBUTFuZnlLdG41YtIB2gFBVV95cUxNNlk1U2NFd3FNZTVqNzNiWGU1VVU1dzlheXpKT1BwREwzbkpWanJ0S0w2Yl80amhjSmc3Qk12M1pBU0RHeVBqZnlGclpYemxKSDhWLWtta0JBRlJCMlM4d2FnQ0NNRDFYUGM2X0YxRTRfWmhub2NRRzdrUkFsTVVzTy1pM0Q5OVdxSTZtLXI5cVlReWg3VkotLW5MTXBJcWF5bHlhc3ZjbmR2eHhCbDM3cFFlWnZuRmdMekFRSDBqX3k4d3lfMndOZVlTUi0xUzdaTDQ4UWJycnJQZw?oc=5",
       "category": "contract-order",
       "categoryZh": "订单/合同",
       "categoryEn": "Orders / contracts",
-      "score": 8,
+      "score": 9,
       "matchedAliases": [
-        "HPE"
+        "HPE",
+        "Hewlett Packard Enterprise"
       ],
       "matchedTerms": [
-        "partnership"
+        "customer"
       ],
-      "summary": "HPE (HPE) Expands GTT Partnership For Managed Cloud Networking And Security &nbsp;&nbsp; simplywall.st",
+      "summary": "Hewlett Packard Enterprise (HPE) Unveiled Sovereign Cloud Tools For Regulated Customers &nbsp;&nbsp; Simply Wall St",
       "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
       "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
       "evidenceLevel": "weak",
@@ -165,21 +35,97 @@
       "companyId": "hpe",
       "ticker": "HPE",
       "companyName": "Hewlett Packard Enterprise / 慧与",
-      "date": "2026-07-27",
-      "title": "What to Expect From Hewlett Packard Enterprise's Next Quarterly Earnings Report - Barchart.com",
-      "sourceName": "Barchart.com",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdUJJZ2dST0JYbDVIOUJkVlNOSXhOMG5oZnFPTTk5aW5qeXU4ZHhBSV9UQksyRUNGTW1PNVFkZkMyY0taZFNSNUJPQzVHR2hOYjJoMk85WEpiTkpQNGFsSTNCZ2tzVmhjdlkzNEdxZ1RCbk5LLUs3YVZBWlRWdm5JZVczYi1OZV9UYk5fWDJrZ2dsVE50NDhwTGxGazFWYWxOZjJSZ2M5Q09LdzZEb29VeG9KSjlDZXN5WnN2U0lGZnk?oc=5",
+      "date": "2026-12-02",
+      "title": "HPE Server Revenue Up 94.7% as AI Server Costs Rise - shattered.io",
+      "sourceName": "shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWXJCLVZWN3ZCRTd6THRJcmRZQUNSQ1NOak9kcWhmMk5YNHdnM1B5aExodUVYSFFudlZzWlBSMjJWc01nUWg1RklaY3NhMkJTMTQ0RU9UZ056UlpPM2J2cGlKMGNCcHNHWF9CUnVSSnRIcHdURndXSDIwcGFBMXRsMnBKUnFVakZubGJYMW5VbGYxNEJzOFh3M1NSMnJfTFU?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
-      "score": 6,
+      "score": 8,
       "matchedAliases": [
-        "Hewlett Packard Enterprise"
+        "HPE"
+      ],
+      "matchedTerms": [
+        "revenue"
+      ],
+      "summary": "HPE Server Revenue Up 94.7% as AI Server Costs Rise &nbsp;&nbsp; shattered.io",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "hpe",
+      "ticker": "HPE",
+      "companyName": "Hewlett Packard Enterprise / 慧与",
+      "date": "2026-11-30",
+      "title": "HPE Stock Fell 16% Despite an Earnings Beat. Here’s What Spooked Investors. - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaGEzaFJkMXRBWXBfQTk2c1M1aWVkMzdOQmJUcEI1Wkx3ZENUYlNGVjJGa3JaVFN1Tm41SXJXZGJxMDAzMGJScTZDcmtxZHV6aWEwektwRl9oMF82LUMycnc2MXN1Z0RLd0FFTnl4bnFZTmVlUDdybWd4bUFqSGcyVzdMWXlfNndtM3Y0SjdzckpHT2NM?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 8,
+      "matchedAliases": [
+        "HPE"
       ],
       "matchedTerms": [
         "earnings"
       ],
-      "summary": "What to Expect From Hewlett Packard Enterprise's Next Quarterly Earnings Report &nbsp;&nbsp; Barchart.com",
+      "summary": "HPE Stock Fell 16% Despite an Earnings Beat. Here’s What Spooked Investors. &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "hpe",
+      "ticker": "HPE",
+      "companyName": "Hewlett Packard Enterprise / 慧与",
+      "date": "2026-11-28",
+      "title": "HPE Stock: 105% Earnings Growth and Strong Orders Strengthen the Buy Case - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTkdFNjc0VDdQZFRYQjdkRU1ic2pCTmZJd1I5ZmxPRWxOSVBWME9RQkxRcnh2RjZUdFREb011ODZrdGlRRWdsVk95UjRkazhXMXF2T3Q0WkhhU2piZFcwNXJIeHlURHJ5VWp5b20wbXppM1BtUGRsaHM3djFmakQ4S2k2R0xPZzdQdUF1cXhJUDk0TjRVeUlSb0Fn?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 8,
+      "matchedAliases": [
+        "HPE"
+      ],
+      "matchedTerms": [
+        "order"
+      ],
+      "summary": "HPE Stock: 105% Earnings Growth and Strong Orders Strengthen the Buy Case &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "hpe",
+      "ticker": "HPE",
+      "companyName": "Hewlett Packard Enterprise / 慧与",
+      "date": "2026-12-03",
+      "title": "Hewlett Packard Enterprise Q4 2026 earnings review and outlook - S&P Global",
+      "sourceName": "S&P Global",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaGdWallZRTd3aHhLdTBGSEpkbjZDNlVZNzVoOVpoYnZTUUI3UWlOS25kQTBUSlo3LWtFWGswQkREZzBHUUJITDY1aDZDTWRRN3BuVXdROG45ejNXcmg0TzltR3JsckRvU3BzUFFRNHExY1E2cWtTVXlfalQ3cXZfM005bHEtWlBGTmR2S0l0c2tvdGE3WVY4UTFWLXYzTEo0WnlZQnp0LXYtT2lUY0lzX3RpNzZCXzNTR2o4UnZBcFlYU0daSU5BaGlNRkdJZzJtR3poVjY2VjM?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
+      "matchedAliases": [
+        "Hewlett Packard Enterprise"
+      ],
+      "matchedTerms": [
+        "earnings",
+        "outlook"
+      ],
+      "summary": "Hewlett Packard Enterprise Q4 2026 earnings review and outlook &nbsp;&nbsp; S&P Global",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",

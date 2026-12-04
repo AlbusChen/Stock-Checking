@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-29T09:59:01.162006Z",
+  "generatedAt": "2026-12-04T10:22:23.233515Z",
   "companyId": "avgo",
   "ticker": "AVGO",
   "query": "(AVGO OR Broadcom OR 博通 OR \"Broadcom Inc.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
@@ -9,148 +9,22 @@
       "companyId": "avgo",
       "ticker": "AVGO",
       "companyName": "Broadcom / 博通",
-      "date": "2026-07-25",
-      "title": "How Samsung’s US$200 Billion Chip Deal Will Impact Broadcom (AVGO) Investors - simplywall.st",
-      "sourceName": "simplywall.st",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUWpFN1B6V0swMk5XYXJkblFKY254TThMRUI4ZDQ3MGgwbG5PeGt5NnFZeG96Vmt6anhmZ1VWME85OTBpdVhaTzQ1bUMwRnEydjl5b1Z3dUdueU1kdXU0QWh5Z1BmSkwxbGJuTGtCYWJHX2xVTW90X3dScmpkYmx0LWFXX3A1U3Z5UEI5MWVieWZMRTFNM0lIMkxpY05jOUJqNjNEZzlDNEV0ZTlIb05ZVGtkRlg5UW9Ja0g0Nkd2Z2xvU09mQ1lPeU5YVnNNUdIB0wFBVV95cUxOT1h3d1VySXh1aUVXYnkyS0pCNG9pbkRRaTdHX3Mza3h4c2VUN0h1SlJ5UlhNR2x5b3NtNUFYUC1XTDBxWEc2V244ZHlvZjZBR1NvSmpRN3RVWVI5VUF0SEwwRWtmc3Y4TWJodDl6MVBSZlZ2MkZ0eTBqY3RuUnE3dWhqOXF5MHFJa1I2QUtHSy1Md2tVekFIV1E1TldJZTY1MnNuc3M4aVZ0U3VBR1A2NlhVdlo1T1pCTmc0UzBXTG9UZnFwUXlBcG9NMC1YcDlqUWh3?oc=5",
-      "category": "contract-order",
-      "categoryZh": "订单/合同",
-      "categoryEn": "Orders / contracts",
-      "score": 9,
-      "matchedAliases": [
-        "AVGO",
-        "Broadcom"
-      ],
-      "matchedTerms": [
-        "deal"
-      ],
-      "summary": "How Samsung’s US$200 Billion Chip Deal Will Impact Broadcom (AVGO) Investors &nbsp;&nbsp; simplywall.st",
-      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "avgo",
-      "ticker": "AVGO",
-      "companyName": "Broadcom / 博通",
-      "date": "2026-07-24",
-      "title": "Broadcom (AVGO) Lands At The Center Of A $35 Billion AI Financing Trade - Yahoo Finance",
+      "date": "2026-12-03",
+      "title": "Broadcom’s (AVGO) AI Growth Looks Underpriced Ahead of Earnings - Yahoo Finance",
       "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV1pIMEo1YWtYTnlrRDQtbGtsZ3ZIWWlXSHpUSlZFLUZzU2xzRWtQR01Nc0NGQkFzeHpWbXVfUlhnTmFSSDlVMWtYZ2Y2NDlTSTMwVWM3c0l2ZHVPak9JRy1MOVRCOXFRVmhLSmRIMGVEdnpKZFRabUMxd2hYOVVZRGlaa09ITjQwa0F5cERmMnliR2h1b2lMOA?oc=5",
-      "category": "financing-capex",
-      "categoryZh": "融资/资本开支",
-      "categoryEn": "Financing / capex",
-      "score": 9,
-      "matchedAliases": [
-        "AVGO",
-        "Broadcom"
-      ],
-      "matchedTerms": [
-        "financing"
-      ],
-      "summary": "Broadcom (AVGO) Lands At The Center Of A $35 Billion AI Financing Trade &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响扩产资金、摊薄、资产负债表和现金流压力；需要确认融资条款和资金用途。",
-      "impactEn": "This type of event may affect expansion funding, dilution, balance-sheet risk, and cash-flow pressure; verify financing terms and use of proceeds.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "avgo",
-      "ticker": "AVGO",
-      "companyName": "Broadcom / 博通",
-      "date": "2026-07-25",
-      "title": "Samsung Elec wins $200 billion Broadcom AI chip partnership, boosting foundry push - Reuters",
-      "sourceName": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVVhSemYyWk9XZmJzMXhYLXFvUm1rdElNNW0zYVktUlBGVFdtbHNJa1NBX2gwSGNVbEZpbnlYVi1CcnBvT1BiZEtNSHdDSDllMTNYQXVKMDN2UEdTS2ZOb1FPNzFBMEhpRERtOXVkODJ5ZEEycTVnRXpaTzlsX2Y5ZXdmUndUakpPUlAtaHY3NzIxczd5X3k4ODk0dW9Fenk0TzlCQ2dQaml2aURvTEgtNENFNTVodmcybEVlTGQ5Nmt4Nm9LUTJNOXV2U05jV3ByVzB5cU85OExDRWlKRjlJ?oc=5",
-      "category": "contract-order",
-      "categoryZh": "订单/合同",
-      "categoryEn": "Orders / contracts",
-      "score": 7,
-      "matchedAliases": [
-        "Broadcom"
-      ],
-      "matchedTerms": [
-        "partnership"
-      ],
-      "summary": "Samsung Elec wins $200 billion Broadcom AI chip partnership, boosting foundry push &nbsp;&nbsp; Reuters",
-      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
-      "evidenceLevel": "medium",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "avgo",
-      "ticker": "AVGO",
-      "companyName": "Broadcom / 博通",
-      "date": "2026-07-25",
-      "title": "Samsung Electronics wins $200 billion Broadcom AI chip partnership, boosting foundry push - CNBC",
-      "sourceName": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQakVDSXc3Z2J1MkQxR1IxSkxYVC0yc3VWbWpfYmlxdzE0NTVMc2F6UlkyRXJhVUwwUGhERXFOM2NGSlhMSmZqYlprOURSVHZFMjFLbGpOZElaa1VQV0RIczgxWFBrc29lOEdXR1J5Y0NmaTZfak1idThfQmQtT0ppUF83TDFVc2wydW5vX3pWWlR6LVE2Nm4tdEFwRmszWm1mU0dYWNIBqgFBVV95cUxNeUVBTWVoaDg3OWlnSnpCZlV3c2JCX25UM01wMVk4RHhXRXhCNURqaFVhOVg0d0dhMHowaGl2VGxlakxSZUJzLUpsQjVlV2N5WXExUjQxNGhpdmNXb2NoU2FmX1lLU0dFZ1o0SnZnbTNHazFfaHRDWWpXWnVmR181WDQ5cnU1Nkd5MVo5UGJhS3VzTzlRUVRuOW55NHBJVERId2paa1U3Q0NZQQ?oc=5",
-      "category": "contract-order",
-      "categoryZh": "订单/合同",
-      "categoryEn": "Orders / contracts",
-      "score": 7,
-      "matchedAliases": [
-        "Broadcom"
-      ],
-      "matchedTerms": [
-        "partnership"
-      ],
-      "summary": "Samsung Electronics wins $200 billion Broadcom AI chip partnership, boosting foundry push &nbsp;&nbsp; CNBC",
-      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
-      "evidenceLevel": "medium",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "avgo",
-      "ticker": "AVGO",
-      "companyName": "Broadcom / 博通",
-      "date": "2026-07-27",
-      "title": "Samsung Wins $200 Billion Broadcom Contract For 2nm AI Chips - HotHardware",
-      "sourceName": "HotHardware",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObTkxWkpqM3BTUmZCeXVSazRXWW9pbVN0V05xZHNXM25nSVNIVjJVYkhVSnhEOHM5cnB6OVFnb2k0U0RlUzl2SkRvcnhMQTItUnoxY2ZPR1JmSy1nbXoyeW1vcWpJcXBYNkI1RVhrX2Eta1EzTFV4VEhkdHM4Yk51Z2U3OFItSkhiT2RjTlVGZFN1UQ?oc=5",
-      "category": "contract-order",
-      "categoryZh": "订单/合同",
-      "categoryEn": "Orders / contracts",
-      "score": 6,
-      "matchedAliases": [
-        "Broadcom"
-      ],
-      "matchedTerms": [
-        "contract"
-      ],
-      "summary": "Samsung Wins $200 Billion Broadcom Contract For 2nm AI Chips &nbsp;&nbsp; HotHardware",
-      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "avgo",
-      "ticker": "AVGO",
-      "companyName": "Broadcom / 博通",
-      "date": "2026-07-27",
-      "title": "Broadcom's Quarterly Earnings Preview: What You Need to Know - Barchart.com",
-      "sourceName": "Barchart.com",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWVNsWWh6YU9PdE9YcUFxdXZuRzVoTDJDd3hzQU1wUFlhMXZRMzVfS0lwR29HbnRIaktwQXp2aGZtdzVvTXZDSjdTU1gwWUZ1ck0xTEhXOWpCSk90QkQ2bXpNX2tISFNVdUFZcG0xd1pRM2FNRDlrbmtUX1ltMXJGaFB2X09yVmRsd0pyV193REZzUDUyYVh4Y2VOZTRvTHRKRGx5aWt3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRE96bExBbkVZZHl2aGo4bTJEeUItLVJHckV6aEV0SmRWMXVHdWw3bDBiMVVjYVNHc29LbUhZN1JROGw5N2E1enh3azJ4ZXVSS1hlN3pUVGVqbTVFSnBhMlJhLTVETUd5R0RHVU9ES2Fvd0MydThIRFV0SDFZbklUa1d0SjVXcVpoYlAteDZPMEQyN08wSjVETw?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
-      "score": 6,
+      "score": 9,
       "matchedAliases": [
+        "AVGO",
         "Broadcom"
       ],
       "matchedTerms": [
         "earnings"
       ],
-      "summary": "Broadcom's Quarterly Earnings Preview: What You Need to Know &nbsp;&nbsp; Barchart.com",
+      "summary": "Broadcom’s (AVGO) AI Growth Looks Underpriced Ahead of Earnings &nbsp;&nbsp; Yahoo Finance",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -161,23 +35,173 @@
       "companyId": "avgo",
       "ticker": "AVGO",
       "companyName": "Broadcom / 博通",
-      "date": "2026-07-09",
-      "title": "Why Apple is expanding its billion-dollar deal with Broadcom - capacityglobal.com",
-      "sourceName": "capacityglobal.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZmFTUFNIOUNpa3FGOURPN2ZDd0d6bzh3aGY0UzB5S1NONFY5bXYzWXpHRHJaTGZzSG1sTUY2RVYyNkhhUXdWM3pTVzd4WDlsb1dDUWxMbTZYMEo5S2lrV1ZnM01qTGEwbVJ3NHlEVDVzSmx4QWQyV1hXM0RBcmVTamNnN2R3YlJJ?oc=5",
-      "category": "contract-order",
-      "categoryZh": "订单/合同",
-      "categoryEn": "Orders / contracts",
+      "date": "2026-12-03",
+      "title": "AVGO Holds $340 Support Ahead of Dec. 9 Q4 Earnings - TradingPedia",
+      "sourceName": "TradingPedia",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeng0c3dpQ25HYTJzc094Yk50Zm91T3libEdFVmItcUFIV1BlLWVDQ0o2ZGdhbjZuLVdQdzRsVzhTV01hdWctdy1Fc0lCS3ZpVjNrVi0tN1JzcnphSklxS2FlZXZkTG1lVFBSY0czR2VOOENPNFpxRGVzaDY3cWFkRFVGX08tWTRXNzE5OEhEUEstNThi?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 8,
+      "matchedAliases": [
+        "AVGO"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "AVGO Holds $340 Support Ahead of Dec. 9 Q4 Earnings &nbsp;&nbsp; TradingPedia",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "avgo",
+      "ticker": "AVGO",
+      "companyName": "Broadcom / 博通",
+      "date": "2026-12-02",
+      "title": "Broadcom Earnings Get a Whole Lot More Important With Nvidia in Washington’s Crosshairs - Barron's",
+      "sourceName": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNG91OWZOak5kdWwtZm45eHJoMmNhNzlBQmkteTFBaDZLelBPalc1MGtGQ1pkV1F1MTJtOWZ6d2EyakJQVkhidEFFSkZuM3ZENnZtZmhPeHpuZ2NXQ3I0QlJEQm5PalVDdjV6UHlzc0I4WVhibkhJakJsbHF4bGVaVw?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 7,
+      "matchedAliases": [
+        "Broadcom"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Broadcom Earnings Get a Whole Lot More Important With Nvidia in Washington’s Crosshairs &nbsp;&nbsp; Barron's",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "avgo",
+      "ticker": "AVGO",
+      "companyName": "Broadcom / 博通",
+      "date": "2026-12-03",
+      "title": "The Week Ahead: Fed Meeting, Broadcom Earnings - Schaeffer's Investment Research",
+      "sourceName": "Schaeffer's Investment Research",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNTBYdGgxUkxOeGlyMU9iczMzX3VoTXNwYXlIVmFSRU5mX05aWFIyX2Z5Vml6VXU2UjUtSWtTU3JMYy1YNUYtcjlaWTdOUzd1YV9hZVVGZGtIVDZ6UWNOT3RJeF92VDVpVUV1Q3cwTlh0ZFN5aEV4Vm5tal81Y0RTVS1TVzNQbHdxNEp4THFnRHJtcWxHY055T09aOXJhdlZzOGZzZ0ln?oc=5",
+      "category": "financing-capex",
+      "categoryZh": "融资/资本开支",
+      "categoryEn": "Financing / capex",
       "score": 6,
       "matchedAliases": [
         "Broadcom"
       ],
       "matchedTerms": [
-        "deal"
+        "investment"
       ],
-      "summary": "Why Apple is expanding its billion-dollar deal with Broadcom &nbsp;&nbsp; capacityglobal.com",
-      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
-      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "summary": "The Week Ahead: Fed Meeting, Broadcom Earnings &nbsp;&nbsp; Schaeffer's Investment Research",
+      "impactZh": "这类事件可能影响扩产资金、摊薄、资产负债表和现金流压力；需要确认融资条款和资金用途。",
+      "impactEn": "This type of event may affect expansion funding, dilution, balance-sheet risk, and cash-flow pressure; verify financing terms and use of proceeds.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "avgo",
+      "ticker": "AVGO",
+      "companyName": "Broadcom / 博通",
+      "date": "2026-12-03",
+      "title": "Is Broadcom Stock a Buy Before Its Dec. 9 Earnings Report? - The Motley Fool",
+      "sourceName": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeUVlQXpTbnZaUzR1N1JuQ0tWT0xveDkzdHZScE1NVnBZLWNSXzRWY3hhNnFJUzNOdkJWeHpDMlZzSE5Wb2ZSUmo5RXFpcnZIcG40NzV5bk5qV242SE4tX0tMTGJTNFNia0dNQnpadTFwRHdjbEp2azdnM0E3Q1NHNWVhcUVZX2tfRmROcG5hRDdmbWhUVHFuX2JrbjNmbENm?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "Broadcom"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Is Broadcom Stock a Buy Before Its Dec. 9 Earnings Report? &nbsp;&nbsp; The Motley Fool",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "avgo",
+      "ticker": "AVGO",
+      "companyName": "Broadcom / 博通",
+      "date": "2026-12-02",
+      "title": "Broadcom Stock Is Down 29% From Its Record. Buy Before Earnings? - 24/7 Wall St.",
+      "sourceName": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYXhORWJxVGc4bHl3SHFLT2R6OGlYbWV6b0ZkekdCWmhqVlJGYmp0WXBsdUN5cHdvU0I4VG5INnpQMHE5ZVRGUUJTdl9ITV9IcklDMFlUUkMxNGM4Y3dBMl9FRHlyaW1aQ2lTdmxSSEZwSDRSME16ejVMazZadXFZQU1wUGZrSGEzN1Jhc0ZpY2Fvc1B1dm1aVGxIUXhydVQxdEh4OXZ2NjE?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "Broadcom"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Broadcom Stock Is Down 29% From Its Record. Buy Before Earnings? &nbsp;&nbsp; 24/7 Wall St.",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "avgo",
+      "ticker": "AVGO",
+      "companyName": "Broadcom / 博通",
+      "date": "2026-11-30",
+      "title": "Broadcom Short Interest Rises Ahead Of Q4 Earnings - Benzinga",
+      "sourceName": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU0Y2VHM3NlMwM0lOa2pObV9GQ2tZQmdmbU5PRVdZcTlraHhnME95dUpTSFlIVEd0Wl9KTVZDVWNpZVNBcGhkeTJWb21sLURETjZTY0l4b0RhUlpFV0I5LWw5RTRjSzZyTUh2R0hyWW12UXF1NWxaQzdnTWd2Qk4tTjgwUjIzTnhFbmN3bTZNZUZ4Y2MyRWExYWsxTUVnRm0zLXFBX1Voa25zY0tLYnppZ291ZU9oc1k?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "Broadcom"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "Broadcom Short Interest Rises Ahead Of Q4 Earnings &nbsp;&nbsp; Benzinga",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "avgo",
+      "ticker": "AVGO",
+      "companyName": "Broadcom / 博通",
+      "date": "2026-11-18",
+      "title": "AMD, Broadcom, CoreWeave stocks mixed on Nvidia Q3 earnings beat - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPajBIQVJwYUNFRGNGRE43Zm9HQlVqZUp2X0l4OThSWGk1R0JfbHdWLW9MQWNib0otSzBya3YybmJPOXlwSjRrRi14QmkxWklOV1JsZEhpc1BDNkphOUdPTmVZT0ZiZUhfXzNNNmZWM21oY04weVJNY2VfOU1TRHJERElfYllUWVNJMHdkS291b2ZuQTlhSGpqZXVaeks4cF82bjZfVlJyWUJRWS13X3RCNkxlMVRob2JnNUNPMWdUT05xX1prUjF6NURIZ3JoNjhaM1EwT3BMRXVwb09zTGNZTA?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 6,
+      "matchedAliases": [
+        "Broadcom"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "AMD, Broadcom, CoreWeave stocks mixed on Nvidia Q3 earnings beat &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."

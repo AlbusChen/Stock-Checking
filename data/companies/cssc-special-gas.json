@@ -17,7 +17,7 @@
     "电子大宗气体"
   ],
   "homepage": "http://www.pericsg.com/",
-  "lastUpdated": "2026-07-29T10:02:26.927843Z",
+  "lastUpdated": "2026-12-04T10:19:52.663699Z",
   "summary": "中船特气是中国船舶集团体系内的电子特种气体和含氟新材料平台，核心产品包括超纯三氟化氮、超纯六氟化钨和三氟甲磺酸系列，下游连接晶圆厂、显示面板和医药/新能源材料客户。",
   "aliases": [
     "中船特气",
@@ -47,7 +47,7 @@
     "segments": [
       {
         "name": "Electronic specialty gases",
-        "nameZh": "电子特种气体",
+        "nameZh": "Electronic specialty gases",
         "nameEn": "Electronic specialty gases",
         "revenue": 1.927,
         "unit": "CNY billions",
@@ -57,14 +57,14 @@
         "share": 86.56,
         "note": "公司第一大产品线，2025 年主营业务收入约 19.27 亿元，覆盖 NF3、WF6、HCl、HF、SiF4、HBr、BCl3、C4F6 等半导体和显示制程气体。",
         "noteZh": "公司第一大产品线，2025 年主营业务收入约 19.27 亿元，覆盖 NF3、WF6、HCl、HF、SiF4、HBr、BCl3、C4F6 等半导体和显示制程气体。",
-        "noteEn": "The largest product line, with about RMB 1.927 billion of main-business revenue in 2025, covering NF3, WF6, HCl, HF, SiF4, HBr, BCl3, C4F6 and other semiconductor/display process gases.",
+        "noteEn": "公司第一大产品线，2025 年主营业务收入约 19.27 亿元，覆盖 NF3、WF6、HCl、HF、SiF4、HBr、BCl3、C4F6 等半导体和显示制程气体。",
         "sourceIds": [
           "csscsg-annual-2025"
         ]
       },
       {
         "name": "Triflic acid series",
-        "nameZh": "三氟甲磺酸系列",
+        "nameZh": "Triflic acid series",
         "nameEn": "Triflic acid series",
         "revenue": 0.299,
         "unit": "CNY billions",
@@ -74,7 +74,7 @@
         "share": 13.44,
         "note": "三氟甲磺酸、双三氟甲基磺酰亚胺锂、三氟甲磺酸锂等含氟精细化学品，面向医药、新能源和电子材料等领域。",
         "noteZh": "三氟甲磺酸、双三氟甲基磺酰亚胺锂、三氟甲磺酸锂等含氟精细化学品，面向医药、新能源和电子材料等领域。",
-        "noteEn": "Fluorinated fine chemicals such as triflic acid, LiTFSI and lithium triflate, serving pharmaceutical, new-energy and electronic-materials applications.",
+        "noteEn": "三氟甲磺酸、双三氟甲基磺酰亚胺锂、三氟甲磺酸锂等含氟精细化学品，面向医药、新能源和电子材料等领域。",
         "sourceIds": [
           "csscsg-annual-2025"
         ]
@@ -133,7 +133,7 @@
         "level": 0,
         "title": "目标企业：电子特气与含氟材料平台",
         "titleZh": "目标企业：电子特气与含氟材料平台",
-        "titleEn": "Target company: electronic gases and fluorinated-materials platform",
+        "titleEn": "目标企业：电子特气与含氟材料平台",
         "companies": [
           "中船特气"
         ],
@@ -144,16 +144,16 @@
             "nameEn": "Peric Special Gases Co.,Ltd.",
             "relationship": "目标企业本体；控股股东为派瑞科技有限公司，间接控股股东为中国船舶集团有限公司第七一八研究所，实际控制人为中国船舶集团有限公司。",
             "relationshipZh": "目标企业本体；控股股东为派瑞科技有限公司，间接控股股东为中国船舶集团有限公司第七一八研究所，实际控制人为中国船舶集团有限公司。",
-            "relationshipEn": "Target company; its controlling shareholder is Peric Technology Co., Ltd., indirect controlling shareholder is CSSC 718 Research Institute, and actual controller is China State Shipbuilding Corporation Limited.",
+            "relationshipEn": "Peric Special Gases Co.,Ltd. is tracked in the 目标企业：电子特气与含氟材料平台 layer for Electronic specialty gases, Triflic acid series, High-purity metals and bulk on-site gases. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "Electronic specialty gases",
               "Triflic acid series",
               "High-purity metals and bulk on-site gases"
             ],
             "productsServicesZh": [
-              "电子特种气体",
-              "三氟甲磺酸系列",
-              "高纯金属与电子大宗气体现场供应"
+              "Electronic specialty gases",
+              "Triflic acid series",
+              "High-purity metals and bulk on-site gases"
             ],
             "productsServicesEn": [
               "Electronic specialty gases",
@@ -199,11 +199,11 @@
           "Bulk electronic gases"
         ],
         "materialsZh": [
-          "三氟化氮",
-          "六氟化钨",
-          "三氟甲磺酸系列产品",
-          "高纯钨和高纯钼",
-          "电子大宗气体"
+          "NF3",
+          "WF6",
+          "Triflic acid products",
+          "High-purity tungsten and molybdenum",
+          "Bulk electronic gases"
         ],
         "materialsEn": [
           "NF3",
@@ -214,7 +214,7 @@
         ],
         "notes": "公司披露 2025 年末 NF3 产能 18,500 吨、WF6 产能 2,000 吨，电子特气产品进入多家集成电路和显示客户。",
         "notesZh": "公司披露 2025 年末 NF3 产能 18,500 吨、WF6 产能 2,000 吨，电子特气产品进入多家集成电路和显示客户。",
-        "notesEn": "The company disclosed year-end 2025 capacity of 18,500 tons for NF3 and 2,000 tons for WF6, with electronic gas products qualified by multiple IC and display customers.",
+        "notesEn": "公司披露 2025 年末 NF3 产能 18,500 吨、WF6 产能 2,000 吨，电子特气产品进入多家集成电路和显示客户。",
         "confidence": "high",
         "sourceIds": [
           "csscsg-annual-2025",
@@ -225,7 +225,7 @@
         "level": 1,
         "title": "披露的直接供应商与生产要素",
         "titleZh": "披露的直接供应商与生产要素",
-        "titleEn": "Disclosed direct suppliers and production inputs",
+        "titleEn": "披露的直接供应商与生产要素",
         "companies": [
           "国网河北省电力有限公司",
           "赣州虹飞钨钼材料有限公司",
@@ -240,14 +240,14 @@
             "nameEn": "State Grid Hebei Electric Power Co., Ltd.",
             "relationship": "2025 年前五大供应商第一名，采购额约 2.0245 亿元、占年度采购总额 12.63%；主要关系是向河北生产基地供电和电网服务。",
             "relationshipZh": "2025 年前五大供应商第一名，采购额约 2.0245 亿元、占年度采购总额 12.63%；主要关系是向河北生产基地供电和电网服务。",
-            "relationshipEn": "Ranked No. 1 among 2025 top suppliers with about RMB 202.45 million of purchases, or 12.63% of annual procurement; it supplies electricity and grid services to Hebei production operations.",
+            "relationshipEn": "State Grid Hebei Electric Power Co., Ltd. is tracked in the 披露的直接供应商与生产要素 layer for Electricity supply, Grid services. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "Electricity supply",
               "Grid services"
             ],
             "productsServicesZh": [
-              "电力供应",
-              "电网服务"
+              "Electricity supply",
+              "Grid services"
             ],
             "productsServicesEn": [
               "Electricity supply",
@@ -256,8 +256,8 @@
             "listing": {
               "status": "unknown",
               "note": "Operating subsidiary of State Grid; not treated as a separately listed company here.",
-              "noteZh": "国家电网体系运营主体；此处不按单独上市公司处理。",
-              "noteEn": "Operating entity within State Grid; not treated here as a separately listed company."
+              "noteZh": "Operating subsidiary of State Grid; not treated as a separately listed company here.",
+              "noteEn": "Operating subsidiary of State Grid; not treated as a separately listed company here."
             },
             "companyUrl": "http://www.he.sgcc.com.cn/",
             "confidence": "high",
@@ -282,14 +282,14 @@
             "nameEn": "Ganzhou Hongfei Tungsten & Molybdenum Materials Co., Ltd.",
             "relationship": "2025 年前五大供应商第二名，采购额约 1.1236 亿元、占年度采购总额 7.01%；公司名称显示其与钨钼材料相关，和中船特气 WF6、高纯钨/钼产品上游材料链条匹配。",
             "relationshipZh": "2025 年前五大供应商第二名，采购额约 1.1236 亿元、占年度采购总额 7.01%；公司名称显示其与钨钼材料相关，和中船特气 WF6、高纯钨/钼产品上游材料链条匹配。",
-            "relationshipEn": "Ranked No. 2 among 2025 top suppliers with about RMB 112.36 million of purchases, or 7.01% of annual procurement; its name indicates tungsten/molybdenum materials, matching the upstream chain for WF6 and high-purity W/Mo products.",
+            "relationshipEn": "Ganzhou Hongfei Tungsten & Molybdenum Materials Co., Ltd. is tracked in the 披露的直接供应商与生产要素 layer for Tungsten and molybdenum materials, Upstream feedstock for WF6 and high-purity metals. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "Tungsten and molybdenum materials",
               "Upstream feedstock for WF6 and high-purity metals"
             ],
             "productsServicesZh": [
-              "钨钼材料",
-              "WF6 和高纯金属的上游材料"
+              "Tungsten and molybdenum materials",
+              "Upstream feedstock for WF6 and high-purity metals"
             ],
             "productsServicesEn": [
               "Tungsten and molybdenum materials",
@@ -298,7 +298,7 @@
             "listing": {
               "status": "unknown",
               "note": "No separately listed ticker was identified from the disclosed supplier name.",
-              "noteZh": "基于披露供应商名称，暂未识别单独上市股票代码。",
+              "noteZh": "No separately listed ticker was identified from the disclosed supplier name.",
               "noteEn": "No separately listed ticker was identified from the disclosed supplier name."
             },
             "confidence": "medium",
@@ -323,14 +323,14 @@
             "nameEn": "CNMC (Tianjin) New Materials Technology Co., Ltd.",
             "relationship": "2025 年前五大供应商第三名，采购额约 1.0712 亿元、占年度采购总额 6.68%；属于新材料/金属材料供应链节点，和公司高纯金属及 WF6 原料链条相关。",
             "relationshipZh": "2025 年前五大供应商第三名，采购额约 1.0712 亿元、占年度采购总额 6.68%；属于新材料/金属材料供应链节点，和公司高纯金属及 WF6 原料链条相关。",
-            "relationshipEn": "Ranked No. 3 among 2025 top suppliers with about RMB 107.12 million of purchases, or 6.68% of annual procurement; it is a new-materials/metal-materials supplier linked to high-purity metals and WF6 feedstock.",
+            "relationshipEn": "CNMC (Tianjin) New Materials Technology Co., Ltd. is tracked in the 披露的直接供应商与生产要素 layer for New materials, Metal-material feedstock. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "New materials",
               "Metal-material feedstock"
             ],
             "productsServicesZh": [
-              "新材料",
-              "金属材料原料"
+              "New materials",
+              "Metal-material feedstock"
             ],
             "productsServicesEn": [
               "New materials",
@@ -339,7 +339,7 @@
             "listing": {
               "status": "unknown",
               "note": "No separately listed ticker was identified from the disclosed supplier name.",
-              "noteZh": "基于披露供应商名称，暂未识别单独上市股票代码。",
+              "noteZh": "No separately listed ticker was identified from the disclosed supplier name.",
               "noteEn": "No separately listed ticker was identified from the disclosed supplier name."
             },
             "confidence": "medium",
@@ -364,14 +364,14 @@
             "nameEn": "Nanchang Cemented Carbide Co., Ltd.",
             "relationship": "2025 年前五大供应商第四名，采购额约 8,894.70 万元、占年度采购总额 5.55%；硬质合金企业通常处于钨钼材料链条，中船特气披露的关系为直接供应商。",
             "relationshipZh": "2025 年前五大供应商第四名，采购额约 8,894.70 万元、占年度采购总额 5.55%；硬质合金企业通常处于钨钼材料链条，中船特气披露的关系为直接供应商。",
-            "relationshipEn": "Ranked No. 4 among 2025 top suppliers with about RMB 88.95 million of purchases, or 5.55% of annual procurement; cemented-carbide companies are typically in the tungsten/molybdenum materials chain, while the disclosed relationship is direct supplier.",
+            "relationshipEn": "Nanchang Cemented Carbide Co., Ltd. is tracked in the 披露的直接供应商与生产要素 layer for Cemented carbide and tungsten-related materials, Metal-material feedstock. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "Cemented carbide and tungsten-related materials",
               "Metal-material feedstock"
             ],
             "productsServicesZh": [
-              "硬质合金和钨相关材料",
-              "金属材料原料"
+              "Cemented carbide and tungsten-related materials",
+              "Metal-material feedstock"
             ],
             "productsServicesEn": [
               "Cemented carbide and tungsten-related materials",
@@ -380,7 +380,7 @@
             "listing": {
               "status": "unknown",
               "note": "No separately listed ticker was identified from the disclosed supplier name.",
-              "noteZh": "基于披露供应商名称，暂未识别单独上市股票代码。",
+              "noteZh": "No separately listed ticker was identified from the disclosed supplier name.",
               "noteEn": "No separately listed ticker was identified from the disclosed supplier name."
             },
             "confidence": "medium",
@@ -405,14 +405,14 @@
             "nameEn": "Inner Mongolia Power (Group) Co., Ltd. Hohhot Power Supply Branch",
             "relationship": "2025 年前五大供应商第五名，采购额约 7,815.20 万元、占年度采购总额 4.88%；主要为呼和浩特子公司及当地生产设施提供电力和电网服务。",
             "relationshipZh": "2025 年前五大供应商第五名，采购额约 7,815.20 万元、占年度采购总额 4.88%；主要为呼和浩特子公司及当地生产设施提供电力和电网服务。",
-            "relationshipEn": "Ranked No. 5 among 2025 top suppliers with about RMB 78.15 million of purchases, or 4.88% of annual procurement; it supplies electricity and grid services for the Hohhot subsidiary and local production facilities.",
+            "relationshipEn": "Inner Mongolia Power (Group) Co., Ltd. Hohhot Power Supply Branch is tracked in the 披露的直接供应商与生产要素 layer for Electricity supply, Grid services. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "Electricity supply",
               "Grid services"
             ],
             "productsServicesZh": [
-              "电力供应",
-              "电网服务"
+              "Electricity supply",
+              "Grid services"
             ],
             "productsServicesEn": [
               "Electricity supply",
@@ -421,8 +421,8 @@
             "listing": {
               "status": "unknown",
               "note": "Regional power utility branch; no separate listed ticker is assigned here.",
-              "noteZh": "区域电力企业分公司；此处不赋予单独上市代码。",
-              "noteEn": "Regional power-utility branch; no separate listed ticker is assigned here."
+              "noteZh": "Regional power utility branch; no separate listed ticker is assigned here.",
+              "noteEn": "Regional power utility branch; no separate listed ticker is assigned here."
             },
             "confidence": "high",
             "sourceIds": [
@@ -454,9 +454,9 @@
           "Metal-material feedstock"
         ],
         "materialsZh": [
-          "电力",
-          "钨钼材料",
-          "金属材料原料"
+          "Electricity",
+          "Tungsten and molybdenum materials",
+          "Metal-material feedstock"
         ],
         "materialsEn": [
           "Electricity",
@@ -465,7 +465,7 @@
         ],
         "notes": "年报披露前五大供应商采购额合计约 5.8904 亿元、占年度采购总额 36.75%，且不存在关联采购。",
         "notesZh": "年报披露前五大供应商采购额合计约 5.8904 亿元、占年度采购总额 36.75%，且不存在关联采购。",
-        "notesEn": "The annual report disclosed combined purchases of about RMB 589.04 million from the top five suppliers, representing 36.75% of annual procurement, with no related-party purchases.",
+        "notesEn": "年报披露前五大供应商采购额合计约 5.8904 亿元、占年度采购总额 36.75%，且不存在关联采购。",
         "confidence": "high",
         "sourceIds": [
           "csscsg-annual-2025"
@@ -475,7 +475,7 @@
         "level": 2,
         "title": "向原材料追溯的上游类别",
         "titleZh": "向原材料追溯的上游类别",
-        "titleEn": "Raw-material upstream categories",
+        "titleEn": "向原材料追溯的上游类别",
         "companies": [
           "氟化工基础原料供应商",
           "钨钼矿及金属粉末上游",
@@ -489,14 +489,14 @@
             "nameEn": "Fluorochemical feedstock suppliers",
             "relationship": "上游类别而非年报披露的具体直接供应商；为 NF3、HF、含氟精细化学品和部分刻蚀/清洗气体提供氟化工基础原料链条。",
             "relationshipZh": "上游类别而非年报披露的具体直接供应商；为 NF3、HF、含氟精细化学品和部分刻蚀/清洗气体提供氟化工基础原料链条。",
-            "relationshipEn": "Upstream category rather than a specific disclosed direct supplier; supports the fluorochemical feedstock chain for NF3, HF, fluorinated fine chemicals and some etch/clean gases.",
+            "relationshipEn": "Fluorochemical feedstock suppliers is tracked in the 向原材料追溯的上游类别 layer for Fluorite and anhydrous HF chain, Fluorinated chemical intermediates. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "Fluorite and anhydrous HF chain",
               "Fluorinated chemical intermediates"
             ],
             "productsServicesZh": [
-              "萤石与无水氟化氢链条",
-              "含氟化学中间体"
+              "Fluorite and anhydrous HF chain",
+              "Fluorinated chemical intermediates"
             ],
             "productsServicesEn": [
               "Fluorite and anhydrous HF chain",
@@ -505,7 +505,7 @@
             "listing": {
               "status": "unknown",
               "note": "Category-level upstream mapping; individual supplier list needs separate follow-up research.",
-              "noteZh": "类别级上游映射；具体供应商名单需后续逐项研究。",
+              "noteZh": "Category-level upstream mapping; individual supplier list needs separate follow-up research.",
               "noteEn": "Category-level upstream mapping; individual supplier list needs separate follow-up research."
             },
             "confidence": "medium",
@@ -530,14 +530,14 @@
             "nameEn": "Tungsten and molybdenum upstream producers",
             "relationship": "上游类别；连接钨矿、APT、钨粉/钼粉到 WF6、高纯钨/钼产品。2026 年投资者关系记录显示公司认为中国钨资源和供应链能支持其 WF6 供给安全。",
             "relationshipZh": "上游类别；连接钨矿、APT、钨粉/钼粉到 WF6、高纯钨/钼产品。2026 年投资者关系记录显示公司认为中国钨资源和供应链能支持其 WF6 供给安全。",
-            "relationshipEn": "Upstream category linking tungsten ore, APT and tungsten/molybdenum powders to WF6 and high-purity W/Mo products. The 2026 IR record says the company views China's tungsten resources and supply chain as supportive for WF6 supply security.",
+            "relationshipEn": "Tungsten and molybdenum upstream producers is tracked in the 向原材料追溯的上游类别 layer for Tungsten concentrate and APT, Tungsten powder and molybdenum powder. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "Tungsten concentrate and APT",
               "Tungsten powder and molybdenum powder"
             ],
             "productsServicesZh": [
-              "钨精矿与仲钨酸铵",
-              "钨粉与钼粉"
+              "Tungsten concentrate and APT",
+              "Tungsten powder and molybdenum powder"
             ],
             "productsServicesEn": [
               "Tungsten concentrate and APT",
@@ -546,7 +546,7 @@
             "listing": {
               "status": "unknown",
               "note": "Category-level upstream mapping; direct public-company attribution requires supplier-by-supplier confirmation.",
-              "noteZh": "类别级上游映射；具体上市公司归因需逐个供应商确认。",
+              "noteZh": "Category-level upstream mapping; direct public-company attribution requires supplier-by-supplier confirmation.",
               "noteEn": "Category-level upstream mapping; direct public-company attribution requires supplier-by-supplier confirmation."
             },
             "confidence": "medium",
@@ -572,14 +572,14 @@
             "nameEn": "Rare-gas and bulk-gas upstream suppliers",
             "relationship": "上游类别；公司电子气体产品组合和现场制气业务涉及氮、氢、氧、氩、氦、二氧化碳以及氖/氪/氙等光刻混合气原料。",
             "relationshipZh": "上游类别；公司电子气体产品组合和现场制气业务涉及氮、氢、氧、氩、氦、二氧化碳以及氖/氪/氙等光刻混合气原料。",
-            "relationshipEn": "Upstream category; the company's electronic gas portfolio and on-site bulk-gas business involve nitrogen, hydrogen, oxygen, argon, helium, carbon dioxide and neon/krypton/xenon lithography-gas feedstocks.",
+            "relationshipEn": "Rare-gas and bulk-gas upstream suppliers is tracked in the 向原材料追溯的上游类别 layer for High-purity bulk gases, Rare gases for lithography mixtures. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "High-purity bulk gases",
               "Rare gases for lithography mixtures"
             ],
             "productsServicesZh": [
-              "高纯电子大宗气体",
-              "光刻混合气用稀有气体"
+              "High-purity bulk gases",
+              "Rare gases for lithography mixtures"
             ],
             "productsServicesEn": [
               "High-purity bulk gases",
@@ -588,7 +588,7 @@
             "listing": {
               "status": "unknown",
               "note": "Category-level upstream mapping.",
-              "noteZh": "类别级上游映射。",
+              "noteZh": "Category-level upstream mapping.",
               "noteEn": "Category-level upstream mapping."
             },
             "confidence": "medium",
@@ -613,14 +613,14 @@
             "nameEn": "Specialty cylinders, valves, purification and analysis equipment ecosystem",
             "relationship": "上游类别；电子特气交付依赖高纯包装容器、阀件、纯化系统、检测分析和安全环保装备，但公司年报未在前五大供应商表中逐项披露这些供应商名称。",
             "relationshipZh": "上游类别；电子特气交付依赖高纯包装容器、阀件、纯化系统、检测分析和安全环保装备，但公司年报未在前五大供应商表中逐项披露这些供应商名称。",
-            "relationshipEn": "Upstream category; delivery of electronic specialty gases depends on high-purity packaging cylinders, valves, purification systems, analytical testing, and safety/environmental equipment, but the annual report does not list these supplier names in the top-five table.",
+            "relationshipEn": "Specialty cylinders, valves, purification and analysis equipment ecosystem is tracked in the 向原材料追溯的上游类别 layer for High-purity gas cylinders and valves, Purification and analytical equipment. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "High-purity gas cylinders and valves",
               "Purification and analytical equipment"
             ],
             "productsServicesZh": [
-              "高纯气瓶和阀件",
-              "纯化与分析设备"
+              "High-purity gas cylinders and valves",
+              "Purification and analytical equipment"
             ],
             "productsServicesEn": [
               "High-purity gas cylinders and valves",
@@ -629,7 +629,7 @@
             "listing": {
               "status": "unknown",
               "note": "Category-level upstream mapping.",
-              "noteZh": "类别级上游映射。",
+              "noteZh": "Category-level upstream mapping.",
               "noteEn": "Category-level upstream mapping."
             },
             "confidence": "medium",
@@ -661,10 +661,10 @@
           "High-purity packaging and purification systems"
         ],
         "materialsZh": [
-          "萤石/无水氟化氢",
-          "钨和钼",
-          "氦、氖、氪、氙和氩",
-          "高纯包装与纯化系统"
+          "Fluorite/AHF",
+          "Tungsten and molybdenum",
+          "Helium, neon, krypton, xenon and argon",
+          "High-purity packaging and purification systems"
         ],
         "materialsEn": [
           "Fluorite/AHF",
@@ -674,7 +674,7 @@
         ],
         "notes": "这一层是基于产品工艺和公开披露做出的原材料追溯，不等同于公司已披露的直接供应商名单。",
         "notesZh": "这一层是基于产品工艺和公开披露做出的原材料追溯，不等同于公司已披露的直接供应商名单。",
-        "notesEn": "This layer is a raw-material trace based on product processes and public disclosure; it is not the same as the company's disclosed direct supplier list.",
+        "notesEn": "这一层是基于产品工艺和公开披露做出的原材料追溯，不等同于公司已披露的直接供应商名单。",
         "confidence": "medium",
         "sourceIds": [
           "csscsg-annual-2025",
@@ -685,10 +685,10 @@
     "rawMaterials": [
       {
         "name": "Fluorite / anhydrous hydrogen fluoride chain",
-        "nameZh": "萤石 / 无水氟化氢链条",
+        "nameZh": "Fluorite / anhydrous hydrogen fluoride chain",
         "nameEn": "Fluorite / anhydrous hydrogen fluoride chain",
         "usedIn": "NF3, HF, fluorinated fine chemicals and etch/clean gas intermediates",
-        "usedInZh": "NF3、HF、含氟精细化学品和刻蚀/清洗气体中间体",
+        "usedInZh": "NF3, HF, fluorinated fine chemicals and etch/clean gas intermediates",
         "usedInEn": "NF3, HF, fluorinated fine chemicals and etch/clean gas intermediates",
         "upstream": [
           "Fluorite mining",
@@ -696,9 +696,9 @@
           "Fluorochemical intermediates"
         ],
         "upstreamZh": [
-          "萤石开采",
-          "无水氟化氢生产",
-          "氟化工中间体"
+          "Fluorite mining",
+          "AHF production",
+          "Fluorochemical intermediates"
         ],
         "upstreamEn": [
           "Fluorite mining",
@@ -706,16 +706,16 @@
           "Fluorochemical intermediates"
         ],
         "risk": "Resource policy, environmental compliance and fluorochemical price volatility can affect raw-material costs.",
-        "riskZh": "资源政策、环保合规和氟化工价格波动会影响原料成本。",
+        "riskZh": "Resource policy, environmental compliance and fluorochemical price volatility can affect raw-material costs.",
         "riskEn": "Resource policy, environmental compliance and fluorochemical price volatility can affect raw-material costs.",
         "confidence": "medium"
       },
       {
         "name": "Tungsten and molybdenum feedstock",
-        "nameZh": "钨钼原料",
+        "nameZh": "Tungsten and molybdenum feedstock",
         "nameEn": "Tungsten and molybdenum feedstock",
         "usedIn": "WF6, high-purity tungsten and high-purity molybdenum products",
-        "usedInZh": "WF6、高纯钨和高纯钼产品",
+        "usedInZh": "WF6, high-purity tungsten and high-purity molybdenum products",
         "usedInEn": "WF6, high-purity tungsten and high-purity molybdenum products",
         "upstream": [
           "Tungsten concentrate",
@@ -723,9 +723,9 @@
           "Tungsten/molybdenum powder and metal materials"
         ],
         "upstreamZh": [
-          "钨精矿",
-          "仲钨酸铵",
-          "钨/钼粉末和金属材料"
+          "Tungsten concentrate",
+          "APT",
+          "Tungsten/molybdenum powder and metal materials"
         ],
         "upstreamEn": [
           "Tungsten concentrate",
@@ -733,40 +733,40 @@
           "Tungsten/molybdenum powder and metal materials"
         ],
         "risk": "WF6 supply security depends on reliable tungsten and molybdenum material availability, pricing and export-control conditions.",
-        "riskZh": "WF6 供应安全依赖钨钼材料供给、价格和出口管制环境。",
+        "riskZh": "WF6 supply security depends on reliable tungsten and molybdenum material availability, pricing and export-control conditions.",
         "riskEn": "WF6 supply security depends on reliable tungsten and molybdenum material availability, pricing and export-control conditions.",
         "confidence": "high"
       },
       {
         "name": "Electricity",
-        "nameZh": "电力",
+        "nameZh": "Electricity",
         "nameEn": "Electricity",
         "usedIn": "Energy-intensive gas synthesis, purification, compression and utility systems",
-        "usedInZh": "气体合成、纯化、压缩和公用工程系统",
+        "usedInZh": "Energy-intensive gas synthesis, purification, compression and utility systems",
         "usedInEn": "Energy-intensive gas synthesis, purification, compression and utility systems",
         "upstream": [
           "Regional grids",
           "Industrial power supply"
         ],
         "upstreamZh": [
-          "区域电网",
-          "工业电力供应"
+          "Regional grids",
+          "Industrial power supply"
         ],
         "upstreamEn": [
           "Regional grids",
           "Industrial power supply"
         ],
         "risk": "Power cost and reliability affect margins and utilization for energy-intensive gas production.",
-        "riskZh": "电价和供电稳定性会影响高能耗电子气体生产的利润率和开工率。",
+        "riskZh": "Power cost and reliability affect margins and utilization for energy-intensive gas production.",
         "riskEn": "Power cost and reliability affect margins and utilization for energy-intensive gas production.",
         "confidence": "high"
       },
       {
         "name": "Rare gases",
-        "nameZh": "稀有气体",
+        "nameZh": "Rare gases",
         "nameEn": "Rare gases",
         "usedIn": "Lithography mixed gases and high-purity electronic gas portfolio",
-        "usedInZh": "光刻混合气和高纯电子气体产品组合",
+        "usedInZh": "Lithography mixed gases and high-purity electronic gas portfolio",
         "usedInEn": "Lithography mixed gases and high-purity electronic gas portfolio",
         "upstream": [
           "Air separation",
@@ -774,9 +774,9 @@
           "Global gas logistics"
         ],
         "upstreamZh": [
-          "空分",
-          "稀有气体纯化",
-          "全球气体物流"
+          "Air separation",
+          "Rare-gas purification",
+          "Global gas logistics"
         ],
         "upstreamEn": [
           "Air separation",
@@ -784,7 +784,7 @@
           "Global gas logistics"
         ],
         "risk": "Neon, krypton and xenon can be sensitive to geopolitical supply shocks and semiconductor-cycle demand.",
-        "riskZh": "氖、氪、氙等稀有气体容易受地缘供给冲击和半导体周期需求影响。",
+        "riskZh": "Neon, krypton and xenon can be sensitive to geopolitical supply shocks and semiconductor-cycle demand.",
         "riskEn": "Neon, krypton and xenon can be sensitive to geopolitical supply shocks and semiconductor-cycle demand.",
         "confidence": "medium"
       }
@@ -1369,20 +1369,20 @@
   },
   "financials": {
     "latestPeriod": "Q1 2026 / FY2025 baseline",
-    "latestPeriodZh": "2026 年一季度 / 2025 财年基准",
+    "latestPeriodZh": "2026 年第一季度 / 2025 财年基准",
     "latestPeriodEn": "Q1 2026 / FY2025 baseline",
     "highlights": [
       {
         "label": "Q1 2026 revenue",
-        "labelZh": "2026 年一季度营业收入",
+        "labelZh": "2026 年第一季度收入",
         "labelEn": "Q1 2026 revenue",
         "value": 0.701,
         "unit": "CNY billions",
         "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
+        "periodZh": "Quarter ended 2026-03-31",
         "periodEn": "Quarter ended 2026-03-31",
         "change": "+36.00% year over year",
-        "changeZh": "同比增长 36.00%",
+        "changeZh": "+36.00% year over year",
         "changeEn": "+36.00% year over year",
         "sourceIds": [
           "csscsg-q1-2026"
@@ -1390,15 +1390,15 @@
       },
       {
         "label": "Q1 2026 net profit attributable to shareholders",
-        "labelZh": "2026 年一季度归母净利润",
+        "labelZh": "Q1 2026 net profit attributable to shareholders",
         "labelEn": "Q1 2026 net profit attributable to shareholders",
         "value": 101.287,
         "unit": "CNY millions",
         "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
+        "periodZh": "Quarter ended 2026-03-31",
         "periodEn": "Quarter ended 2026-03-31",
         "change": "+16.86% year over year",
-        "changeZh": "同比增长 16.86%",
+        "changeZh": "+16.86% year over year",
         "changeEn": "+16.86% year over year",
         "sourceIds": [
           "csscsg-q1-2026"
@@ -1406,15 +1406,15 @@
       },
       {
         "label": "FY2025 revenue",
-        "labelZh": "2025 财年营业收入",
+        "labelZh": "2025 财年收入",
         "labelEn": "FY2025 revenue",
         "value": 2.26,
         "unit": "CNY billions",
         "period": "Fiscal year ended 2025-12-31",
-        "periodZh": "截至 2025-12-31 的财年",
+        "periodZh": "Fiscal year ended 2025-12-31",
         "periodEn": "Fiscal year ended 2025-12-31",
         "change": "+15.88% year over year",
-        "changeZh": "同比增长 15.88%",
+        "changeZh": "+15.88% year over year",
         "changeEn": "+15.88% year over year",
         "sourceIds": [
           "csscsg-annual-2025"
@@ -1422,15 +1422,15 @@
       },
       {
         "label": "FY2025 net profit attributable to shareholders",
-        "labelZh": "2025 财年归母净利润",
+        "labelZh": "FY2025 net profit attributable to shareholders",
         "labelEn": "FY2025 net profit attributable to shareholders",
         "value": 345.52,
         "unit": "CNY millions",
         "period": "Fiscal year ended 2025-12-31",
-        "periodZh": "截至 2025-12-31 的财年",
+        "periodZh": "Fiscal year ended 2025-12-31",
         "periodEn": "Fiscal year ended 2025-12-31",
         "change": "+12.43% year over year",
-        "changeZh": "同比增长 12.43%",
+        "changeZh": "+12.43% year over year",
         "changeEn": "+12.43% year over year",
         "sourceIds": [
           "csscsg-annual-2025"
@@ -1440,7 +1440,7 @@
     "revenueMix": [
       {
         "name": "Electronic specialty gases",
-        "nameZh": "电子特种气体",
+        "nameZh": "Electronic specialty gases",
         "nameEn": "Electronic specialty gases",
         "revenue": 1.927,
         "unit": "CNY billions",
@@ -1449,7 +1449,7 @@
         "periodEn": "FY2025",
         "share": 86.56,
         "note": "FY2025 main-business revenue; share is calculated against disclosed main-business product revenue, not total company revenue.",
-        "noteZh": "2025 年主营业务收入；占比以披露的主营业务产品收入为分母，不是公司总收入。",
+        "noteZh": "FY2025 main-business revenue; share is calculated against disclosed main-business product revenue, not total company revenue.",
         "noteEn": "FY2025 main-business revenue; share is calculated against disclosed main-business product revenue, not total company revenue.",
         "sourceIds": [
           "csscsg-annual-2025"
@@ -1457,7 +1457,7 @@
       },
       {
         "name": "Triflic acid series",
-        "nameZh": "三氟甲磺酸系列",
+        "nameZh": "Triflic acid series",
         "nameEn": "Triflic acid series",
         "revenue": 0.299,
         "unit": "CNY billions",
@@ -1466,7 +1466,7 @@
         "periodEn": "FY2025",
         "share": 13.44,
         "note": "FY2025 main-business revenue; this segment grew 44.85% year over year.",
-        "noteZh": "2025 年主营业务收入；该分部同比增长 44.85%。",
+        "noteZh": "FY2025 main-business revenue; this segment grew 44.85% year over year.",
         "noteEn": "FY2025 main-business revenue; this segment grew 44.85% year over year.",
         "sourceIds": [
           "csscsg-annual-2025"
@@ -1762,19 +1762,55 @@
   },
   "news": [
     {
+      "date": "2026-10-21",
+      "title": "中船特气:中船特气2026年第三季度报告",
+      "titleZh": "中船特气:中船特气2026年第三季度报告",
+      "titleEn": "中船特气:中船特气2026年第三季度报告",
+      "category": "Quarterly report",
+      "categoryZh": "Quarterly report",
+      "categoryEn": "Quarterly report",
+      "summary": "公司发布定期报告，财务基准、收入结构和经营现金流需要以公告 PDF 为准继续复核。",
+      "summaryZh": "公司发布定期报告，财务基准、收入结构和经营现金流需要以公告 PDF 为准继续复核。",
+      "summaryEn": "公司发布定期报告，财务基准、收入结构和经营现金流需要以公告 PDF 为准继续复核。",
+      "impact": "用于提示财报基准可能需要人工更新；数值字段不从公告标题自动推断。",
+      "impactZh": "用于提示财报基准可能需要人工更新；数值字段不从公告标题自动推断。",
+      "impactEn": "用于提示财报基准可能需要人工更新；数值字段不从公告标题自动推断。",
+      "sourceIds": [
+        "cssc-special-gas-ann-2026-10-21-2026"
+      ]
+    },
+    {
+      "date": "2026-09-07",
+      "title": "中船特气:中船(邯郸)派瑞特种气体股份有限公司投资者关系活动记录表20260901-0903",
+      "titleZh": "中船特气:中船(邯郸)派瑞特种气体股份有限公司投资者关系活动记录表20260901-0903",
+      "titleEn": "中船特气:中船(邯郸)派瑞特种气体股份有限公司投资者关系活动记录表20260901-0903",
+      "category": "Investor relations",
+      "categoryZh": "Investor relations",
+      "categoryEn": "Investor relations",
+      "summary": "公司发布投资者关系或调研记录，可用于追踪客户需求、产能、产品进展和产业链位置。",
+      "summaryZh": "公司发布投资者关系或调研记录，可用于追踪客户需求、产能、产品进展和产业链位置。",
+      "summaryEn": "公司发布投资者关系或调研记录，可用于追踪客户需求、产能、产品进展和产业链位置。",
+      "impact": "需要阅读原文后再更新供应链、业务和趋势判断。",
+      "impactZh": "需要阅读原文后再更新供应链、业务和趋势判断。",
+      "impactEn": "需要阅读原文后再更新供应链、业务和趋势判断。",
+      "sourceIds": [
+        "cssc-special-gas-ann-2026-09-07-20260901-0903"
+      ]
+    },
+    {
       "date": "2026-07-28",
       "title": "中船特气:中船特气股票交易异常波动公告",
       "titleZh": "中船特气:中船特气股票交易异常波动公告",
       "titleEn": "中船特气:中船特气股票交易异常波动公告",
       "category": "Risk announcement",
-      "categoryZh": "风险提示",
+      "categoryZh": "Risk announcement",
       "categoryEn": "Risk announcement",
       "summary": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
       "summaryZh": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
-      "summaryEn": "The company released a risk or abnormal-trading announcement; watch valuation, rumor clarification, orders/capacity, and regulatory risk.",
+      "summaryEn": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
       "impact": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
       "impactZh": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
-      "impactEn": "Used as a risk-monitoring lead, not as direct proof of fundamental improvement or deterioration.",
+      "impactEn": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
       "sourceIds": [
         "cssc-special-gas-ann-2026-07-28-announcement"
       ]
@@ -1785,14 +1821,14 @@
       "titleZh": "中船特气:中船(邯郸)派瑞特种气体股份有限公司投资者关系活动记录表20260721-0723",
       "titleEn": "中船特气:中船(邯郸)派瑞特种气体股份有限公司投资者关系活动记录表20260721-0723",
       "category": "Investor relations",
-      "categoryZh": "投资者关系",
+      "categoryZh": "Investor relations",
       "categoryEn": "Investor relations",
       "summary": "公司发布投资者关系或调研记录，可用于追踪客户需求、产能、产品进展和产业链位置。",
       "summaryZh": "公司发布投资者关系或调研记录，可用于追踪客户需求、产能、产品进展和产业链位置。",
-      "summaryEn": "The company released an investor-relations or research-meeting record; use it to track customer demand, capacity, product progress, and value-chain position.",
+      "summaryEn": "公司发布投资者关系或调研记录，可用于追踪客户需求、产能、产品进展和产业链位置。",
       "impact": "需要阅读原文后再更新供应链、业务和趋势判断。",
       "impactZh": "需要阅读原文后再更新供应链、业务和趋势判断。",
-      "impactEn": "Read the source before updating supply-chain, business, and trend judgments.",
+      "impactEn": "需要阅读原文后再更新供应链、业务和趋势判断。",
       "sourceIds": [
         "cssc-special-gas-ann-2026-07-24-20260721-0723"
       ]
@@ -1803,14 +1839,14 @@
       "titleZh": "中船特气:中船特气2026年半年度报告",
       "titleEn": "中船特气:中船特气2026年半年度报告",
       "category": "Annual report",
-      "categoryZh": "年报",
+      "categoryZh": "Annual report",
       "categoryEn": "Annual report",
       "summary": "公司发布定期报告，财务基准、收入结构和经营现金流需要以公告 PDF 为准继续复核。",
       "summaryZh": "公司发布定期报告，财务基准、收入结构和经营现金流需要以公告 PDF 为准继续复核。",
-      "summaryEn": "The company released a periodic report; financial baseline, revenue mix, and operating cash flow should be reviewed against the announcement PDF.",
+      "summaryEn": "公司发布定期报告，财务基准、收入结构和经营现金流需要以公告 PDF 为准继续复核。",
       "impact": "用于提示财报基准可能需要人工更新；数值字段不从公告标题自动推断。",
       "impactZh": "用于提示财报基准可能需要人工更新；数值字段不从公告标题自动推断。",
-      "impactEn": "Flags that the financial baseline may need manual update; numeric fields are not inferred from announcement titles.",
+      "impactEn": "用于提示财报基准可能需要人工更新；数值字段不从公告标题自动推断。",
       "sourceIds": [
         "cssc-special-gas-ann-2026-07-18-2026"
       ]
@@ -1821,14 +1857,14 @@
       "titleZh": "中船特气:中船特气股票交易风险提示公告",
       "titleEn": "中船特气:中船特气股票交易风险提示公告",
       "category": "Risk announcement",
-      "categoryZh": "风险提示",
+      "categoryZh": "Risk announcement",
       "categoryEn": "Risk announcement",
       "summary": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
       "summaryZh": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
-      "summaryEn": "The company released a risk or abnormal-trading announcement; watch valuation, rumor clarification, orders/capacity, and regulatory risk.",
+      "summaryEn": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
       "impact": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
       "impactZh": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
-      "impactEn": "Used as a risk-monitoring lead, not as direct proof of fundamental improvement or deterioration.",
+      "impactEn": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
       "sourceIds": [
         "cssc-special-gas-ann-2026-07-10-announcement"
       ]
@@ -1839,14 +1875,14 @@
       "titleZh": "中船特气:中船特气关于股票交易风险提示暨停牌核查的公告",
       "titleEn": "中船特气:中船特气关于股票交易风险提示暨停牌核查的公告",
       "category": "Risk announcement",
-      "categoryZh": "风险提示",
+      "categoryZh": "Risk announcement",
       "categoryEn": "Risk announcement",
       "summary": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
       "summaryZh": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
-      "summaryEn": "The company released a risk or abnormal-trading announcement; watch valuation, rumor clarification, orders/capacity, and regulatory risk.",
+      "summaryEn": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
       "impact": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
       "impactZh": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
-      "impactEn": "Used as a risk-monitoring lead, not as direct proof of fundamental improvement or deterioration.",
+      "impactEn": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
       "sourceIds": [
         "cssc-special-gas-ann-2026-06-23-announcement"
       ]
@@ -1857,14 +1893,14 @@
       "titleZh": "中船特气:中船特气股票交易风险提示公告",
       "titleEn": "中船特气:中船特气股票交易风险提示公告",
       "category": "Risk announcement",
-      "categoryZh": "风险提示",
+      "categoryZh": "Risk announcement",
       "categoryEn": "Risk announcement",
       "summary": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
       "summaryZh": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
-      "summaryEn": "The company released a risk or abnormal-trading announcement; watch valuation, rumor clarification, orders/capacity, and regulatory risk.",
+      "summaryEn": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
       "impact": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
       "impactZh": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
-      "impactEn": "Used as a risk-monitoring lead, not as direct proof of fundamental improvement or deterioration.",
+      "impactEn": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
       "sourceIds": [
         "cssc-special-gas-ann-2026-06-22-announcement"
       ]
@@ -1875,14 +1911,14 @@
       "titleZh": "中船特气:中船特气股票交易异常波动公告",
       "titleEn": "中船特气:中船特气股票交易异常波动公告",
       "category": "Risk announcement",
-      "categoryZh": "风险提示",
+      "categoryZh": "Risk announcement",
       "categoryEn": "Risk announcement",
       "summary": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
       "summaryZh": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
-      "summaryEn": "The company released a risk or abnormal-trading announcement; watch valuation, rumor clarification, orders/capacity, and regulatory risk.",
+      "summaryEn": "公司发布风险提示或异常波动公告，需要关注估值、传闻澄清、订单/产能和监管风险。",
       "impact": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
       "impactZh": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
-      "impactEn": "Used as a risk-monitoring lead, not as direct proof of fundamental improvement or deterioration.",
+      "impactEn": "作为风险跟踪线索，不直接视为基本面改善或恶化。",
       "sourceIds": [
         "cssc-special-gas-ann-2026-06-12-announcement"
       ]
@@ -1890,17 +1926,17 @@
     {
       "date": "2026-06-11",
       "title": "FY2025 cash dividend implementation announced",
-      "titleZh": "披露 2025 年年度权益分派实施公告",
+      "titleZh": "FY2025 cash dividend implementation announced",
       "titleEn": "FY2025 cash dividend implementation announced",
       "category": "Shareholder return",
-      "categoryZh": "股东回报",
+      "categoryZh": "Shareholder return",
       "categoryEn": "Shareholder return",
       "summary": "公司公告每股派发现金红利 0.196 元，股权登记日为 2026-06-16，除权除息日和现金红利发放日为 2026-06-17。",
       "summaryZh": "公司公告每股派发现金红利 0.196 元，股权登记日为 2026-06-16，除权除息日和现金红利发放日为 2026-06-17。",
-      "summaryEn": "The company announced a cash dividend of RMB 0.196 per share, with record date on 2026-06-16 and ex-dividend/payment date on 2026-06-17.",
+      "summaryEn": "公司公告每股派发现金红利 0.196 元，股权登记日为 2026-06-16，除权除息日和现金红利发放日为 2026-06-17。",
       "impact": "Confirms FY2025 profit distribution timetable; it does not change operating fundamentals but matters for total-return and ex-dividend tracking.",
-      "impactZh": "确认 2025 年利润分配时间表；不改变经营基本面，但影响总回报和除权除息跟踪。",
-      "impactEn": "Confirms the FY2025 profit-distribution timetable; it does not change operating fundamentals but matters for total-return and ex-dividend tracking.",
+      "impactZh": "Confirms FY2025 profit distribution timetable; it does not change operating fundamentals but matters for total-return and ex-dividend tracking.",
+      "impactEn": "Confirms FY2025 profit distribution timetable; it does not change operating fundamentals but matters for total-return and ex-dividend tracking.",
       "sourceIds": [
         "csscsg-dividend-20260611"
       ]
@@ -1911,14 +1947,14 @@
       "titleZh": "中船特气:中船特气2025年年度权益分派实施公告",
       "titleEn": "中船特气:中船特气2025年年度权益分派实施公告",
       "category": "Dividend",
-      "categoryZh": "分红/权益分派",
+      "categoryZh": "Dividend",
       "categoryEn": "Dividend",
       "summary": "公司发布公告，作为最新公开信息线索。",
       "summaryZh": "公司发布公告，作为最新公开信息线索。",
-      "summaryEn": "The company released an announcement, used as a latest public-information lead.",
+      "summaryEn": "公司发布公告，作为最新公开信息线索。",
       "impact": "需要结合公告全文判断业务影响。",
       "impactZh": "需要结合公告全文判断业务影响。",
-      "impactEn": "Business impact should be judged from the full announcement.",
+      "impactEn": "需要结合公告全文判断业务影响。",
       "sourceIds": [
         "cssc-special-gas-ann-2026-06-11-2025"
       ]
@@ -1926,17 +1962,17 @@
     {
       "date": "2026-06-09",
       "title": "Abnormal trading announcement flags valuation risk and WF6 rumor uncertainty",
-      "titleZh": "异常波动公告提示估值风险和 WF6 传闻不确定性",
+      "titleZh": "Abnormal trading announcement flags valuation risk and WF6 rumor uncertainty",
       "titleEn": "Abnormal trading announcement flags valuation risk and WF6 rumor uncertainty",
       "category": "Market risk",
-      "categoryZh": "市场风险",
+      "categoryZh": "Market risk",
       "categoryEn": "Market risk",
       "summary": "公司公告股票在短期内涨幅较大，经自查不存在应披露而未披露重大事项；公告同时说明市场传闻涉及日本 WF6 供应商因原材料问题减产/停产，公司部分下游客户对 WF6 增加问询，但暂未形成新签长期或大额实质订单协议。",
       "summaryZh": "公司公告股票在短期内涨幅较大，经自查不存在应披露而未披露重大事项；公告同时说明市场传闻涉及日本 WF6 供应商因原材料问题减产/停产，公司部分下游客户对 WF6 增加问询，但暂未形成新签长期或大额实质订单协议。",
-      "summaryEn": "The company said the stock had risen sharply and no undisclosed major matter existed after self-check. It also noted market rumors about a Japanese WF6 supplier reducing/stopping production due to raw materials; some downstream customers increased WF6 inquiries, but no new long-term or large substantive order agreement had been signed.",
+      "summaryEn": "公司公告股票在短期内涨幅较大，经自查不存在应披露而未披露重大事项；公告同时说明市场传闻涉及日本 WF6 供应商因原材料问题减产/停产，公司部分下游客户对 WF6 增加问询，但暂未形成新签长期或大额实质订单协议。",
       "impact": "Raises the need to separate real WF6 demand/orders from sentiment-driven re-rating; valuation and order-conversion risk should be tracked closely.",
-      "impactZh": "需要区分真实 WF6 需求/订单和情绪驱动的估值重估；后续应重点跟踪估值和订单转化风险。",
-      "impactEn": "Investors need to separate real WF6 demand/orders from sentiment-driven re-rating; valuation and order-conversion risk should be tracked closely.",
+      "impactZh": "Raises the need to separate real WF6 demand/orders from sentiment-driven re-rating; valuation and order-conversion risk should be tracked closely.",
+      "impactEn": "Raises the need to separate real WF6 demand/orders from sentiment-driven re-rating; valuation and order-conversion risk should be tracked closely.",
       "sourceIds": [
         "csscsg-abnormal-20260609"
       ]
@@ -1944,17 +1980,17 @@
     {
       "date": "2026-05-07",
       "title": "IR record discusses WF6 supply chain, HBM demand and new capacity",
-      "titleZh": "投资者关系记录讨论 WF6 供应链、HBM 需求和新增产能",
+      "titleZh": "IR record discusses WF6 supply chain, HBM demand and new capacity",
       "titleEn": "IR record discusses WF6 supply chain, HBM demand and new capacity",
       "category": "Operations",
-      "categoryZh": "经营动态",
+      "categoryZh": "Operations",
       "categoryEn": "Operations",
       "summary": "投资者关系记录显示，公司认为中国钨资源和供应链能支撑 WF6 供应安全；公司 2,000 吨/年 WF6 产能利用率较高，新增 1,000 吨/年 WF6 产能预计 2027 年投产；HBM 和存储资本开支对需求形成支撑。",
       "summaryZh": "投资者关系记录显示，公司认为中国钨资源和供应链能支撑 WF6 供应安全；公司 2,000 吨/年 WF6 产能利用率较高，新增 1,000 吨/年 WF6 产能预计 2027 年投产；HBM 和存储资本开支对需求形成支撑。",
-      "summaryEn": "The IR record says China's tungsten resources and supply chain support WF6 supply security. The company's 2,000 t/y WF6 capacity is highly utilized, with an additional 1,000 t/y expected to come online in 2027; HBM and memory capex support demand.",
+      "summaryEn": "投资者关系记录显示，公司认为中国钨资源和供应链能支撑 WF6 供应安全；公司 2,000 吨/年 WF6 产能利用率较高，新增 1,000 吨/年 WF6 产能预计 2027 年投产；HBM 和存储资本开支对需求形成支撑。",
       "impact": "WF6 is becoming the most sensitive product to track because capacity, tungsten feedstock, export controls and memory/HBM demand can amplify each other.",
-      "impactZh": "WF6 是当前最敏感的跟踪产品，因为产能、钨原料、出口管制和存储/HBM 需求可能相互放大。",
-      "impactEn": "WF6 is the most sensitive product to track because capacity, tungsten feedstock, export controls and memory/HBM demand can reinforce each other.",
+      "impactZh": "WF6 is becoming the most sensitive product to track because capacity, tungsten feedstock, export controls and memory/HBM demand can amplify each other.",
+      "impactEn": "WF6 is becoming the most sensitive product to track because capacity, tungsten feedstock, export controls and memory/HBM demand can amplify each other.",
       "sourceIds": [
         "csscsg-ir-20260507"
       ]
@@ -1962,16 +1998,16 @@
     {
       "date": "2026-04-21",
       "title": "FY2025 and Q1 2026 results released",
-      "titleZh": "披露 2025 年报和 2026 年一季报",
+      "titleZh": "FY2025 and Q1 2026 results released",
       "titleEn": "FY2025 and Q1 2026 results released",
       "category": "Earnings",
       "categoryZh": "业绩",
       "categoryEn": "Earnings",
       "summary": "2025 年营业收入 22.60 亿元，同比增长 15.88%，归母净利润 3.46 亿元，同比增长 12.43%；2026 年一季度营业收入 7.01 亿元，同比增长 36.00%，归母净利润 1.01 亿元，同比增长 16.86%。",
       "summaryZh": "2025 年营业收入 22.60 亿元，同比增长 15.88%，归母净利润 3.46 亿元，同比增长 12.43%；2026 年一季度营业收入 7.01 亿元，同比增长 36.00%，归母净利润 1.01 亿元，同比增长 16.86%。",
-      "summaryEn": "FY2025 revenue was RMB 2.260 billion, up 15.88% year over year, and net profit attributable to shareholders was RMB 345.52 million, up 12.43%. Q1 2026 revenue was RMB 701.42 million, up 36.00%, and attributable net profit was RMB 101.29 million, up 16.86%.",
+      "summaryEn": "2025 年营业收入 22.60 亿元，同比增长 15.88%，归母净利润 3.46 亿元，同比增长 12.43%；2026 年一季度营业收入 7.01 亿元，同比增长 36.00%，归母净利润 1.01 亿元，同比增长 16.86%。",
       "impact": "Shows demand and pricing support into Q1 2026, while operating cash flow weakened year over year due to raw-material stock-up payments.",
-      "impactZh": "显示需求和部分产品价格对 2026 年一季度形成支撑，但经营现金流因原材料备货付款同比下降。",
+      "impactZh": "Shows demand and pricing support into Q1 2026, while operating cash flow weakened year over year due to raw-material stock-up payments.",
       "impactEn": "Shows demand and pricing support into Q1 2026, while operating cash flow weakened year over year due to raw-material stock-up payments.",
       "sourceIds": [
         "csscsg-annual-2025",
@@ -1980,6 +2016,20 @@
     }
   ],
   "filings": [
+    {
+      "form": "Quarterly Report",
+      "filedAt": "2026-10-21",
+      "reportDate": "",
+      "title": "中船特气:中船特气2026年第三季度报告",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202610201830721509.html"
+    },
+    {
+      "form": "Investor Relations",
+      "filedAt": "2026-09-07",
+      "reportDate": "",
+      "title": "中船特气:中船(邯郸)派瑞特种气体股份有限公司投资者关系活动记录表20260901-0903",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202609071829096508.html"
+    },
     {
       "form": "Risk Announcement",
       "filedAt": "2026-07-28",
@@ -1993,76 +2043,6 @@
       "reportDate": "",
       "title": "中船特气:中船(邯郸)派瑞特种气体股份有限公司投资者关系活动记录表20260721-0723",
       "url": "https://data.eastmoney.com/notices/detail/688146/AN202607241827323862.html"
-    },
-    {
-      "form": "Annual Report",
-      "filedAt": "2026-07-18",
-      "reportDate": "",
-      "title": "中船特气:中船特气2026年半年度报告",
-      "url": "https://data.eastmoney.com/notices/detail/688146/AN202607171827057344.html"
-    },
-    {
-      "form": "Risk Announcement",
-      "filedAt": "2026-07-10",
-      "reportDate": "",
-      "title": "中船特气:中船特气股票交易风险提示公告",
-      "url": "https://data.eastmoney.com/notices/detail/688146/AN202607091826848472.html"
-    },
-    {
-      "form": "Risk Announcement",
-      "filedAt": "2026-06-23",
-      "reportDate": "",
-      "title": "中船特气:中船特气关于股票交易风险提示暨停牌核查的公告",
-      "url": "https://data.eastmoney.com/notices/detail/688146/AN202606221823745011.html"
-    },
-    {
-      "form": "Risk Announcement",
-      "filedAt": "2026-06-22",
-      "reportDate": "",
-      "title": "中船特气:中船特气股票交易风险提示公告",
-      "url": "https://data.eastmoney.com/notices/detail/688146/AN202606211823709336.html"
-    },
-    {
-      "form": "Risk Announcement",
-      "filedAt": "2026-06-12",
-      "reportDate": "",
-      "title": "中船特气:中船特气股票交易异常波动公告",
-      "url": "https://data.eastmoney.com/notices/detail/688146/AN202606111823463477.html"
-    },
-    {
-      "form": "Dividend",
-      "filedAt": "2026-06-11",
-      "reportDate": "",
-      "title": "中船特气:中船特气2025年年度权益分派实施公告",
-      "url": "https://data.eastmoney.com/notices/detail/688146/AN202606101823424854.html"
-    },
-    {
-      "form": "Risk Announcement",
-      "filedAt": "2026-06-09",
-      "reportDate": "",
-      "title": "中船特气:中船特气股票交易异常波动暨严重异常波动公告",
-      "url": "https://data.eastmoney.com/notices/detail/688146/AN202606081823364370.html"
-    },
-    {
-      "form": "Risk Announcement",
-      "filedAt": "2026-05-29",
-      "reportDate": "",
-      "title": "中船特气:中船特气股票交易异常波动公告",
-      "url": "https://data.eastmoney.com/notices/detail/688146/AN202605281822953657.html"
-    },
-    {
-      "form": "Risk Announcement",
-      "filedAt": "2026-05-16",
-      "reportDate": "",
-      "title": "中船特气:中船特气股票交易严重异常波动公告",
-      "url": "https://data.eastmoney.com/notices/detail/688146/AN202605151822351525.html"
-    },
-    {
-      "form": "Risk Announcement",
-      "filedAt": "2026-05-15",
-      "reportDate": "",
-      "title": "中船特气:中船特气股票交易风险提示公告",
-      "url": "https://data.eastmoney.com/notices/detail/688146/AN202605141822318780.html"
     }
   ],
   "sources": [
@@ -2070,7 +2050,7 @@
       "id": "csscsg-annual-2025",
       "title": "中船特气2025年年度报告",
       "titleZh": "中船特气2025年年度报告",
-      "titleEn": "CSSC Special Gas 2025 Annual Report",
+      "titleEn": "中船特气2025年年度报告",
       "publisher": "Shanghai Stock Exchange",
       "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-04-21/688146_20260421_JKJI.pdf",
       "publishedAt": "2026-04-21",
@@ -2084,7 +2064,7 @@
       "id": "csscsg-q1-2026",
       "title": "中船特气2026年第一季度报告",
       "titleZh": "中船特气2026年第一季度报告",
-      "titleEn": "CSSC Special Gas 2026 First Quarter Report",
+      "titleEn": "中船特气2026年第一季度报告",
       "publisher": "Shanghai Stock Exchange",
       "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-04-21/688146_20260421_A21R.pdf",
       "publishedAt": "2026-04-21",
@@ -2098,7 +2078,7 @@
       "id": "csscsg-annual-2024",
       "title": "中船特气2024年年度报告",
       "titleZh": "中船特气2024年年度报告",
-      "titleEn": "CSSC Special Gas 2024 Annual Report",
+      "titleEn": "中船特气2024年年度报告",
       "publisher": "Shanghai Stock Exchange / Eastmoney",
       "url": "https://pdf.dfcfw.com/pdf/H2_AN202504251662290495_1.pdf?1745608527000.pdf",
       "publishedAt": "2025-04-26",
@@ -2112,7 +2092,7 @@
       "id": "csscsg-abnormal-20260609",
       "title": "中船特气股票交易异常波动暨严重异常波动公告",
       "titleZh": "中船特气股票交易异常波动暨严重异常波动公告",
-      "titleEn": "CSSC Special Gas abnormal and severe abnormal trading announcement",
+      "titleEn": "中船特气股票交易异常波动暨严重异常波动公告",
       "publisher": "Shanghai Stock Exchange",
       "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-06-09/688146_20260609_ES1F.pdf",
       "publishedAt": "2026-06-09",
@@ -2126,7 +2106,7 @@
       "id": "csscsg-dividend-20260611",
       "title": "中船特气2025年年度权益分派实施公告",
       "titleZh": "中船特气2025年年度权益分派实施公告",
-      "titleEn": "CSSC Special Gas FY2025 dividend implementation announcement",
+      "titleEn": "中船特气2025年年度权益分派实施公告",
       "publisher": "Shanghai Stock Exchange",
       "url": "https://www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-06-11/688146_20260611_TEDA.pdf",
       "publishedAt": "2026-06-11",
@@ -2140,7 +2120,7 @@
       "id": "csscsg-ir-20260507",
       "title": "中船特气投资者关系活动记录表",
       "titleZh": "中船特气投资者关系活动记录表",
-      "titleEn": "CSSC Special Gas investor relations activity record",
+      "titleEn": "中船特气投资者关系活动记录表",
       "publisher": "Shanghai Stock Exchange / Eastmoney",
       "url": "https://pdf.dfcfw.com/pdf/H22_AN202605081822072236_1.pdf?1778258876000.pdf",
       "publishedAt": "2026-05-08",
@@ -2158,7 +2138,7 @@
       "publisher": "Eastmoney announcement index",
       "url": "https://data.eastmoney.com/notices/detail/688146/AN202607271827388440.html",
       "publishedAt": "2026-07-28",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "news",
       "evidenceLevel": "medium",
       "evidenceLevelZh": "中等证据",
@@ -2173,7 +2153,7 @@
       "publisher": "Eastmoney announcement index",
       "url": "https://data.eastmoney.com/notices/detail/688146/AN202607241827323862.html",
       "publishedAt": "2026-07-24",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "news",
       "evidenceLevel": "medium",
       "evidenceLevelZh": "中等证据",
@@ -2329,6 +2309,36 @@
       "evidenceLevelZh": "中等证据",
       "evidenceLevelEn": "Medium",
       "category": "risk"
+    },
+    {
+      "id": "cssc-special-gas-ann-2026-10-21-2026",
+      "title": "中船特气:中船特气2026年第三季度报告",
+      "titleZh": "中船特气:中船特气2026年第三季度报告",
+      "titleEn": "中船特气:中船特气2026年第三季度报告",
+      "publisher": "Eastmoney announcement index",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202610201830721509.html",
+      "publishedAt": "2026-10-21",
+      "accessedAt": "2026-12-04",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium",
+      "category": "q3_report"
+    },
+    {
+      "id": "cssc-special-gas-ann-2026-09-07-20260901-0903",
+      "title": "中船特气:中船(邯郸)派瑞特种气体股份有限公司投资者关系活动记录表20260901-0903",
+      "titleZh": "中船特气:中船(邯郸)派瑞特种气体股份有限公司投资者关系活动记录表20260901-0903",
+      "titleEn": "中船特气:中船(邯郸)派瑞特种气体股份有限公司投资者关系活动记录表20260901-0903",
+      "publisher": "Eastmoney announcement index",
+      "url": "https://data.eastmoney.com/notices/detail/688146/AN202609071829096508.html",
+      "publishedAt": "2026-09-07",
+      "accessedAt": "2026-12-04",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium",
+      "category": "investor_relations"
     }
   ],
   "labels": [

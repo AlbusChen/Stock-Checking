@@ -18,7 +18,7 @@
     "热管理"
   ],
   "homepage": "https://www.nvent.com/",
-  "lastUpdated": "2026-07-29T10:08:37.789153Z",
+  "lastUpdated": "2026-12-04T10:19:41.028977Z",
   "summary": "nVent 提供电气连接、机柜和热管理产品，是数据中心配电、保护和热管理系统的配套层。 / nVent provides electrical connection, enclosures, and thermal-management products, supporting data-center power distribution, protection, and thermal systems.",
   "summaryZh": "nVent 提供电气连接、机柜和热管理产品，是数据中心配电、保护和热管理系统的配套层。",
   "summaryEn": "nVent provides electrical connection, enclosures, and thermal-management products, supporting data-center power distribution, protection, and thermal systems.",
@@ -55,7 +55,7 @@
     "segments": [
       {
         "name": "Total revenue",
-        "nameZh": "总收入",
+        "nameZh": "Total revenue",
         "nameEn": "Total revenue",
         "revenue": 3.893,
         "unit": "USD billions",
@@ -65,7 +65,7 @@
         "share": 100,
         "note": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "noteZh": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
-        "noteEn": "The batch draft uses only verifiable total revenue; segment revenue split requires later manual annual-report table review.",
+        "noteEn": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "sourceIds": [
           "nvt-sec-companyfacts"
         ]
@@ -210,7 +210,7 @@
       {
         "level": 0,
         "title": "Target company",
-        "titleZh": "目标公司",
+        "titleZh": "Target company",
         "titleEn": "Target company",
         "companies": [
           "nVent Electric / nVent Electric"
@@ -222,7 +222,7 @@
             "nameEn": "nVent Electric plc",
             "relationship": "目标公司；本页围绕其 NVIDIA 相关供应链位置进行整理。",
             "relationshipZh": "目标公司；本页围绕其 NVIDIA 相关供应链位置进行整理。",
-            "relationshipEn": "Target company; this page maps its NVIDIA-related supply-chain position.",
+            "relationshipEn": "nVent Electric / nVent Electric is tracked in the Target company layer for 机柜与连接 / enclosures and connection, 热管理 / thermal management, 电气保护 / electrical protection. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "机柜与连接 / enclosures and connection",
               "热管理 / thermal management",
@@ -279,13 +279,13 @@
           "冷却剂、压缩机和热交换部件"
         ],
         "materialsEn": [
-          "Copper, aluminum, and electrical steel",
-          "Power devices, switchgear, and controls",
-          "Coolants, compressors, and heat-exchange components"
+          "铜、铝和电工钢",
+          "功率器件、开关和控制部件",
+          "冷却剂、压缩机和热交换部件"
         ],
         "notes": "目标公司本身；上市公司代码和行情链接已核对。",
         "notesZh": "目标公司本身；上市公司代码和行情链接已核对。",
-        "notesEn": "Target company itself; listed ticker and quote link reviewed.",
+        "notesEn": "目标公司本身；上市公司代码和行情链接已核对。",
         "confidence": "high",
         "sourceIds": [
           "nvt-homepage",
@@ -295,7 +295,7 @@
       {
         "level": 1,
         "title": "Key upstream inputs",
-        "titleZh": "关键上游投入",
+        "titleZh": "Key upstream inputs",
         "titleEn": "Key upstream inputs",
         "companies": [
           "Data-center developers and hyperscalers / 数据中心开发商与云厂商",
@@ -308,7 +308,7 @@
             "nameEn": "Data-center developers and hyperscalers",
             "relationship": "AI 数据中心扩张直接拉动供电、配电、施工、机柜和散热需求。",
             "relationshipZh": "AI 数据中心扩张直接拉动供电、配电、施工、机柜和散热需求。",
-            "relationshipEn": "AI data-center expansion directly drives demand for power, distribution, construction, racks, and cooling.",
+            "relationshipEn": "Data-center developers and hyperscalers / 数据中心开发商与云厂商 is tracked in the Key upstream inputs layer for 数据中心项目, 电力接入, 机柜与散热. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "数据中心项目",
               "电力接入",
@@ -320,15 +320,15 @@
               "机柜与散热"
             ],
             "productsServicesEn": [
-              "data-center projects",
-              "power interconnection",
-              "racks and cooling"
+              "数据中心项目",
+              "电力接入",
+              "机柜与散热"
             ],
             "listing": {
               "status": "unknown",
               "note": "客户和项目需按公告/合同继续拆解。",
               "noteZh": "客户和项目需按公告/合同继续拆解。",
-              "noteEn": "Customers and projects require further review through releases/contracts."
+              "noteEn": "客户和项目需按公告/合同继续拆解。"
             },
             "confidence": "medium",
             "sourceIds": [
@@ -353,7 +353,7 @@
             "nameEn": "Electrical and thermal supply chain",
             "relationship": "上游依赖铜、变压器、功率器件、冷却部件、压缩机和高可靠工程交付。",
             "relationshipZh": "上游依赖铜、变压器、功率器件、冷却部件、压缩机和高可靠工程交付。",
-            "relationshipEn": "Upstream inputs include copper, transformers, power components, cooling parts, compressors, and high-reliability project delivery.",
+            "relationshipEn": "Electrical and thermal supply chain / 电力与热管理供应链 is tracked in the Key upstream inputs layer for 铜与电气部件, 变压器与配电, 冷却系统部件. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "铜与电气部件",
               "变压器与配电",
@@ -365,15 +365,15 @@
               "冷却系统部件"
             ],
             "productsServicesEn": [
-              "copper and electrical parts",
-              "transformers and distribution",
-              "cooling-system components"
+              "铜与电气部件",
+              "变压器与配电",
+              "冷却系统部件"
             ],
             "listing": {
               "status": "unknown",
               "note": "多为多层供应商，需逐项映射。",
               "noteZh": "多为多层供应商，需逐项映射。",
-              "noteEn": "Often multi-tier suppliers requiring supplier-by-supplier mapping."
+              "noteEn": "多为多层供应商，需逐项映射。"
             },
             "confidence": "medium",
             "sourceIds": [
@@ -408,13 +408,13 @@
           "冷却剂、压缩机和热交换部件"
         ],
         "materialsEn": [
-          "Copper, aluminum, and electrical steel",
-          "Power devices, switchgear, and controls",
-          "Coolants, compressors, and heat-exchange components"
+          "铜、铝和电工钢",
+          "功率器件、开关和控制部件",
+          "冷却剂、压缩机和热交换部件"
         ],
         "notes": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
         "notesZh": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
-        "notesEn": "Lists the most important upstream inputs for NVIDIA-related business; exact purchase shares require further manual work.",
+        "notesEn": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
         "confidence": "medium",
         "sourceIds": [
           "nvt-homepage",
@@ -426,10 +426,10 @@
       {
         "name": "铜、铝和电工钢",
         "nameZh": "铜、铝和电工钢",
-        "nameEn": "Copper, aluminum, and electrical steel",
+        "nameEn": "铜、铝和电工钢",
         "usedIn": "用于配电设备、线缆、变压器、电机和机柜。",
         "usedInZh": "用于配电设备、线缆、变压器、电机和机柜。",
-        "usedInEn": "Used in power distribution equipment, cables, transformers, motors, and enclosures.",
+        "usedInEn": "用于配电设备、线缆、变压器、电机和机柜。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -441,22 +441,22 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "功率器件、开关和控制部件",
         "nameZh": "功率器件、开关和控制部件",
-        "nameEn": "Power devices, switchgear, and controls",
+        "nameEn": "功率器件、开关和控制部件",
         "usedIn": "用于 UPS、配电、开关柜和数据中心电力可靠性系统。",
         "usedInZh": "用于 UPS、配电、开关柜和数据中心电力可靠性系统。",
-        "usedInEn": "Used in UPS, distribution, switchgear, and data-center power reliability systems.",
+        "usedInEn": "用于 UPS、配电、开关柜和数据中心电力可靠性系统。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -468,22 +468,22 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "冷却剂、压缩机和热交换部件",
         "nameZh": "冷却剂、压缩机和热交换部件",
-        "nameEn": "Coolants, compressors, and heat-exchange components",
+        "nameEn": "冷却剂、压缩机和热交换部件",
         "usedIn": "用于风冷、液冷、冷冻水和热管理系统。",
         "usedInZh": "用于风冷、液冷、冷冻水和热管理系统。",
-        "usedInEn": "Used in air cooling, liquid cooling, chilled water, and thermal-management systems.",
+        "usedInEn": "用于风冷、液冷、冷冻水和热管理系统。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -495,13 +495,13 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       }
     ],
@@ -579,58 +579,58 @@
     }
   },
   "financials": {
-    "latestPeriod": "Q1 FY2026 / FY2025 baseline",
-    "latestPeriodZh": "Q1 FY2026 / FY2025 baseline；使用 SEC companyfacts 可核验候选",
-    "latestPeriodEn": "Q1 FY2026 / FY2025 baseline; SEC companyfacts-backed candidates",
+    "latestPeriod": "Q3 FY2026 / FY2025 baseline",
+    "latestPeriodZh": "Q3 FY2026 / FY2025 baseline",
+    "latestPeriodEn": "Q3 FY2026 / FY2025 baseline",
     "highlights": [
       {
-        "label": "Q1 FY2026 revenue",
-        "labelZh": "2026 财年第 1 财季 收入",
-        "labelEn": "Q1 FY2026 revenue",
-        "value": 1.242,
+        "label": "Q3 FY2026 revenue",
+        "labelZh": "Q3 FY2026 revenue",
+        "labelEn": "Q3 FY2026 revenue",
+        "value": 1.5149,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Q1 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "nvt-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2026 net income / loss",
-        "labelZh": "2026 财年第 1 财季 净利润 / 净亏损",
-        "labelEn": "Q1 FY2026 net income / loss",
-        "value": 142.4,
+        "label": "Q3 FY2026 net income / loss",
+        "labelZh": "Q3 FY2026 net income / loss",
+        "labelEn": "Q3 FY2026 net income / loss",
+        "value": 202.4,
         "unit": "USD millions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Q1 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "nvt-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2026 total assets",
-        "labelZh": "2026 财年第 1 财季 总资产",
-        "labelEn": "Q1 FY2026 total assets",
-        "value": 6.9616,
+        "label": "Q3 FY2026 total assets",
+        "labelZh": "Q3 FY2026 total assets",
+        "labelEn": "Q3 FY2026 total assets",
+        "value": 8.1027,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Q1 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "nvt-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2026 operating cash flow",
-        "labelZh": "2026 财年第 1 财季 经营现金流",
-        "labelEn": "Q1 FY2026 operating cash flow",
-        "value": 85.2,
+        "label": "Q3 FY2026 YTD operating cash flow",
+        "labelZh": "Q3 FY2026 YTD operating cash flow",
+        "labelEn": "Q3 FY2026 YTD operating cash flow",
+        "value": 571.5,
         "unit": "USD millions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Q1 FY2026",
+        "period": "YTD through 2026-09-30",
+        "periodZh": "YTD through 2026-09-30",
+        "periodEn": "YTD through 2026-09-30",
         "sourceIds": [
           "nvt-sec-companyfacts"
         ]
@@ -639,7 +639,7 @@
     "revenueMix": [
       {
         "name": "Total revenue",
-        "nameZh": "总收入",
+        "nameZh": "Total revenue",
         "nameEn": "Total revenue",
         "revenue": 3.893,
         "unit": "USD billions",
@@ -649,7 +649,7 @@
         "share": 100,
         "note": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "noteZh": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
-        "noteEn": "The batch draft uses only verifiable total revenue; segment revenue split requires later manual annual-report table review.",
+        "noteEn": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "sourceIds": [
           "nvt-sec-companyfacts"
         ]
@@ -667,24 +667,6 @@
           "nvt-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2023-09-30",
-            "periodZh": "截至 2023-09-30 的季度",
-            "periodEn": "Quarter ended 2023-09-30",
-            "value": 715.0,
-            "sourceIds": [
-              "nvt-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2024-03-31",
-            "periodZh": "截至 2024-03-31 的季度",
-            "periodEn": "Quarter ended 2024-03-31",
-            "value": 732.1,
-            "sourceIds": [
-              "nvt-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的季度",
@@ -738,6 +720,24 @@
             "sourceIds": [
               "nvt-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的季度",
+            "periodEn": "Quarter ended 2026-06-30",
+            "value": 1.4713,
+            "sourceIds": [
+              "nvt-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的季度",
+            "periodEn": "Quarter ended 2026-09-30",
+            "value": 1.5149,
+            "sourceIds": [
+              "nvt-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -752,24 +752,6 @@
           "nvt-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2023-09-30",
-            "periodZh": "截至 2023-09-30 的季度",
-            "periodEn": "Quarter ended 2023-09-30",
-            "value": 105.5,
-            "sourceIds": [
-              "nvt-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2024-03-31",
-            "periodZh": "截至 2024-03-31 的季度",
-            "periodEn": "Quarter ended 2024-03-31",
-            "value": 105.1,
-            "sourceIds": [
-              "nvt-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的季度",
@@ -823,6 +805,24 @@
             "sourceIds": [
               "nvt-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的季度",
+            "periodEn": "Quarter ended 2026-06-30",
+            "value": 215.9,
+            "sourceIds": [
+              "nvt-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的季度",
+            "periodEn": "Quarter ended 2026-09-30",
+            "value": 202.4,
+            "sourceIds": [
+              "nvt-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -840,24 +840,6 @@
         "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
         "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
         "points": [
-          {
-            "period": "2023-09-30",
-            "periodZh": "截至 2023-09-30 的年初至今",
-            "periodEn": "YTD through 2023-09-30",
-            "value": 291.6,
-            "sourceIds": [
-              "nvt-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2024-03-31",
-            "periodZh": "截至 2024-03-31 的季度",
-            "periodEn": "Quarter ended 2024-03-31",
-            "value": 90.0,
-            "sourceIds": [
-              "nvt-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的年初至今",
@@ -908,6 +890,24 @@
             "periodZh": "截至 2026-03-31 的季度",
             "periodEn": "Quarter ended 2026-03-31",
             "value": 85.2,
+            "sourceIds": [
+              "nvt-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的年初至今",
+            "periodEn": "YTD through 2026-06-30",
+            "value": 268.7,
+            "sourceIds": [
+              "nvt-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的年初至今",
+            "periodEn": "YTD through 2026-09-30",
+            "value": 571.5,
             "sourceIds": [
               "nvt-sec-companyfacts"
             ]
@@ -1111,18 +1111,36 @@
   },
   "news": [
     {
+      "date": "2026-10-30",
+      "title": "Latest SEC filing: 10-Q",
+      "titleZh": "Latest SEC filing: 10-Q",
+      "titleEn": "Latest SEC filing: 10-Q",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 10-Q filed on 2026-10-30; report date 2026-09-30.",
+      "summaryZh": "SEC submissions show a 10-Q filed on 2026-10-30; report date 2026-09-30.",
+      "summaryEn": "SEC submissions show a 10-Q filed on 2026-10-30; report date 2026-09-30.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "nvt-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-06-17",
       "title": "Latest SEC filing: 8-K",
-      "titleZh": "最新 SEC 文件：8-K",
+      "titleZh": "Latest SEC filing: 8-K",
       "titleEn": "Latest SEC filing: 8-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 8-K filed on 2026-06-17; report date 2026-06-11.",
-      "summaryZh": "SEC submissions 显示公司于 2026-06-17 提交 8-K；报告期为 2026-06-11。",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-06-17; report date 2026-06-11.",
       "summaryEn": "SEC submissions show a 8-K filed on 2026-06-17; report date 2026-06-11.",
       "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
-      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "sourceIds": [
         "nvt-sec-submissions"
@@ -1131,16 +1149,16 @@
     {
       "date": "2026-06-17",
       "title": "Recent SEC filing: 8-K",
-      "titleZh": "最新 SEC 文件：8-K",
+      "titleZh": "Recent SEC filing: 8-K",
       "titleEn": "Recent SEC filing: 8-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 8-K filed on 2026-06-17; report date 2026-06-11.",
-      "summaryZh": "SEC submissions 显示公司于 2026-06-17 提交 8-K；报告期为 2026-06-11。",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-06-17; report date 2026-06-11.",
       "summaryEn": "SEC submissions show a 8-K filed on 2026-06-17; report date 2026-06-11.",
       "impact": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
-      "impactZh": "作为本批次最新公开文件检查点；每日定时刷新仍未启用。",
+      "impactZh": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
       "impactEn": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
       "sourceIds": [
         "nvt-sec-submissions"
@@ -1148,6 +1166,69 @@
     }
   ],
   "filings": [
+    {
+      "form": "10-Q",
+      "filedAt": "2026-10-30",
+      "reportDate": "2026-09-30",
+      "title": "10-Q filed 2026-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1720635/000162828026068596/nvt-20260930.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-10-30",
+      "reportDate": "2026-10-30",
+      "title": "8-K filed 2026-10-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1720635/000162828026068391/nvt-20261030.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-09-29",
+      "reportDate": "2026-09-29",
+      "title": "8-K filed 2026-09-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1720635/000110465926111938/tm2626249d1_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-09-17",
+      "reportDate": "2026-09-17",
+      "title": "8-K filed 2026-09-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1720635/000110465926108580/tm2625610d1_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-09-16",
+      "reportDate": "2026-09-15",
+      "title": "8-K filed 2026-09-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1720635/000110465926108250/tm2625115d7_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-09-15",
+      "reportDate": "2026-09-15",
+      "title": "8-K filed 2026-09-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1720635/000110465926107974/tm2625115d3_8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-08-18",
+      "reportDate": "2026-08-14",
+      "title": "8-K filed 2026-08-18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1720635/000110465926098350/tm2623440d1_8k.htm"
+    },
+    {
+      "form": "10-Q",
+      "filedAt": "2026-07-31",
+      "reportDate": "2026-06-30",
+      "title": "10-Q filed 2026-07-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1720635/000162828026051428/nvt-20260630.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-07-31",
+      "reportDate": "2026-07-31",
+      "title": "8-K filed 2026-07-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/1720635/000162828026051203/nvt-20260731.htm"
+    },
     {
       "form": "8-K",
       "filedAt": "2026-06-17",
@@ -1168,76 +1249,13 @@
       "reportDate": "2026-03-31",
       "title": "10-Q filed 2026-05-01",
       "url": "https://www.sec.gov/Archives/edgar/data/1720635/000162828026029370/nvt-20260331.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-05-01",
-      "reportDate": "2026-05-01",
-      "title": "8-K filed 2026-05-01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1720635/000162828026029098/nvt-20260501.htm"
-    },
-    {
-      "form": "10-K",
-      "filedAt": "2026-02-17",
-      "reportDate": "2025-12-31",
-      "title": "10-K filed 2026-02-17",
-      "url": "https://www.sec.gov/Archives/edgar/data/1720635/000162828026008608/nvt-20251231.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-02-17",
-      "reportDate": "2026-02-16",
-      "title": "8-K filed 2026-02-17",
-      "url": "https://www.sec.gov/Archives/edgar/data/1720635/000110465926015527/tm266212d3_8k.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2026-02-06",
-      "reportDate": "2026-02-06",
-      "title": "8-K filed 2026-02-06",
-      "url": "https://www.sec.gov/Archives/edgar/data/1720635/000162828026005930/nvt-20260206.htm"
-    },
-    {
-      "form": "10-Q",
-      "filedAt": "2025-10-31",
-      "reportDate": "2025-09-30",
-      "title": "10-Q filed 2025-10-31",
-      "url": "https://www.sec.gov/Archives/edgar/data/1720635/000162828025047847/nvt-20250930.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-10-31",
-      "reportDate": "2025-10-31",
-      "title": "8-K filed 2025-10-31",
-      "url": "https://www.sec.gov/Archives/edgar/data/1720635/000162828025047661/nvt-20251031.htm"
-    },
-    {
-      "form": "10-Q",
-      "filedAt": "2025-08-01",
-      "reportDate": "2025-06-30",
-      "title": "10-Q filed 2025-08-01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1720635/000162828025037259/nvt-20250630.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-08-01",
-      "reportDate": "2025-08-01",
-      "title": "8-K filed 2025-08-01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1720635/000162828025037127/nvt-20250801.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-07-17",
-      "reportDate": "2025-07-17",
-      "title": "8-K filed 2025-07-17",
-      "url": "https://www.sec.gov/Archives/edgar/data/1720635/000110465925068682/tm2521047d2_8k.htm"
     }
   ],
   "sources": [
     {
       "id": "nvt-homepage",
       "title": "nVent Electric / nVent Electric company website",
-      "titleZh": "nVent Electric / nVent Electric 公司官网",
+      "titleZh": "nVent Electric / nVent Electric company website",
       "titleEn": "nVent Electric / nVent Electric company website",
       "publisher": "nVent Electric / nVent Electric",
       "url": "https://www.nvent.com/",
@@ -1250,11 +1268,11 @@
     {
       "id": "nvt-sec-submissions",
       "title": "nVent Electric / nVent Electric SEC submissions data",
-      "titleZh": "nVent Electric / nVent Electric SEC submissions 数据",
+      "titleZh": "nVent Electric / nVent Electric SEC submissions data",
       "titleEn": "nVent Electric / nVent Electric SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0001720635.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1263,11 +1281,11 @@
     {
       "id": "nvt-sec-companyfacts",
       "title": "nVent Electric / nVent Electric SEC Companyfacts XBRL data",
-      "titleZh": "nVent Electric / nVent Electric SEC Companyfacts XBRL 数据",
+      "titleZh": "nVent Electric / nVent Electric SEC Companyfacts XBRL data",
       "titleEn": "nVent Electric / nVent Electric SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001720635.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1276,7 +1294,7 @@
     {
       "id": "nvt-nasdaq-quote",
       "title": "NVT Nasdaq quote page",
-      "titleZh": "NVT Nasdaq 行情页面",
+      "titleZh": "NVT Nasdaq quote page",
       "titleEn": "NVT Nasdaq quote page",
       "publisher": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/stocks/nvt",
@@ -1289,7 +1307,7 @@
     {
       "id": "nvidia-10k-2026",
       "title": "NVIDIA FY2026 Form 10-K",
-      "titleZh": "NVIDIA 2026 财年 10-K 年报",
+      "titleZh": "NVIDIA FY2026 Form 10-K",
       "titleEn": "NVIDIA FY2026 Form 10-K",
       "publisher": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
@@ -1302,7 +1320,7 @@
     {
       "id": "nvidia-rtx-pro-systems-2025",
       "title": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
-      "titleZh": "NVIDIA RTX PRO Blackwell 服务器进入企业系统生态",
+      "titleZh": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
       "titleEn": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
       "publisher": "NVIDIA Investor Relations",
       "url": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-RTX-PRO-Servers-With-Blackwell-Coming-to-Worlds-Most-Popular-Enterprise-Systems/",

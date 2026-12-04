@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-29T09:59:23.761942Z",
+  "generatedAt": "2026-12-04T10:22:30.506356Z",
   "companyId": "spcx",
   "ticker": "SPCX",
   "query": "(SPCX OR SpaceX OR 太空探索技术公司 OR \"Space Exploration Technologies\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
@@ -9,23 +9,48 @@
       "companyId": "spcx",
       "ticker": "SPCX",
       "companyName": "SpaceX / 太空探索技术公司",
-      "date": "2026-07-29",
-      "title": "SpaceX Stock Reaches All-Time Low. Here's the Case for Buying Before Aug. 4 Earnings. - The Motley Fool",
-      "sourceName": "The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcFB6akVmS0pYdjZMam5wbkdzckVZZDd2eWFRd19VVGwtQzZSTk5pdFhXY0stVjhVc1hoNXU2bWdhZWdPMGpyanNNMlhoMUh4QjV3eEJVX1ZBT25VLUpXZm5aT2FWZk5saHgxcW8tRmxoS1lreFdIdWRNOWhQZi16N1d3a0JSS1dJdDk5bTB6SUNKVUVFeXNQQQ?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
+      "date": "2026-11-28",
+      "title": "Musk says Google is interested in renting more computing capacity from SpaceX - Reuters",
+      "sourceName": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYVpCZ09wSmxscjVrdGlzSlp3RkN6bXBWY1dmaTlWcUFMamp2MVVDLXRGSG5PakRfT1ZJYUI1dWVtbHlKZXVFMlZ0N3doYVBScXBObXVMeEEwTGxpdWVWWjhNN1hjZXUtZ01WdHBZOGpSZDh4bHFIUjdqSW0zc2lXMHdEMXNCZE83WFQ4bUczTS1HWGdQRFdNU2Y1OGtFQVpySnFGSkdzYnNTSHFxSzFSYW5WSmhveTk4RHliaDRNV1l1ZDVDZHRj?oc=5",
+      "category": "capacity-supply",
+      "categoryZh": "产能/供给",
+      "categoryEn": "Capacity / supply",
+      "score": 7,
+      "matchedAliases": [
+        "SpaceX"
+      ],
+      "matchedTerms": [
+        "capacity"
+      ],
+      "summary": "Musk says Google is interested in renting more computing capacity from SpaceX &nbsp;&nbsp; Reuters",
+      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
+      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
+      "evidenceLevel": "medium",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "spcx",
+      "ticker": "SPCX",
+      "companyName": "SpaceX / 太空探索技术公司",
+      "date": "2026-12-03",
+      "title": "Months after telling SpaceX that they intend to end contract providing OpenAI models to Elon Musk-owned C - The Times of India",
+      "sourceName": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOTEZwMUZoODctaHpzRkFpN0RkZ1BRT1Q3cHRYeDNNRlB0MmsteGdEczBpUWdiV0RWc282OW43RGhfcVBzSHhBTjJaSWFBMW5FcWRYWU40MmZRa0lSQ2pnUmlBUGFBQXFlVUFiVEw1Ry1VXzVYOXNMSXZ6OUZOV215UXpwanhuaHV6emltZEhtMkN5ektOTXN1emI2dzY4TmlqZm8xbWxyclpmb2FMU3Ezb1IteW1hdlZDTEliSi1mZmwxVjFSb0VWdVFqNWQ0c3N3a0RzVllRbjNsWFY4NFdzT05janI2X0hRYkpOMVNiUWtBSTBsY1NsSFJMd2VxX3A3NTVjOW9Ld21DMTl2dTFOS2kyNjZEVkVXblVwRkJNdlF0b1g2MXNRV1NEV1JKSmFCVXdhQTFjY0pHeXo2M1l0cnhIb0tEUjlRZ2lSUVNnZV9rcUduY2NfWm5halpKX0oxcC02Vlg4MHFOYnZGV0xz0gH0AkFVX3lxTE9QOEJpZFVZR0M3Z3hfdE1lazlKWkJJWW45SEVNQVBlc2lxdzBnQXRFa1dBSlYyQ2ZCRGVSNjZFa0hyelhDS1Vob3ppS09mSElmUVdvN3JrUWdRSnphYll0WlQ3QU9OODhBOS1QNXpFblRqQWZpdXZtZnEtR0lUQ1ZRU19PVW5DYmZQN25jc09HVHBQUk1PWldDNGFnWGcyLVd0NGQ5ZkxMMXJqN1BHODI0NzNqUmRmWUlDZlBJaFBrWmkwRWhFUG41c0hGb2t3RnpzZEVLTXViaTF1TnpMOG9XaGgxWThrbmk1MlBFNUhnM0ZZLVlDLUZlN2xrWXotOEVCVzcwRF93b3BuMlBJa3VqWk1nMG82ZG9DYXVmWk93NFNpQXZwUlhjT1NVODN3YnNHSGhjWGNiQl91c2pyT29Da3czbzd2ZnZOM3NzMGhMcHpiUWNlbnFTMkR0dEMyZ0NDYlo1UFh6VTY3Wmt5VmRnYjIydg?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
       "score": 6,
       "matchedAliases": [
         "SpaceX"
       ],
       "matchedTerms": [
-        "earnings"
+        "contract"
       ],
-      "summary": "SpaceX Stock Reaches All-Time Low. Here's the Case for Buying Before Aug. 4 Earnings. &nbsp;&nbsp; The Motley Fool",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "summary": "Months after telling SpaceX that they intend to end contract providing OpenAI models to Elon Musk-owned C &nbsp;&nbsp; The Times of India",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
@@ -34,23 +59,23 @@
       "companyId": "spcx",
       "ticker": "SPCX",
       "companyName": "SpaceX / 太空探索技术公司",
-      "date": "2026-07-29",
-      "title": "SpaceX Earnings Preview: Q2 2026 - Seeking Alpha",
-      "sourceName": "Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53YmhXRnBYSFphaG03VVVKZXdOSm5Rc0hEbnZJYW0xVUhhdU1LcTNEX01xTllOQU9ENFBjWHp4b2M5WS1VdjRSU2haak9lWEozMU5kNHpDX0lBWTFkZ3A0TWV3T2xscmZ6T0gwSHUtcDA2R0Y5LUxla0xPQXA?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
+      "date": "2026-12-01",
+      "title": "Google eyes more SpaceX computing capacity, Musk says - https://www.indiagazette.com/",
+      "sourceName": "https://www.indiagazette.com/",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRGYzd0hJSmo3SDBTLUFqbEVoQ3RybzcyUGJDZ2JBTTZwMWRjTWU4RjUwcU9vNE1hcVBJSFBDekwyOXBJc2JocExnaUE2U2haazBUblhGRW1YV3NUX3lUWlRuZ1kxdE4tN2pUeFpBQXd5MlpZX09VSjFmeWVGX0hDaTJHN1Q3Q2JFNTRMV1hWazRkcFhNYTluWVQ3U3U?oc=5",
+      "category": "capacity-supply",
+      "categoryZh": "产能/供给",
+      "categoryEn": "Capacity / supply",
       "score": 6,
       "matchedAliases": [
         "SpaceX"
       ],
       "matchedTerms": [
-        "earnings"
+        "capacity"
       ],
-      "summary": "SpaceX Earnings Preview: Q2 2026 &nbsp;&nbsp; Seeking Alpha",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "summary": "Google eyes more SpaceX computing capacity, Musk says &nbsp;&nbsp; https://www.indiagazette.com/",
+      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
+      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
@@ -59,23 +84,23 @@
       "companyId": "spcx",
       "ticker": "SPCX",
       "companyName": "SpaceX / 太空探索技术公司",
-      "date": "2026-07-28",
-      "title": "SpaceX stock loses $1.2 trillion in market cap before Q2 earnings - qz.com",
-      "sourceName": "qz.com",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTUnN6MUZVQS1uWlFDTDM1WjZlblVTM0Q1Vzk0NE1VOTlDSTdsay1PdnhrVldtLTd5TV9Sejhxa044UUlTN1pud3pEOWNEUlhBV2puRUZKS3p2bll6S1lwY1NTRkt6UGZQeVEwVmRJbw?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
+      "date": "2026-11-28",
+      "title": "Musk said Google is interested in additional SpaceX capacity - Українські Національні Новини (УНН)",
+      "sourceName": "Українські Національні Новини (УНН)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbG1DSGt6b2ZDdHEtYzJabU1xVGFTUDhpUFo4VWFfd3Q3ZTdGWlRtMXVwZU5JZGpfYnhkZk9fQmdDSVluMlFEVXJFcEs0d3l6UkJseWk4Q3BSMTZLdUZyZFVKS281d1E3cS1MbW1tSGY0LU00OG5EZlpXZ1VNYUI2VlRqSDJLVUI1ZkNFdU5helNPWDh20gGTAUFVX3lxTE1kN1N0MDRGRTkyQndVVE9nVTlJMFRzLWdTaEJ5M0RrQVhRTUZ0cXBQV0cyVzBjUDk3ZXE0Q0Q4b19UUkpRYWVCV0t0MS1uZkI0QXlLcDQxVHFQaXEtMjBPYU9FMngyandqTVdYcDBCRmpUV3BFTm5abmxvck14MnVhbTdvaXhXSmV3bTJjekdTMkJvMA?oc=5",
+      "category": "capacity-supply",
+      "categoryZh": "产能/供给",
+      "categoryEn": "Capacity / supply",
       "score": 6,
       "matchedAliases": [
         "SpaceX"
       ],
       "matchedTerms": [
-        "earnings"
+        "capacity"
       ],
-      "summary": "SpaceX stock loses $1.2 trillion in market cap before Q2 earnings &nbsp;&nbsp; qz.com",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "summary": "Musk said Google is interested in additional SpaceX capacity &nbsp;&nbsp; Українські Національні Новини (УНН)",
+      "impactZh": "这类事件可能影响产业链卡点、价格、交付周期和利润率；需要交叉验证产能规模、时间点和客户认证。",
+      "impactEn": "This type of event may affect scarce layers, pricing, delivery lead times, and margins; cross-check capacity scale, timing, and customer qualification.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
@@ -84,23 +109,23 @@
       "companyId": "spcx",
       "ticker": "SPCX",
       "companyName": "SpaceX / 太空探索技术公司",
-      "date": "2026-07-28",
-      "title": "SpaceX Rival Rocket Lab Scores Record Contract in as Space Race Engines Roar - The Daily Upside",
-      "sourceName": "The Daily Upside",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYXJVWFlVS2tOTmp6b0dLRWRvRlZ4TnhWRW9iR3hlaE9YV3hxVkNGWmwtUjJmeFB3ckhwMFRhOGxfTFd4LWxCcHVaOVBMWmFqTkctZWU1WHBSQlVQbC05S05HZ3JISlJUNXFMQVhjMnhNR3YzQ2ozWGJUUWxnTEhlMzNvWlp6SV9BaUtVdDBCMGc5M1p0RXBackFzSXgzMThpdFZDcDlqdzBqS2NvOG9qT240NW9HMlNEM3RPYmpvb3Q1M29hbkZzcmhfdw?oc=5",
-      "category": "customer-competition",
-      "categoryZh": "客户/竞争格局",
-      "categoryEn": "Customer / competition",
+      "date": "2026-11-28",
+      "title": "Google Signs $30B Deal to Rent SpaceX GPU Capacity - BASENOR - Tesla Accessories",
+      "sourceName": "BASENOR - Tesla Accessories",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU2I0bTZaa2NZbmJrNmVCakd0aExJblhIc0JHODVtZURPVTZoVGtteVlnZ2FNMWdZSnNNX2VwZVVsTmVCRWlrQnJMN3V4bUJVQmNXX3IyRnFra1EtdVUtNGE2ZDBOMldickJncWsyN3JFTlpaVnNjUWd4N3ZtTEtIMkpGRDFYajRMY09Qbw?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
       "score": 6,
       "matchedAliases": [
         "SpaceX"
       ],
       "matchedTerms": [
-        "rival"
+        "deal"
       ],
-      "summary": "SpaceX Rival Rocket Lab Scores Record Contract in as Space Race Engines Roar &nbsp;&nbsp; The Daily Upside",
-      "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
+      "summary": "Google Signs $30B Deal to Rent SpaceX GPU Capacity &nbsp;&nbsp; BASENOR - Tesla Accessories",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
@@ -109,73 +134,23 @@
       "companyId": "spcx",
       "ticker": "SPCX",
       "companyName": "SpaceX / 太空探索技术公司",
-      "date": "2026-07-27",
-      "title": "Why SpaceX’s Earnings Will Likely Be Followed by a Wave of Stock Sales - Morningstar",
-      "sourceName": "Morningstar",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRnVxcDBRRWZKb0RWeFMzd1ZRUmVsNXVYM0NKbmVSd3lHN21LZnZ0SlB5aXVVMWtUaVd3aUViVlNjWFliSjdEckRNNXdZNnVaU0VSaEdHRXJVcTh6MXRpenNtNVgtVURGVTBxNUpwamxVZ2MzSl85cGFyb2R6Uk5udjB1M0RYT0czUm9wRGdoYm5EQnVXN2I2aGxJSzg5d1V5YzRXSS10T1JHZ1Vy?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
+      "date": "2026-11-23",
+      "title": "Toxic chemicals, customer service and a toaster oven: Elon Musk’s SpaceX disputes WA state fine - Washington State Standard",
+      "sourceName": "Washington State Standard",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeUF5RnU1Z3huT3dmZnJ4SWU5Z2R1WmhOeFhrREQ4ZTAyejZZTnQ2LVVpd1hDdjFWZnZMRzh5d2pDM3NKZW1Sa0piT3JURDEwNW5VYV9zSDFkeHVYYmxDUTZmQkVGUFpaYm9HV2NmUl8tb3pkNnhjc1ZmX1pHRlN3YXJJNU9rT0NiYkh5YUxFNm13QTBvWGZlcW9SaExGblFXWlZOTkpuM3ZycHdNWm9nSWh1V3VzMEdKM01jbnlXLTBBa2o2NTNWSXlBQTlzOUlYVnNyTGFwUWRHZw?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
       "score": 6,
       "matchedAliases": [
         "SpaceX"
       ],
       "matchedTerms": [
-        "earnings"
+        "customer"
       ],
-      "summary": "Why SpaceX’s Earnings Will Likely Be Followed by a Wave of Stock Sales &nbsp;&nbsp; Morningstar",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "spcx",
-      "ticker": "SPCX",
-      "companyName": "SpaceX / 太空探索技术公司",
-      "date": "2026-07-27",
-      "title": "SpaceX Earnings Are Coming Aug. 4. Here's Why Aug. 6 Could Be Even More Important For Investors. - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON0FMenVIM3NxQ2hQWUwybG5yS3NBVGs3aWNMYnFHbEZmZ2pfMWxtUjRSSEtMeU90SGVRMjBaVUhYZ2Z6TTNBN2ZkdGstTVFocVU2a0ppRnpZaDk5WEgxS3RIUVVZTjJycWJnQWF1R3JrWXRwQWJlcXlkWVZnUThkTTFmZVVwT0NEaXJTaEZ0amRKb1dxdklDZg?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 6,
-      "matchedAliases": [
-        "SpaceX"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "SpaceX Earnings Are Coming Aug. 4. Here's Why Aug. 6 Could Be Even More Important For Investors. &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "spcx",
-      "ticker": "SPCX",
-      "companyName": "SpaceX / 太空探索技术公司",
-      "date": "2026-07-23",
-      "title": "Shares of SpaceX Supplier STMicroelectronics Slump After Guidance Quashes AI Enthusiasm - WSJ",
-      "sourceName": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWXNSX0JfUDhNcWVNUEtsSzhOZkFwSDlOWnFXZ0JiZTVtSlk5SkM5VjNvY0RWN2h3RE53a3B3Y1lBUkRXZDN1RTBmUGd1eXNtZXFmMTd3em9lamJmR1JucjlmOVplQWpTZTNCR093WXVNMkFzRFRfYzJwYjlrVDh2bTBOdUQ0VTM3ZjRCWFc2bEdmQkFGWVpNQXpYTmlIcHprM0pJMFNpQ3FxckVSUkFYdEFkbk1BdUg2dEpv?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 6,
-      "matchedAliases": [
-        "SpaceX"
-      ],
-      "matchedTerms": [
-        "guidance"
-      ],
-      "summary": "Shares of SpaceX Supplier STMicroelectronics Slump After Guidance Quashes AI Enthusiasm &nbsp;&nbsp; WSJ",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "summary": "Toxic chemicals, customer service and a toaster oven: Elon Musk’s SpaceX disputes WA state fine &nbsp;&nbsp; Washington State Standard",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."

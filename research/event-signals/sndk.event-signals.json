@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-29T09:59:22.965170Z",
+  "generatedAt": "2026-12-04T10:22:30.230676Z",
   "companyId": "sndk",
   "ticker": "SNDK",
   "query": "(SNDK OR Sandisk OR 闪迪 OR \"Sandisk Corporation\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
@@ -9,38 +9,10 @@
       "companyId": "sndk",
       "ticker": "SNDK",
       "companyName": "Sandisk / 闪迪",
-      "date": "2026-07-28",
-      "title": "Sandisk Stock Forecast: Can AI Storage Demand Justify SNDK's Premium Valuation Ahead of Earnings? - TradingKey",
-      "sourceName": "TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNelRpdnVjQlk0Mm1tLXlDeFgtbVNXNlpDUTRDZjdYbnowT2RLZXVZaG9sSFJCOUg4NXQ1ZHpURTRabkJRRTdkNTRDa2FEYVliNWVrWHQ5TnFaMERqOGg4SVpETEtPR1hRX3VHdDB3ei1paWo2SUZyS0xldHphZGI0QklsNVBXN21JUGl2em05cHdobHFyLXhfVWZGM1U2SlNVZUQ4TGx0LUhLZVpvMy1Ib08zLXRjeUtaY2FwZldDRTIwMVZGN2p1eXYyeS1pWmM?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 10,
-      "matchedAliases": [
-        "SNDK",
-        "Sandisk",
-        "SanDisk"
-      ],
-      "matchedTerms": [
-        "earnings",
-        "forecast"
-      ],
-      "summary": "Sandisk Stock Forecast: Can AI Storage Demand Justify SNDK's Premium Valuation Ahead of Earnings? &nbsp;&nbsp; TradingKey",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "sndk",
-      "ticker": "SNDK",
-      "companyName": "Sandisk / 闪迪",
-      "date": "2026-07-29",
-      "title": "Sandisk Trades at 43 Times Earnings and 7 Times Next Year's Earnings Estimates. What Has to Go Right for the Cheap Number to Win? - The Motley Fool",
-      "sourceName": "The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOckU1Uk52NXJYQVAxMVFSbE15bFZwT0IwYS1PMkRGTmlxNWk2NWV4V3dlb19GWF9vbEdfWk82Y3FFUUFsMnFUMndzQjhsVkJLd285ZzRqb25GZnlzVmQzZ1Exa1hwYmh0eHBydGZmY1RzYzk0cFpYLUEzRy1RbUFGMnBPbHFlTjktV0VWTHAtVkU5cERYOWpLbQ?oc=5",
+      "date": "2026-12-03",
+      "title": "Sandisk Climbs 17% as Goldman Backs Flash-Memory Outlook - Timothy Sykes",
+      "sourceName": "Timothy Sykes",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZzBJSktwcndVeDdfYThzbFQxTnFmdndibFFSNTBmNVRpNXFaOFdNMXdVRFktZlExclVpQ0NWQ0tJMWVFbUtZWTR2UWtKaWktT0xhNFJYQ1ExYUlrT2VtZVhIQ2hKVVdwMkN6bGMyQUdTanpEQkJHdFlDMWU0NzJVVg?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
@@ -50,87 +22,9 @@
         "SanDisk"
       ],
       "matchedTerms": [
-        "earnings"
+        "outlook"
       ],
-      "summary": "Sandisk Trades at 43 Times Earnings and 7 Times Next Year's Earnings Estimates. What Has to Go Right for the Cheap Number to Win? &nbsp;&nbsp; The Motley Fool",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "sndk",
-      "ticker": "SNDK",
-      "companyName": "Sandisk / 闪迪",
-      "date": "2026-07-27",
-      "title": "Sandisk Slides as Memory-Sector Weakness and Pre-Earnings Caution Weigh on Shares - Quiver Quantitative",
-      "sourceName": "Quiver Quantitative",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObnRXVTQ3UFE0b2FZN18ycFlSYkdSUERwVjlWMmRzcThaSS1wTkNUSUthUnVlT1VvMW14UW1HRTJqVGpZZjBsYlpRdEpieTN1NHdxeTJNSVN1dE5ySHJ6QTFLWk9obUxSVUoyZlpuUGpWWmNLMXRhalk4QVgwbTQ1bFhQcHMyQ2VYZFN6OHZKRTd0M1VmcEREeGFxTUIxYlhCc2xnQWJ0bzluTnpud3N6NmlaSnI?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 7,
-      "matchedAliases": [
-        "Sandisk",
-        "SanDisk"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Sandisk Slides as Memory-Sector Weakness and Pre-Earnings Caution Weigh on Shares &nbsp;&nbsp; Quiver Quantitative",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "sndk",
-      "ticker": "SNDK",
-      "companyName": "Sandisk / 闪迪",
-      "date": "2026-07-26",
-      "title": "Should You Buy Sandisk Stock Before It Reports Earnings on Aug. 5? - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeWRmd0c2NVNQdExpeHA0SGthbVZibzFOZFZnSGdCcFJPTlRtLXZKSzlNQ1c5MHNIWlV6b1NpYXRSNlpvb1psZEpqZVlhSHhnZHRxZWlFM3pqX1ZDeUNHVThIQ1NuclAyRGxIUjNNb0ZMaGVTbHR4dkd1YlYyNG9leldlam1uNGhIYm40aXFjN2E0Q3htQklzUjZhbFlxeEZT?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 7,
-      "matchedAliases": [
-        "Sandisk",
-        "SanDisk"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Should You Buy Sandisk Stock Before It Reports Earnings on Aug. 5? &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "sndk",
-      "ticker": "SNDK",
-      "companyName": "Sandisk / 闪迪",
-      "date": "2026-07-26",
-      "title": "Should You Buy Sandisk Stock Before It Reports Earnings on Aug. 5? - The Motley Fool",
-      "sourceName": "The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUWJPOENSRDJzWDgxNGxnYXl6UTNIUHlQbUpMX3pEVldsUWc3UkhhdVFpOXdSQU4tbmV6MjlpbTVhekJwcml5WFNfOUROZ3ozcEdDVzh1bzAtTnVTWjBLLUp2a1lMWlUxbTVJc204YVNqbE9rWXNtRGNaN1RKR2QyOEt6ei01VDQ3N1VEMndUWWxLQQ?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 7,
-      "matchedAliases": [
-        "Sandisk",
-        "SanDisk"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Should You Buy Sandisk Stock Before It Reports Earnings on Aug. 5? &nbsp;&nbsp; The Motley Fool",
+      "summary": "Sandisk Climbs 17% as Goldman Backs Flash-Memory Outlook &nbsp;&nbsp; Timothy Sykes",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",

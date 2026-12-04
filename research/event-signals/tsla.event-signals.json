@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-29T09:59:24.693432Z",
+  "generatedAt": "2026-12-04T10:22:30.762600Z",
   "companyId": "tsla",
   "ticker": "TSLA",
   "query": "(TSLA OR Tesla OR 特斯拉 OR \"Tesla, Inc.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
@@ -9,24 +9,22 @@
       "companyId": "tsla",
       "ticker": "TSLA",
       "companyName": "Tesla / 特斯拉",
-      "date": "2026-07-22",
-      "title": "Tesla (TSLA) releases Q2 2026 financial results: record revenue, big profit miss - Electrek",
-      "sourceName": "Electrek",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZcnNGVjlydzNUNlRaMmhhS2k3Vm84RmR3TmtNSEVjcUJxZkxHdDZaai0tVDlyeW1ieV9yZUZ0dkFUUFB5TDBlSkdKRnlMTTBaNEZDd2k3N0JWU3hYSWpDT1hVMEJpTEJXam4zY3pRZlJESUhEWm9F?oc=5",
+      "date": "2026-11-20",
+      "title": "Tesla (TSLA) Down 0.1% Since Last Earnings Report: Can It Rebound? - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUVNYck9rekRqelBDWURIbHJJX2R4Y2E4Vl9ZRVBKR3BsYTAxQUpJNG05aTFVZWxCeno1ZjZlQ0pIWGM0My0zcldMSG50SXkzNzRfNzJjMEc4Ymx5QUpqV1BZZGh2YkM0U1QtLVV0bVF3TnhoZXY3TUk3MVBBS3NNdTJJa1U0eWYyTHhIbg?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
-      "score": 10,
+      "score": 9,
       "matchedAliases": [
         "TSLA",
         "Tesla"
       ],
       "matchedTerms": [
-        "results",
-        "revenue",
-        "profit"
+        "earnings"
       ],
-      "summary": "Tesla (TSLA) releases Q2 2026 financial results: record revenue, big profit miss &nbsp;&nbsp; Electrek",
+      "summary": "Tesla (TSLA) Down 0.1% Since Last Earnings Report: Can It Rebound? &nbsp;&nbsp; Yahoo Finance",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -37,24 +35,49 @@
       "companyId": "tsla",
       "ticker": "TSLA",
       "companyName": "Tesla / 特斯拉",
-      "date": "2026-07-22",
-      "title": "Tesla misses on earnings, as free cash flow turns negative and margins slide - CNBC",
+      "date": "2026-11-16",
+      "title": "Tesla (TSLA): 20,260 Calls in One Contract, 9x Open Interest - Moomoo",
+      "sourceName": "Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaG1tV0pLYk9rS0JZRDJOSm9wbE5MR2ZOM2toc1JELTF3OHlHUUVCV1diXzJlMUl2amF3T0ZIT3VYNFFES0JMR2RPY2lBMXVya2pjMC1DODZCVkdZMXVRbEZvSS1RTElLUzlFSno1WHFRWHV0V2dZcHIzeXNyanNfVkV4R0xDVU5nX1F0NHZVZlhRSDBaa2x2WndRWWFycHVaODNV?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 9,
+      "matchedAliases": [
+        "TSLA",
+        "Tesla"
+      ],
+      "matchedTerms": [
+        "contract"
+      ],
+      "summary": "Tesla (TSLA): 20,260 Calls in One Contract, 9x Open Interest &nbsp;&nbsp; Moomoo",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "tsla",
+      "ticker": "TSLA",
+      "companyName": "Tesla / 特斯拉",
+      "date": "2026-12-03",
+      "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX - CNBC",
       "sourceName": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01YUI4bnRzTWNFcFNkV0t4aXZpV1NiSkpkb2RDa0FPaE10cHd2anViVTY1azdqQVNPN2N1eWJoalhZSjd6MmxCSTVmNHpUZTRjZ2ozSG5DR0o4Wkc0VzdhcDhFeEtCbTc1bUU3UnE1em9CNURubDFpQkJfONIBgAFBVV95cUxNWG5oWG9wRWpjZERicThsN1dIQUZTSlo2bE5qQlZMcXpLY2VZNXRRWmhDdnFObm5RdmF3c2hRN1lmUmlSWFF6WnFHWW9sc1VoM3lfcUJwWjNIaU55RU9ycy1iTm9zWmtIUTZEY0dpT1pkLTVEMnhrUWpGQ1I5NkZHXw?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 8,
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wVHliODZTc1NMZERUUkFoS0FldElBWEZYOGpEQk16TWNtUERwdVAwc01aaVBVMjN3MkpxYXJ6V2QzTkxOaS1SYktld2dsVDhhX084ZTJNNUbSAV5BVV95cUxNRExUbjFyTGZuSnhLRk9JZXBaUk1hMHhOTWktVXVDYjNiTDA3dTVQWmY3dXpCX0F6Nm84dDNwb1A3TVkzM2lJZkg4UTVBYWZXa1RITHgtT2xxTkxIWHNR?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 7,
       "matchedAliases": [
         "Tesla"
       ],
       "matchedTerms": [
-        "earnings",
-        "margin"
+        "agreement"
       ],
-      "summary": "Tesla misses on earnings, as free cash flow turns negative and margins slide &nbsp;&nbsp; CNBC",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "summary": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX &nbsp;&nbsp; CNBC",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
       "evidenceLevel": "medium",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
@@ -63,37 +86,10 @@
       "companyId": "tsla",
       "ticker": "TSLA",
       "companyName": "Tesla / 特斯拉",
-      "date": "2026-07-22",
-      "title": "Tesla Q2 2026 earnings: revenue beats, profit misses estimates - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQVp6eHkyX01QWlk3RDZyREhvZTlMNUhla0ZPZV9DcDM5MTIzXzJoYkZJbklhT2JIc3YwQVVnak1mTjFCTXdHYnp2V0YyOHJNLVpmT0xvc0FLWmVEQnhGN2RpQ2oxbjhiREw2X19ULWJuYnN0dkhPbVg0aFUySE0zeVIyZkhyQmoyVzVCWF9YUkNPazIxT2dQLWdhOA?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 8,
-      "matchedAliases": [
-        "Tesla"
-      ],
-      "matchedTerms": [
-        "earnings",
-        "revenue",
-        "profit"
-      ],
-      "summary": "Tesla Q2 2026 earnings: revenue beats, profit misses estimates &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "tsla",
-      "ticker": "TSLA",
-      "companyName": "Tesla / 特斯拉",
-      "date": "2026-07-22",
-      "title": "Tesla Earnings Miss Despite Strong EV Sales; Elon Musk Preaches Robotaxi Caution - Investor's Business Daily",
+      "date": "2026-11-13",
+      "title": "America's Greatest Opportunities: The Earnings Gap That Put Tesla Stock At Ludicrous Speed - Investor's Business Daily",
       "sourceName": "Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR2F6UGZwZllxS3FUZ0lia18yM2JRLTdETUlWOFNwcjVqUXpwY0E0Nmw2VTVlMlR4ZlhYTm9obGV3UFVWTUJGZlluc0gyMzg4V0F2SXozdnJvRm91RzBOaVdsOTh2aExLb01pYTFVZ0szNXFoNjVQQW9tZlJOb2d4dll6S2JsbUMzeVJ6bkFqcGxQcEFPeDJDX1RR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNajU4VEdXY0RXNUVhSDhROGxVWFZEWmloNGtfR2M4SkhRa1hKd1NWSjhWOE41MjFNalp3MUlHcjhPZGVGS3dNVDFDUUNEWkVvMHhSQVdyNTZYbHhQdnJpN3lVWXhvYTRYOHZxNFctZWw2Y2lMMld1MUVQU2p1T2VmWWpPbEwxX0Q2WjhMNWZGb0VHWlU?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
@@ -104,7 +100,7 @@
       "matchedTerms": [
         "earnings"
       ],
-      "summary": "Tesla Earnings Miss Despite Strong EV Sales; Elon Musk Preaches Robotaxi Caution &nbsp;&nbsp; Investor's Business Daily",
+      "summary": "America's Greatest Opportunities: The Earnings Gap That Put Tesla Stock At Ludicrous Speed &nbsp;&nbsp; Investor's Business Daily",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "medium",
@@ -115,99 +111,23 @@
       "companyId": "tsla",
       "ticker": "TSLA",
       "companyName": "Tesla / 特斯拉",
-      "date": "2026-07-22",
-      "title": "Tesla’s profits slide despite growing revenue as it pivots to robotics and AI - The Guardian",
-      "sourceName": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0VWduT0M1S3QyWU80WEpvQTZ5Y2M3MC1YVVVRZGx1dm92RnYtdHp0RkVlRGdqOUdVdEFIRXlCcERNZW1BQ09xOGpLZlZ2VFgyREtPLW91S25UWWtBOUJJS1JYZFo1YnF5dXJVaWg3NXBTalpRa1F6dE13ZUxUZw?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 7,
-      "matchedAliases": [
-        "Tesla"
-      ],
-      "matchedTerms": [
-        "revenue",
-        "profit"
-      ],
-      "summary": "Tesla’s profits slide despite growing revenue as it pivots to robotics and AI &nbsp;&nbsp; The Guardian",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "tsla",
-      "ticker": "TSLA",
-      "companyName": "Tesla / 特斯拉",
-      "date": "2026-07-21",
-      "title": "Here’s How Much Traders See Tesla Stock Moving After Earnings - Investopedia",
-      "sourceName": "Investopedia",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN1ZhQThZcmx2SFZiUFlBT1owWkpUM2pYOGRjbEU4ZDdtaF90dFNoelpKWlVoOTY5XzQ4S04yRGFKelJ4UG41d0FOZGFHczJuNVQ2ZXo0dlA2ZEx2SW93anRZMnkySjRsaW5UTzZqMmpNSzNTb0VhTGxXbkVoMjRWZWJzdk9KaTRaZFYtV1o5NVpqckxNRUsyRGtTbDV2ODFmdGJDODFVSGo4WWdNYWIyQ0djbFlWbW1qelNKZkFJdw?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 7,
-      "matchedAliases": [
-        "Tesla"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Here’s How Much Traders See Tesla Stock Moving After Earnings &nbsp;&nbsp; Investopedia",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "medium",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "tsla",
-      "ticker": "TSLA",
-      "companyName": "Tesla / 特斯拉",
-      "date": "2026-07-20",
-      "title": "The bar for Tesla earnings is sky-high. Here's why and how options traders can capitalize - CNBC",
-      "sourceName": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVXVGbVh1NDc5TFIzeVRseUZRVTVBV1ZpWFJ3cXdIaWFXSFZOaXJkckF2dEg2Z0h3Z0x2OVNWeExMejVBU1hPdU4tcUQ3Y2tzOUY5TWl0dzBEOFRzb1czdzR2eTd5NnZKdk4zX1BmTHFkZURsb1hra1ZHSHppV1FsYWd0TkswTGJOMDR6eUx2clZDakZzMmRGUEI0ZDRFSV9WM2pMZ2V4VzloaGpRNll0bnotRTBRdnVCYW1pYWs5UXRXQdIBxwFBVV95cUxNbGdKTFJBWm41VThEZzhRUmJGWFFJQ1VEX3dSc2h2bURCSTVZeW13aDk2WnJidTZwc0x5YjZ6dkxkSVEwdk1NOHBCTTNXcWFvZWFVQTVwLXZNWFY4NEdwQkUybGxTRUxhTGFEZEFNTjRnSXRhZ2l6czJwWUctRzB6VHFUTXBEQzZSN1NrLVhZUFJycXBTQm41aVRmR2o2WXdUQ1NSQnN5NWFjX3VPMXJ0U1lTbDZrdUsyVDRYTkE4NDM5QjRtVW53?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 7,
-      "matchedAliases": [
-        "Tesla"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "The bar for Tesla earnings is sky-high. Here's why and how options traders can capitalize &nbsp;&nbsp; CNBC",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "medium",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "tsla",
-      "ticker": "TSLA",
-      "companyName": "Tesla / 特斯拉",
-      "date": "2026-07-22",
-      "title": "Tesla earnings are coming — here's how investors can protect against the downside: Alpha Options Playbook - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObWgxVHkwU0JjSlFGck9RUXpXZTBNUVhZMFp2MDFLTzRsWldUXzhIUW82U3lJM3JpU19RbGFIaVduNnc0aW9paHphYWcxSzdxUDdsRkw3LXZKeHJGQThydGVjbmVMb0p3ZUEybHotZ0pOV09ScGZkOXhOMjd5dGhEWXRxTVFNZlp3Z05Xbl95c0RBdHVtRjA3clpxTUJSd0dEUmtnejFYMEpRcEk2YXU2aXp0M1M0TjBDU2hTSndiVUtXdk1pVktaNC05b3NvSzdlTjY4NlFSMmNuTWlVdUUyU0FzVEFRT2FOWlNpMlJ0UHc?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
+      "date": "2026-11-24",
+      "title": "Tesla uses contract fine print to push sudden-acceleration lawsuits into private arbitration - The Cool Down",
+      "sourceName": "The Cool Down",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZWxmUWhLaVRkSGxoYWQ4T056YTc0dGRyRU5Wc3hWQXhWU2NMbEI2cWpmbHk5ajhiNkxyem5sVXZPakE2TDNJUzhfUThaNVMxbGFQY2IzRnFVOXpfMGlCQmtSTE9ValFXOUZVcThCY1VZbUlzWmxFanUyVWUzbU5SNmwySHQ5RENKU2E3NVFCZnM2OTRYVkpzaW4yaTVJTEk?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
       "score": 6,
       "matchedAliases": [
         "Tesla"
       ],
       "matchedTerms": [
-        "earnings"
+        "contract"
       ],
-      "summary": "Tesla earnings are coming — here's how investors can protect against the downside: Alpha Options Playbook &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "summary": "Tesla uses contract fine print to push sudden-acceleration lawsuits into private arbitration &nbsp;&nbsp; The Cool Down",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
@@ -216,10 +136,10 @@
       "companyId": "tsla",
       "ticker": "TSLA",
       "companyName": "Tesla / 特斯拉",
-      "date": "2026-07-22",
-      "title": "Tesla earnings train spotlight on SpaceX plans and AI investments - Axios",
-      "sourceName": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CSzlmUE82VkZCS0pKbDd5ZVM2SWw5WW05aE1Jd0dTRTFOTFE5LTNBVHRnZzlOMWtfN3Ewd3phWWgzMWxwUi1zZEpjR2YySEZrdTdCanR5YzdFTkcxQUQ5c0FnVl9zUTRlMXdJa3c3YldubXZtdXRobklxV2Q?oc=5",
+      "date": "2026-11-23",
+      "title": "Tesla Model Y and Model 3 Financing Rates Rise: 5 Details That Matter - BASENOR - Tesla Accessories",
+      "sourceName": "BASENOR - Tesla Accessories",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZUpsTVE0QmlLdmd6cTZCRWhKaXhpOGlCUmVJUkttdVFUejhrNy1UUS0yVUticGpsLU00eXh3UHRGRW10MU9ZSTlOTDlvVURTY0JITDFFNWt2ZmExbk5hUUVlcUEtcklySmhvVVVNWm9fQWZ2ODJUWHUzdDVZM19ycERzeFh1ajlLYk1EMk9iZF92aFFRbnVkU05ISDVEbGdrcUlhNHFR?oc=5",
       "category": "financing-capex",
       "categoryZh": "融资/资本开支",
       "categoryEn": "Financing / capex",
@@ -228,9 +148,34 @@
         "Tesla"
       ],
       "matchedTerms": [
-        "investment"
+        "financing"
       ],
-      "summary": "Tesla earnings train spotlight on SpaceX plans and AI investments &nbsp;&nbsp; Axios",
+      "summary": "Tesla Model Y and Model 3 Financing Rates Rise: 5 Details That Matter &nbsp;&nbsp; BASENOR - Tesla Accessories",
+      "impactZh": "这类事件可能影响扩产资金、摊薄、资产负债表和现金流压力；需要确认融资条款和资金用途。",
+      "impactEn": "This type of event may affect expansion funding, dilution, balance-sheet risk, and cash-flow pressure; verify financing terms and use of proceeds.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "tsla",
+      "ticker": "TSLA",
+      "companyName": "Tesla / 特斯拉",
+      "date": "2026-11-27",
+      "title": "Tesla Financing Reportedly Rises to 2.99% APR From 2.49% - shattered.io",
+      "sourceName": "shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQczd6Mmp5YUhISGxtU1R3SDF0YVN1QzdSVmloZ1Fqd0lzWXhSbkRWaUloOC1iZXNUSjg4ekNLUGRhNmxTams5YzViRm9OdVpfZ01fNmVYM3pjNFd4cGpGY3dNTGZKWFlGQl9PUzNGb1VMVm91UnhIWDd4bkczcUtLcTNrR2txWXEwcFhz?oc=5",
+      "category": "financing-capex",
+      "categoryZh": "融资/资本开支",
+      "categoryEn": "Financing / capex",
+      "score": 5,
+      "matchedAliases": [
+        "Tesla"
+      ],
+      "matchedTerms": [
+        "financing"
+      ],
+      "summary": "Tesla Financing Reportedly Rises to 2.99% APR From 2.49% &nbsp;&nbsp; shattered.io",
       "impactZh": "这类事件可能影响扩产资金、摊薄、资产负债表和现金流压力；需要确认融资条款和资金用途。",
       "impactEn": "This type of event may affect expansion funding, dilution, balance-sheet risk, and cash-flow pressure; verify financing terms and use of proceeds.",
       "evidenceLevel": "weak",

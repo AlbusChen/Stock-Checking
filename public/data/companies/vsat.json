@@ -18,7 +18,7 @@
     "政府通信"
   ],
   "homepage": "https://www.viasat.com/",
-  "lastUpdated": "2026-07-29T10:08:45.819662Z",
+  "lastUpdated": "2026-12-04T10:19:50.889923Z",
   "summary": "Viasat 是卫星宽带、移动连接和政府通信公司，是 Starlink 宽带/移动连接业务的重要上市可比与竞争样本。公司财年截至 3 月 31 日。",
   "summaryZh": "Viasat 是卫星宽带、移动连接和政府通信公司，是 Starlink 宽带/移动连接业务的重要上市可比与竞争样本。公司财年截至 3 月 31 日。",
   "summaryEn": "Viasat is a satellite broadband, mobility-connectivity, and government-communications company, making it an important public comparable/competitor for Starlink broadband and mobility connectivity. Its fiscal year ends March 31.",
@@ -41,24 +41,32 @@
       {
         "name": "卫星服务",
         "nameZh": "卫星服务",
-        "nameEn": "Satellite services",
+        "nameEn": "卫星服务",
         "description": "面向消费者、企业、航空、海事和移动平台的宽带/连接服务。",
         "descriptionZh": "面向消费者、企业、航空、海事和移动平台的宽带/连接服务。",
         "descriptionEn": "Broadband/connectivity services for consumer, enterprise, aviation, maritime, and mobility platforms.",
         "sourceIds": [
           "vsat-10k-2026"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": "",
+        "noteZh": "",
+        "noteEn": ""
       },
       {
         "name": "政府与国防",
         "nameZh": "政府与国防",
-        "nameEn": "Government and defense",
+        "nameEn": "政府与国防",
         "description": "向政府和国防客户提供安全通信、设备和网络能力。",
         "descriptionZh": "向政府和国防客户提供安全通信、设备和网络能力。",
         "descriptionEn": "Secure communications, equipment, and network capabilities for government and defense customers.",
         "sourceIds": [
           "vsat-10k-2026"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": "",
+        "noteZh": "",
+        "noteEn": ""
       }
     ],
     "description": "公司提供卫星服务、移动连接、政府与国防通信以及相关地面/终端设备。",
@@ -111,7 +119,7 @@
       {
         "id": "tier-0",
         "title": "Target company",
-        "titleZh": "目标公司",
+        "titleZh": "Target company",
         "titleEn": "Target company",
         "entities": [
           {
@@ -120,7 +128,7 @@
             "nameEn": "Viasat, Inc.",
             "relationship": "目标公司；公司提供卫星服务、移动连接、政府与国防通信以及相关地面/终端设备。",
             "relationshipZh": "目标公司；公司提供卫星服务、移动连接、政府与国防通信以及相关地面/终端设备。",
-            "relationshipEn": "Target company; The company provides satellite services, mobility connectivity, government and defense communications, and related ground/terminal equipment.",
+            "relationshipEn": "Viasat / 维亚萨特 is tracked in the Target company layer for 卫星服务, 政府与国防. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "卫星服务",
               "政府与国防"
@@ -130,8 +138,8 @@
               "政府与国防"
             ],
             "productsServicesEn": [
-              "Satellite services",
-              "Government and defense"
+              "卫星服务",
+              "政府与国防"
             ],
             "sourceIds": [
               "vsat-10k-2026"
@@ -176,13 +184,13 @@
           "复合材料结构"
         ],
         "materialsEn": [
-          "RF semiconductor materials",
-          "Antenna metals and dielectric materials",
-          "Composite structures"
+          "射频半导体材料",
+          "天线金属与介质材料",
+          "复合材料结构"
         ],
         "notes": "目标公司本身。",
         "notesZh": "目标公司本身。",
-        "notesEn": "Target company itself.",
+        "notesEn": "目标公司本身。",
         "confidence": "high",
         "sourceIds": [
           "vsat-10k-2026"
@@ -191,7 +199,7 @@
       {
         "id": "tier-1",
         "title": "Critical upstream inputs",
-        "titleZh": "关键上游投入",
+        "titleZh": "Critical upstream inputs",
         "titleEn": "Critical upstream inputs",
         "entities": [
           {
@@ -200,7 +208,7 @@
             "nameEn": "Satellite, launch, and ground-network supply chain",
             "relationship": "支撑卫星平台、入轨服务、地面站/网关、网络运营和服务可用性；具体企业需合同披露后逐项确认。",
             "relationshipZh": "支撑卫星平台、入轨服务、地面站/网关、网络运营和服务可用性；具体企业需合同披露后逐项确认。",
-            "relationshipEn": "Supports satellite platforms, access to orbit, ground stations/gateways, network operations, and service availability; specific companies should be confirmed contract by contract when disclosed.",
+            "relationshipEn": "卫星、发射与地面网络供应链 is tracked in the Critical upstream inputs layer for 卫星平台, 发射服务, 地面站与网关. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "卫星平台",
               "发射服务",
@@ -212,9 +220,9 @@
               "地面站与网关"
             ],
             "productsServicesEn": [
-              "satellite platforms",
-              "launch services",
-              "ground stations and gateways"
+              "卫星平台",
+              "发射服务",
+              "地面站与网关"
             ],
             "sourceIds": [
               "vsat-10k-2026"
@@ -241,7 +249,7 @@
             "nameEn": "Terminal, antenna, RF, and communications-module supply chain",
             "relationship": "终端设备、天线、调制解调器、射频部件和通信芯片模组是连接服务落地的关键投入。",
             "relationshipZh": "终端设备、天线、调制解调器、射频部件和通信芯片模组是连接服务落地的关键投入。",
-            "relationshipEn": "Terminals, antennas, modems, RF components, and communications chip modules are key inputs for connectivity services.",
+            "relationshipEn": "终端、天线、射频与通信模组供应链 is tracked in the Critical upstream inputs layer for 用户终端, 天线/RF 部件, 通信模组. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "用户终端",
               "天线/RF 部件",
@@ -253,9 +261,9 @@
               "通信模组"
             ],
             "productsServicesEn": [
-              "user terminals",
-              "antenna/RF components",
-              "communications modules"
+              "用户终端",
+              "天线/RF 部件",
+              "通信模组"
             ],
             "sourceIds": [
               "vsat-10k-2026"
@@ -297,13 +305,13 @@
           "复合材料结构"
         ],
         "materialsEn": [
-          "RF semiconductor materials",
-          "Antenna metals and dielectric materials",
-          "Composite structures"
+          "射频半导体材料",
+          "天线金属与介质材料",
+          "复合材料结构"
         ],
         "notes": "供应商以类别呈现；具名上市公司需在合同或年报明确披露后再升级。",
         "notesZh": "供应商以类别呈现；具名上市公司需在合同或年报明确披露后再升级。",
-        "notesEn": "Suppliers are shown by category; named listed companies should be upgraded only after contract or annual-report disclosure.",
+        "notesEn": "供应商以类别呈现；具名上市公司需在合同或年报明确披露后再升级。",
         "confidence": "medium",
         "sourceIds": [
           "vsat-10k-2026"
@@ -314,10 +322,10 @@
       {
         "name": "射频半导体材料",
         "nameZh": "射频半导体材料",
-        "nameEn": "RF semiconductor materials",
+        "nameEn": "射频半导体材料",
         "usedIn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "usedInZh": "用于卫星平台、天线、射频链路、终端或电源系统。",
-        "usedInEn": "Used in satellite platforms, antennas, RF links, terminals, or power systems.",
+        "usedInEn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯材料/特种化学品加工"
@@ -327,21 +335,21 @@
           "高纯材料/特种化学品加工"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity materials and specialty-chemical processing"
+          "矿产开采与冶炼",
+          "高纯材料/特种化学品加工"
         ],
         "risk": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "riskZh": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
-        "riskEn": "Availability can be affected by price, qualification cycles, geopolitical supply, and space-grade reliability requirements.",
+        "riskEn": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "天线金属与介质材料",
         "nameZh": "天线金属与介质材料",
-        "nameEn": "Antenna metals and dielectric materials",
+        "nameEn": "天线金属与介质材料",
         "usedIn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "usedInZh": "用于卫星平台、天线、射频链路、终端或电源系统。",
-        "usedInEn": "Used in satellite platforms, antennas, RF links, terminals, or power systems.",
+        "usedInEn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯材料/特种化学品加工"
@@ -351,21 +359,21 @@
           "高纯材料/特种化学品加工"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity materials and specialty-chemical processing"
+          "矿产开采与冶炼",
+          "高纯材料/特种化学品加工"
         ],
         "risk": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "riskZh": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
-        "riskEn": "Availability can be affected by price, qualification cycles, geopolitical supply, and space-grade reliability requirements.",
+        "riskEn": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "复合材料结构",
         "nameZh": "复合材料结构",
-        "nameEn": "Composite structures",
+        "nameEn": "复合材料结构",
         "usedIn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "usedInZh": "用于卫星平台、天线、射频链路、终端或电源系统。",
-        "usedInEn": "Used in satellite platforms, antennas, RF links, terminals, or power systems.",
+        "usedInEn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯材料/特种化学品加工"
@@ -375,21 +383,21 @@
           "高纯材料/特种化学品加工"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity materials and specialty-chemical processing"
+          "矿产开采与冶炼",
+          "高纯材料/特种化学品加工"
         ],
         "risk": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "riskZh": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
-        "riskEn": "Availability can be affected by price, qualification cycles, geopolitical supply, and space-grade reliability requirements.",
+        "riskEn": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "航天级电子元件",
         "nameZh": "航天级电子元件",
-        "nameEn": "Space-grade electronics",
+        "nameEn": "航天级电子元件",
         "usedIn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "usedInZh": "用于卫星平台、天线、射频链路、终端或电源系统。",
-        "usedInEn": "Used in satellite platforms, antennas, RF links, terminals, or power systems.",
+        "usedInEn": "用于卫星平台、天线、射频链路、终端或电源系统。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯材料/特种化学品加工"
@@ -399,12 +407,12 @@
           "高纯材料/特种化学品加工"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity materials and specialty-chemical processing"
+          "矿产开采与冶炼",
+          "高纯材料/特种化学品加工"
         ],
         "risk": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "riskZh": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
-        "riskEn": "Availability can be affected by price, qualification cycles, geopolitical supply, and space-grade reliability requirements.",
+        "riskEn": "价格、认证周期、地缘供应和航天级可靠性要求会影响可得性。",
         "confidence": "medium"
       }
     ],
@@ -613,58 +621,58 @@
     ]
   },
   "financials": {
-    "latestPeriod": "Q3 FY2026 / FY2026 baseline",
-    "latestPeriodZh": "Q3 FY2026 / FY2026 baseline；使用 SEC companyfacts 可核验候选",
-    "latestPeriodEn": "Q3 FY2026 / FY2026 baseline; SEC companyfacts-backed candidates",
+    "latestPeriod": "Q2 FY2027 / FY2026 baseline",
+    "latestPeriodZh": "Q2 FY2027 / FY2026 baseline",
+    "latestPeriodEn": "Q2 FY2027 / FY2026 baseline",
     "highlights": [
       {
-        "label": "Q3 FY2026 revenue",
-        "labelZh": "2026 财年第 3 财季 收入",
-        "labelEn": "Q3 FY2026 revenue",
-        "value": 1.157,
+        "label": "Q2 FY2027 revenue",
+        "labelZh": "Q2 FY2027 revenue",
+        "labelEn": "Q2 FY2027 revenue",
+        "value": 1.18,
         "unit": "USD billions",
-        "period": "Quarter ended 2025-12-31",
-        "periodZh": "截至 2025-12-31 的季度",
-        "periodEn": "Q3 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "vsat-sec-companyfacts"
         ]
       },
       {
-        "label": "Q3 FY2026 net income / loss",
-        "labelZh": "2026 财年第 3 财季 净利润 / 净亏损",
-        "labelEn": "Q3 FY2026 net income / loss",
-        "value": 24.968,
+        "label": "Q2 FY2027 net income / loss",
+        "labelZh": "Q2 FY2027 net income / loss",
+        "labelEn": "Q2 FY2027 net income / loss",
+        "value": -128.655,
         "unit": "USD millions",
-        "period": "Quarter ended 2025-12-31",
-        "periodZh": "截至 2025-12-31 的季度",
-        "periodEn": "Q3 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "vsat-sec-companyfacts"
         ]
       },
       {
-        "label": "FY2026 total assets",
-        "labelZh": "2026 财年 总资产",
-        "labelEn": "FY2026 total assets",
-        "value": 15.2266,
+        "label": "Q2 FY2027 total assets",
+        "labelZh": "Q2 FY2027 total assets",
+        "labelEn": "Q2 FY2027 total assets",
+        "value": 15.029,
         "unit": "USD billions",
-        "period": "FY2026",
-        "periodZh": "2026 财年",
-        "periodEn": "FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "vsat-sec-companyfacts"
         ]
       },
       {
-        "label": "Q3 FY2026 YTD operating cash flow",
-        "labelZh": "2026 财年第 3 财季 年初至今经营现金流",
-        "labelEn": "Q3 FY2026 YTD operating cash flow",
-        "value": 1.2676,
-        "unit": "USD billions",
-        "period": "YTD through 2025-12-31",
-        "periodZh": "截至 2025-12-31 的年初至今",
-        "periodEn": "YTD through 2025-12-31",
+        "label": "Q2 FY2027 YTD operating cash flow",
+        "labelZh": "Q2 FY2027 YTD operating cash flow",
+        "labelEn": "Q2 FY2027 YTD operating cash flow",
+        "value": 545.505,
+        "unit": "USD millions",
+        "period": "YTD through 2026-09-30",
+        "periodZh": "YTD through 2026-09-30",
+        "periodEn": "YTD through 2026-09-30",
         "sourceIds": [
           "vsat-sec-companyfacts"
         ]
@@ -674,24 +682,28 @@
       {
         "name": "卫星服务与移动连接",
         "nameZh": "卫星服务与移动连接",
-        "nameEn": "Satellite services and mobility connectivity",
+        "nameEn": "卫星服务与移动连接",
         "note": "覆盖宽带、航空、海事和企业连接；本次未录入未经人工逐表复核的分部历史收入。",
         "noteZh": "覆盖宽带、航空、海事和企业连接；本次未录入未经人工逐表复核的分部历史收入。",
-        "noteEn": "Covers broadband, aviation, maritime, and enterprise connectivity; this batch does not record segment historical revenue that was not table-reviewed manually.",
+        "noteEn": "覆盖宽带、航空、海事和企业连接；本次未录入未经人工逐表复核的分部历史收入。",
         "sourceIds": [
           "vsat-10k-2026"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": ""
       },
       {
         "name": "政府与国防通信",
         "nameZh": "政府与国防通信",
-        "nameEn": "Government and defense communications",
+        "nameEn": "政府与国防通信",
         "note": "安全通信和政府网络能力是与 SpaceX 政府/国防主题对比的重要板块。",
         "noteZh": "安全通信和政府网络能力是与 SpaceX 政府/国防主题对比的重要板块。",
-        "noteEn": "Secure communications and government network capability are important for comparison with SpaceX government/defense themes.",
+        "noteEn": "安全通信和政府网络能力是与 SpaceX 政府/国防主题对比的重要板块。",
         "sourceIds": [
           "vsat-10k-2026"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": ""
       }
     ],
     "trends": [
@@ -706,24 +718,6 @@
           "vsat-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2023-09-30",
-            "periodZh": "截至 2023-09-30 的季度",
-            "periodEn": "Quarter ended 2023-09-30",
-            "value": 1.2254,
-            "sourceIds": [
-              "vsat-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2023-12-31",
-            "periodZh": "截至 2023-12-31 的季度",
-            "periodEn": "Quarter ended 2023-12-31",
-            "value": 1.1285,
-            "sourceIds": [
-              "vsat-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的季度",
@@ -777,6 +771,24 @@
             "sourceIds": [
               "vsat-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的季度",
+            "periodEn": "Quarter ended 2026-06-30",
+            "value": 1.1565,
+            "sourceIds": [
+              "vsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的季度",
+            "periodEn": "Quarter ended 2026-09-30",
+            "value": 1.18,
+            "sourceIds": [
+              "vsat-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -791,24 +803,6 @@
           "vsat-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2023-09-30",
-            "periodZh": "截至 2023-09-30 的季度",
-            "periodEn": "Quarter ended 2023-09-30",
-            "value": -767.238,
-            "sourceIds": [
-              "vsat-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2023-12-31",
-            "periodZh": "截至 2023-12-31 的季度",
-            "periodEn": "Quarter ended 2023-12-31",
-            "value": -124.399,
-            "sourceIds": [
-              "vsat-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的季度",
@@ -862,6 +856,24 @@
             "sourceIds": [
               "vsat-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的季度",
+            "periodEn": "Quarter ended 2026-06-30",
+            "value": -51.741,
+            "sourceIds": [
+              "vsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的季度",
+            "periodEn": "Quarter ended 2026-09-30",
+            "value": -128.655,
+            "sourceIds": [
+              "vsat-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -870,7 +882,7 @@
         "label": "Quarterly operating cash flow as reported",
         "labelZh": "财季按披露周期经营现金流",
         "labelEn": "Quarterly operating cash flow as reported",
-        "unit": "USD billions",
+        "unit": "USD millions",
         "cadence": "quarterly",
         "sourceIds": [
           "vsat-sec-companyfacts"
@@ -879,24 +891,6 @@
         "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
         "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
         "points": [
-          {
-            "period": "2023-09-30",
-            "periodZh": "截至 2023-09-30 的年初至今",
-            "periodEn": "YTD through 2023-09-30",
-            "value": 322.642,
-            "sourceIds": [
-              "vsat-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2023-12-31",
-            "periodZh": "截至 2023-12-31 的年初至今",
-            "periodEn": "YTD through 2023-12-31",
-            "value": 456.21,
-            "sourceIds": [
-              "vsat-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的季度",
@@ -947,6 +941,24 @@
             "periodZh": "截至 2025-12-31 的年初至今",
             "periodEn": "YTD through 2025-12-31",
             "value": 1.2676,
+            "sourceIds": [
+              "vsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的季度",
+            "periodEn": "Quarter ended 2026-06-30",
+            "value": 260.55,
+            "sourceIds": [
+              "vsat-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的年初至今",
+            "periodEn": "YTD through 2026-09-30",
+            "value": 545.505,
             "sourceIds": [
               "vsat-sec-companyfacts"
             ]
@@ -1074,18 +1086,36 @@
   },
   "news": [
     {
+      "date": "2026-11-06",
+      "title": "Latest SEC filing: 10-Q",
+      "titleZh": "Latest SEC filing: 10-Q",
+      "titleEn": "Latest SEC filing: 10-Q",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 10-Q filed on 2026-11-06; report date 2026-09-30.",
+      "summaryZh": "SEC submissions show a 10-Q filed on 2026-11-06; report date 2026-09-30.",
+      "summaryEn": "SEC submissions show a 10-Q filed on 2026-11-06; report date 2026-09-30.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "vsat-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-05-29",
       "title": "Latest SEC filing: 10-K",
-      "titleZh": "最新 SEC 文件：10-K",
+      "titleZh": "Latest SEC filing: 10-K",
       "titleEn": "Latest SEC filing: 10-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 10-K filed on 2026-05-29; report date 2026-03-31.",
-      "summaryZh": "SEC submissions 显示公司于 2026-05-29 提交 10-K；报告期为 2026-03-31。",
+      "summaryZh": "SEC submissions show a 10-K filed on 2026-05-29; report date 2026-03-31.",
       "summaryEn": "SEC submissions show a 10-K filed on 2026-05-29; report date 2026-03-31.",
       "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
-      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "sourceIds": [
         "vsat-sec-submissions"
@@ -1094,17 +1124,17 @@
     {
       "title": "Viasat 披露 FY2026 10-K",
       "titleZh": "Viasat 披露 FY2026 10-K",
-      "titleEn": "Viasat filed FY2026 Form 10-K",
+      "titleEn": "Viasat 披露 FY2026 10-K",
       "date": "2026-05-29",
       "category": "年度业绩",
       "categoryZh": "年度业绩",
-      "categoryEn": "Annual results",
+      "categoryEn": "年度业绩",
       "summary": "FY2026 收入为 46.4028 亿美元，净亏损为 3,408.6 万美元，经营现金流为 15.89885 亿美元。",
       "summaryZh": "FY2026 收入为 46.4028 亿美元，净亏损为 3,408.6 万美元，经营现金流为 15.89885 亿美元。",
-      "summaryEn": "FY2026 revenue was $4.64028 billion, net loss was $34.086 million, and operating cash flow was $1.589885 billion.",
+      "summaryEn": "FY2026 收入为 46.4028 亿美元，净亏损为 3,408.6 万美元，经营现金流为 15.89885 亿美元。",
       "impact": "为 Starlink 宽带与移动连接业务提供大型上市可比样本。",
       "impactZh": "为 Starlink 宽带与移动连接业务提供大型上市可比样本。",
-      "impactEn": "Provides a large public comparable for Starlink broadband and mobility connectivity.",
+      "impactEn": "为 Starlink 宽带与移动连接业务提供大型上市可比样本。",
       "sourceIds": [
         "vsat-10k-2026",
         "vsat-companyfacts"
@@ -1113,17 +1143,17 @@
     {
       "title": "FY2026 经营利润转正",
       "titleZh": "FY2026 经营利润转正",
-      "titleEn": "FY2026 operating income turned positive",
+      "titleEn": "FY2026 经营利润转正",
       "date": "2026-05-29",
       "category": "盈利能力",
       "categoryZh": "盈利能力",
-      "categoryEn": "Profitability",
+      "categoryEn": "盈利能力",
       "summary": "FY2026 经营利润为 1.08125 亿美元，上年为经营亏损 9,748 万美元。",
       "summaryZh": "FY2026 经营利润为 1.08125 亿美元，上年为经营亏损 9,748 万美元。",
-      "summaryEn": "FY2026 operating income was $108.125 million versus a $97.48 million operating loss in the prior year.",
+      "summaryEn": "FY2026 经营利润为 1.08125 亿美元，上年为经营亏损 9,748 万美元。",
       "impact": "成熟卫星通信公司经营杠杆改善，可作为 Starlink 盈利路径对照。",
       "impactZh": "成熟卫星通信公司经营杠杆改善，可作为 Starlink 盈利路径对照。",
-      "impactEn": "Operating leverage improved at a mature satellite-communications company, offering a reference point for Starlink profitability-path analysis.",
+      "impactEn": "成熟卫星通信公司经营杠杆改善，可作为 Starlink 盈利路径对照。",
       "sourceIds": [
         "vsat-10k-2026",
         "vsat-companyfacts"
@@ -1131,6 +1161,48 @@
     }
   ],
   "filings": [
+    {
+      "form": "10-Q",
+      "filedAt": "2026-11-06",
+      "reportDate": "2026-09-30",
+      "title": "10-Q filed 2026-11-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/797721/000119312526452035/vsat-20260930.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-11-05",
+      "reportDate": "2026-11-05",
+      "title": "8-K filed 2026-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/797721/000119312526449775/d179648d8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-11-04",
+      "reportDate": "2026-11-03",
+      "title": "8-K filed 2026-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/797721/000119312526447204/d182744d8k.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-09-04",
+      "reportDate": "2026-09-03",
+      "title": "8-K filed 2026-09-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/797721/000119312526383834/d156314d8k.htm"
+    },
+    {
+      "form": "10-Q",
+      "filedAt": "2026-08-06",
+      "reportDate": "2026-06-30",
+      "title": "10-Q filed 2026-08-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/797721/000119312526337903/vsat-20260630.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-08-04",
+      "reportDate": "2026-08-04",
+      "title": "8-K filed 2026-08-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/797721/000119312526332896/d131434d8k.htm"
+    },
     {
       "form": "10-K",
       "filedAt": "2026-05-29",
@@ -1172,48 +1244,6 @@
       "reportDate": "2026-01-21",
       "title": "8-K filed 2026-01-26",
       "url": "https://www.sec.gov/Archives/edgar/data/797721/000119312526022564/d232462d8k.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-12-11",
-      "reportDate": "2025-12-05",
-      "title": "8-K filed 2025-12-11",
-      "url": "https://www.sec.gov/Archives/edgar/data/797721/000119312525316132/d73015d8k.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-11-19",
-      "reportDate": "2025-11-17",
-      "title": "8-K filed 2025-11-19",
-      "url": "https://www.sec.gov/Archives/edgar/data/797721/000119312525287000/d845120d8k.htm"
-    },
-    {
-      "form": "10-Q",
-      "filedAt": "2025-11-10",
-      "reportDate": "2025-09-30",
-      "title": "10-Q filed 2025-11-10",
-      "url": "https://www.sec.gov/Archives/edgar/data/797721/000119312525272830/vsat-20250930.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-11-07",
-      "reportDate": "2025-11-07",
-      "title": "8-K filed 2025-11-07",
-      "url": "https://www.sec.gov/Archives/edgar/data/797721/000119312525272331/d38034d8k.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-09-05",
-      "reportDate": "2025-09-04",
-      "title": "8-K filed 2025-09-05",
-      "url": "https://www.sec.gov/Archives/edgar/data/797721/000119312525197278/d48904d8k.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-08-21",
-      "reportDate": "2025-08-15",
-      "title": "8-K filed 2025-08-21",
-      "url": "https://www.sec.gov/Archives/edgar/data/797721/000119312525185295/d948130d8k.htm"
     }
   ],
   "sources": [
@@ -1262,11 +1292,11 @@
     {
       "id": "vsat-sec-companyfacts",
       "title": "Viasat / 维亚萨特 SEC Companyfacts XBRL data",
-      "titleZh": "Viasat / 维亚萨特 SEC Companyfacts XBRL 数据",
+      "titleZh": "Viasat / 维亚萨特 SEC Companyfacts XBRL data",
       "titleEn": "Viasat / 维亚萨特 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000797721.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1275,11 +1305,11 @@
     {
       "id": "vsat-sec-submissions",
       "title": "Viasat / 维亚萨特 SEC submissions data",
-      "titleZh": "Viasat / 维亚萨特 SEC submissions 数据",
+      "titleZh": "Viasat / 维亚萨特 SEC submissions data",
       "titleEn": "Viasat / 维亚萨特 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0000797721.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",

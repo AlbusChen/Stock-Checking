@@ -20,7 +20,7 @@
     "AI 基础设施"
   ],
   "homepage": "https://nebius.com/",
-  "lastUpdated": "2026-07-29T10:10:22.937489Z",
+  "lastUpdated": "2026-12-04T10:22:28.138722Z",
   "summary": "Nebius 是 AI 云基础设施公司，核心变量是 GPU 云容量、数据中心交付、电力/网络配套、AI 客户需求和资本开支现金流。",
   "summaryZh": "Nebius 是 AI 云基础设施公司，核心变量是 GPU 云容量、数据中心交付、电力/网络配套、AI 客户需求和资本开支现金流。",
   "summaryEn": "Nebius is an AI cloud infrastructure company; key variables are GPU cloud capacity, data-center delivery, power/network buildout, AI customer demand, and capex cash flow.",
@@ -249,7 +249,7 @@
             "nameEn": "Nebius",
             "relationship": "目标公司本体；提供 GPU 云、AI 基础设施和数据中心平台。",
             "relationshipZh": "目标公司本体；提供 GPU 云、AI 基础设施和数据中心平台。",
-            "relationshipEn": "目标公司本体；提供 GPU 云、AI 基础设施和数据中心平台。",
+            "relationshipEn": "Nebius is tracked in the AI 基础设施平台 layer for GPU cloud, AI infrastructure, data-center platform. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "GPU cloud",
               "AI infrastructure",
@@ -257,7 +257,7 @@
             ],
             "productsServicesZh": [
               "GPU cloud",
-              "AI infrastructure",
+              "AI 基础设施",
               "data-center platform"
             ],
             "productsServicesEn": [
@@ -336,7 +336,7 @@
             "nameEn": "NVIDIA and AI accelerator supply chain",
             "relationship": "GPU 云容量与 NVIDIA/AI 加速器供给、服务器交付和网络互连高度相关。",
             "relationshipZh": "GPU 云容量与 NVIDIA/AI 加速器供给、服务器交付和网络互连高度相关。",
-            "relationshipEn": "GPU 云容量与 NVIDIA/AI 加速器供给、服务器交付和网络互连高度相关。",
+            "relationshipEn": "NVIDIA and AI accelerator supply chain is tracked in the GPU、服务器、网络与电力上游 layer for GPU/AI accelerators, networking, AI servers. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "GPU/AI accelerators",
               "networking",
@@ -345,7 +345,7 @@
             "productsServicesZh": [
               "GPU/AI accelerators",
               "networking",
-              "AI servers"
+              "AI 服务器"
             ],
             "productsServicesEn": [
               "GPU/AI accelerators",
@@ -383,7 +383,7 @@
             "nameEn": "Data-center power and cooling ecosystem",
             "relationship": "为 GPU 集群提供电力、冷却、机房和网络基础设施。",
             "relationshipZh": "为 GPU 集群提供电力、冷却、机房和网络基础设施。",
-            "relationshipEn": "为 GPU 集群提供电力、冷却、机房和网络基础设施。",
+            "relationshipEn": "Data-center power and cooling ecosystem is tracked in the GPU、服务器、网络与电力上游 layer for power, cooling, data-center buildout. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "power",
               "cooling",
@@ -476,9 +476,9 @@
           "高速网络和光模块"
         ],
         "upstreamEn": [
-          "GPU/AI accelerators",
-          "Power and data-center infrastructure",
-          "High-speed networking and optics"
+          "GPU/AI 加速器",
+          "电力与数据中心基础设施",
+          "高速网络和光模块"
         ],
         "risk": "GPU 供应、交付周期和价格会直接影响可售算力。",
         "riskZh": "GPU 供应、交付周期和价格会直接影响可售算力。",
@@ -503,9 +503,9 @@
           "高速网络和光模块"
         ],
         "upstreamEn": [
-          "GPU/AI accelerators",
-          "Power and data-center infrastructure",
-          "High-speed networking and optics"
+          "GPU/AI 加速器",
+          "电力与数据中心基础设施",
+          "高速网络和光模块"
         ],
         "risk": "电力接入、冷却和建设周期会限制集群上线。",
         "riskZh": "电力接入、冷却和建设周期会限制集群上线。",
@@ -530,9 +530,9 @@
           "高速网络和光模块"
         ],
         "upstreamEn": [
-          "GPU/AI accelerators",
-          "Power and data-center infrastructure",
-          "High-speed networking and optics"
+          "GPU/AI 加速器",
+          "电力与数据中心基础设施",
+          "高速网络和光模块"
         ],
         "risk": "网络带宽和低延迟互连影响大规模训练效率。",
         "riskZh": "网络带宽和低延迟互连影响大规模训练效率。",
@@ -543,12 +543,12 @@
   },
   "financials": {
     "latestPeriod": "FY2025 baseline",
-    "latestPeriodZh": "FY2025 baseline；使用 SEC companyfacts 可核验候选",
-    "latestPeriodEn": "FY2025 baseline; SEC companyfacts-backed candidates",
+    "latestPeriodZh": "FY2025 baseline",
+    "latestPeriodEn": "FY2025 baseline",
     "highlights": [
       {
         "label": "FY2025 revenue",
-        "labelZh": "2025 财年 收入",
+        "labelZh": "2025 财年收入",
         "labelEn": "FY2025 revenue",
         "value": 529.8,
         "unit": "USD millions",
@@ -561,7 +561,7 @@
       },
       {
         "label": "FY2025 net income / loss",
-        "labelZh": "2025 财年 净利润 / 净亏损",
+        "labelZh": "FY2025 net income / loss",
         "labelEn": "FY2025 net income / loss",
         "value": 82.5,
         "unit": "USD millions",
@@ -574,7 +574,7 @@
       },
       {
         "label": "FY2025 total assets",
-        "labelZh": "2025 财年 总资产",
+        "labelZh": "FY2025 total assets",
         "labelEn": "FY2025 total assets",
         "value": 12.4306,
         "unit": "USD billions",
@@ -587,7 +587,7 @@
       },
       {
         "label": "FY2025 operating cash flow",
-        "labelZh": "2025 财年 经营现金流",
+        "labelZh": "FY2025 operating cash flow",
         "labelEn": "FY2025 operating cash flow",
         "value": 384.8,
         "unit": "USD millions",
@@ -728,7 +728,9 @@
         "sourceIds": [
           "nbis-q1-2026-6k",
           "nbis-20f-2025"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": ""
       },
       {
         "name": "数据中心与平台服务",
@@ -740,24 +742,80 @@
         "sourceIds": [
           "nbis-q1-2026-6k",
           "nbis-20f-2025"
-        ]
+        ],
+        "periodZh": "",
+        "periodEn": ""
       }
     ]
   },
   "news": [
     {
+      "date": "2026-11-12",
+      "title": "Nebius Stock Plummets After Earnings as CEO Warns of Revenue Delay - Barron's",
+      "titleZh": "Nebius Stock Plummets After Earnings as CEO Warns of Revenue Delay - Barron's",
+      "titleEn": "Nebius Stock Plummets After Earnings as CEO Warns of Revenue Delay - Barron's",
+      "category": "Earnings / guidance",
+      "categoryZh": "Earnings / guidance",
+      "categoryEn": "Earnings / guidance",
+      "summary": "Nebius Stock Plummets After Earnings as CEO Warns of Revenue Delay &nbsp;&nbsp; Barron's",
+      "summaryZh": "Nebius Stock Plummets After Earnings as CEO Warns of Revenue Delay &nbsp;&nbsp; Barron's",
+      "summaryEn": "Nebius Stock Plummets After Earnings as CEO Warns of Revenue Delay &nbsp;&nbsp; Barron's",
+      "impact": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "sourceIds": [
+        "event-nbis-ebc628dce7"
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "title": "Nebius pares back 2026 revenue forecast on capacity delays, shares slump - Reuters",
+      "titleZh": "Nebius pares back 2026 revenue forecast on capacity delays, shares slump - Reuters",
+      "titleEn": "Nebius pares back 2026 revenue forecast on capacity delays, shares slump - Reuters",
+      "category": "Earnings / guidance",
+      "categoryZh": "Earnings / guidance",
+      "categoryEn": "Earnings / guidance",
+      "summary": "Nebius pares back 2026 revenue forecast on capacity delays, shares slump &nbsp;&nbsp; Reuters",
+      "summaryZh": "Nebius pares back 2026 revenue forecast on capacity delays, shares slump &nbsp;&nbsp; Reuters",
+      "summaryEn": "Nebius pares back 2026 revenue forecast on capacity delays, shares slump &nbsp;&nbsp; Reuters",
+      "impact": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "sourceIds": [
+        "event-nbis-5cf00318ca"
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "title": "Latest SEC filing: 6-K",
+      "titleZh": "Latest SEC filing: 6-K",
+      "titleEn": "Latest SEC filing: 6-K",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 6-K filed on 2026-11-12; report date 2026-11-12.",
+      "summaryZh": "SEC submissions show a 6-K filed on 2026-11-12; report date 2026-11-12.",
+      "summaryEn": "SEC submissions show a 6-K filed on 2026-11-12; report date 2026-11-12.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "nbis-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-07-27",
       "title": "Latest SEC filing: 6-K",
-      "titleZh": "最新 SEC 文件：6-K",
+      "titleZh": "Latest SEC filing: 6-K",
       "titleEn": "Latest SEC filing: 6-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 6-K filed on 2026-07-27; report date 2026-07-27.",
-      "summaryZh": "SEC submissions 显示公司于 2026-07-27 提交 6-K；报告期为 2026-07-27。",
+      "summaryZh": "SEC submissions show a 6-K filed on 2026-07-27; report date 2026-07-27.",
       "summaryEn": "SEC submissions show a 6-K filed on 2026-07-27; report date 2026-07-27.",
       "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
-      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "sourceIds": [
         "nbis-sec-submissions"
@@ -766,17 +824,17 @@
     {
       "date": "2026-07-01",
       "title": "Why Meta’s Move to the Cloud Is a Big Deal—and Bad News for CoreWeave and Nebius - Barron's",
-      "titleZh": "外部事件线索：Why Meta’s Move to the Cloud Is a Big Deal—and Bad News for CoreWeave and Nebius - Barron's",
+      "titleZh": "Why Meta’s Move to the Cloud Is a Big Deal—and Bad News for CoreWeave and Nebius - Barron's",
       "titleEn": "Why Meta’s Move to the Cloud Is a Big Deal—and Bad News for CoreWeave and Nebius - Barron's",
       "category": "Customer / competition",
-      "categoryZh": "客户/竞争格局",
+      "categoryZh": "Customer / competition",
       "categoryEn": "Customer / competition",
       "summary": "Why Meta’s Move to the Cloud Is a Big Deal—and Bad News for CoreWeave and Nebius &nbsp;&nbsp; Barron's",
-      "summaryZh": "自动发现的外部事件线索：Why Meta’s Move to the Cloud Is a Big Deal—and Bad News for CoreWeave and Nebius - Barron's。匹配词：move to the cloud、bad news for。需要用原始报道、公司公告或监管文件复核。",
+      "summaryZh": "Why Meta’s Move to the Cloud Is a Big Deal—and Bad News for CoreWeave and Nebius &nbsp;&nbsp; Barron's",
       "summaryEn": "Why Meta’s Move to the Cloud Is a Big Deal—and Bad News for CoreWeave and Nebius &nbsp;&nbsp; Barron's",
       "impact": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
       "impactZh": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
-      "impactEn": "This type of event may change customer relationships, renewal growth, bargaining power, or the industry supply-demand narrative; verify with filings, management comments, and follow-on order or pricing data.",
+      "impactEn": "这类事件可能改变客户关系、续约增长、议价能力或行业供需叙事；需要复核正式公告、管理层表述和后续订单/价格变化。",
       "sourceIds": [
         "event-nbis-8ad4e11e82"
       ]
@@ -784,17 +842,17 @@
     {
       "date": "2026-05-20",
       "title": "Nebius filed Q1 2026 Form 6-K",
-      "titleZh": "Nebius 提交 2026 年第一季度 6-K",
+      "titleZh": "Nebius filed Q1 2026 Form 6-K",
       "titleEn": "Nebius filed Q1 2026 Form 6-K",
       "category": "Filing",
-      "categoryZh": "公告",
+      "categoryZh": "Filing",
       "categoryEn": "Filing",
       "summary": "Nebius 6-K 包含 2026 年第一季度经营和财务回顾，以及截至 2026 年 3 月 31 日的未经审计简明合并财务报表。",
       "summaryZh": "Nebius 6-K 包含 2026 年第一季度经营和财务回顾，以及截至 2026 年 3 月 31 日的未经审计简明合并财务报表。",
-      "summaryEn": "The 6-K includes Nebius operating and financial review for Q1 2026 and unaudited condensed consolidated financial statements as of March 31, 2026.",
+      "summaryEn": "Nebius 6-K 包含 2026 年第一季度经营和财务回顾，以及截至 2026 年 3 月 31 日的未经审计简明合并财务报表。",
       "impact": "后续重点跟踪 GPU 云容量、数据中心交付、资本开支、收入增长和现金流。",
       "impactZh": "后续重点跟踪 GPU 云容量、数据中心交付、资本开支、收入增长和现金流。",
-      "impactEn": "Key follow-up items are GPU cloud capacity, data-center delivery, capex, revenue growth, and cash flow.",
+      "impactEn": "后续重点跟踪 GPU 云容量、数据中心交付、资本开支、收入增长和现金流。",
       "sourceIds": [
         "nbis-q1-2026-6k"
       ]
@@ -803,94 +861,122 @@
   "filings": [
     {
       "form": "6-K",
+      "filedAt": "2026-11-12",
+      "reportDate": "2026-11-12",
+      "title": "6-K filed 2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-20261112x6k.htm"
+    },
+    {
+      "form": "6-K",
+      "filedAt": "2026-11-12",
+      "reportDate": "2026-11-12",
+      "title": "6-K filed 2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_6k.htm"
+    },
+    {
+      "form": "6-K",
+      "filedAt": "2026-10-22",
+      "reportDate": "2026-10-22",
+      "title": "6-K filed 2026-10-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926117978/tm2628078d1_6k.htm"
+    },
+    {
+      "form": "6-K",
+      "filedAt": "2026-10-01",
+      "reportDate": "2026-10-01",
+      "title": "6-K filed 2026-10-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926112824/tm2626792d1_6k.htm"
+    },
+    {
+      "form": "6-K",
+      "filedAt": "2026-09-08",
+      "reportDate": "2026-09-08",
+      "title": "6-K filed 2026-09-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926105749/tm2624958d1_6k.htm"
+    },
+    {
+      "form": "6-K",
+      "filedAt": "2026-08-26",
+      "reportDate": "2026-08-26",
+      "title": "6-K filed 2026-08-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926101076/tm2624077d1_6k.htm"
+    },
+    {
+      "form": "6-K",
+      "filedAt": "2026-08-24",
+      "reportDate": "2026-08-24",
+      "title": "6-K filed 2026-08-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926100347/tm2623863d1_6k.htm"
+    },
+    {
+      "form": "6-K",
+      "filedAt": "2026-08-20",
+      "reportDate": "2026-08-20",
+      "title": "6-K filed 2026-08-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926098924/tm2623617d1_6k.htm"
+    },
+    {
+      "form": "6-K",
+      "filedAt": "2026-08-19",
+      "reportDate": "2026-08-19",
+      "title": "6-K filed 2026-08-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926098590/tm2623513d1_6k.htm"
+    },
+    {
+      "form": "6-K",
+      "filedAt": "2026-08-12",
+      "reportDate": "2026-08-12",
+      "title": "6-K filed 2026-08-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094844/nbis-20260812x6k.htm"
+    },
+    {
+      "form": "6-K",
+      "filedAt": "2026-08-12",
+      "reportDate": "2026-08-12",
+      "title": "6-K filed 2026-08-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926094568/tm2622968d1_6k.htm"
+    },
+    {
+      "form": "6-K",
       "filedAt": "2026-07-27",
       "reportDate": "2026-07-27",
       "title": "6-K filed 2026-07-27",
       "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926087080/tm2621374d1_6k.htm"
-    },
-    {
-      "form": "6-K",
-      "filedAt": "2026-07-17",
-      "reportDate": "2026-07-17",
-      "title": "6-K filed 2026-07-17",
-      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926084452/tm2620683d1_6k.htm"
-    },
-    {
-      "form": "6-K",
-      "filedAt": "2026-06-16",
-      "reportDate": "2026-06-16",
-      "title": "6-K filed 2026-06-16",
-      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926074352/tm2618059d1_6k.htm"
-    },
-    {
-      "form": "6-K",
-      "filedAt": "2026-05-20",
-      "reportDate": "2026-03-31",
-      "title": "6-K filed 2026-05-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926064092/nbis-20260331x6k.htm"
-    },
-    {
-      "form": "6-K",
-      "filedAt": "2026-05-13",
-      "reportDate": "2026-05-13",
-      "title": "6-K filed 2026-05-13",
-      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926059872/tm2614392d1_6k.htm"
-    },
-    {
-      "form": "6-K",
-      "filedAt": "2026-05-01",
-      "reportDate": "2026-05-01",
-      "title": "6-K filed 2026-05-01",
-      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926053464/tm2613296d1_6k.htm"
-    },
-    {
-      "form": "20-F",
-      "filedAt": "2026-04-30",
-      "reportDate": "2025-12-31",
-      "title": "20-F filed 2026-04-30",
-      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/nbis-20251231x20f.htm"
-    },
-    {
-      "form": "6-K",
-      "filedAt": "2026-03-20",
-      "reportDate": "2026-03-20",
-      "title": "6-K filed 2026-03-20",
-      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926032735/tm268409d4_6k.htm"
-    },
-    {
-      "form": "6-K",
-      "filedAt": "2026-03-18",
-      "reportDate": "2026-03-18",
-      "title": "6-K filed 2026-03-18",
-      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926029863/tm268409d3_6k.htm"
-    },
-    {
-      "form": "6-K",
-      "filedAt": "2026-03-17",
-      "reportDate": "2026-03-17",
-      "title": "6-K filed 2026-03-17",
-      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926029074/tm268409d2_6k.htm"
-    },
-    {
-      "form": "6-K",
-      "filedAt": "2026-03-16",
-      "reportDate": "2026-03-16",
-      "title": "6-K filed 2026-03-16",
-      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926027886/tm268879d1_6k.htm"
-    },
-    {
-      "form": "6-K",
-      "filedAt": "2026-03-11",
-      "reportDate": "2026-03-11",
-      "title": "6-K filed 2026-03-11",
-      "url": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926026163/tm268532d1_6k.htm"
     }
   ],
   "sources": [
     {
+      "id": "event-nbis-ebc628dce7",
+      "title": "Nebius Stock Plummets After Earnings as CEO Warns of Revenue Delay - Barron's",
+      "titleZh": "Nebius Stock Plummets After Earnings as CEO Warns of Revenue Delay - Barron's",
+      "titleEn": "Nebius Stock Plummets After Earnings as CEO Warns of Revenue Delay - Barron's",
+      "publisher": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FWHlJeHh0OVJrUlZ3bHhVTkJIeFFQcWg4a1hkZERkVzR2eU9GNTNHVHBsY2hHaXliZjBqQXJIQ0VLbUVaeHlBM3ZQWllrdURxRjdpZDBHTDlBdk9PMklWMFdnMFdoVlFkc2FUbHEyRHhoOVdMMFNJSg?oc=5",
+      "publishedAt": "2026-11-12",
+      "accessedAt": "2026-12-04",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium"
+    },
+    {
+      "id": "event-nbis-5cf00318ca",
+      "title": "Nebius pares back 2026 revenue forecast on capacity delays, shares slump - Reuters",
+      "titleZh": "Nebius pares back 2026 revenue forecast on capacity delays, shares slump - Reuters",
+      "titleEn": "Nebius pares back 2026 revenue forecast on capacity delays, shares slump - Reuters",
+      "publisher": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLVRoTHBBUU1FdUNaczFGcWo3MVRBRGZaWndRSXQ3NG45WG03cW1YM1dqRzQ3N3Z6VHNQMjZjRmEzV3MwOU9PckpOM25TYWZMTDNNTXZSNjBidE4yaUFYMjhWOTlEUzZLdjJvZjZUN0I0cDYwbThQMS1CdjViaEdsVUwwZDcyMHhCWHVQUVliaEZ6N1lacFdPT29DeU9qemY2OWg1Qm1wdw?oc=5",
+      "publishedAt": "2026-11-12",
+      "accessedAt": "2026-12-04",
+      "type": "news",
+      "evidenceLevel": "medium",
+      "evidenceLevelZh": "中等证据",
+      "evidenceLevelEn": "Medium"
+    },
+    {
       "id": "event-nbis-8ad4e11e82",
       "title": "Why Meta’s Move to the Cloud Is a Big Deal—and Bad News for CoreWeave and Nebius - Barron's",
-      "titleZh": "外部事件线索：Why Meta’s Move to the Cloud Is a Big Deal—and Bad News for CoreWeave and Nebius - Barron's",
+      "titleZh": "Why Meta’s Move to the Cloud Is a Big Deal—and Bad News for CoreWeave and Nebius - Barron's",
       "titleEn": "Why Meta’s Move to the Cloud Is a Big Deal—and Bad News for CoreWeave and Nebius - Barron's",
       "publisher": "Barron's",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaTI0bWdTNFdLenJMZkx3SlhUZGxZWWJJRENXdWdLWmZlQVZGdXA2ak9VN1c4czdSSGtpYlhQM1lEaHNsWHptOEZCRlFtRjNORUZ3M0ZuYVYwYi0yU2lORmYtWGFZSkM2dGRpUXQxXzgybEh6Z0VYR2J3M18ydDRXRjlUX0k?oc=5",
@@ -946,11 +1032,11 @@
     {
       "id": "nbis-sec-companyfacts",
       "title": "Nebius / Nebius AI 云 SEC Companyfacts XBRL data",
-      "titleZh": "Nebius / Nebius AI 云 SEC Companyfacts XBRL 数据",
+      "titleZh": "Nebius / Nebius AI 云 SEC Companyfacts XBRL data",
       "titleEn": "Nebius / Nebius AI 云 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001513845.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -959,11 +1045,11 @@
     {
       "id": "nbis-sec-submissions",
       "title": "Nebius / Nebius AI 云 SEC submissions data",
-      "titleZh": "Nebius / Nebius AI 云 SEC submissions 数据",
+      "titleZh": "Nebius / Nebius AI 云 SEC submissions data",
       "titleEn": "Nebius / Nebius AI 云 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0001513845.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",

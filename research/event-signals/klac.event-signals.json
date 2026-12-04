@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-29T09:59:10.799043Z",
+  "generatedAt": "2026-12-04T10:22:26.313872Z",
   "companyId": "klac",
   "ticker": "KLAC",
   "query": "(KLAC OR KLA OR 科磊 OR \"KLA CORP\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
@@ -9,37 +9,10 @@
       "companyId": "klac",
       "ticker": "KLAC",
       "companyName": "KLA / 科磊",
-      "date": "2026-07-15",
-      "title": "I Am Buying KLA Corporation Ahead Of Earnings (NASDAQ:KLAC) - Seeking Alpha",
-      "sourceName": "Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU2lqck13UGVCSVNmZUZNeVRwVFZVVW9JYnBwS0ZEdWVfM3VYcDVLMk1jNXlIN3lZajUtUEd3Q2t4ei1rbjlYcTI0NXJEOTJ6bDdGVFQ2U0NEYVozYVdOTDdhYzhpa3B1YlZWVjdrZXBHcC1FaWtUZVNLd0J6ZWdWbXFnd2tRN0h2NEc4T0N5WQ?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 10,
-      "matchedAliases": [
-        "KLAC",
-        "KLA",
-        "KLA CORP"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "I Am Buying KLA Corporation Ahead Of Earnings (NASDAQ:KLAC) &nbsp;&nbsp; Seeking Alpha",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "klac",
-      "ticker": "KLAC",
-      "companyName": "KLA / 科磊",
-      "date": "2026-07-24",
-      "title": "KLA's Q4 Earnings Loom: Buy, Sell or Hold the KLAC Stock? - Yahoo Finance",
+      "date": "2026-11-30",
+      "title": "Is KLA (KLAC) Priced About Right For Its Earnings? - Yahoo Finance",
       "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdGdPZXpoQmFZRUx1WmxyY1hqYU1wRjBIemsyWkx2a3FfcG1naXVVTFNuMzI5ZFZEcFBZTzlJNmU2SjA4NDh6N0xBSWlaX2wwZkpNWElRMjVLMkpkMUJWOGVvY3ZYM2kwalN1UnV0Y1VOOUVyS3pjNTN0RWhzeU1XMVFIX3ZlX1FTNDFxVGFnUER6Nl9C?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbktYaTZhQ2d2X2c4ZUgtTzhnSlNsUkQwc25BanQ1TEg0dDBwd1NfMU1jUDBwVFViR0JxVW5LZmpNcEFFQzl6akFJUWd6b0J4WFFZNjFkLWJaR1dNb0FVLXA0eE5vNkxmRGttSlVZQ2Z6YTRLV2w3RHAtX1VHLU1Pa0dLbmhnczlQck16eXd1MGQ5d2M?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
@@ -51,7 +24,7 @@
       "matchedTerms": [
         "earnings"
       ],
-      "summary": "KLA's Q4 Earnings Loom: Buy, Sell or Hold the KLAC Stock? &nbsp;&nbsp; Yahoo Finance",
+      "summary": "Is KLA (KLAC) Priced About Right For Its Earnings? &nbsp;&nbsp; Yahoo Finance",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -62,22 +35,73 @@
       "companyId": "klac",
       "ticker": "KLAC",
       "companyName": "KLA / 科磊",
-      "date": "2026-07-22",
-      "title": "Is AI Euphoria Outrunning KLA’s (KLAC) Earnings Reality And Reframing Its Investment Story? - simplywall.st",
-      "sourceName": "simplywall.st",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSmd4VDFCOWxDRkkyWm4xcUF2X1ZNZFJIUEJhbkVwOXpZT1RuLVhkN3FDZHlMcVQyUUxtUUJyOXVXX0c2LWxlMmtNbU81a0oteVFCYm50MnpvalI1X0NYbDNsUk5DWjZjRnZyX21XbVNfM2N1b0ZYUDU0X0dvNjc5VDAyNDFBR0Z0b3FuSHV6TzNTSWRwd3pUN0FGX0ZWM29HUDRIWXYzM3VpdHVwdTd6eGcyOV8yeVpyaTBkSzFQVGlPaGRMemhJ0gHMAUFVX3lxTE51VjByMlQ0TjRFTnFmb3BoQ1FQQ1NQTTl2UHNnaV9ScmVpenZKc0liNHpJMlNEdTY5NnpueFYtVnJjVExieUlzRVZ1ZXpoRnJuNGxwU1dqUWpiT3o4cWtSNXRlZTVhQVJNd3Q4dl95NEl6bnp4eUx4VDlMY2JWWGxQenlUQkNKMGtRemV1NzBqVUo4UmxNRjFISUptT1FENUJ6OHNna0NDWjQweEdaaXp3bHRDQXp1amxYWkZjZkJXdU55dFhZdlFKa0Rmdg?oc=5",
-      "category": "financing-capex",
-      "categoryZh": "融资/资本开支",
-      "categoryEn": "Financing / capex",
+      "date": "2026-11-27",
+      "title": "KLA (KLAC) Down 19.9% Since Last Earnings Report: Can It Rebound? - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObHNUZkxFZWs1WWFpQmZ1bHlkNk1xWHYwLXhuWC1EME44VEJqQ0VRTGRab05Qc0s5V2pncFZkdC1CQUxFbTAxTlVBOURHb3RyNzhLRmtNel82Um0yb0lJQ2cwZU53SkVrdFA0ZE05SGEyYllxbnVncE9uRUlkUUxBQ2Q3ZzNGLVYwTUxj?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
       "score": 9,
       "matchedAliases": [
         "KLAC",
+        "KLA"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "KLA (KLAC) Down 19.9% Since Last Earnings Report: Can It Rebound? &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "klac",
+      "ticker": "KLAC",
+      "companyName": "KLA / 科磊",
+      "date": "2026-11-05",
+      "title": "KLA: Down By 49.3%, But Earnings Are Rising (NASDAQ:KLAC) - Seeking Alpha",
+      "sourceName": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeHlGQ0pmeE40ck83ei1Ubjh1a2puYlZneWJ0V09NWF9HNzBUaUJKSGFJSm1VTTVSTFJlWHRNSFlGWGFaX3dDb2l0Ym5aa1BEQ2RpZWZneVNkYzJGRXo4RHRlNnpiRmxDMHRsRHNqMmVPMXhWQ0t0ZTBNWGw1bF81NlBTaDBTLUF1MURKRTE5WjI1WkU?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
+      "matchedAliases": [
+        "KLAC",
+        "KLA"
+      ],
+      "matchedTerms": [
+        "earnings"
+      ],
+      "summary": "KLA: Down By 49.3%, But Earnings Are Rising (NASDAQ:KLAC) &nbsp;&nbsp; Seeking Alpha",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "klac",
+      "ticker": "KLAC",
+      "companyName": "KLA / 科磊",
+      "date": "2026-11-19",
+      "title": "Onto Innovation vs. KLA: Which Semiconductor Stock is a Better Buy? - Zacks Investment Research",
+      "sourceName": "Zacks Investment Research",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbXM5eTZNNlZLM2cwODdBaTdFTTlBTmRITV9icG0yMnNZYWRlNUJVUzNaaUV3RHFRZFgtSWJIdXZyRlBFdk4wcmNOZ05fQnhLQXdVNHc4c2tzZWt5TTEzbGpyT1FKczgtVmthQXBmYW9wUFB3WDdDVnBsM0xqWDdwVHljMlgyZFVXRldLV3A1UF9WX25iTmk1OGFWX1dzX1BBNjZzSHVTRmM?oc=5",
+      "category": "financing-capex",
+      "categoryZh": "融资/资本开支",
+      "categoryEn": "Financing / capex",
+      "score": 6,
+      "matchedAliases": [
         "KLA"
       ],
       "matchedTerms": [
         "investment"
       ],
-      "summary": "Is AI Euphoria Outrunning KLA’s (KLAC) Earnings Reality And Reframing Its Investment Story? &nbsp;&nbsp; simplywall.st",
+      "summary": "Onto Innovation vs. KLA: Which Semiconductor Stock is a Better Buy? &nbsp;&nbsp; Zacks Investment Research",
       "impactZh": "这类事件可能影响扩产资金、摊薄、资产负债表和现金流压力；需要确认融资条款和资金用途。",
       "impactEn": "This type of event may affect expansion funding, dilution, balance-sheet risk, and cash-flow pressure; verify financing terms and use of proceeds.",
       "evidenceLevel": "weak",
@@ -88,139 +112,10 @@
       "companyId": "klac",
       "ticker": "KLAC",
       "companyName": "KLA / 科磊",
-      "date": "2026-07-21",
-      "title": "KLA (KLAC) Earnings Expected to Grow: What to Know Ahead of Next Week's Release - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX3dIRVV1OEFpUTJ1OGZrc3dnQXZKUzRVQUgyRGVheTlWVGp3cko1LUtjb2wxNkNZSXVTMXpIa3cxalUyYXhidEdEWU9DNGZNNE5iV3l0YlNRQVp2UmpNem1yTHN6eUI1U19ZUHJmQ2tyakZJZUdORUw1MHQ0UUNEMTNVazF1V0dEYmpNX3ZGMnFsaEE1NXpuU1ZSQkI?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 9,
-      "matchedAliases": [
-        "KLAC",
-        "KLA"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "KLA (KLAC) Earnings Expected to Grow: What to Know Ahead of Next Week's Release &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "klac",
-      "ticker": "KLAC",
-      "companyName": "KLA / 科磊",
-      "date": "2026-07-29",
-      "title": "KLA Corp posts Q4 beat, shares tumble amid underwhelming guidance - Investing.com",
-      "sourceName": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZnNGT1dOc0ctc0RJdU50OWIxeV9fTVdMOFZhVXZTT3ZOaDFjVlh4WEdTdmc4SmJ1akxhVG5PdS11dGNUV1dndGRuaUtWMmR1R3lHTVl3aDZyb1RCRmRGdDFjdzQzb204SUZmWTV4bTJDLVVtZFBYcmFISDU4QjhYaExvTHNOSTFxRDFwQnhITk5MWFlnaG9aZUtGQUxQc0YwSVREY1MzM05qcEVzZm9Na0NyNXFQdE9VQjdIUklR?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 7,
-      "matchedAliases": [
-        "KLA",
-        "KLA CORP"
-      ],
-      "matchedTerms": [
-        "guidance"
-      ],
-      "summary": "KLA Corp posts Q4 beat, shares tumble amid underwhelming guidance &nbsp;&nbsp; Investing.com",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "klac",
-      "ticker": "KLAC",
-      "companyName": "KLA / 科磊",
-      "date": "2026-07-28",
-      "title": "Chip Gear Supplier KLA Tops Views, But Stock Falls After Earnings Report - Investor's Business Daily",
-      "sourceName": "Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdjd2QXdrNVhISndRTWhjdHV1N3lRcXdERS1STDdleGozVWFjamQtTW5HR0x6OXMyQ3hJaDJMWnBNVGJnWjRkQkp3bmFrYUZOTmIxY0JXbFk0RnM1R2RvcFZsd2hScVQ4OEpuNzA0SjlzV3FwMUhsblk5REJrU3JiQWhVZV9uS1Vz?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 7,
-      "matchedAliases": [
-        "KLA"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Chip Gear Supplier KLA Tops Views, But Stock Falls After Earnings Report &nbsp;&nbsp; Investor's Business Daily",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "medium",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "klac",
-      "ticker": "KLAC",
-      "companyName": "KLA / 科磊",
-      "date": "2026-07-28",
-      "title": "KLA CORPORATION REPORTS FISCAL 2026 FOURTH QUARTER AND FULL YEAR RESULTS - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVkhhYnQ3ZFlHODRVQWhBMmgyQ3Zwck5odnhwZEVNc1RkYndOWUE2UW9TTkNzQ0dKOFE3a0d6Z2EtNXAtc3Q0SmoyRmRvUUNoMFBpUi1UVmhTYklZWkFtX0R6MDFWb092eUo4cDVpakxfSGRTWmE3YXpYZVRrSkZQdjdaSVFLeWJhT3hFbkRGUHpWVlJOUndYVzVINDRvVVhGTEE?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 7,
-      "matchedAliases": [
-        "KLA",
-        "KLA CORP"
-      ],
-      "matchedTerms": [
-        "results"
-      ],
-      "summary": "KLA CORPORATION REPORTS FISCAL 2026 FOURTH QUARTER AND FULL YEAR RESULTS &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "klac",
-      "ticker": "KLAC",
-      "companyName": "KLA / 科磊",
-      "date": "2026-07-08",
-      "title": "What to Expect From KLA Corporation's Q4 2026 Earnings Report - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNXVkQ212MlJTc1h4TWRiZGtSc2F2d09sUEJCOHBNbWJCVEUzbWNTd2lsQ1JJRWpKWGdVcDhIaE5iWHR6YWo4UHhscE1qQTM2aXNKckYybkc2X2JLajJWeVdjdjZRejJpU1BzU1pSVHU5X2ZOVVNGN0tWWjJhOURGbWdxQzhHWnFzQmd0QW45aUlsSTIzc3MtbG1NMUQ?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 7,
-      "matchedAliases": [
-        "KLA",
-        "KLA CORP"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "What to Expect From KLA Corporation's Q4 2026 Earnings Report &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "klac",
-      "ticker": "KLAC",
-      "companyName": "KLA / 科磊",
-      "date": "2026-07-28",
-      "title": "KLA: Fiscal Q4 Earnings Snapshot - KVUE",
-      "sourceName": "KVUE",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMi0tcGVXRlFUdUNSU2U3bVZ3MWR3eFFEakVEVzNlT0hfM2hNUjlFUnlSVHFfanNsWENHcGs5X3pRT2RsZmxkbTZuaGlsY2hVTDJPN0pCd2ZxVDVsTUVuVUNYc3VNUW9FOVdLLVJuOWpyTGZFc2pGNlVncnFuRmVjcFBIRXg4c3VqLTRUblNMb1JTOTAxSzR4X3ZaMWVUWVo3RlE5TUpWVkR3UDJLcHg0NXZzWVVudzlWSTVFVzRnS21WcUI5bkdURA?oc=5",
+      "date": "2026-11-11",
+      "title": "Applied Materials Rallies 8% Ahead of Earnings as Chip Stocks Rebound; Lam Research Jumps 9%, KLA Climbs 7% - 24/7 Wall St.",
+      "sourceName": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQXlzN3JDN2RsREQzWFcwR0JUY3ViR1d3c2x4MjRPZ3hzU1ZXNHRobXduZ1JxOWhhb3B0R0NuejJWTTZvU3BkY1FKcnRzNXRlaGRSZ19wOHgtMm9Lc3pKRUhOV25xSEpnOXFTREc4akhVUzBkSmZCVVdtOTMxUmk0VnhmVzVCQVlKMDBteUhKbEFPWmtMWmdsdVR3elFYVW5QekFkOFFfTXd5UzRCdFA1ekFIazh4MzRqMHZzQVd0NzNEWUlPcURxdWFwUGF1MThXMEh2V25OckRManVwMkcw?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
@@ -231,7 +126,7 @@
       "matchedTerms": [
         "earnings"
       ],
-      "summary": "KLA: Fiscal Q4 Earnings Snapshot &nbsp;&nbsp; KVUE",
+      "summary": "Applied Materials Rallies 8% Ahead of Earnings as Chip Stocks Rebound; Lam Research Jumps 9%, KLA Climbs 7% &nbsp;&nbsp; 24/7 Wall St.",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",

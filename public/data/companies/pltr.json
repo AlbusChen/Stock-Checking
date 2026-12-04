@@ -20,7 +20,7 @@
     "企业 AI"
   ],
   "homepage": "https://www.palantir.com/",
-  "lastUpdated": "2026-07-29T10:08:39.021867Z",
+  "lastUpdated": "2026-12-04T10:19:42.780641Z",
   "summary": "Palantir 是 AI 应用和数据平台公司，代表算力、数据和模型落到政府与企业工作流后的应用层。 / Palantir is an AI application and data-platform company, representing the application layer where compute, data, and models enter government and enterprise workflows.",
   "summaryZh": "Palantir 是 AI 应用和数据平台公司，代表算力、数据和模型落到政府与企业工作流后的应用层。",
   "summaryEn": "Palantir is an AI application and data-platform company, representing the application layer where compute, data, and models enter government and enterprise workflows.",
@@ -57,7 +57,7 @@
     "segments": [
       {
         "name": "Total revenue",
-        "nameZh": "总收入",
+        "nameZh": "Total revenue",
         "nameEn": "Total revenue",
         "revenue": 4.475,
         "unit": "USD billions",
@@ -67,7 +67,7 @@
         "share": 100,
         "note": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "noteZh": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
-        "noteEn": "The batch draft uses only verifiable total revenue; segment revenue split requires later manual annual-report table review.",
+        "noteEn": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "sourceIds": [
           "pltr-sec-companyfacts"
         ]
@@ -212,7 +212,7 @@
       {
         "level": 0,
         "title": "Target company",
-        "titleZh": "目标公司",
+        "titleZh": "Target company",
         "titleEn": "Target company",
         "companies": [
           "Palantir / 帕兰蒂尔"
@@ -224,7 +224,7 @@
             "nameEn": "Palantir Technologies Inc.",
             "relationship": "目标公司；本页围绕其 NVIDIA 相关供应链位置进行整理。",
             "relationshipZh": "目标公司；本页围绕其 NVIDIA 相关供应链位置进行整理。",
-            "relationshipEn": "Target company; this page maps its NVIDIA-related supply-chain position.",
+            "relationshipEn": "Palantir / 帕兰蒂尔 is tracked in the Target company layer for 政府软件 / government software, 商业软件 / commercial software, AI 平台订阅与服务 / AI platform subscriptions and services. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "政府软件 / government software",
               "商业软件 / commercial software",
@@ -281,13 +281,13 @@
           "专业服务和行业知识"
         ],
         "materialsEn": [
-          "Cloud compute and GPU/accelerator resources",
-          "Data assets and security/permission systems",
-          "Professional services and domain expertise"
+          "云算力和 GPU/加速器资源",
+          "数据资产和安全/权限系统",
+          "专业服务和行业知识"
         ],
         "notes": "目标公司本身；上市公司代码和行情链接已核对。",
         "notesZh": "目标公司本身；上市公司代码和行情链接已核对。",
-        "notesEn": "Target company itself; listed ticker and quote link reviewed.",
+        "notesEn": "目标公司本身；上市公司代码和行情链接已核对。",
         "confidence": "high",
         "sourceIds": [
           "pltr-homepage",
@@ -297,7 +297,7 @@
       {
         "level": 1,
         "title": "Key upstream inputs",
-        "titleZh": "关键上游投入",
+        "titleZh": "Key upstream inputs",
         "titleEn": "Key upstream inputs",
         "companies": [
           "Cloud and compute infrastructure / 云与算力基础设施"
@@ -309,7 +309,7 @@
             "nameEn": "Cloud and compute infrastructure",
             "relationship": "AI 应用落地依赖底层云、模型、GPU/加速器和数据平台。",
             "relationshipZh": "AI 应用落地依赖底层云、模型、GPU/加速器和数据平台。",
-            "relationshipEn": "AI application deployment depends on cloud, models, GPUs/accelerators, and data platforms.",
+            "relationshipEn": "Cloud and compute infrastructure / 云与算力基础设施 is tracked in the Key upstream inputs layer for 云算力, 模型与数据平台, 企业工作流集成. Read the relationship together with the confidence level and cited sources.",
             "productsServices": [
               "云算力",
               "模型与数据平台",
@@ -321,15 +321,15 @@
               "企业工作流集成"
             ],
             "productsServicesEn": [
-              "cloud compute",
-              "model and data platforms",
-              "enterprise workflow integration"
+              "云算力",
+              "模型与数据平台",
+              "企业工作流集成"
             ],
             "listing": {
               "status": "unknown",
               "note": "底层供应商会随客户架构变化。",
               "noteZh": "底层供应商会随客户架构变化。",
-              "noteEn": "Underlying suppliers vary with customer architecture."
+              "noteEn": "底层供应商会随客户架构变化。"
             },
             "confidence": "medium",
             "sourceIds": [
@@ -365,13 +365,13 @@
           "专业服务和行业知识"
         ],
         "materialsEn": [
-          "Cloud compute and GPU/accelerator resources",
-          "Data assets and security/permission systems",
-          "Professional services and domain expertise"
+          "云算力和 GPU/加速器资源",
+          "数据资产和安全/权限系统",
+          "专业服务和行业知识"
         ],
         "notes": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
         "notesZh": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
-        "notesEn": "Lists the most important upstream inputs for NVIDIA-related business; exact purchase shares require further manual work.",
+        "notesEn": "列出与 NVIDIA 相关业务最重要的上游投入；具体采购比例需继续人工拆解。",
         "confidence": "medium",
         "sourceIds": [
           "pltr-homepage",
@@ -383,10 +383,10 @@
       {
         "name": "云算力和 GPU/加速器资源",
         "nameZh": "云算力和 GPU/加速器资源",
-        "nameEn": "Cloud compute and GPU/accelerator resources",
+        "nameEn": "云算力和 GPU/加速器资源",
         "usedIn": "用于 AI 平台部署、模型推理和客户工作流。",
         "usedInZh": "用于 AI 平台部署、模型推理和客户工作流。",
-        "usedInEn": "Used for AI platform deployment, model inference, and customer workflows.",
+        "usedInEn": "用于 AI 平台部署、模型推理和客户工作流。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -398,22 +398,22 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "数据资产和安全/权限系统",
         "nameZh": "数据资产和安全/权限系统",
-        "nameEn": "Data assets and security/permission systems",
+        "nameEn": "数据资产和安全/权限系统",
         "usedIn": "用于企业和政府数据集成、治理和安全。",
         "usedInZh": "用于企业和政府数据集成、治理和安全。",
-        "usedInEn": "Used for enterprise and government data integration, governance, and security.",
+        "usedInEn": "用于企业和政府数据集成、治理和安全。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -425,22 +425,22 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       },
       {
         "name": "专业服务和行业知识",
         "nameZh": "专业服务和行业知识",
-        "nameEn": "Professional services and domain expertise",
+        "nameEn": "专业服务和行业知识",
         "usedIn": "用于把 AI 软件落到具体业务流程。",
         "usedInZh": "用于把 AI 软件落到具体业务流程。",
-        "usedInEn": "Used to deploy AI software into concrete business workflows.",
+        "usedInEn": "用于把 AI 软件落到具体业务流程。",
         "upstream": [
           "矿产开采与冶炼",
           "高纯加工与认证",
@@ -452,13 +452,13 @@
           "设备/材料供应商交付"
         ],
         "upstreamEn": [
-          "mining and refining",
-          "high-purity processing and qualification",
-          "equipment/material supplier delivery"
+          "矿产开采与冶炼",
+          "高纯加工与认证",
+          "设备/材料供应商交付"
         ],
         "risk": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "riskZh": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
-        "riskEn": "Availability can be affected by price, geopolitical restrictions, qualification cycles, and expansion timing.",
+        "riskEn": "价格、地缘限制、认证周期和扩产节奏会影响可得性。",
         "confidence": "medium"
       }
     ],
@@ -535,58 +535,58 @@
     }
   },
   "financials": {
-    "latestPeriod": "Q1 FY2026 / FY2025 baseline",
-    "latestPeriodZh": "Q1 FY2026 / FY2025 baseline；使用 SEC companyfacts 可核验候选",
-    "latestPeriodEn": "Q1 FY2026 / FY2025 baseline; SEC companyfacts-backed candidates",
+    "latestPeriod": "Q3 FY2026 / FY2025 baseline",
+    "latestPeriodZh": "Q3 FY2026 / FY2025 baseline",
+    "latestPeriodEn": "Q3 FY2026 / FY2025 baseline",
     "highlights": [
       {
-        "label": "Q1 FY2026 revenue",
-        "labelZh": "2026 财年第 1 财季 收入",
-        "labelEn": "Q1 FY2026 revenue",
-        "value": 1.6326,
+        "label": "Q3 FY2026 revenue",
+        "labelZh": "Q3 FY2026 revenue",
+        "labelEn": "Q3 FY2026 revenue",
+        "value": 2.3134,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Q1 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "pltr-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2026 net income / loss",
-        "labelZh": "2026 财年第 1 财季 净利润 / 净亏损",
-        "labelEn": "Q1 FY2026 net income / loss",
-        "value": 870.527,
-        "unit": "USD millions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Q1 FY2026",
-        "sourceIds": [
-          "pltr-sec-companyfacts"
-        ]
-      },
-      {
-        "label": "Q1 FY2026 total assets",
-        "labelZh": "2026 财年第 1 财季 总资产",
-        "labelEn": "Q1 FY2026 total assets",
-        "value": 10.1992,
+        "label": "Q3 FY2026 net income / loss",
+        "labelZh": "Q3 FY2026 net income / loss",
+        "labelEn": "Q3 FY2026 net income / loss",
+        "value": 1.128,
         "unit": "USD billions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Q1 FY2026",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
         "sourceIds": [
           "pltr-sec-companyfacts"
         ]
       },
       {
-        "label": "Q1 FY2026 operating cash flow",
-        "labelZh": "2026 财年第 1 财季 经营现金流",
-        "labelEn": "Q1 FY2026 operating cash flow",
-        "value": 899.165,
-        "unit": "USD millions",
-        "period": "Quarter ended 2026-03-31",
-        "periodZh": "截至 2026-03-31 的季度",
-        "periodEn": "Q1 FY2026",
+        "label": "Q3 FY2026 total assets",
+        "labelZh": "Q3 FY2026 total assets",
+        "labelEn": "Q3 FY2026 total assets",
+        "value": 13.413,
+        "unit": "USD billions",
+        "period": "Quarter ended 2026-09-30",
+        "periodZh": "Quarter ended 2026-09-30",
+        "periodEn": "Quarter ended 2026-09-30",
+        "sourceIds": [
+          "pltr-sec-companyfacts"
+        ]
+      },
+      {
+        "label": "Q3 FY2026 YTD operating cash flow",
+        "labelZh": "Q3 FY2026 YTD operating cash flow",
+        "labelEn": "Q3 FY2026 YTD operating cash flow",
+        "value": 3.3199,
+        "unit": "USD billions",
+        "period": "YTD through 2026-09-30",
+        "periodZh": "YTD through 2026-09-30",
+        "periodEn": "YTD through 2026-09-30",
         "sourceIds": [
           "pltr-sec-companyfacts"
         ]
@@ -595,7 +595,7 @@
     "revenueMix": [
       {
         "name": "Total revenue",
-        "nameZh": "总收入",
+        "nameZh": "Total revenue",
         "nameEn": "Total revenue",
         "revenue": 4.475,
         "unit": "USD billions",
@@ -605,7 +605,7 @@
         "share": 100,
         "note": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "noteZh": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
-        "noteEn": "The batch draft uses only verifiable total revenue; segment revenue split requires later manual annual-report table review.",
+        "noteEn": "批量自动稿仅使用可核对的总收入；分部收入拆分需要后续人工读取年报表格。",
         "sourceIds": [
           "pltr-sec-companyfacts"
         ]
@@ -623,24 +623,6 @@
           "pltr-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2023-09-30",
-            "periodZh": "截至 2023-09-30 的季度",
-            "periodEn": "Quarter ended 2023-09-30",
-            "value": 558.159,
-            "sourceIds": [
-              "pltr-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2024-03-31",
-            "periodZh": "截至 2024-03-31 的季度",
-            "periodEn": "Quarter ended 2024-03-31",
-            "value": 634.338,
-            "sourceIds": [
-              "pltr-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的季度",
@@ -694,6 +676,24 @@
             "sourceIds": [
               "pltr-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的季度",
+            "periodEn": "Quarter ended 2026-06-30",
+            "value": 1.9355,
+            "sourceIds": [
+              "pltr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的季度",
+            "periodEn": "Quarter ended 2026-09-30",
+            "value": 2.3134,
+            "sourceIds": [
+              "pltr-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -702,30 +702,12 @@
         "label": "Quarterly net income / loss",
         "labelZh": "财季净利润 / 净亏损",
         "labelEn": "Quarterly net income / loss",
-        "unit": "USD millions",
+        "unit": "USD billions",
         "cadence": "quarterly",
         "sourceIds": [
           "pltr-sec-companyfacts"
         ],
         "points": [
-          {
-            "period": "2023-09-30",
-            "periodZh": "截至 2023-09-30 的季度",
-            "periodEn": "Quarter ended 2023-09-30",
-            "value": 71.505,
-            "sourceIds": [
-              "pltr-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2024-03-31",
-            "periodZh": "截至 2024-03-31 的季度",
-            "periodEn": "Quarter ended 2024-03-31",
-            "value": 105.53,
-            "sourceIds": [
-              "pltr-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的季度",
@@ -779,6 +761,24 @@
             "sourceIds": [
               "pltr-sec-companyfacts"
             ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的季度",
+            "periodEn": "Quarter ended 2026-06-30",
+            "value": 1.0619,
+            "sourceIds": [
+              "pltr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的季度",
+            "periodEn": "Quarter ended 2026-09-30",
+            "value": 1.128,
+            "sourceIds": [
+              "pltr-sec-companyfacts"
+            ]
           }
         ]
       },
@@ -787,7 +787,7 @@
         "label": "Quarterly operating cash flow as reported",
         "labelZh": "财季按披露周期经营现金流",
         "labelEn": "Quarterly operating cash flow as reported",
-        "unit": "USD millions",
+        "unit": "USD billions",
         "cadence": "quarterly",
         "sourceIds": [
           "pltr-sec-companyfacts"
@@ -796,24 +796,6 @@
         "noteZh": "SEC companyfacts 常以年初至今口径披露中期经营现金流；趋势点以报告期截止日标注。",
         "noteEn": "SEC companyfacts often reports operating cash flow year-to-date for interim filings; periods are labeled by reporting-period end date.",
         "points": [
-          {
-            "period": "2023-09-30",
-            "periodZh": "截至 2023-09-30 的年初至今",
-            "periodEn": "YTD through 2023-09-30",
-            "value": 411.011,
-            "sourceIds": [
-              "pltr-sec-companyfacts"
-            ]
-          },
-          {
-            "period": "2024-03-31",
-            "periodZh": "截至 2024-03-31 的季度",
-            "periodEn": "Quarter ended 2024-03-31",
-            "value": 129.579,
-            "sourceIds": [
-              "pltr-sec-companyfacts"
-            ]
-          },
           {
             "period": "2024-06-30",
             "periodZh": "截至 2024-06-30 的年初至今",
@@ -864,6 +846,24 @@
             "periodZh": "截至 2026-03-31 的季度",
             "periodEn": "Quarter ended 2026-03-31",
             "value": 899.165,
+            "sourceIds": [
+              "pltr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-06-30",
+            "periodZh": "截至 2026-06-30 的年初至今",
+            "periodEn": "YTD through 2026-06-30",
+            "value": 2.1153,
+            "sourceIds": [
+              "pltr-sec-companyfacts"
+            ]
+          },
+          {
+            "period": "2026-09-30",
+            "periodZh": "截至 2026-09-30 的年初至今",
+            "periodEn": "YTD through 2026-09-30",
+            "value": 3.3199,
             "sourceIds": [
               "pltr-sec-companyfacts"
             ]
@@ -1067,18 +1067,36 @@
   },
   "news": [
     {
+      "date": "2026-11-03",
+      "title": "Latest SEC filing: 10-Q",
+      "titleZh": "Latest SEC filing: 10-Q",
+      "titleEn": "Latest SEC filing: 10-Q",
+      "category": "SEC filing",
+      "categoryZh": "SEC 文件",
+      "categoryEn": "SEC filing",
+      "summary": "SEC submissions show a 10-Q filed on 2026-11-03; report date 2026-09-30.",
+      "summaryZh": "SEC submissions show a 10-Q filed on 2026-11-03; report date 2026-09-30.",
+      "summaryEn": "SEC submissions show a 10-Q filed on 2026-11-03; report date 2026-09-30.",
+      "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
+      "sourceIds": [
+        "pltr-sec-submissions"
+      ]
+    },
+    {
       "date": "2026-06-09",
       "title": "Latest SEC filing: 8-K",
-      "titleZh": "最新 SEC 文件：8-K",
+      "titleZh": "Latest SEC filing: 8-K",
       "titleEn": "Latest SEC filing: 8-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 8-K filed on 2026-06-09; report date 2026-06-03.",
-      "summaryZh": "SEC submissions 显示公司于 2026-06-09 提交 8-K；报告期为 2026-06-03。",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-06-09; report date 2026-06-03.",
       "summaryEn": "SEC submissions show a 8-K filed on 2026-06-09; report date 2026-06-03.",
       "impact": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
-      "impactZh": "作为最新公开文件检查点；每日定时刷新仍暂停。",
+      "impactZh": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "impactEn": "Used as the latest public filing checkpoint; scheduled daily refresh remains paused.",
       "sourceIds": [
         "pltr-sec-submissions"
@@ -1087,16 +1105,16 @@
     {
       "date": "2026-06-09",
       "title": "Recent SEC filing: 8-K",
-      "titleZh": "最新 SEC 文件：8-K",
+      "titleZh": "Recent SEC filing: 8-K",
       "titleEn": "Recent SEC filing: 8-K",
       "category": "SEC filing",
       "categoryZh": "SEC 文件",
       "categoryEn": "SEC filing",
       "summary": "SEC submissions show a 8-K filed on 2026-06-09; report date 2026-06-03.",
-      "summaryZh": "SEC submissions 显示公司于 2026-06-09 提交 8-K；报告期为 2026-06-03。",
+      "summaryZh": "SEC submissions show a 8-K filed on 2026-06-09; report date 2026-06-03.",
       "summaryEn": "SEC submissions show a 8-K filed on 2026-06-09; report date 2026-06-03.",
       "impact": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
-      "impactZh": "作为本批次最新公开文件检查点；每日定时刷新仍未启用。",
+      "impactZh": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
       "impactEn": "Used as the latest public filing checkpoint for this batch; scheduled daily refresh remains disabled.",
       "sourceIds": [
         "pltr-sec-submissions"
@@ -1104,6 +1122,34 @@
     }
   ],
   "filings": [
+    {
+      "form": "10-Q",
+      "filedAt": "2026-11-03",
+      "reportDate": "2026-09-30",
+      "title": "10-Q filed 2026-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-11-02",
+      "reportDate": "2026-11-02",
+      "title": "8-K filed 2026-11-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/pltr-20261102.htm"
+    },
+    {
+      "form": "10-Q",
+      "filedAt": "2026-08-04",
+      "reportDate": "2026-06-30",
+      "title": "10-Q filed 2026-08-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000041/pltr-20260630.htm"
+    },
+    {
+      "form": "8-K",
+      "filedAt": "2026-08-03",
+      "reportDate": "2026-08-03",
+      "title": "8-K filed 2026-08-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000039/pltr-20260803.htm"
+    },
     {
       "form": "8-K",
       "filedAt": "2026-06-09",
@@ -1159,41 +1205,13 @@
       "reportDate": "2025-06-30",
       "title": "10-Q filed 2025-08-05",
       "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165525000106/pltr-20250630.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-08-04",
-      "reportDate": "2025-08-04",
-      "title": "8-K filed 2025-08-04",
-      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165525000105/pltr-20250804.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-06-09",
-      "reportDate": "2025-06-05",
-      "title": "8-K filed 2025-06-09",
-      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165525000084/pltr-20250605.htm"
-    },
-    {
-      "form": "10-Q",
-      "filedAt": "2025-05-06",
-      "reportDate": "2025-03-31",
-      "title": "10-Q filed 2025-05-06",
-      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165525000066/pltr-20250331.htm"
-    },
-    {
-      "form": "8-K",
-      "filedAt": "2025-05-05",
-      "reportDate": "2025-05-05",
-      "title": "8-K filed 2025-05-05",
-      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165525000063/pltr-20250505.htm"
     }
   ],
   "sources": [
     {
       "id": "pltr-homepage",
       "title": "Palantir / 帕兰蒂尔 company website",
-      "titleZh": "Palantir / 帕兰蒂尔 公司官网",
+      "titleZh": "Palantir / 帕兰蒂尔 company website",
       "titleEn": "Palantir / 帕兰蒂尔 company website",
       "publisher": "Palantir / 帕兰蒂尔",
       "url": "https://www.palantir.com/",
@@ -1206,11 +1224,11 @@
     {
       "id": "pltr-sec-submissions",
       "title": "Palantir / 帕兰蒂尔 SEC submissions data",
-      "titleZh": "Palantir / 帕兰蒂尔 SEC submissions 数据",
+      "titleZh": "Palantir / 帕兰蒂尔 SEC submissions data",
       "titleEn": "Palantir / 帕兰蒂尔 SEC submissions data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/submissions/CIK0001321655.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1219,11 +1237,11 @@
     {
       "id": "pltr-sec-companyfacts",
       "title": "Palantir / 帕兰蒂尔 SEC Companyfacts XBRL data",
-      "titleZh": "Palantir / 帕兰蒂尔 SEC Companyfacts XBRL 数据",
+      "titleZh": "Palantir / 帕兰蒂尔 SEC Companyfacts XBRL data",
       "titleEn": "Palantir / 帕兰蒂尔 SEC Companyfacts XBRL data",
       "publisher": "SEC EDGAR",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001321655.json",
-      "accessedAt": "2026-07-29",
+      "accessedAt": "2026-12-04",
       "type": "sec",
       "evidenceLevel": "strong",
       "evidenceLevelZh": "强证据",
@@ -1232,7 +1250,7 @@
     {
       "id": "pltr-nasdaq-quote",
       "title": "PLTR Nasdaq quote page",
-      "titleZh": "PLTR Nasdaq 行情页面",
+      "titleZh": "PLTR Nasdaq quote page",
       "titleEn": "PLTR Nasdaq quote page",
       "publisher": "Nasdaq",
       "url": "https://www.nasdaq.com/market-activity/stocks/pltr",
@@ -1245,7 +1263,7 @@
     {
       "id": "nvidia-10k-2026",
       "title": "NVIDIA FY2026 Form 10-K",
-      "titleZh": "NVIDIA 2026 财年 10-K 年报",
+      "titleZh": "NVIDIA FY2026 Form 10-K",
       "titleEn": "NVIDIA FY2026 Form 10-K",
       "publisher": "SEC EDGAR",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
@@ -1258,7 +1276,7 @@
     {
       "id": "nvidia-rtx-pro-systems-2025",
       "title": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
-      "titleZh": "NVIDIA RTX PRO Blackwell 服务器进入企业系统生态",
+      "titleZh": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
       "titleEn": "NVIDIA RTX PRO Servers With Blackwell Coming to Enterprise Systems",
       "publisher": "NVIDIA Investor Relations",
       "url": "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-RTX-PRO-Servers-With-Blackwell-Coming-to-Worlds-Most-Popular-Enterprise-Systems/",

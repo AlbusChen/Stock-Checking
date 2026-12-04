@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-29T09:59:01.951891Z",
+  "generatedAt": "2026-12-04T10:22:23.490342Z",
   "companyId": "cohr",
   "ticker": "COHR",
   "query": "(COHR OR Coherent OR \"Coherent 光电\" OR \"COHERENT CORP.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
@@ -9,10 +9,37 @@
       "companyId": "cohr",
       "ticker": "COHR",
       "companyName": "Coherent / Coherent 光电",
-      "date": "2026-07-23",
-      "title": "Coherent (COHR) Is Up 13.1% After AI-Driven Q4 2026 Guidance Tops Estimates – Has The Bull Case Changed? - simplywall.st",
-      "sourceName": "simplywall.st",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVjk2ZVp5bS1Ick43aVdFeF9rM29veC1nZ0VhbW9zM2piOUw3QTAwSTFRa0xRNS1aLXNudTFuWXlqdzRzU2syN05ucVkzeTgzVFl6bUpSeWE1Q1JkRXlhdFlPbmV6NEtXUVozTFM3RmNwVGFNeW9YcVVsRURzSUdNTlltN2VtWmg3bzd4SGhiSjJaUHNoVXVJVVdoTzVnbktpMGdfRkRNb25kVmNRMmpFTVZqWWxfNUttTGkzVzJB0gHDAUFVX3lxTE92aGUxSzFKZ0E5eE9vd1NoWEtKNDJnZDJmazM3alhOUVdVT0xjOTlCY1piTUdhdDZhbkhGOEtyMlJVamE1U1JxalNoQ0JGcF92Q1ZGaVNEY2laUGxsM19EejM5b3YybFVQOTFURjFiSkFiSTVmblJwRWpYdHMyaUVJRG5vaW5LejJjZlQxcUU0bGFOaW9ZMDJtS2x0VElEZzRSUlZzaUV4Sm9FN0dISXJxeTJCTFJIem5udlJjaFRYcldXMA?oc=5",
+      "date": "2026-11-11",
+      "title": "Coherent (COHR) Could Be 45% Undervalued On Strong Q1 Results And Guidance - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWXVrM3p3dDJLVHJxclcwSVh0NUtIanNyX1dKVGhpdXJHdnZYQW5tS25UT25GdHZEcnN0OWRwMm9zRklaY2U5MjQyT2YzRldqV0ZwMEYzRTF5WVRDYk5pWmk1UzFhN3JiYlRCOTlVSUlWc3ZUOGpmaElOYVZtcHo2RVBfdEhxYUl0OER5eHoyZm9HWEMyLUV0TW9EcWE0Qkpx?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 10,
+      "matchedAliases": [
+        "COHR",
+        "Coherent"
+      ],
+      "matchedTerms": [
+        "results",
+        "guidance"
+      ],
+      "summary": "Coherent (COHR) Could Be 45% Undervalued On Strong Q1 Results And Guidance &nbsp;&nbsp; Yahoo Finance",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "cohr",
+      "ticker": "COHR",
+      "companyName": "Coherent / Coherent 光电",
+      "date": "2026-11-30",
+      "title": "Surging Earnings Estimates Signal Upside for Coherent (COHR) Stock - Yahoo Finance",
+      "sourceName": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTWttYjZ0WFgzQWdmVWE0SkhoSGlfVXNfT2NORTZLSE9JZUhkSklLNFNXOHNjNFpBYWtHV3NQREdhNDNkWGZsckc4U0xEdUFHVFNsaHo1YTFvMHZIbFZSTE8xLXRTZnFoQzhlZUk5cUkycTBLTUp0Qjk1MjI1U2ZrNFFWNTNpREpRUnBlWUg1Tl9lUE8tU19veGxDSXZib0FDazFnbWsxdHo?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
@@ -22,9 +49,9 @@
         "Coherent"
       ],
       "matchedTerms": [
-        "guidance"
+        "earnings"
       ],
-      "summary": "Coherent (COHR) Is Up 13.1% After AI-Driven Q4 2026 Guidance Tops Estimates – Has The Bull Case Changed? &nbsp;&nbsp; simplywall.st",
+      "summary": "Surging Earnings Estimates Signal Upside for Coherent (COHR) Stock &nbsp;&nbsp; Yahoo Finance",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -35,23 +62,24 @@
       "companyId": "cohr",
       "ticker": "COHR",
       "companyName": "Coherent / Coherent 光电",
-      "date": "2026-07-15",
-      "title": "COHR's Post-Earnings Pullback Has Strengthened the Investment Case - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdDBzRFBjNC01TEhhLVA2QmZsTDFCRXVueVJqOEItOFJqOHJMNEZkclJsaEFsd3Z0Q1RDMTVCY2VmUzJ5MEdFOTdnM2xad0tVdVZtaDg5Yi1QdWNCRFVITWRqRHlvaHJHenRWSXBlR2FGamdVS0UwbFhvc3k0b3BxbFUxSGZOalZ6TEY5VFVNdlI2V2QtR2Q3eGYxOElhOWFKcnJSMzcyWjEyUQ?oc=5",
-      "category": "financing-capex",
-      "categoryZh": "融资/资本开支",
-      "categoryEn": "Financing / capex",
-      "score": 8,
+      "date": "2026-11-05",
+      "title": "Coherent (COHR) Q1 2027 Earnings Call Transcript - The Motley Fool",
+      "sourceName": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMkRwZGFfS2llRndqS3hwaVJxRWo5bDlyblFWRU8zZ0VKUWVrQnU0REotLVM2aHNveWlRSzN2TFphX2JIRVNsYTllWVdpUkwtTHZUMmp6TXVsUlZOYU5aLVJnSWtZMjNFY1FxbnVlTDZKUVdDNG9xdm93VEJ2b0FmZ0dxM28zcG42dEFNMUZleU9qUFR5X2g2d3JLM3VxUEExU2Jnb2lLUS0?oc=5",
+      "category": "earnings-guidance",
+      "categoryZh": "业绩/指引",
+      "categoryEn": "Earnings / guidance",
+      "score": 9,
       "matchedAliases": [
-        "COHR"
+        "COHR",
+        "Coherent"
       ],
       "matchedTerms": [
-        "investment"
+        "earnings"
       ],
-      "summary": "COHR's Post-Earnings Pullback Has Strengthened the Investment Case &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响扩产资金、摊薄、资产负债表和现金流压力；需要确认融资条款和资金用途。",
-      "impactEn": "This type of event may affect expansion funding, dilution, balance-sheet risk, and cash-flow pressure; verify financing terms and use of proceeds.",
+      "summary": "Coherent (COHR) Q1 2027 Earnings Call Transcript &nbsp;&nbsp; The Motley Fool",
+      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
+      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
@@ -60,10 +88,35 @@
       "companyId": "cohr",
       "ticker": "COHR",
       "companyName": "Coherent / Coherent 光电",
-      "date": "2026-07-28",
-      "title": "Coherent, Lumentum, Ciena Stocks Fall After Corning Earnings Trigger Sector Selloff - Benzinga",
+      "date": "2026-12-01",
+      "title": "Marvell and Lumentum Gain 3% as Investors Await Earnings and an Update on the $115 Billion Deal; Coherent Rises 5% - 24/7 Wall St.",
+      "sourceName": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdnFla2hwUFlLeWdzZkJMMUpnZExwS05HWFpjNWluc2h1Y21GamExYXg4MXNZU3lLSzZoSTFwZ0RybkhvX214UWwxOUU3Q04xeEZoeDBlOUd6Nl9iT0xvNUtIdDhkYnRSTkpvUEUyUTM2VHloT2J1S25LR0hyNlRnWUNoMzhJN1FHNmhwUEpGZUJPNGxkQjRtSzA2VzZoVmk3VG1FZ0hueGNKZ3FlUmtqaWFTaFFneHNGNTZIbzFfSndPZG5MZ19tNmlMdHJNeEZ6aFBHYi1jSDljU29YNWZuMGVYM2FXc1NGMWc?oc=5",
+      "category": "contract-order",
+      "categoryZh": "订单/合同",
+      "categoryEn": "Orders / contracts",
+      "score": 6,
+      "matchedAliases": [
+        "Coherent"
+      ],
+      "matchedTerms": [
+        "deal"
+      ],
+      "summary": "Marvell and Lumentum Gain 3% as Investors Await Earnings and an Update on the $115 Billion Deal; Coherent Rises 5% &nbsp;&nbsp; 24/7 Wall St.",
+      "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
+      "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
+      "evidenceLevel": "weak",
+      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
+      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
+    },
+    {
+      "companyId": "cohr",
+      "ticker": "COHR",
+      "companyName": "Coherent / Coherent 光电",
+      "date": "2026-11-18",
+      "title": "What's going On With Coherent Stock After Nvidia Earnings? - Benzinga",
       "sourceName": "Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb3ZjUFRzUjd0Yi1vNFJmbmlZa3g0dUx4Y1dDbXJpWFVSMU9tMG82TzZBNHVnZlZ6dVB0Vzg1ZWpvcUE5X1hjNURVdVkzZER0VkhSMThwMEJWNUlBRW13WDJrY3gtcVFMR0VneWZFY25rZkdjMW52aTRMWlNFbTFLRDBPV0RPdGJ2RWZubDBGSUQ1UW5LTlBmMlpKYVVhalZXd0k2TEpGMzBjSzZtNkdBbXdubTF1b2w3OHVJeWlaTHZhMGJNUFR6Qm9BeGliUFNfLUE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWGJZMVhfQWY0YThZaHZfY3lTLXRZdnliUkNOVHJHZDB3alVGTUJpZmZLOFRjWmt4eGR4NXlCVTJPUUVrOTk0cWk5TUxWVXRxMm5vam5vRF9DWVo0M3NjRXIwcHZkTV9NanRPQThkTVR4WFI5SVhxUHJmZFFuUmdsQTJtWlh4dGxnR0hCaVNxRkRaZWYyVmhCanlJTjVaU0ZweDRZTWpya1IyR2dpcXc?oc=5",
       "category": "earnings-guidance",
       "categoryZh": "业绩/指引",
       "categoryEn": "Earnings / guidance",
@@ -74,7 +127,7 @@
       "matchedTerms": [
         "earnings"
       ],
-      "summary": "Coherent, Lumentum, Ciena Stocks Fall After Corning Earnings Trigger Sector Selloff &nbsp;&nbsp; Benzinga",
+      "summary": "What's going On With Coherent Stock After Nvidia Earnings? &nbsp;&nbsp; Benzinga",
       "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
       "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
       "evidenceLevel": "weak",
@@ -85,23 +138,23 @@
       "companyId": "cohr",
       "ticker": "COHR",
       "companyName": "Coherent / Coherent 光电",
-      "date": "2026-07-23",
-      "title": "What to Expect From Coherent's Q4 2026 Earnings Report - Barchart.com",
-      "sourceName": "Barchart.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd0hKU0o0TkZXN1EzbEVlVG5ncDRSZkdpNWd6VGx2SVVzZFVYX1B6aURrYjdZRlp5TV85bVFyZUd6c1dXYUFZNl90Nm94blIxZDRINkZyM0VBc3VscVh3QXJhZWFMQ2J5Yjc2b3lIRWxYQnJsd20xbGJ4b1ppU0J3c1lCc0xZWGpGT3JBaHBBdmh6bFRpMGNRc1pvWUNGbDQ?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
+      "date": "2026-11-11",
+      "title": "Undercovered Dozen: Coherent, Bank of America, MaxLinear, And More - Seeking Alpha",
+      "sourceName": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTm5ZaEQ0Qy1fUUhpcDJIdzBsc2pTcmtUakZEdF9YQmZIbzlLUDBWZW4yNzBXUzViSDdLeEtZSFA2eW5NOEJwODQxaWg5TVllUXNCNjVLNGpNckV4SUFYNWNIUXNzYVNTZjVJZHM1STlJeVBUT3BBNlh2M2dxMWpzaFQ1Um1kNExmel9uZl8wb1JuRFRwVEJYaF9rRlc0SkRsOGxSeWxuMA?oc=5",
+      "category": "regulatory-policy",
+      "categoryZh": "政策/监管",
+      "categoryEn": "Policy / regulation",
       "score": 6,
       "matchedAliases": [
         "Coherent"
       ],
       "matchedTerms": [
-        "earnings"
+        "ban"
       ],
-      "summary": "What to Expect From Coherent's Q4 2026 Earnings Report &nbsp;&nbsp; Barchart.com",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
+      "summary": "Undercovered Dozen: Coherent, Bank of America, MaxLinear, And More &nbsp;&nbsp; Seeking Alpha",
+      "impactZh": "这类事件可能影响可销售市场、供应链路径、客户采购和合规成本；需要优先核对监管原文。",
+      "impactEn": "This type of event may affect addressable markets, supply-chain routing, customer procurement, and compliance costs; prioritize original regulatory text.",
       "evidenceLevel": "weak",
       "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
       "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."

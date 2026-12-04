@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-29T09:59:19.727036Z",
+  "generatedAt": "2026-12-04T10:22:29.177856Z",
   "companyId": "pltr",
   "ticker": "PLTR",
   "query": "(PLTR OR Palantir OR 帕兰蒂尔 OR \"Palantir Technologies Inc.\") (\"excess capacity\" OR \"cloud business\" OR contract OR customer OR competitor OR capacity OR \"export control\" OR earnings OR guidance OR financing) when:30d",
@@ -9,186 +9,10 @@
       "companyId": "pltr",
       "ticker": "PLTR",
       "companyName": "Palantir / 帕兰蒂尔",
-      "date": "2026-07-29",
-      "title": "Palantir (NASDAQ: PLTR) Stock Price Slides As Investors Brace For Q2 Earnings Report - foreignpolicyjournal.com",
-      "sourceName": "foreignpolicyjournal.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY2VCUUFhRDl5UzY4M3lqdWZOR25UR3FxWjlpTmI0M2k4OTBxelFDejY0cHZNRDNlbG9pbzBWdlJlbF9HTGZlTnBaVk5PM1BsRFNTd1RXRF82YVZWN2xHS3lYTUw2emViUjcwSjFjTk84a0pWb3R4LVM3NEYtVzdGSVphTFFQeS1QdTVmaWtiQVM0QTJNM290UWJDVDJEY0FzUXdBQkROSnoyc1hHUXZiNDhKa2tkaTl0LUxrLWVYeVhpQUZjUDdrOHBB?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 9,
-      "matchedAliases": [
-        "PLTR",
-        "Palantir"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Palantir (NASDAQ: PLTR) Stock Price Slides As Investors Brace For Q2 Earnings Report &nbsp;&nbsp; foreignpolicyjournal.com",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "pltr",
-      "ticker": "PLTR",
-      "companyName": "Palantir / 帕兰蒂尔",
-      "date": "2026-07-29",
-      "title": "Palantir Earnings Preview: Will This Light-Asset AI Software Giant Win Back Investor Favor Amid Tech Sector Turmoil? - Moomoo",
-      "sourceName": "Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcWU1alF4OTgyMXUxZWtrVjFDbEk4NFNpdmNUV2NIbm1uamNNREl1SDRhRDJ5MXE2TFptbkdQWmU5Vmg4VFBHOGVvVmhRbnBsaGRBb09pZENEYy1MNXFaVmkyREVrZUFTbzktRUlRR2JYSkxYWGFha3FPaU9rOWFlSFJUamFGaEYyTWdsQzEyLUhrQVctNG5ranZFUXgyWVBaMnc3b3dPUXRJSnM0bmlnRnU0LTdBOUtYWnNj?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 6,
-      "matchedAliases": [
-        "Palantir"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Palantir Earnings Preview: Will This Light-Asset AI Software Giant Win Back Investor Favor Amid Tech Sector Turmoil? &nbsp;&nbsp; Moomoo",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "pltr",
-      "ticker": "PLTR",
-      "companyName": "Palantir / 帕兰蒂尔",
-      "date": "2026-07-27",
-      "title": "Palantir Earnings Set Up for a Major Beat - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXQ4a1Jvc3ZwQUFxYTBSdVNzWVloZ3MtWkNCVlZ4cUJfOEhlYmNyTHpHNzJmNXlGMEwyRTNRWUVyQVhXZ216UHFRczkyYkxaajdCUHkwb0pLVHJFTFNDVkpnd3pkTUNYQ1NnSjVRd2l1ck9ZZUFEMTJ3S3BDejI1YmVlajlOZC03aTRCeVJnY18wOFFGSUx6OE5hVE9xQQ?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 6,
-      "matchedAliases": [
-        "Palantir"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Palantir Earnings Set Up for a Major Beat &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "pltr",
-      "ticker": "PLTR",
-      "companyName": "Palantir / 帕兰蒂尔",
-      "date": "2026-07-27",
-      "title": "Ahead of Earnings, Is Palantir Stock a Buy, a Sell, or Fairly Valued? - Morningstar",
-      "sourceName": "Morningstar",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUXlIQjFZNkVmZzR3YjA4WlltVGRZeXpYOGRQb1FWeWpodkRPTFJGWEd5WkR0LUFGdXNVblVpTkhDVGNYTUFuUDZQUzZET0UtSXl5RFVuQWk2LXYtTDJnRkVlRDlUZl9vME5qUzZvaGd1OFRJdGlydlM4Q1E2MnZNdUJ0bG1YOUFnYzRSNGFzSFlSeTdLN2M4Tw?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 6,
-      "matchedAliases": [
-        "Palantir"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Ahead of Earnings, Is Palantir Stock a Buy, a Sell, or Fairly Valued? &nbsp;&nbsp; Morningstar",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "pltr",
-      "ticker": "PLTR",
-      "companyName": "Palantir / 帕兰蒂尔",
-      "date": "2026-07-27",
-      "title": "Palantir's Q2 results to feature significant US government, commercial growth: Oppenheimer - Seeking Alpha",
-      "sourceName": "Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQekctc0pQUWNlNDQtSmtuRkk5MENQamdHX2tSaW4tTHo5RWtiQUlOTVlndnlTdzBpb21TdmpYQUZtdzBwaEtaNE5xNExfOEtiQ29YdnhfcERzX3NuaVRJdVRDNklOMEIwb1Y2U3NFdHZMNzdEc2taYlFnWm03Yloza3dWTTFVRG53eGZmMTY3QUdLMjFBZkhOOUlOTW1JQ3p4RVdEOTk2dlNGMXJhREdiTVN5dTA2QmVQU1V1LWF2eUhCbnM?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 6,
-      "matchedAliases": [
-        "Palantir"
-      ],
-      "matchedTerms": [
-        "results"
-      ],
-      "summary": "Palantir's Q2 results to feature significant US government, commercial growth: Oppenheimer &nbsp;&nbsp; Seeking Alpha",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "pltr",
-      "ticker": "PLTR",
-      "companyName": "Palantir / 帕兰蒂尔",
-      "date": "2026-07-27",
-      "title": "Palantir Stock Could Be Setting Up for a Big Earnings Beat. Why This Pro Thinks $200 is Realistic - 24/7 Wall St.",
-      "sourceName": "24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRXpLQWVOVXRtQjhEZmhMQS05SVJCZmFyOUk1cEZ2elpxalZtdUlXLTQ1aVhIT3NubWVUd3FOMnliQ1Y1Wjh4RUc3X1lzX0FWSk5lYkptNGJON2k2MS03VHFmM0xDRVZvSkNhVjlyQkZUOHNnbUYzMXNvWHpDMGNTckR3d2dDcVBjaVdyX21XNGRGUXRBR3hvalRNQWJFM2JmSnhabG9YSTl1bUxyVnlmXzR4VEVGOTFLcEgxX3JvT1NucmNJZS0tOWVsZ25yWHBNOWNlb3p3?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 6,
-      "matchedAliases": [
-        "Palantir"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Palantir Stock Could Be Setting Up for a Big Earnings Beat. Why This Pro Thinks $200 is Realistic &nbsp;&nbsp; 24/7 Wall St.",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "pltr",
-      "ticker": "PLTR",
-      "companyName": "Palantir / 帕兰蒂尔",
-      "date": "2026-07-27",
-      "title": "Palantir Stock Soars -- Gets Massive $200 Price Target Ahead of Critical Earnings - Yahoo Finance",
-      "sourceName": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYmp1T0JmbVl3dTdMRVp6SHRpckVrbzZXbjVKWEtqV1FvYWRQckR1U0Z6bWdXVEpCcTkyN1JXY2Z1NkVHVHIya19McVJGWTVtQy1TUjhJdF90M2hJQ0k2Z1Bady14UlVQalhLWGFIVzhRbVczYVMzUldBc0wyN1RaS3Q0V294anVlTWtXc1dGUl90U3dnZVJHVHZraEhPLTQ?oc=5",
-      "category": "earnings-guidance",
-      "categoryZh": "业绩/指引",
-      "categoryEn": "Earnings / guidance",
-      "score": 6,
-      "matchedAliases": [
-        "Palantir"
-      ],
-      "matchedTerms": [
-        "earnings"
-      ],
-      "summary": "Palantir Stock Soars -- Gets Massive $200 Price Target Ahead of Critical Earnings &nbsp;&nbsp; Yahoo Finance",
-      "impactZh": "这类事件可能影响最新业绩口径和趋势判断；需要用公司公告或 SEC/交易所文件更新财务模块。",
-      "impactEn": "This type of event may affect the latest financial baseline and trend judgment; update financial modules from company releases or SEC/exchange filings.",
-      "evidenceLevel": "weak",
-      "reviewNoteZh": "该条为自动发现的外部事件线索，落库前应复核原始报道、公司公告或监管文件。",
-      "reviewNoteEn": "Automatically discovered external event lead. Verify original reporting, company releases, or regulatory filings before treating it as confirmed."
-    },
-    {
-      "companyId": "pltr",
-      "ticker": "PLTR",
-      "companyName": "Palantir / 帕兰蒂尔",
-      "date": "2026-07-23",
-      "title": "Nurses demand MaineHealth end contract with tech firm Palantir - WGME",
-      "sourceName": "WGME",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZGhFZWZPQzRxcm1DSFJqLUZ1dWtSV3VReHpjellVLWhRNzVhTlRXb25DOE1ja0xWanZTa2NOV1FLaUpyMnRGdkpCUmVnc1FOaWZBMzkxc3RWY2F3UjFYNXhKbnE5R1pua3V3RWt1TFViY1NLbm80eHB6NFdDbnZhZkZYdHNiNHVyLUZONWVyUHItUS1HQXJsRFJQOGVYTEJGOFVzTDZ5UmJ6ZncwTmhWOHJWQmt5NVhMcG5QVlgxNTNjN0RTZnpTbzQzc0pPa1RkbDhHaXV3dWp5LWtSNHFjU0pxdk8?oc=5",
+      "date": "2026-11-17",
+      "title": "NHS data contract to stay with Palantir until 2029 - BBC",
+      "sourceName": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1URHpPeDZWUnBkYWxVLTZuSTg0cVJwakdMdm5KQnlNcWw5MUVGQ1dJc240RFpFVTlXRzVVUGt1WjVqLWJRY2djT08yOUZ0TEtaeFJHbWxzeGF5YzQ?oc=5",
       "category": "contract-order",
       "categoryZh": "订单/合同",
       "categoryEn": "Orders / contracts",
@@ -199,7 +23,7 @@
       "matchedTerms": [
         "contract"
       ],
-      "summary": "Nurses demand MaineHealth end contract with tech firm Palantir &nbsp;&nbsp; WGME",
+      "summary": "NHS data contract to stay with Palantir until 2029 &nbsp;&nbsp; BBC",
       "impactZh": "这类事件可能影响收入可见度、资本开支回收和客户集中度；需要确认合同金额、期限、取消条款和交付节奏。",
       "impactEn": "This type of event may affect revenue visibility, capex payback, and customer concentration; verify contract size, duration, cancellation terms, and delivery timing.",
       "evidenceLevel": "weak",
