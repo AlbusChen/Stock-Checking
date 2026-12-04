@@ -33,6 +33,9 @@ EASTMONEY_ANN_API = "https://np-anotice-stock.eastmoney.com/api/security/ann"
 EASTMONEY_SEARCH_API = "https://search-api-web.eastmoney.com/search/jsonp"
 YAHOO_CHART_API = "https://query1.finance.yahoo.com/v8/finance/chart"
 EASTMONEY_QUOTE_BASE = "https://quote.eastmoney.com"
+SINA_HQ_API = "https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData"
+SINA_REFERER = "https://finance.sina.com.cn/"
+SINA_PAGE_SIZE = 100
 THS_WENCAI_URL = "https://www.iwencai.com"
 A_SHARE_FS = "m:0+t:6,m:0+t:80,m:1+t:2,m:1+t:23"
 WINDOWS = (1, 2, 3, 20, 60, 120)
@@ -681,7 +684,75 @@ def fetch_ths_wencai_candidates(windows: tuple[int, ...]) -> tuple[dict[str, dic
     return candidates, status
 
 
+def fetch_sina_spot_universe() -> list[dict[str, Any]]:
+    """Fallback quote list from Sina, mapped onto the Eastmoney field names used below.
+
+    Sina has no volume-ratio, industry or region fields, so f10/f100/f102 stay empty;
+    the volume-ratio prefilter is then skipped and K-line analysis does the real filtering.
+    """
+    rows: list[dict[str, Any]] = []
+    page = 1
+    while page <= 120:
+        params = {"page": page, "num": SINA_PAGE_SIZE, "sort": "symbol", "asc": 1, "node": "hs_a"}
+        full_url = f"{SINA_HQ_API}?{urllib.parse.urlencode(params)}"
+        last_error: Exception | None = None
+        payload: Any = None
+        for attempt in range(1, 4):
+            try:
+                request = urllib.request.Request(full_url, headers={"User-Agent": USER_AGENT, "Referer": SINA_REFERER})
+                with urllib.request.urlopen(request, timeout=REQUEST_TIMEOUT) as response:
+                    payload = json.loads(response.read().decode("utf-8") or "null")
+                break
+            except Exception as exc:  # noqa: BLE001 - retry transient network/API errors.
+                last_error = exc
+                time.sleep(0.7 * attempt)
+        if payload is None and last_error is not None:
+            raise RuntimeError(f"Failed to fetch {SINA_HQ_API}: {last_error}")
+        if not payload:
+            break
+        for item in payload:
+            code = str(item.get("code") or "").strip()
+            if not code or str(item.get("symbol") or "").startswith("bj"):
+                continue
+            volume_shares = as_float(item.get("volume"))
+            rows.append(
+                {
+                    "f2": as_float(item.get("trade")),
+                    "f3": as_float(item.get("changepercent")),
+                    "f5": volume_shares / 100 if volume_shares is not None else None,
+                    "f6": as_float(item.get("amount")),
+                    "f8": as_float(item.get("turnoverratio")),
+                    "f10": None,
+                    "f12": code,
+                    "f14": clean_text(item.get("name")),
+                    "f15": as_float(item.get("high")),
+                    "f16": as_float(item.get("low")),
+                    "f17": as_float(item.get("open")),
+                    "f18": as_float(item.get("settlement")),
+                    "f100": "",
+                    "f102": "",
+                    "f124": None,
+                }
+            )
+        if len(payload) < SINA_PAGE_SIZE:
+            break
+        page += 1
+        time.sleep(0.2)
+    return rows
+
+
 def fetch_spot_universe() -> list[dict[str, Any]]:
+    try:
+        return fetch_eastmoney_spot_universe()
+    except Exception as exc:  # noqa: BLE001 - fall back to a second public quote source.
+        print(f"Warning: Eastmoney quote list failed ({exc}); falling back to Sina quotes.")
+        rows = fetch_sina_spot_universe()
+        if not rows:
+            raise
+        return rows
+
+
+def fetch_eastmoney_spot_universe() -> list[dict[str, Any]]:
     fields = spot_fields()
     params = {
         "pn": 1,
@@ -736,6 +807,15 @@ def spot_fields() -> str:
 
 
 def fetch_spot_rows_for_codes(codes: list[str]) -> list[dict[str, Any]]:
+    try:
+        return fetch_eastmoney_spot_rows_for_codes(codes)
+    except Exception as exc:  # noqa: BLE001 - fall back to a second public quote source.
+        print(f"Warning: Eastmoney candidate quotes failed ({exc}); falling back to Sina quotes.")
+        wanted = set(codes)
+        return [row for row in fetch_sina_spot_universe() if row.get("f12") in wanted]
+
+
+def fetch_eastmoney_spot_rows_for_codes(codes: list[str]) -> list[dict[str, Any]]:
     rows: list[dict[str, Any]] = []
     cleaned_codes = [code for code in dict.fromkeys(codes) if code]
     batch_size = 80
@@ -814,6 +894,11 @@ def fetch_yahoo_klines(code: str, limit: int) -> list[dict[str, Any]]:
         volume_shares = as_float(volumes[index] if index < len(volumes) else None)
         if close is None or high is None or low is None or volume_shares is None:
             continue
+        # Yahoo sometimes serves an inconsistent intraday bar for the latest session
+        # (e.g. high below close), so keep high/low bounded by open and close.
+        bounds = [close] + ([open_price] if open_price is not None else [])
+        high = max([high] + bounds)
+        low = min([low] + bounds)
         date = dt.datetime.fromtimestamp(int(timestamp), dt.timezone.utc).astimezone(
             market_now().tzinfo,
         ).date().isoformat()
